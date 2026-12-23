@@ -31,3 +31,9 @@ build_graph/annotation/runs/*/state/
 build_graph/retrieval/graph_access.sqlite
 **/*.building
 **/*.part
+
+# Member B (kgverify) local runtime, downloaded ONNX models, vector caches & batch outputs
+.venv/
+outputs/
+data/
+*.parts/

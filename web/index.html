@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'">
+  <title>SciFact · 科研命题核验</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="SciFact 首页"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>SciFact<span class="brand-divider"></span><span class="brand-caption">研究工作台</span></a>
+      <p class="service" id="service"><span></span>连接本地服务…</p>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow"><span></span> SCIENTIFIC CLAIM VERIFICATION</p>
+        <h1 id="page-title">科研命题核验</h1>
+        <p class="subtitle">输入英文命题，查看知识图谱中的关联发现与 SciFact 摘要原文。</p>
+      </div>
+      <dl class="stats" aria-label="当前索引规模">
+        <div><dt>论文摘要</dt><dd id="documents">—</dd></div>
+        <div><dt>摘要原句</dt><dd id="sentences">—</dd></div>
+        <div><dt>图谱发现</dt><dd id="findings">—</dd></div>
+      </dl>
+    </section>
+    <div class="workbench">
+      <section class="card composer" aria-labelledby="compose-title">
+        <h2 id="compose-title">输入命题</h2>
+        <form id="claim-form">
+          <label class="field-label" for="claim">英文科研命题</label>
+          <textarea id="claim" lang="en" rows="4" required placeholder="例如：LPS increases protein succinylation." aria-describedby="count"></textarea>
+          <div class="form-tools">
+            <p class="count" id="count">0 / 1,500</p>
+            <button class="primary" id="submit" type="submit">开始核验 <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+        <p class="status" id="request-status" role="status" aria-atomic="true"></p>
+        <div class="examples">
+          <h3>一键核验示例</h3>
+          <div class="example-list" id="examples"></div>
+        </div>
+      </section>
+      <section class="card verdict" id="verdict" aria-labelledby="verdict-title">
+        <div class="verdict-header"><h2 id="verdict-title">核验结论</h2><span id="method" class="method" hidden></span></div>
+        <div id="initial">
+          <div class="graph-illustration" aria-hidden="true"><span></span><span></span><span></span><i></i><i></i><i></i></div>
+          <h3 id="initial-title">从命题到原文</h3>
+          <p id="initial-description">核验会比对研究发现、关系方向和适用条件，并返回可追溯的证据。</p>
+          <ul class="legend" aria-label="可能的核验结论"><li class="support">支持</li><li class="contradict">反驳</li><li class="noinfo">证据不足</li></ul>
+        </div>
+        <div id="verdict-data" hidden>
+          <div class="verdict-label" id="label"></div>
+          <p class="result-claim" id="result-claim" lang="en"></p>
+          <p id="reason" class="reason"></p>
+          <p id="citation-validation" class="validation-pill" hidden></p>
+          <ul id="limitations" class="limitations" hidden></ul>
+          <p id="warning" class="warning" hidden></p>
+          <div class="result-actions">
+            <button type="button" id="copy" disabled>复制结论与引文</button>
+            <button type="button" id="export" disabled>导出 JSON <span aria-hidden="true">↓</span></button>
+          </div>
+          <p class="action-status" id="action-status" role="status" aria-atomic="true"></p>
+        </div>
+      </section>
+    </div>
+    <div id="results" class="results" hidden>
+      <div class="evidence-layout">
+        <section class="card section-card" aria-labelledby="evidence-title">
+          <div class="section-heading"><h2 id="evidence-title">引用证据</h2><span class="section-note" id="evidence-count"></span></div>
+          <div id="evidence"></div>
+        </section>
+        <section class="card section-card" aria-labelledby="graph-title">
+          <div class="section-heading"><h2 id="graph-title">关系子图</h2><span class="section-note" id="graph-count"></span></div>
+          <div id="graph-selection">
+            <label class="graph-select-label" for="graph-source">选择要与命题对比的研究发现</label>
+            <select id="graph-source"></select>
+          </div>
+          <div id="graph"></div>
+        </section>
+      </div>
+      <section class="card section-card" aria-labelledby="retrieval-title">
+        <div class="section-heading"><h2 id="retrieval-title">检索与核验详情</h2><span class="section-note" id="candidate-count"></span></div>
+        <p class="section-note details-note">候选按检索顺序列出。摘要句子编号从 0 开始。</p>
+        <p id="rules-summary" class="rules-summary" hidden></p>
+        <div id="candidates"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="shell footer"><span>SciFact · 科研命题核验</span><span>摘要原文与知识图谱发现</span></footer>
+</body>
+</html>
