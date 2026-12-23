@@ -1,0 +1,1946 @@
+{
+  "claim": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.",
+  "papers": [
+    {
+      "doc_id": 4388470,
+      "title": "Somatic sex identity is cell-autonomous in the chicken",
+      "rank": 1
+    },
+    {
+      "doc_id": 22490293,
+      "title": "Production of cloned mice and ES cells from adult somatic cells by nuclear transfer: how to improve cloning efficiency?",
+      "rank": 2
+    },
+    {
+      "doc_id": 14555750,
+      "title": "Reprogramming factor expression initiates widespread targeted chromatin remodeling.",
+      "rank": 3
+    },
+    {
+      "doc_id": 13910150,
+      "title": "The Germ Cell Determinant Blimp1 Is Not Required for Derivation of Pluripotent Stem Cells",
+      "rank": 4
+    },
+    {
+      "doc_id": 11011905,
+      "title": "Pioneer Transcription Factors Target Partial DNA Motifs on Nucleosomes to Initiate Reprogramming",
+      "rank": 5
+    },
+    {
+      "doc_id": 24512417,
+      "title": "Lentiviral vector design and imaging approaches to visualize the early stages of cellular reprogramming.",
+      "rank": 6
+    },
+    {
+      "doc_id": 16375102,
+      "title": "Direct reprogramming of mouse fibroblasts to neural progenitors.",
+      "rank": 7
+    },
+    {
+      "doc_id": 29641682,
+      "title": "Reprogramming somatic cells towards pluripotency by cellular fusion.",
+      "rank": 8
+    },
+    {
+      "doc_id": 4452318,
+      "title": "Divergent reprogramming routes lead to alternative stem-cell states",
+      "rank": 9
+    },
+    {
+      "doc_id": 4457834,
+      "title": "Human oocytes reprogram adult somatic nuclei of a type 1 diabetic to diploid pluripotent stem cells",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "4388470:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4388470:5",
+      "doc_id": 4388470,
+      "sentence_id": 5,
+      "text": "In contrast to the outcome for mammalian mixed-sex chimaeras, in chicken mixed-sex chimaeras the donor cells were excluded from the functional structures of the host gonad.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4388470/f6": [
+          "context_sentence_ids"
+        ],
+        "4388470/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4388470:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4388470:6",
+      "doc_id": 4388470,
+      "sentence_id": 6,
+      "text": "In an example where female tissue was transplanted into a male host, donor cells contributing to the developing testis retained a female identity and expressed a marker of female function.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4388470/f6": [
+          "context_sentence_ids"
+        ],
+        "4388470/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4388470:7": {
+      "node_id": "scifact_v1_2dad77882e:S:4388470:7",
+      "doc_id": 4388470,
+      "sentence_id": 7,
+      "text": "Our study demonstrates that avian somatic cells possess an inherent sex identity and that, in birds, sexual differentiation is substantively cell autonomous.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4388470/f6": [
+          "result_sentence_ids"
+        ],
+        "4388470/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:3": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:3",
+      "doc_id": 22490293,
+      "sentence_id": 3,
+      "text": "Especially in the mouse, only a few laboratories can make clones from adult somatic cells, and cloned mice are never successfully produced from most mouse strains.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:4": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:4",
+      "doc_id": 22490293,
+      "sentence_id": 4,
+      "text": "However, this technique promises to be an important tool for future research in basic biology.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:5": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:5",
+      "doc_id": 22490293,
+      "sentence_id": 5,
+      "text": "For example, NT can be used to generate embryonic stem (NT-ES) cell lines from a patient's own somatic cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22490293/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:6": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:6",
+      "doc_id": 22490293,
+      "sentence_id": 6,
+      "text": "We have shown that NT-ES cells are equivalent to ES cells derived from fertilized embryos and that they can be generated relatively easily from a variety of mouse genotypes and cell types of both sexes, even though it may be more difficult to generate clones directly.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:7": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:7",
+      "doc_id": 22490293,
+      "sentence_id": 7,
+      "text": "In general, NT-ES cell techniques are expected to be applied to regenerative medicine; however, this technique can also be applied to the preservation of genetic resources of mouse strain instead of embryos, oocytes and spermatozoa.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14555750:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14555750:0",
+      "doc_id": 14555750,
+      "sentence_id": 0,
+      "text": "Despite rapid progress in characterizing transcription factor-driven reprogramming of somatic cells to an induced pluripotent stem cell (iPSC) state, many mechanistic questions still remain.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14555750/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14555750:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14555750:1",
+      "doc_id": 14555750,
+      "sentence_id": 1,
+      "text": "To gain insight into the earliest events in the reprogramming process, we systematically analyzed the transcriptional and epigenetic changes that occur during early factor induction after discrete numbers of divisions.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14555750/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14555750:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14555750:2",
+      "doc_id": 14555750,
+      "sentence_id": 2,
+      "text": "We observed rapid, genome-wide changes in the euchromatic histone modification, H3K4me2, at more than a thousand loci including large subsets of pluripotency-related or developmentally regulated gene promoters and enhancers.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14555750/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13910150:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13910150:4",
+      "doc_id": 13910150,
+      "sentence_id": 4,
+      "text": "Notably, Blimp1 is also dispensable for reprogramming epiSCs to ESCs.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13910150/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13910150:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13910150:5",
+      "doc_id": 13910150,
+      "sentence_id": 5,
+      "text": "Thus, although Blimp1 is obligatory for PGC specification, it is not required for the reversion of epiSCs to ESCs and for their maintenance thereafter.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13910150/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13910150:6": {
+      "node_id": "scifact_v1_2dad77882e:S:13910150:6",
+      "doc_id": 13910150,
+      "sentence_id": 6,
+      "text": "This study suggests that reprogramming, including that of somatic cells to ESCs, may not entail an obligatory route through a Blimp1-positive PGC-like state.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13910150/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11011905:0": {
+      "node_id": "scifact_v1_2dad77882e:S:11011905:0",
+      "doc_id": 11011905,
+      "sentence_id": 0,
+      "text": "Pioneer transcription factors (TFs) access silent chromatin and initiate cell-fate changes, using diverse types of DNA binding domains (DBDs).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11011905:1": {
+      "node_id": "scifact_v1_2dad77882e:S:11011905:1",
+      "doc_id": 11011905,
+      "sentence_id": 1,
+      "text": "FoxA, the paradigm pioneer TF, has a winged helix DBD that resembles linker histone and thereby binds its target sites on nucleosomes and in compacted chromatin.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11011905:2": {
+      "node_id": "scifact_v1_2dad77882e:S:11011905:2",
+      "doc_id": 11011905,
+      "sentence_id": 2,
+      "text": "Herein, we compare the nucleosome and chromatin targeting activities of Oct4 (POU DBD), Sox2 (HMG box DBD), Klf4 (zinc finger DBD), and c-Myc (bHLH DBD), which together reprogram somatic cells to pluripotency.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11011905/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11011905:3": {
+      "node_id": "scifact_v1_2dad77882e:S:11011905:3",
+      "doc_id": 11011905,
+      "sentence_id": 3,
+      "text": "Purified Oct4, Sox2, and Klf4 proteins can bind nucleosomes in vitro, and in vivo they preferentially target silent sites enriched for nucleosomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11011905:4": {
+      "node_id": "scifact_v1_2dad77882e:S:11011905:4",
+      "doc_id": 11011905,
+      "sentence_id": 4,
+      "text": "Pioneer activity relates simply to the ability of a given DBD to target partial motifs displayed on the nucleosome surface.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:0": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:0",
+      "doc_id": 24512417,
+      "sentence_id": 0,
+      "text": "Induced pluripotent stem cells (iPSCs) can be derived from somatic cells by gene transfer of reprogramming transcription factors.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "24512417/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:1": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:1",
+      "doc_id": 24512417,
+      "sentence_id": 1,
+      "text": "Expression levels of these factors strongly influence the overall efficacy to form iPSC colonies, but additional contribution of stochastic cell-intrinsic factors has been proposed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:2": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:2",
+      "doc_id": 24512417,
+      "sentence_id": 2,
+      "text": "Here, we present engineered color-coded lentiviral vectors in which codon-optimized reprogramming factors are co-expressed by a strong retroviral promoter that is rapidly silenced in iPSC, and imaged the conversion of fibroblasts to iPSC.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16375102:0": {
+      "node_id": "scifact_v1_2dad77882e:S:16375102:0",
+      "doc_id": 16375102,
+      "sentence_id": 0,
+      "text": "The simple yet powerful technique of induced pluripotency may eventually supply a wide range of differentiated cells for cell therapy and drug development.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16375102:1": {
+      "node_id": "scifact_v1_2dad77882e:S:16375102:1",
+      "doc_id": 16375102,
+      "sentence_id": 1,
+      "text": "However, making the appropriate cells via induced pluripotent stem cells (iPSCs) requires reprogramming of somatic cells and subsequent redifferentiation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "16375102/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16375102:2": {
+      "node_id": "scifact_v1_2dad77882e:S:16375102:2",
+      "doc_id": 16375102,
+      "sentence_id": 2,
+      "text": "Given how arduous and lengthy this process can be, we sought to determine whether it might be possible to convert somatic cells into lineage-specific stem/progenitor cells of another germ layer in one step, bypassing the intermediate pluripotent stage.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16375102:3": {
+      "node_id": "scifact_v1_2dad77882e:S:16375102:3",
+      "doc_id": 16375102,
+      "sentence_id": 3,
+      "text": "Here we show that transient induction of the four reprogramming factors (Oct4, Sox2, Klf4, and c-Myc) can efficiently transdifferentiate fibroblasts into functional neural stem/progenitor cells (NPCs) with appropriate signaling inputs.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29641682:0": {
+      "node_id": "scifact_v1_2dad77882e:S:29641682:0",
+      "doc_id": 29641682,
+      "sentence_id": 0,
+      "text": "Pluripotent cells arise within the inner cell mass (ICM) of mammals and have the potential to generate all cell types of the adult organism through a process of commitment and ordered differentiation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29641682:1": {
+      "node_id": "scifact_v1_2dad77882e:S:29641682:1",
+      "doc_id": 29641682,
+      "sentence_id": 1,
+      "text": "Despite many decades of investigation, the mechanisms that guide and stabilise cell fate choice as well as those that can be engineered to promote its reversal, remain only partially resolved.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29641682:2": {
+      "node_id": "scifact_v1_2dad77882e:S:29641682:2",
+      "doc_id": 29641682,
+      "sentence_id": 2,
+      "text": "Reprogramming of somatic cells towards a pluripotent-like state can be achieved by several different experimental routes including nuclear transfer, the supply of a defined cocktail of transcription factors, or by fusing somatic cells with a pluripotent stem cell partner.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "29641682/f5": [
+          "result_sentence_ids"
+        ],
+        "29641682/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29641682:3": {
+      "node_id": "scifact_v1_2dad77882e:S:29641682:3",
+      "doc_id": 29641682,
+      "sentence_id": 3,
+      "text": "These approaches have been used to demonstrate the remarkable intrinsic epigenetic plasticity of many terminally differentiated cell types, as well as to define the factors that are required for pluripotent conversion.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29641682:4": {
+      "node_id": "scifact_v1_2dad77882e:S:29641682:4",
+      "doc_id": 29641682,
+      "sentence_id": 4,
+      "text": "In this review we summarise some recent advances using cell fusion-based studies to better understand the basis of pluripotency and the epigenetic mechanisms that promote cell type inter-conversion.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4452318:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4452318:0",
+      "doc_id": 4452318,
+      "sentence_id": 0,
+      "text": "Pluripotency is defined by the ability of a cell to differentiate to the derivatives of all the three embryonic germ layers: ectoderm, mesoderm and endoderm.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4452318:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4452318:1",
+      "doc_id": 4452318,
+      "sentence_id": 1,
+      "text": "Pluripotent cells can be captured via the archetypal derivation of embryonic stem cells or via somatic cell reprogramming.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4452318/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4452318:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4452318:2",
+      "doc_id": 4452318,
+      "sentence_id": 2,
+      "text": "Somatic cells are induced to acquire a pluripotent stem cell (iPSC) state through the forced expression of key transcription factors, and in the mouse these cells can fulfil the strictest of all developmental assays for pluripotent cells by generating completely iPSC-derived embryos and mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4452318:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4452318:3",
+      "doc_id": 4452318,
+      "sentence_id": 3,
+      "text": "However, it is not known whether there are additional classes of pluripotent cells, or what the spectrum of reprogrammed phenotypes encompasses.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4457834:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4457834:0",
+      "doc_id": 4457834,
+      "sentence_id": 0,
+      "text": "The transfer of somatic cell nuclei into oocytes can give rise to pluripotent stem cells that are consistently equivalent to embryonic stem cells, holding promise for autologous cell replacement therapy.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4457834/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4457834:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4457834:1",
+      "doc_id": 4457834,
+      "sentence_id": 1,
+      "text": "Although methods to induce pluripotent stem cells from somatic cells by transcription factors are widely used in basic research, numerous differences between induced pluripotent stem cells and embryonic stem cells have been reported, potentially affecting their clinical use.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4457834:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4457834:2",
+      "doc_id": 4457834,
+      "sentence_id": 2,
+      "text": "Because of the therapeutic potential of diploid embryonic stem-cell lines derived from adult cells of diseased human subjects, we have systematically investigated the parameters affecting efficiency of blastocyst development and stem-cell derivation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4388470:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4388470:1",
+      "doc_id": 4388470,
+      "sentence_id": 1,
+      "text": "Although this model is thought to apply to all vertebrates, this has yet to be established.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4388470:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4388470:2",
+      "doc_id": 4388470,
+      "sentence_id": 2,
+      "text": "Here we have examined three lateral gynandromorph chickens (a rare, naturally occurring phenomenon in which one side of the animal appears male and the other female) to investigate the sex-determining mechanism in birds.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4388470/f6": [
+          "context_sentence_ids"
+        ],
+        "4388470/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4388470:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4388470:3",
+      "doc_id": 4388470,
+      "sentence_id": 3,
+      "text": "These studies demonstrated that gynandromorph birds are genuine male:female chimaeras, and indicated that male and female avian somatic cells may have an inherent sex identity.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4388470/f6": [
+          "context_sentence_ids"
+        ],
+        "4388470/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4388470:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4388470:4",
+      "doc_id": 4388470,
+      "sentence_id": 4,
+      "text": "To test this hypothesis, we transplanted presumptive mesoderm between embryos of reciprocal sexes to generate embryos containing male:female chimaeric gonads.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4388470/f6": [
+          "context_sentence_ids"
+        ],
+        "4388470/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4388470:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4388470:0",
+      "doc_id": 4388470,
+      "sentence_id": 0,
+      "text": "In the mammalian model of sex determination, embryos are considered to be sexually indifferent until the transient action of a sex-determining gene initiates gonadal differentiation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:1": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:1",
+      "doc_id": 22490293,
+      "sentence_id": 1,
+      "text": "The low success rate is believed to be associated with epigenetic errors, including abnormal DNA hypermethylation, but the mechanism of \"reprogramming\" is unclear.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:2": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:2",
+      "doc_id": 22490293,
+      "sentence_id": 2,
+      "text": "We have been able to develop a stable NT method in the mouse in which donor nuclei are directly injected into the oocyte using a piezo-actuated micromanipulator.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4457834:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4457834:3",
+      "doc_id": 4457834,
+      "sentence_id": 3,
+      "text": "Here we show that improvements to the oocyte activation protocol, including the use of both kinase and translation inhibitors, and cell culture in the presence of histone deacetylase inhibitors, promote development to the blastocyst stage.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:8": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:8",
+      "doc_id": 22490293,
+      "sentence_id": 8,
+      "text": "This review describes how to improve cloning efficiency and NT-ES cell establishment and further applications.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16375102:4": {
+      "node_id": "scifact_v1_2dad77882e:S:16375102:4",
+      "doc_id": 16375102,
+      "sentence_id": 4,
+      "text": "Compared with induced neurons (or iN cells, which are directly converted from fibroblasts), transdifferentiated NPCs have the distinct advantage of being expandable in vitro and retaining the ability to give rise to multiple neuronal subtypes and glial cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13910150:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13910150:0",
+      "doc_id": 13910150,
+      "sentence_id": 0,
+      "text": "Blimp1 (Prdm1), the key determinant of primordial germ cells (PGCs), plays a combinatorial role with Prdm14 during PGC specification from postimplantation epiblast cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13910150:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13910150:1",
+      "doc_id": 13910150,
+      "sentence_id": 1,
+      "text": "They together initiate epigenetic reprogramming in early germ cells toward an underlying pluripotent state, which is equivalent to embryonic stem cells (ESCs).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13910150:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13910150:2",
+      "doc_id": 13910150,
+      "sentence_id": 2,
+      "text": "Whereas Prdm14 alone can promote reprogramming and is important for the propagation of the pluripotent state, it is not known whether Blimp1 is similarly involved.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4457834:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4457834:4",
+      "doc_id": 4457834,
+      "sentence_id": 4,
+      "text": "Developmental efficiency varied between oocyte donors, and was inversely related to the number of days of hormonal stimulation required for oocyte maturation, whereas the daily dose of gonadotropin or the total number of metaphase II oocytes retrieved did not affect developmental outcome.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4457834:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4457834:5",
+      "doc_id": 4457834,
+      "sentence_id": 5,
+      "text": "Because the use of concentrated Sendai virus for cell fusion induced an increase in intracellular calcium concentration, causing premature oocyte activation, we used diluted Sendai virus in calcium-free medium.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4457834:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4457834:6",
+      "doc_id": 4457834,
+      "sentence_id": 6,
+      "text": "Using this modified nuclear transfer protocol, we derived diploid pluripotent stem-cell lines from somatic cells of a newborn and, for the first time, an adult, a female with type 1 diabetes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4452318:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4452318:4",
+      "doc_id": 4452318,
+      "sentence_id": 4,
+      "text": "Here we explore alternative outcomes of somatic reprogramming by fully characterizing reprogrammed cells independent of preconceived definitions of iPSC states.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22490293:0": {
+      "node_id": "scifact_v1_2dad77882e:S:22490293:0",
+      "doc_id": 22490293,
+      "sentence_id": 0,
+      "text": "Although it has now been 10 years since the first cloned mammals were generated from somatic cells using nuclear transfer (NT), most cloned embryos usually undergo developmental arrest prior to or soon after implantation, and the success rate for producing live offspring by cloning remains below 5%.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "4452318:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4452318:5",
+      "doc_id": 4452318,
+      "sentence_id": 5,
+      "text": "We demonstrate that by maintaining elevated reprogramming factor expression levels, mouse embryonic fibroblasts go through unique epigenetic modifications to arrive at a stable, Nanog-positive, alternative pluripotent state.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4452318:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4452318:6",
+      "doc_id": 4452318,
+      "sentence_id": 6,
+      "text": "In doing so, we prove that the pluripotent spectrum can encompass multiple, unique cell states.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11011905:5": {
+      "node_id": "scifact_v1_2dad77882e:S:11011905:5",
+      "doc_id": 11011905,
+      "sentence_id": 5,
+      "text": "Such partial motif recognition can occur by coordinate binding between factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11011905:6": {
+      "node_id": "scifact_v1_2dad77882e:S:11011905:6",
+      "doc_id": 11011905,
+      "sentence_id": 6,
+      "text": "Our findings provide insight into how pioneer factors can target naive chromatin sites.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14555750:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14555750:3",
+      "doc_id": 14555750,
+      "sentence_id": 3,
+      "text": "In contrast, patterns of the repressive H3K27me3 modification remained largely unchanged except for focused depletion specifically at positions where H3K4 methylation is gained.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14555750/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14555750:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14555750:4",
+      "doc_id": 14555750,
+      "sentence_id": 4,
+      "text": "These chromatin regulatory events precede transcriptional changes within the corresponding loci.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14555750:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14555750:5",
+      "doc_id": 14555750,
+      "sentence_id": 5,
+      "text": "Our data provide evidence for an early, organized, and population-wide epigenetic response to ectopic reprogramming factors that clarify the temporal order through which somatic identity is reset during reprogramming.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13910150:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13910150:3",
+      "doc_id": 13910150,
+      "sentence_id": 3,
+      "text": "By using a genetic approach, we demonstrate that Blimp1 is dispensable for the derivation and maintenance of ESCs and postimplantation epiblast stem cells (epiSCs).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13910150/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:4": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:4",
+      "doc_id": 24512417,
+      "sentence_id": 4,
+      "text": "Applying our engineered lentiviral vectors, we demonstrate that vector silencing typically occurs prior to or simultaneously with the induction of an Oct4-EGFP pluripotency marker.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:5": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:5",
+      "doc_id": 24512417,
+      "sentence_id": 5,
+      "text": "Around 7 days post-transduction (pt), a subfraction of cells in clonal colonies expressed Oct4-EGFP and rapidly expanded.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:6": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:6",
+      "doc_id": 24512417,
+      "sentence_id": 6,
+      "text": "Cell tracking of single cell-derived iPSC colonies supported the concept that stochastic epigenetic changes are necessary for reprogramming.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:7": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:7",
+      "doc_id": 24512417,
+      "sentence_id": 7,
+      "text": "We also found that iPSC colonies may emerge as a genetic mosaic originating from different clusters.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:8": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:8",
+      "doc_id": 24512417,
+      "sentence_id": 8,
+      "text": "Improved vector design with continuous cell tracking thus creates a powerful system to explore the subtle dynamics of biological processes such as early reprogramming events.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24512417:3": {
+      "node_id": "scifact_v1_2dad77882e:S:24512417:3",
+      "doc_id": 24512417,
+      "sentence_id": 3,
+      "text": "We combined fluorescence microscopy with long-term single cell tracking, and used live-cell imaging to analyze the emergence and composition of early iPSC clusters.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16375102:5": {
+      "node_id": "scifact_v1_2dad77882e:S:16375102:5",
+      "doc_id": 16375102,
+      "sentence_id": 5,
+      "text": "Our results provide a unique paradigm for iPSC-factor-based reprogramming by demonstrating that it can be readily modified to serve as a general platform for transdifferentiation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "4388470/f6": {
+      "doc_id": 4388470,
+      "statement": "The authors conclude that sexual differentiation in birds is substantively cell autonomous.",
+      "relation_category": "CLASSIFICATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "sexual differentiation in birds",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "in birds"
+          }
+        ]
+      },
+      "object": {
+        "text": "substantively cell autonomous",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "substantively cell autonomous"
+          }
+        ]
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_f555c71d8d1b802fc771bfc2",
+        "entity_c9162ab14b39464caee447ae"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4388470:6",
+        "4388470:3",
+        "4388470:4",
+        "4388470:2",
+        "4388470:5",
+        "4388470:7"
+      ]
+    },
+    "22490293/f6": {
+      "doc_id": 22490293,
+      "statement": "Nuclear transfer can be used to generate embryonic stem (NT-ES) cell lines from a patient's own somatic cells.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "nuclear transfer",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "embryonic stem (NT-ES) cell lines from a patient's own somatic cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_32ddd69d9f147faf1acf27b2",
+        "entity_22958a121fbe0607bcf0c6e9",
+        "entity_1b38436a6f7a40277c0b5af0"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "22490293:5"
+      ]
+    },
+    "14555750/f3": {
+      "doc_id": 14555750,
+      "statement": "During early reprogramming factor induction, focused depletion of H3K27me3 occurred specifically at positions where H3K4 methylation was gained.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "early reprogramming factor induction",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": "expression",
+            "state_text": "early factor induction"
+          }
+        ]
+      },
+      "object": {
+        "text": "H3K27me3 at positions gaining H3K4 methylation",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "modification",
+            "state_text": "focused depletion"
+          }
+        ]
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_580cdc1c3f958097df70cdeb",
+        "entity_fd8041e80e03c0f32c484a12",
+        "entity_7ea2c3d8e019baa8b5c594f6",
+        "entity_3e69cec6323f516c1f030aca"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14555750:0",
+        "14555750:3",
+        "14555750:1",
+        "14555750:2"
+      ]
+    },
+    "13910150/f12": {
+      "doc_id": 13910150,
+      "statement": "The study suggests that reprogramming, including reprogramming of somatic cells to ESCs, may not entail an obligatory route through a Blimp1-positive PGC-like state.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "NEGATED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "reprogramming, including that of somatic cells to ESCs",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "including that of somatic cells to ESCs"
+          }
+        ]
+      },
+      "object": {
+        "text": "an obligatory route through a Blimp1-positive PGC-like state",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "obligatory route through this state",
+            "state_text": "Blimp1-positive PGC-like state"
+          }
+        ]
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_eaafe3d01e59e60fd2d46962",
+        "entity_89f2c6923f33559d3bf3af7a",
+        "entity_7ae0c750abaaac7acc7ff98c",
+        "entity_67146b237e805721c152f22f"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13910150:4",
+        "13910150:5",
+        "13910150:3",
+        "13910150:6"
+      ]
+    },
+    "11011905/f4": {
+      "doc_id": 11011905,
+      "statement": "Oct4, Sox2, Klf4, and c-Myc together reprogram somatic cells to pluripotency.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Oct4, Sox2, Klf4, and c-Myc together",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "object": {
+        "text": "reprogramming of somatic cells to pluripotency",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B20",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_0fbea82054d48f941174a96d",
+        "entity_3d2af34275e33f9376ee8ff5",
+        "entity_b5953d1abc3dd64d91c56ca6",
+        "entity_7b2d4c57c278e66483e12a2d",
+        "entity_07f580656b681b7979fe5909",
+        "entity_24022da710e48227e167f6b5"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "11011905:2"
+      ]
+    },
+    "24512417/f1": {
+      "doc_id": 24512417,
+      "statement": "Induced pluripotent stem cells can be derived from somatic cells by gene transfer of reprogramming transcription factors.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "gene transfer of reprogramming transcription factors",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": null,
+            "state_text": "gene transfer of reprogramming transcription factors"
+          }
+        ]
+      },
+      "object": {
+        "text": "induced pluripotent stem cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B24",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_7c43bd9e0b408f95c27eb5f6",
+        "entity_46199ed26e052a8ee51d5d75",
+        "entity_aa6bee79667b0e2db56e1f25"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "24512417:0"
+      ]
+    },
+    "16375102/f1": {
+      "doc_id": 16375102,
+      "statement": "Making the appropriate cells via induced pluripotent stem cells requires reprogramming of somatic cells and subsequent redifferentiation.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Making the appropriate cells via induced pluripotent stem cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "reprogramming of somatic cells and subsequent redifferentiation",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "reprogramming of somatic cells"
+          },
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "subsequent redifferentiation"
+          }
+        ]
+      },
+      "condition_ref": "B29",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_89f2c6923f33559d3bf3af7a",
+        "entity_36d2c12e558d0a9dea2c96a6",
+        "entity_7a45bbdaf550f442684ddb00",
+        "entity_efe2580e39bf659c268b23dd"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "16375102:1"
+      ]
+    },
+    "29641682/f5": {
+      "doc_id": 29641682,
+      "statement": "Fusing somatic cells with a pluripotent stem cell partner can achieve reprogramming of somatic cells towards a pluripotent-like state.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "fusion of somatic cells with a pluripotent stem cell partner",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": "cell fusion",
+            "state_text": "fusing somatic cells with a pluripotent stem cell partner"
+          },
+          {
+            "operation": "OTHER",
+            "aspect": "cell fusion",
+            "state_text": "fusing somatic cells with a pluripotent stem cell partner"
+          }
+        ]
+      },
+      "object": {
+        "text": "reprogramming of somatic cells towards a pluripotent-like state",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B33",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_54c50b3ab3b1ef59654e258b",
+        "entity_229865035f13bc88af2e073a",
+        "entity_d8e9c4630e22b3c19234c341"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "29641682:2"
+      ]
+    },
+    "4452318/f2": {
+      "doc_id": 4452318,
+      "statement": "Pluripotent cells can be captured via the archetypal derivation of embryonic stem cells or via somatic cell reprogramming.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "archetypal derivation of embryonic stem cells or somatic cell reprogramming",
+        "combination": "ANY_OF",
+        "states": []
+      },
+      "object": {
+        "text": "Pluripotent cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B38",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_3e329f1256705ec97797dedb",
+        "entity_3a65abb9a898c4ee128197b8",
+        "entity_c41899687688496543ad4e19"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4452318:1"
+      ]
+    },
+    "4457834/f1": {
+      "doc_id": 4457834,
+      "statement": "The transfer of somatic cell nuclei into oocytes can give rise to pluripotent stem cells that are consistently equivalent to embryonic stem cells.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "transfer of somatic cell nuclei into oocytes",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "pluripotent stem cells consistently equivalent to embryonic stem cells",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "consistently equivalent to embryonic stem cells"
+          }
+        ]
+      },
+      "condition_ref": "B42",
+      "comparison_ref": "C13",
+      "entity_ids": [
+        "entity_1af57b11efb0bc4c1169f089",
+        "entity_f6cd80f4f7e06171a8565847",
+        "entity_47628410d1e0df39294373b2"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4457834:0"
+      ]
+    },
+    "4388470/f2": {
+      "doc_id": 4388470,
+      "statement": "The authors conclude that avian somatic cells possess an inherent sex identity; the gynandromorph observations initially indicated that male and female avian somatic cells may have such an identity.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "avian somatic cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "an inherent sex identity",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_56ad268a3f89e42740c91c3f",
+        "entity_ad8b7544a662f556fac9e045"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4388470:3",
+        "4388470:4",
+        "4388470:7",
+        "4388470:5",
+        "4388470:2",
+        "4388470:6"
+      ]
+    },
+    "29641682/f3": {
+      "doc_id": 29641682,
+      "statement": "Nuclear transfer can achieve reprogramming of somatic cells towards a pluripotent-like state.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "nuclear transfer",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "reprogramming of somatic cells towards a pluripotent-like state",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B34",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_d8e9c4630e22b3c19234c341",
+        "entity_1b38436a6f7a40277c0b5af0",
+        "entity_54c50b3ab3b1ef59654e258b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "29641682:2"
+      ]
+    }
+  },
+  "entities": {
+    "entity_f555c71d8d1b802fc771bfc2": {
+      "name": "cell autonomous",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_c9162ab14b39464caee447ae": {
+      "name": "sexual differentiation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_32ddd69d9f147faf1acf27b2": {
+      "name": "somatic cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_22958a121fbe0607bcf0c6e9": {
+      "name": "embryonic stem (NT-ES) cell lines",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_1b38436a6f7a40277c0b5af0": {
+      "name": "nuclear transfer",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_580cdc1c3f958097df70cdeb": {
+      "name": "ectopic reprogramming factors",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_fd8041e80e03c0f32c484a12": {
+      "name": "H3K27me3",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_7ea2c3d8e019baa8b5c594f6": {
+      "name": "H3K4 methylation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_3e69cec6323f516c1f030aca": {
+      "name": "somatic cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_eaafe3d01e59e60fd2d46962": {
+      "name": "embryonic stem cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_89f2c6923f33559d3bf3af7a": {
+      "name": "reprogramming",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_7ae0c750abaaac7acc7ff98c": {
+      "name": "somatic cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_67146b237e805721c152f22f": {
+      "name": "Blimp1-positive PGC-like state",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_0fbea82054d48f941174a96d": {
+      "name": "somatic cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_3d2af34275e33f9376ee8ff5": {
+      "name": "Klf4",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_b5953d1abc3dd64d91c56ca6": {
+      "name": "c-Myc",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_7b2d4c57c278e66483e12a2d": {
+      "name": "Sox2",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_07f580656b681b7979fe5909": {
+      "name": "pluripotency",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_24022da710e48227e167f6b5": {
+      "name": "Oct4",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_7c43bd9e0b408f95c27eb5f6": {
+      "name": "reprogramming transcription factors",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_46199ed26e052a8ee51d5d75": {
+      "name": "somatic cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_aa6bee79667b0e2db56e1f25": {
+      "name": "Induced pluripotent stem cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_36d2c12e558d0a9dea2c96a6": {
+      "name": "induced pluripotent stem cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_7a45bbdaf550f442684ddb00": {
+      "name": "somatic cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_efe2580e39bf659c268b23dd": {
+      "name": "redifferentiation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_54c50b3ab3b1ef59654e258b": {
+      "name": "somatic cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_229865035f13bc88af2e073a": {
+      "name": "pluripotent stem cell partner",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_d8e9c4630e22b3c19234c341": {
+      "name": "pluripotent-like state",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_3e329f1256705ec97797dedb": {
+      "name": "Pluripotent cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_3a65abb9a898c4ee128197b8": {
+      "name": "somatic cell reprogramming",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_c41899687688496543ad4e19": {
+      "name": "archetypal derivation of embryonic stem cells",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_1af57b11efb0bc4c1169f089": {
+      "name": "transfer of somatic cell nuclei into oocytes",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_f6cd80f4f7e06171a8565847": {
+      "name": "embryonic stem cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_47628410d1e0df39294373b2": {
+      "name": "pluripotent stem cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_56ad268a3f89e42740c91c3f": {
+      "name": "inherent sex identity",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_ad8b7544a662f556fac9e045": {
+      "name": "male and female avian somatic cells",
+      "type": "CELL",
+      "taxon": "avian"
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 4388470,
+      "value": {
+        "biological_systems": [
+          {
+            "role": "STUDIED_ORGANISM",
+            "species_text": "birds"
+          }
+        ]
+      }
+    },
+    "B6": {
+      "doc_id": 22490293,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "somatic cells"
+            ],
+            "text": "a patient's own somatic cells"
+          }
+        ]
+      }
+    },
+    "B11": {
+      "doc_id": 14555750,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "somatic cells"
+            ],
+            "text": "somatic cells"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "H3K4 methylation"
+            ],
+            "text": "at positions where H3K4 methylation is gained"
+          }
+        ],
+        "timing": [
+          {
+            "kind": "OTHER",
+            "text": "during early factor induction after discrete numbers of divisions"
+          }
+        ]
+      }
+    },
+    "B16": {
+      "doc_id": 13910150,
+      "value": {}
+    },
+    "B20": {
+      "doc_id": 11011905,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "somatic cells"
+            ],
+            "text": "somatic cells"
+          }
+        ]
+      }
+    },
+    "B24": {
+      "doc_id": 24512417,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "text": "somatic cells",
+            "entity_names": [
+              "somatic cells"
+            ]
+          }
+        ]
+      }
+    },
+    "B29": {
+      "doc_id": 16375102,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "somatic cells"
+            ],
+            "text": "somatic cells"
+          }
+        ],
+        "timing": [
+          {
+            "anchor_text": "reprogramming of somatic cells",
+            "kind": "OTHER",
+            "text": "subsequent redifferentiation"
+          }
+        ]
+      }
+    },
+    "B33": {
+      "doc_id": 29641682,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "somatic cells"
+            ],
+            "text": "somatic cells"
+          },
+          {
+            "entity_names": [
+              "pluripotent stem cell partner"
+            ],
+            "text": "a pluripotent stem cell partner"
+          }
+        ]
+      }
+    },
+    "B38": {
+      "doc_id": 4452318,
+      "value": {}
+    },
+    "B42": {
+      "doc_id": 4457834,
+      "value": {}
+    },
+    "B2": {
+      "doc_id": 4388470,
+      "value": {
+        "biological_systems": [
+          {
+            "role": "STUDIED_ORGANISM",
+            "species_text": "birds"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "male and female avian somatic cells"
+            ],
+            "text": "avian somatic cells"
+          }
+        ]
+      }
+    },
+    "B34": {
+      "doc_id": 29641682,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "somatic cells"
+            ],
+            "text": "somatic cells"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 4388470,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 22490293,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 14555750,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 13910150,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 11011905,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 24512417,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 16375102,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 29641682,
+      "value": {}
+    },
+    "C12": {
+      "doc_id": 4452318,
+      "value": {}
+    },
+    "C13": {
+      "doc_id": 4457834,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "embryonic stem cells"
+        ],
+        "reference_text": "embryonic stem cells"
+      }
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

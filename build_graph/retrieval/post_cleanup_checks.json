@@ -1,0 +1,32 @@
+{
+  "valid_finding_citation": {
+    "status": "PASSED",
+    "finding_citations": 1,
+    "independent_sentence_citations": 0,
+    "checked_sentences": [
+      "4709641:3"
+    ],
+    "scope": "Reference structure/provenance only, not semantic entailment."
+  },
+  "valid_sentence_citation": {
+    "status": "PASSED",
+    "finding_citations": 0,
+    "independent_sentence_citations": 1,
+    "checked_sentences": [
+      "4709641:3"
+    ],
+    "scope": "Reference structure/provenance only, not semantic entailment."
+  },
+  "invalid_citation_rejected": true,
+  "full_measurements_available": true,
+  "no_candidates_status": "NO_CANDIDATES",
+  "overlay_dry_run": {
+    "mode": "dry-run",
+    "edges": 2,
+    "writes": 0,
+    "model_api_calls": 0
+  },
+  "compiled_python_files": 11,
+  "status": "PASSED",
+  "model_api_calls": 0
+}

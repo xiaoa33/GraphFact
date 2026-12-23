@@ -1,0 +1,2136 @@
+{
+  "status": "COMPLETED",
+  "version": "v3 unchanged",
+  "source": "claims_dev.jsonl",
+  "sample_seed": 2026122301,
+  "summary": {
+    "gold_sentence_count": 42,
+    "paper_hit_at_1": 14,
+    "paper_hit_at_5": 18,
+    "paper_hit_at_10": 20,
+    "candidate_any": 20,
+    "candidate_complete": 20,
+    "candidate_gold_sentence_hits": 42,
+    "final_any": 20,
+    "final_complete": 20,
+    "final_gold_sentence_hits": 42,
+    "claims": 20,
+    "retrieval_failures": 0,
+    "model_api_calls": 0,
+    "final_any_rate": 1.0,
+    "final_complete_rate": 1.0,
+    "final_sentence_recall": 1.0,
+    "elapsed_seconds": 63.84
+  },
+  "cases": [
+    {
+      "id": 53,
+      "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 1,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 1,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 1,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47980,
+      "ranked_papers": [
+        {
+          "doc_id": 45638119,
+          "score": 1.461500871388754,
+          "lexical_score": 33.313832956908065,
+          "entity_match_score": 7.860185057472165,
+          "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+          "rank": 1
+        },
+        {
+          "doc_id": 25973484,
+          "score": 0.9672747872320963,
+          "lexical_score": 18.89809750251562,
+          "entity_match_score": 8.69727923728229,
+          "title": "Breast cancer and obesity: an update.",
+          "rank": 2
+        },
+        {
+          "doc_id": 7821634,
+          "score": 0.9520231706328082,
+          "lexical_score": 18.39000769480413,
+          "entity_match_score": 8.69727923728229,
+          "title": "Profiling of residual breast cancers after neoadjuvant chemotherapy identifies DUSP4 deficiency as a mechanism of drug resistance",
+          "rank": 3
+        },
+        {
+          "doc_id": 22401720,
+          "score": 0.9355452327810098,
+          "lexical_score": 17.841064425735002,
+          "entity_match_score": 8.69727923728229,
+          "title": "Expression of the angiogenic factors vascular endothelial cell growth factor, acidic and basic fibroblast growth factor, tumor growth factor beta-1, platelet-derived endothelial cell growth factor, placenta growth factor, and pleiotrophin in human primary breast cancer and its relation to angiogenes",
+          "rank": 4
+        },
+        {
+          "doc_id": 15113221,
+          "score": 0.9138611983602583,
+          "lexical_score": 17.118686125210242,
+          "entity_match_score": 8.69727923728229,
+          "title": "Poor prognosis in carcinoma is associated with a gene expression signature of aberrant PTEN tumor suppressor pathway activity.",
+          "rank": 5
+        },
+        {
+          "doc_id": 5372432,
+          "score": 0.8449759149663134,
+          "lexical_score": 18.025827161734295,
+          "entity_match_score": 6.607422088976797,
+          "title": "Geographical access to healthcare in Northern England and post-mortem diagnosis of cancer.",
+          "rank": 6
+        },
+        {
+          "doc_id": 16691520,
+          "score": 0.7510497502885775,
+          "lexical_score": 11.694812740677957,
+          "entity_match_score": 8.69727923728229,
+          "title": "Genome-wide analysis of estrogen receptor binding sites",
+          "rank": 7
+        },
+        {
+          "doc_id": 22482820,
+          "score": 0.7455266697699128,
+          "lexical_score": 11.510817758871607,
+          "entity_match_score": 8.69727923728229,
+          "title": "An overview of the effective combination therapies for the treatment of breast cancer.",
+          "rank": 8
+        },
+        {
+          "doc_id": 13007205,
+          "score": 0.7447258404688251,
+          "lexical_score": 11.484139065308174,
+          "entity_match_score": 8.69727923728229,
+          "title": "Intrinsic genetic characteristics determine tumor-modifying capacity of fibroblasts: matrix metalloproteinase-3 5A/5A genotype enhances breast cancer cell invasion",
+          "rank": 9
+        },
+        {
+          "doc_id": 20886584,
+          "score": 0.7390040998969574,
+          "lexical_score": 11.293525955674212,
+          "entity_match_score": 8.69727923728229,
+          "title": "Genetic predictors of taxane-induced neurotoxicity in a SWOG phase III intergroup adjuvant breast cancer treatment trial (S0221)",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 133,
+      "claim": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 2,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 2,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 2,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47526,
+      "ranked_papers": [
+        {
+          "doc_id": 16280642,
+          "score": 1.2301561198769972,
+          "lexical_score": 30.125484873488773,
+          "entity_match_score": 11.982700496660962,
+          "title": "Sequential signals toward podosome formation in NIH-src cells",
+          "rank": 1
+        },
+        {
+          "doc_id": 5914739,
+          "score": 1.0,
+          "lexical_score": 32.55894083110479,
+          "entity_match_score": 0.0,
+          "title": "Local changes in lipid environment of TCR microclusters regulate membrane binding by the CD3ε cytoplasmic domain",
+          "rank": 2
+        },
+        {
+          "doc_id": 5270265,
+          "score": 0.9963592743035973,
+          "lexical_score": 27.98724105113433,
+          "entity_match_score": 5.375278407684165,
+          "title": "Combating trastuzumab resistance by targeting SRC, a common node downstream of multiple resistance pathways",
+          "rank": 3
+        },
+        {
+          "doc_id": 19752008,
+          "score": 0.9679604780744554,
+          "lexical_score": 31.515767932474102,
+          "entity_match_score": 0.0,
+          "title": "A specific inhibitor of phosphatidylinositol 3-kinase, 2-(4-morpholinyl)-8-phenyl-4H-1-benzopyran-4-one (LY294002).",
+          "rank": 4
+        },
+        {
+          "doc_id": 26688294,
+          "score": 0.9317330984345987,
+          "lexical_score": 25.883081214875034,
+          "entity_match_score": 5.375278407684165,
+          "title": "Schizophrenia susceptibility pathway neuregulin 1–ErbB4 suppresses Src upregulation of NMDA receptors",
+          "rank": 5
+        },
+        {
+          "doc_id": 45764440,
+          "score": 0.8842743830066303,
+          "lexical_score": 24.33787570733557,
+          "entity_match_score": 5.375278407684165,
+          "title": "Inhibition of SRC expression and activity inhibits tumor progression and metastasis of human pancreatic adenocarcinoma cells in an orthotopic nude mouse model.",
+          "rank": 6
+        },
+        {
+          "doc_id": 12785130,
+          "score": 0.8584162960252497,
+          "lexical_score": 23.49596378330324,
+          "entity_match_score": 5.375278407684165,
+          "title": "The regulation of N-methyl-D-aspartate receptors by Src kinase.",
+          "rank": 7
+        },
+        {
+          "doc_id": 4447785,
+          "score": 0.8383826193833747,
+          "lexical_score": 22.84368849089094,
+          "entity_match_score": 5.375278407684165,
+          "title": "A gp130–Src–YAP module links inflammation to epithelial regeneration",
+          "rank": 8
+        },
+        {
+          "doc_id": 4611267,
+          "score": 0.8279250150955636,
+          "lexical_score": 26.956361579087996,
+          "entity_match_score": 0.0,
+          "title": "Lateral Hypothalamic Signaling Mechanisms Underlying Feeding Stimulation: Differential Contributions of Src Family Tyrosine Kinases to Feeding Triggered Either by NMDA Injection or by Food Deprivation",
+          "rank": 9
+        },
+        {
+          "doc_id": 44408494,
+          "score": 0.8245232063419199,
+          "lexical_score": 22.392440681720373,
+          "entity_match_score": 5.375278407684165,
+          "title": "Nicotinic receptor-mediated neuroprotection in neurodegenerative disease models.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 141,
+      "claim": "Auditory entrainment is strengthened when people see congruent visual and auditory information.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 6,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 6,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 6,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47853,
+      "ranked_papers": [
+        {
+          "doc_id": 14437255,
+          "score": 1.0,
+          "lexical_score": 57.90391782613999,
+          "entity_match_score": 0.0,
+          "title": "Congruent Visual Speech Enhances Cortical Entrainment to Continuous Auditory Speech in Noise-Free Conditions.",
+          "rank": 1
+        },
+        {
+          "doc_id": 10624000,
+          "score": 0.633435593775668,
+          "lexical_score": 36.67840257013847,
+          "entity_match_score": 0.0,
+          "title": "Lip movements entrain the observers’ low-frequency brain oscillations to facilitate speech intelligibility",
+          "rank": 2
+        },
+        {
+          "doc_id": 5698494,
+          "score": 0.5430462197945427,
+          "lexical_score": 10.982965772192934,
+          "entity_match_score": 6.94389432559801,
+          "title": "The benefits of statins in people without established cardiovascular disease but with cardiovascular risk factors: meta-analysis of randomised controlled trials",
+          "rank": 3
+        },
+        {
+          "doc_id": 33835579,
+          "score": 0.5036346009657948,
+          "lexical_score": 8.700878634137965,
+          "entity_match_score": 6.94389432559801,
+          "title": "Pathology of postprimary tuberculosis in humans and mice: contradiction of long-held beliefs.",
+          "rank": 4
+        },
+        {
+          "doc_id": 8665891,
+          "score": 0.4586051223596997,
+          "lexical_score": 6.093495405176706,
+          "entity_match_score": 6.94389432559801,
+          "title": "Dengue is still an imported disease in China: a case study in Guangzhou.",
+          "rank": 5
+        },
+        {
+          "doc_id": 24721347,
+          "score": 0.45837920965759005,
+          "lexical_score": 6.080414174637871,
+          "entity_match_score": 6.94389432559801,
+          "title": "The last and the next hundred years of malariology.",
+          "rank": 6
+        },
+        {
+          "doc_id": 6955746,
+          "score": 0.42588405349784647,
+          "lexical_score": 24.660355237202708,
+          "entity_match_score": 0.0,
+          "title": "Auditory Cortex Tracks Both Auditory and Visual Stimulus Dynamics Using Low-Frequency Neuronal Phase Modulation",
+          "rank": 7
+        },
+        {
+          "doc_id": 36860856,
+          "score": 0.39110890540825466,
+          "lexical_score": 22.646737919831136,
+          "entity_match_score": 0.0,
+          "title": "A 40-Hz auditory potential recorded from the human scalp.",
+          "rank": 8
+        },
+        {
+          "doc_id": 38794814,
+          "score": 0.35244210556638916,
+          "lexical_score": 20.407778719187952,
+          "entity_match_score": 0.0,
+          "title": "Frequency modulation entrains slow neural oscillations and optimizes human listening behavior.",
+          "rank": 9
+        },
+        {
+          "doc_id": 23331269,
+          "score": 0.3496219385832479,
+          "lexical_score": 20.24448000194015,
+          "entity_match_score": 0.0,
+          "title": "Acoustic landmarks drive delta-theta oscillations to enable speech comprehension by facilitating perceptual parsing.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 163,
+      "claim": "Bariatric surgery has a positive impact on mental health.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 2,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 2,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 2,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47788,
+      "ranked_papers": [
+        {
+          "doc_id": 18872233,
+          "score": 1.2700909855974691,
+          "lexical_score": 34.734173480238695,
+          "entity_match_score": 13.214844177953594,
+          "title": "Mental Health Conditions Among Patients Seeking and Undergoing Bariatric Surgery: A Meta-analysis.",
+          "rank": 1
+        },
+        {
+          "doc_id": 43220289,
+          "score": 1.165853549091049,
+          "lexical_score": 31.11357227748934,
+          "entity_match_score": 13.214844177953594,
+          "title": "Psychological Outcome 4 Years after Restrictive Bariatric Surgery",
+          "rank": 2
+        },
+        {
+          "doc_id": 40949706,
+          "score": 1.0834416675869023,
+          "lexical_score": 23.73878144558709,
+          "entity_match_score": 19.570951838649485,
+          "title": "Preoperative Predictors of Weight Loss Following Bariatric Surgery: Systematic Review",
+          "rank": 3
+        },
+        {
+          "doc_id": 29022271,
+          "score": 0.990980128586295,
+          "lexical_score": 25.03948855259448,
+          "entity_match_score": 13.214844177953594,
+          "title": "Recommendations for the presurgical psychosocial evaluation of bariatric surgery patients.",
+          "rank": 4
+        },
+        {
+          "doc_id": 5824985,
+          "score": 0.9156519535473383,
+          "lexical_score": 22.42302665284157,
+          "entity_match_score": 13.214844177953594,
+          "title": "Bariatric Surgery in the United Kingdom: A Cohort Study of Weight Loss and Clinical Outcomes in Routine Clinical Care.",
+          "rank": 5
+        },
+        {
+          "doc_id": 19071857,
+          "score": 0.9152050489951241,
+          "lexical_score": 31.788890941786995,
+          "entity_match_score": 0.0,
+          "title": "Mental Health Support Provided Throughout the Bariatric Surgery Clinical Pathway in French Specialized Care Centers for Obesity",
+          "rank": 6
+        },
+        {
+          "doc_id": 10463997,
+          "score": 0.8401583348485229,
+          "lexical_score": 19.800818204305923,
+          "entity_match_score": 13.214844177953594,
+          "title": "Defective regulation of adipose tissue autophagy in obesity",
+          "rank": 7
+        },
+        {
+          "doc_id": 20491205,
+          "score": 0.6638945671129952,
+          "lexical_score": 12.883885085693688,
+          "entity_match_score": 14.33407575382444,
+          "title": "Prison health care: a review of the literature.",
+          "rank": 8
+        },
+        {
+          "doc_id": 21957231,
+          "score": 0.6336073615188839,
+          "lexical_score": 11.831884032356168,
+          "entity_match_score": 14.33407575382444,
+          "title": "Pain catastrophizing and general health status in a large Dutch community sample.",
+          "rank": 9
+        },
+        {
+          "doc_id": 20606520,
+          "score": 0.6191070775794056,
+          "lexical_score": 11.32822865448961,
+          "entity_match_score": 14.33407575382444,
+          "title": "Long-term survival, quality of life, and quality-adjusted life-years among critically ill elderly patients.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 185,
+      "claim": "Breast cancer development is determined exclusively by genetic factors.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "CONTRADICT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 2,
+      "paper_hit_at_1": false,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 2,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 2,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47962,
+      "ranked_papers": [
+        {
+          "doc_id": 13519661,
+          "score": 1.2261971641067009,
+          "lexical_score": 14.2729004049052,
+          "entity_match_score": 22.2204247748904,
+          "title": "Linkage Disequilibrium Mapping of       CHEK2: Common Variation and Breast Cancer Risk     ",
+          "rank": 1
+        },
+        {
+          "doc_id": 18340282,
+          "score": 1.1565636899454852,
+          "lexical_score": 17.2754168435537,
+          "entity_match_score": 8.69727923728229,
+          "title": "Gene–environment interactions in 7610 women with breast cancer: prospective evidence from the Million Women Study",
+          "rank": 2
+        },
+        {
+          "doc_id": 3285322,
+          "score": 1.1290029168021858,
+          "lexical_score": 16.799292998972582,
+          "entity_match_score": 8.69727923728229,
+          "title": "Clinical and pathologic characteristics of patients with BRCA-positive and BRCA-negative breast cancer.",
+          "rank": 3
+        },
+        {
+          "doc_id": 21874312,
+          "score": 1.0649489815058053,
+          "lexical_score": 15.692734566257595,
+          "entity_match_score": 8.69727923728229,
+          "title": "Risk for breast cancer development determined by mammographic parenchymal pattern.",
+          "rank": 4
+        },
+        {
+          "doc_id": 15512462,
+          "score": 1.045963697328609,
+          "lexical_score": 16.01466519705195,
+          "entity_match_score": 6.607422088976797,
+          "title": "Cancer after pre-eclampsia: follow up of the Jerusalem perinatal study cohort.",
+          "rank": 5
+        },
+        {
+          "doc_id": 23557241,
+          "score": 1.0371299605398332,
+          "lexical_score": 15.212149382890864,
+          "entity_match_score": 8.69727923728229,
+          "title": "Intrauterine factors and risk of breast cancer: a systematic review and meta-analysis of current evidence.",
+          "rank": 6
+        },
+        {
+          "doc_id": 13007205,
+          "score": 1.0283332828922125,
+          "lexical_score": 15.060183109689845,
+          "entity_match_score": 8.69727923728229,
+          "title": "Intrinsic genetic characteristics determine tumor-modifying capacity of fibroblasts: matrix metalloproteinase-3 5A/5A genotype enhances breast cancer cell invasion",
+          "rank": 7
+        },
+        {
+          "doc_id": 8963413,
+          "score": 0.9978224107054267,
+          "lexical_score": 14.533095074402732,
+          "entity_match_score": 8.69727923728229,
+          "title": "PD-L1 expression in human cancers and its association with clinical outcomes",
+          "rank": 8
+        },
+        {
+          "doc_id": 2015126,
+          "score": 0.9949818680437058,
+          "lexical_score": 14.484023515859608,
+          "entity_match_score": 8.69727923728229,
+          "title": "Management of women who have a genetic predisposition for breast cancer.",
+          "rank": 9
+        },
+        {
+          "doc_id": 878526,
+          "score": 0.9918067855570014,
+          "lexical_score": 14.429172642389123,
+          "entity_match_score": 8.69727923728229,
+          "title": "Neutrophils support lung colonization of metastasis-initiating breast cancer cells",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 233,
+      "claim": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "CONTRADICT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 3,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 3,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 3,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47972,
+      "ranked_papers": [
+        {
+          "doc_id": 4388470,
+          "score": 1.4,
+          "lexical_score": 28.045916771547404,
+          "entity_match_score": 15.72037011494433,
+          "title": "Somatic sex identity is cell-autonomous in the chicken",
+          "rank": 1
+        },
+        {
+          "doc_id": 22490293,
+          "score": 0.6612527643685097,
+          "lexical_score": 10.931893010941492,
+          "entity_match_score": 10.66891282632782,
+          "title": "Production of cloned mice and ES cells from adult somatic cells by nuclear transfer: how to improve cloning efficiency?",
+          "rank": 2
+        },
+        {
+          "doc_id": 14555750,
+          "score": 0.6089690851301478,
+          "lexical_score": 9.465549294512115,
+          "entity_match_score": 10.66891282632782,
+          "title": "Reprogramming factor expression initiates widespread targeted chromatin remodeling.",
+          "rank": 3
+        },
+        {
+          "doc_id": 13910150,
+          "score": 0.6023577467132277,
+          "lexical_score": 9.280128247522638,
+          "entity_match_score": 10.66891282632782,
+          "title": "The Germ Cell Determinant Blimp1 Is Not Required for Derivation of Pluripotent Stem Cells",
+          "rank": 4
+        },
+        {
+          "doc_id": 11011905,
+          "score": 0.590166771560032,
+          "lexical_score": 8.93822117301211,
+          "entity_match_score": 10.66891282632782,
+          "title": "Pioneer Transcription Factors Target Partial DNA Motifs on Nucleosomes to Initiate Reprogramming",
+          "rank": 5
+        },
+        {
+          "doc_id": 24512417,
+          "score": 0.5739394501271695,
+          "lexical_score": 8.4831110666809,
+          "entity_match_score": 10.66891282632782,
+          "title": "Lentiviral vector design and imaging approaches to visualize the early stages of cellular reprogramming.",
+          "rank": 6
+        },
+        {
+          "doc_id": 16375102,
+          "score": 0.5733471555863954,
+          "lexical_score": 8.466499623286108,
+          "entity_match_score": 10.66891282632782,
+          "title": "Direct reprogramming of mouse fibroblasts to neural progenitors.",
+          "rank": 7
+        },
+        {
+          "doc_id": 29641682,
+          "score": 0.5326078333359794,
+          "lexical_score": 7.323927982121692,
+          "entity_match_score": 10.66891282632782,
+          "title": "Reprogramming somatic cells towards pluripotency by cellular fusion.",
+          "rank": 8
+        },
+        {
+          "doc_id": 4452318,
+          "score": 0.5296893090753938,
+          "lexical_score": 7.242075293613565,
+          "entity_match_score": 10.66891282632782,
+          "title": "Divergent reprogramming routes lead to alternative stem-cell states",
+          "rank": 9
+        },
+        {
+          "doc_id": 4457834,
+          "score": 0.5282675278174944,
+          "lexical_score": 7.202200134787174,
+          "entity_match_score": 10.66891282632782,
+          "title": "Human oocytes reprogram adult somatic nuclei of a type 1 diabetic to diploid pluripotent stem cells",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 249,
+      "claim": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "CONTRADICT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 3,
+      "paper_hit_at_1": false,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 3,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 3,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47960,
+      "ranked_papers": [
+        {
+          "doc_id": 25050364,
+          "score": 1.3616190782629247,
+          "lexical_score": 30.919449517900496,
+          "entity_match_score": 43.00222726147332,
+          "title": "Interleukin-18 null mutation increases weight and food intake and reduces energy expenditure and lipid substrate utilization in high-fat diet fed mice",
+          "rank": 1
+        },
+        {
+          "doc_id": 1568684,
+          "score": 1.107543146184364,
+          "lexical_score": 32.15353170171457,
+          "entity_match_score": 11.561487031584658,
+          "title": "The Bile Acid Chenodeoxycholic Acid Increases Human Brown Adipose Tissue Activity.",
+          "rank": 2
+        },
+        {
+          "doc_id": 23369842,
+          "score": 0.9688403264726118,
+          "lexical_score": 27.693746190995547,
+          "entity_match_score": 11.561487031584658,
+          "title": "Metabolic effects of isoenergetic nutrient exchange over 24 hours in relation to obesity in women.",
+          "rank": 3
+        },
+        {
+          "doc_id": 26902591,
+          "score": 0.9369898589319643,
+          "lexical_score": 26.66964117321291,
+          "entity_match_score": 11.561487031584658,
+          "title": "A switch from white to brown fat increases energy expenditure in cancer-associated cachexia.",
+          "rank": 4
+        },
+        {
+          "doc_id": 45154987,
+          "score": 0.855472059153244,
+          "lexical_score": 24.048556013773805,
+          "entity_match_score": 11.561487031584658,
+          "title": "Glutamate mediates the function of melanocortin receptor 4 on Sim1 neurons in body weight regulation.",
+          "rank": 5
+        },
+        {
+          "doc_id": 14865329,
+          "score": 0.8070661347384009,
+          "lexical_score": 22.49213458855035,
+          "entity_match_score": 11.561487031584658,
+          "title": "Brown Fat and Browning for the Treatment of Obesity and Related Metabolic Disorders",
+          "rank": 6
+        },
+        {
+          "doc_id": 4319174,
+          "score": 0.7743642446752024,
+          "lexical_score": 21.44065332969731,
+          "entity_match_score": 11.561487031584658,
+          "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis",
+          "rank": 7
+        },
+        {
+          "doc_id": 29691654,
+          "score": 0.7491524231035804,
+          "lexical_score": 20.63000422553619,
+          "entity_match_score": 11.561487031584658,
+          "title": "Uncoupling Mitochondrial Respiration for Diabesity.",
+          "rank": 8
+        },
+        {
+          "doc_id": 597790,
+          "score": 0.7436722518947211,
+          "lexical_score": 20.453797366841307,
+          "entity_match_score": 11.561487031584658,
+          "title": "Deficiency and pharmacological stabilization of mast cells reduce diet-induced obesity and diabetes in mice",
+          "rank": 9
+        },
+        {
+          "doc_id": 13441037,
+          "score": 0.7404255326738195,
+          "lexical_score": 20.349403877445482,
+          "entity_match_score": 11.561487031584658,
+          "title": "Preventing obesity in children and adolescents.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 513,
+      "claim": "High cardiopulmonary fitness causes increased mortality rate.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "CONTRADICT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 1,
+      "paper_hit_at_1": false,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 1,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 1,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47911,
+      "ranked_papers": [
+        {
+          "doc_id": 40156901,
+          "score": 1.1042974156920635,
+          "lexical_score": 21.263965094243286,
+          "entity_match_score": 4.098984941778603,
+          "title": "Dose-dependent effect of statins on the incidence of acute kidney injury after cardiac surgery.",
+          "rank": 1
+        },
+        {
+          "doc_id": 12770738,
+          "score": 0.9965345806671745,
+          "lexical_score": 17.615297282029367,
+          "entity_match_score": 6.607422088976797,
+          "title": "Cardiorespiratory fitness and body mass index as predictors of cardiovascular disease mortality among men with diabetes.",
+          "rank": 2
+        },
+        {
+          "doc_id": 13230773,
+          "score": 0.99055444998668,
+          "lexical_score": 17.488135991980318,
+          "entity_match_score": 6.607422088976797,
+          "title": "Prevalence and cardiovascular disease correlates of low cardiorespiratory fitness in adolescents and adults.",
+          "rank": 3
+        },
+        {
+          "doc_id": 36288526,
+          "score": 0.938389718239491,
+          "lexical_score": 17.736109606745508,
+          "entity_match_score": 4.098984941778603,
+          "title": "Effect of hydroxyethyl starch on bleeding after cardiopulmonary bypass: a meta-analysis of randomized trials.",
+          "rank": 4
+        },
+        {
+          "doc_id": 23573229,
+          "score": 0.9332666905818441,
+          "lexical_score": 11.339364294454967,
+          "entity_match_score": 15.72037011494433,
+          "title": "Helicobacter hepaticus does not induce or potentiate colitis in interleukin-10-deficient mice.",
+          "rank": 5
+        },
+        {
+          "doc_id": 35495268,
+          "score": 0.899472170464477,
+          "lexical_score": 15.551365579516085,
+          "entity_match_score": 6.607422088976797,
+          "title": "Cardiovascular effects of intensive lifestyle intervention in type 2 diabetes.",
+          "rank": 6
+        },
+        {
+          "doc_id": 40867854,
+          "score": 0.8879091272337105,
+          "lexical_score": 18.88046868835764,
+          "entity_match_score": 0.0,
+          "title": "Acute respiratory failure in patients with severe community-acquired pneumonia: a prospective randomized evaluation of noninvasive ventilation.",
+          "rank": 7
+        },
+        {
+          "doc_id": 11441172,
+          "score": 0.8548191002469707,
+          "lexical_score": 15.959066902848217,
+          "entity_match_score": 4.098984941778603,
+          "title": "Fluconazole prophylaxis: can we eliminate invasive Candida infections in the neonatal ICU?",
+          "rank": 8
+        },
+        {
+          "doc_id": 14823313,
+          "score": 0.7814513329877821,
+          "lexical_score": 14.398977260806266,
+          "entity_match_score": 4.098984941778603,
+          "title": "Changing mortality patterns in East and West Germany and Poland. II: short-term trends during transition and in the 1990s.",
+          "rank": 9
+        },
+        {
+          "doc_id": 4810810,
+          "score": 0.7375524051489214,
+          "lexical_score": 13.465511991566025,
+          "entity_match_score": 4.098984941778603,
+          "title": "Mortality risk attributable to high and low ambient temperature: a multicountry observational study",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 589,
+      "claim": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 3,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 3,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 3,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47691,
+      "ranked_papers": [
+        {
+          "doc_id": 10984005,
+          "score": 1.4,
+          "lexical_score": 78.66512607775753,
+          "entity_match_score": 45.215200195777676,
+          "title": "ADHD medications and risk of serious cardiovascular events in young and middle-aged adults.",
+          "rank": 1
+        },
+        {
+          "doc_id": 25451374,
+          "score": 0.47379312236325677,
+          "lexical_score": 29.309533683398378,
+          "entity_match_score": 11.440237787951789,
+          "title": "Cardiovascular risk and events in 17 low-, middle-, and high-income countries.",
+          "rank": 2
+        },
+        {
+          "doc_id": 1831916,
+          "score": 0.41044765166128566,
+          "lexical_score": 23.822064168462916,
+          "entity_match_score": 12.165022053454916,
+          "title": "Association Between ADHD and Obesity: A Systematic Review and Meta-Analysis.",
+          "rank": 3
+        },
+        {
+          "doc_id": 5114940,
+          "score": 0.3996633894499555,
+          "lexical_score": 23.478108897663038,
+          "entity_match_score": 11.440237787951789,
+          "title": "Pharmacological interventions for smoking cessation: an overview and network meta-analysis.",
+          "rank": 4
+        },
+        {
+          "doc_id": 1068106,
+          "score": 0.38311576801709724,
+          "lexical_score": 25.787845680662812,
+          "entity_match_score": 6.250747145038065,
+          "title": "Is emotional dysregulation part of the psychopathology of ADHD in adults?",
+          "rank": 5
+        },
+        {
+          "doc_id": 752423,
+          "score": 0.3668463869778031,
+          "lexical_score": 28.85801728277871,
+          "entity_match_score": 0.0,
+          "title": "Aging, habitual exercise, and dynamic arterial compliance.",
+          "rank": 6
+        },
+        {
+          "doc_id": 30981192,
+          "score": 0.3525436336260527,
+          "lexical_score": 19.771427365022575,
+          "entity_match_score": 11.440237787951789,
+          "title": "How to control residual cardiovascular risk despite statin treatment: focusing on HDL-cholesterol.",
+          "rank": 7
+        },
+        {
+          "doc_id": 54490092,
+          "score": 0.3278800129240753,
+          "lexical_score": 17.831260532967534,
+          "entity_match_score": 11.440237787951789,
+          "title": "Impact of blood pressure variability on cardiovascular events in elderly patients with hypertension.",
+          "rank": 8
+        },
+        {
+          "doc_id": 35495268,
+          "score": 0.3239792643802476,
+          "lexical_score": 17.524407656969696,
+          "entity_match_score": 11.440237787951789,
+          "title": "Cardiovascular effects of intensive lifestyle intervention in type 2 diabetes.",
+          "rank": 9
+        },
+        {
+          "doc_id": 42404093,
+          "score": 0.31911911896565787,
+          "lexical_score": 19.633505158038297,
+          "entity_match_score": 7.860185057472165,
+          "title": "Incidence of adverse drug events and potential adverse drug events. Implications for prevention. ADE Prevention Study Group.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 718,
+      "claim": "Low nucleosome occupancy correlates with low methylation levels across species.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "CONTRADICT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 1,
+      "paper_hit_at_1": false,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 1,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 1,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47904,
+      "ranked_papers": [
+        {
+          "doc_id": 4305576,
+          "score": 1.323010623690278,
+          "lexical_score": 21.124373601241096,
+          "entity_match_score": 14.909439898728001,
+          "title": "Chromatin remodelling at promoters suppresses antisense transcription",
+          "rank": 1
+        },
+        {
+          "doc_id": 175735,
+          "score": 1.1705257260868174,
+          "lexical_score": 22.886381867181534,
+          "entity_match_score": 6.3561076606958915,
+          "title": "Inferring nucleosome positions with their histone mark annotation from ChIP data",
+          "rank": 2
+        },
+        {
+          "doc_id": 5116145,
+          "score": 1.1642149217978623,
+          "lexical_score": 17.490114528864147,
+          "entity_match_score": 14.909439898728001,
+          "title": "A library of yeast transcription factor motifs reveals a widespread function for Rsc3 in targeting nucleosome exclusion at promoters.",
+          "rank": 3
+        },
+        {
+          "doc_id": 17587795,
+          "score": 0.9669911529626594,
+          "lexical_score": 22.130928788889573,
+          "entity_match_score": 0.0,
+          "title": "Dnmt1-Independent CG Methylation Contributes to Nucleosome Positioning in Diverse Eukaryotes",
+          "rank": 4
+        },
+        {
+          "doc_id": 29788648,
+          "score": 0.8932157652793591,
+          "lexical_score": 20.4424770939702,
+          "entity_match_score": 0.0,
+          "title": "NuA4 lysine acetyltransferase Esa1 is targeted to coding regions and stimulates transcription elongation with Gcn5.",
+          "rank": 5
+        },
+        {
+          "doc_id": 18895793,
+          "score": 0.8659240559743099,
+          "lexical_score": 19.817868613006734,
+          "entity_match_score": 0.0,
+          "title": "Activator Control of Nucleosome Occupancy in Activation and Repression of Transcription",
+          "rank": 6
+        },
+        {
+          "doc_id": 23208167,
+          "score": 0.8455458732255834,
+          "lexical_score": 19.351485740860166,
+          "entity_match_score": 0.0,
+          "title": "Catalytic-Independent Functions of PARP-1 Determine Sox2 Pioneer Activity at Intractable Genomic Loci.",
+          "rank": 7
+        },
+        {
+          "doc_id": 22038539,
+          "score": 0.8413600812924822,
+          "lexical_score": 19.255688108262646,
+          "entity_match_score": 0.0,
+          "title": "Caloric restriction delays age-related methylation drift",
+          "rank": 8
+        },
+        {
+          "doc_id": 21380232,
+          "score": 0.8283358031741324,
+          "lexical_score": 14.982572598896045,
+          "entity_match_score": 6.473890696352274,
+          "title": "Conservation of methylation reprogramming in mammalian development: aberrant reprogramming in cloned embryos.",
+          "rank": 9
+        },
+        {
+          "doc_id": 18694784,
+          "score": 0.7731092659948771,
+          "lexical_score": 17.69367388661518,
+          "entity_match_score": 0.0,
+          "title": "Preferential occupancy of histone variant H2AZ at inactive promoters influences local histone modifications and chromatin remodeling.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 784,
+      "claim": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 1,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 1,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 1,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47084,
+      "ranked_papers": [
+        {
+          "doc_id": 2356950,
+          "score": 1.3161761921333563,
+          "lexical_score": 29.31917721105963,
+          "entity_match_score": 8.869185187450588,
+          "title": "Epigenetic regulation of miR-184 by MBD1 governs neural stem cell proliferation and differentiation.",
+          "rank": 1
+        },
+        {
+          "doc_id": 23535770,
+          "score": 1.1136112038070376,
+          "lexical_score": 23.380138421564062,
+          "entity_match_score": 8.869185187450588,
+          "title": "Potential role of NF-kappaB in adult neural stem cells: the underrated steersman?",
+          "rank": 2
+        },
+        {
+          "doc_id": 16660256,
+          "score": 1.0845332396331844,
+          "lexical_score": 20.06995135966608,
+          "entity_match_score": 11.220560444614065,
+          "title": "Sprouty1 Regulates Reversible Quiescence of a Self-Renewing Adult Muscle Stem Cell Pool during Regeneration",
+          "rank": 3
+        },
+        {
+          "doc_id": 16999023,
+          "score": 0.9943773233844894,
+          "lexical_score": 29.154324958968992,
+          "entity_match_score": 0.0,
+          "title": "Cell Stem Cell Article In Vivo Fate Analysis Reveals the Multipotent and Self-Renewal Capacities of Sox2 + Neural Stem Cells in the Adult Hippocampus",
+          "rank": 4
+        },
+        {
+          "doc_id": 1630949,
+          "score": 0.9645161044016646,
+          "lexical_score": 28.278818587873293,
+          "entity_match_score": 0.0,
+          "title": "Oct4-Induced Pluripotency in Adult Neural Stem Cells",
+          "rank": 5
+        },
+        {
+          "doc_id": 33677323,
+          "score": 0.9638174199171545,
+          "lexical_score": 18.988307926581413,
+          "entity_match_score": 8.869185187450588,
+          "title": "The oncogenic microRNA miR-22 targets the TET2 tumor suppressor to promote hematopoietic stem cell self-renewal and transformation.",
+          "rank": 6
+        },
+        {
+          "doc_id": 39465575,
+          "score": 0.9242385466943825,
+          "lexical_score": 27.09791373582481,
+          "entity_match_score": 0.0,
+          "title": "Direct reprogramming of fibroblasts into neural stem cells by defined factors.",
+          "rank": 7
+        },
+        {
+          "doc_id": 2547636,
+          "score": 0.9136311425483233,
+          "lexical_score": 20.02043679698319,
+          "entity_match_score": 6.473890696352274,
+          "title": "Human epidermal stem cell function is regulated by circadian oscillations.",
+          "rank": 8
+        },
+        {
+          "doc_id": 38919140,
+          "score": 0.9040933118140981,
+          "lexical_score": 17.23724621733542,
+          "entity_match_score": 8.869185187450588,
+          "title": "Snail coordinately regulates downstream pathways to control multiple aspects of mammalian neural precursor development.",
+          "rank": 9
+        },
+        {
+          "doc_id": 19489351,
+          "score": 0.8778747252988611,
+          "lexical_score": 25.7385646401476,
+          "entity_match_score": 0.0,
+          "title": "Adult Neurogenesis Is Sustained by Symmetric Self-Renewal and Differentiation.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 823,
+      "claim": "N348I mutations cause resistance to zidovudine (AZT).",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 1,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 1,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 1,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47900,
+      "ranked_papers": [
+        {
+          "doc_id": 15319019,
+          "score": 1.4892071845908295,
+          "lexical_score": 37.90508774960114,
+          "entity_match_score": 14.62175782627622,
+          "title": "N348I in the Connection Domain of HIV-1 Reverse Transcriptase Confers Zidovudine and Nevirapine Resistance",
+          "rank": 1
+        },
+        {
+          "doc_id": 39443128,
+          "score": 1.189961252276258,
+          "lexical_score": 29.94355058631636,
+          "entity_match_score": 15.027222934384385,
+          "title": "Interferon alpha and zidovudine therapy in adult T-cell leukaemia lymphoma: response and outcome in 15 patients.",
+          "rank": 2
+        },
+        {
+          "doc_id": 2319305,
+          "score": 1.1785302662151114,
+          "lexical_score": 27.149528078738598,
+          "entity_match_score": 13.610156914597741,
+          "title": "N348I in HIV-1 reverse transcriptase can counteract the nevirapine-mediated bias toward RNase H cleavage during plus-strand initiation.",
+          "rank": 3
+        },
+        {
+          "doc_id": 20754359,
+          "score": 0.46741662229069636,
+          "lexical_score": 10.486133303590835,
+          "entity_match_score": 7.16703787691222,
+          "title": "Natural history of adult T-cell leukemia/lymphoma and approaches to therapy",
+          "rank": 4
+        },
+        {
+          "doc_id": 2272614,
+          "score": 0.4056702846792912,
+          "lexical_score": 9.166309140158756,
+          "entity_match_score": 6.15543696523374,
+          "title": "Reduced NF1 expression confers resistance to EGFR inhibition in lung cancer.",
+          "rank": 5
+        },
+        {
+          "doc_id": 5560962,
+          "score": 0.36947389299397027,
+          "lexical_score": 8.397482050899535,
+          "entity_match_score": 5.557599964478119,
+          "title": "Somatic Mutations of the Immunoglobulin Framework Are Generally Required for Broad and Potent HIV-1 Neutralization",
+          "rank": 6
+        },
+        {
+          "doc_id": 3684342,
+          "score": 0.35077114020560135,
+          "lexical_score": 7.08535225150551,
+          "entity_match_score": 6.15543696523374,
+          "title": "LIN28B enhanced tumorigenesis in an autochthonous KRASG12V-driven lung carcinoma mouse model",
+          "rank": 7
+        },
+        {
+          "doc_id": 10494012,
+          "score": 0.34888125860773295,
+          "lexical_score": 7.616916437493757,
+          "entity_match_score": 5.557599964478119,
+          "title": "A primate virus generates transformed human cells by fusion",
+          "rank": 8
+        },
+        {
+          "doc_id": 43311750,
+          "score": 0.3355892705996869,
+          "lexical_score": 12.720540749905773,
+          "entity_match_score": 0.0,
+          "title": "Nephrin mutations cause childhood- and adult-onset focal segmental glomerulosclerosis.",
+          "rank": 9
+        },
+        {
+          "doc_id": 30122260,
+          "score": 0.3340136511881112,
+          "lexical_score": 7.053358473626375,
+          "entity_match_score": 5.557599964478119,
+          "title": "Interplays between ATM/Tel1 and ATR/Mec1 in sensing and signaling DNA double-strand breaks.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 845,
+      "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 1,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 1,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 1,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47921,
+      "ranked_papers": [
+        {
+          "doc_id": 17741440,
+          "score": 1.4,
+          "lexical_score": 65.1078893851863,
+          "entity_match_score": 28.33923086079163,
+          "title": "Netting neutrophils in autoimmune small-vessel vasculitis",
+          "rank": 1
+        },
+        {
+          "doc_id": 9878167,
+          "score": 1.2168034964104184,
+          "lexical_score": 53.18035169372293,
+          "entity_match_score": 28.33923086079163,
+          "title": "Viable neutrophils release mitochondrial DNA to form neutrophil extracellular traps",
+          "rank": 2
+        },
+        {
+          "doc_id": 29399239,
+          "score": 1.1523083616600718,
+          "lexical_score": 48.98120959451468,
+          "entity_match_score": 28.33923086079163,
+          "title": "Neutrophil extracellular traps: Is immunity the second function of chromatin?",
+          "rank": 3
+        },
+        {
+          "doc_id": 1049501,
+          "score": 1.1410776840895926,
+          "lexical_score": 48.250003881535235,
+          "entity_match_score": 28.33923086079163,
+          "title": "Neutrophil extracellular traps enriched in oxidized mitochondrial DNA are interferogenic and contribute to lupus-like disease",
+          "rank": 4
+        },
+        {
+          "doc_id": 46517055,
+          "score": 1.117294854215994,
+          "lexical_score": 46.70155402485826,
+          "entity_match_score": 28.33923086079163,
+          "title": "Influence of DNA on the activities and inhibition of neutrophil serine proteases in cystic fibrosis sputum.",
+          "rank": 5
+        },
+        {
+          "doc_id": 43054703,
+          "score": 1.114972772856841,
+          "lexical_score": 46.55036820858313,
+          "entity_match_score": 28.33923086079163,
+          "title": "A novel mechanism of rapid nuclear neutrophil extracellular trap formation in response to Staphylococcus aureus.",
+          "rank": 6
+        },
+        {
+          "doc_id": 17967608,
+          "score": 1.1059930524565798,
+          "lexical_score": 45.96571756605303,
+          "entity_match_score": 28.33923086079163,
+          "title": "PAD4 is essential for antibacterial innate immunity mediated by neutrophil extracellular traps",
+          "rank": 7
+        },
+        {
+          "doc_id": 2236768,
+          "score": 1.1036045513795378,
+          "lexical_score": 45.81020730213257,
+          "entity_match_score": 28.33923086079163,
+          "title": "Infection-induced NETosis is a dynamic process involving neutrophil multitasking in vivo",
+          "rank": 8
+        },
+        {
+          "doc_id": 36089763,
+          "score": 1.0616803090390843,
+          "lexical_score": 43.08060836927258,
+          "entity_match_score": 28.33923086079163,
+          "title": "Neutrophil extracellular traps capture and kill Candida albicans yeast and hyphal forms.",
+          "rank": 9
+        },
+        {
+          "doc_id": 30041340,
+          "score": 1.0608200368753904,
+          "lexical_score": 43.024597864397656,
+          "entity_match_score": 28.33923086079163,
+          "title": "Antibodies from patients with rheumatoid arthritis target citrullinated histone 4 contained in neutrophils extracellular traps.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 904,
+      "claim": "PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 1,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 1,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 1,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47568,
+      "ranked_papers": [
+        {
+          "doc_id": 7370282,
+          "score": 1.4,
+          "lexical_score": 100.39982831819074,
+          "entity_match_score": 50.94210413603989,
+          "title": "Podoplanin-Rich Stromal Networks Induce Dendritic Cell Motility via Activation of the C-type Lectin Receptor CLEC-2",
+          "rank": 1
+        },
+        {
+          "doc_id": 3825472,
+          "score": 0.4545080392099978,
+          "lexical_score": 36.70380078390272,
+          "entity_match_score": 11.325920960271892,
+          "title": "Cadherin activity is required for activity-induced spine remodeling",
+          "rank": 2
+        },
+        {
+          "doc_id": 8596357,
+          "score": 0.37417801767743486,
+          "lexical_score": 37.5674087352554,
+          "entity_match_score": 0.0,
+          "title": "Porcine circovirus type 2 DNA influences cytoskeleton rearrangements in plasmacytoid and monocyte-derived dendritic cells.",
+          "rank": 3
+        },
+        {
+          "doc_id": 15176526,
+          "score": 0.3356375194175595,
+          "lexical_score": 20.25979631829278,
+          "entity_match_score": 17.046039854247788,
+          "title": "Actin and serum response factor transduce physical cues from the microenvironment to regulate epidermal stem cell fate decisions",
+          "rank": 4
+        },
+        {
+          "doc_id": 6454371,
+          "score": 0.32802923458875183,
+          "lexical_score": 20.79385681938617,
+          "entity_match_score": 15.3996392366315,
+          "title": "Macropinocytosis: an endocytic pathway for internalising large gulps.",
+          "rank": 5
+        },
+        {
+          "doc_id": 2603304,
+          "score": 0.32169209971192386,
+          "lexical_score": 24.66703425207847,
+          "entity_match_score": 9.679520342655605,
+          "title": "Siglec-1 Is a Novel Dendritic Cell Receptor That Mediates HIV-1 Trans-Infection Through Recognition of Viral Membrane Gangliosides",
+          "rank": 6
+        },
+        {
+          "doc_id": 23423230,
+          "score": 0.31539514025347226,
+          "lexical_score": 22.736889611821738,
+          "entity_match_score": 11.325920960271892,
+          "title": "The VirB type IV secretion system of Bartonella henselae mediates invasion, proinflammatory activation and antiapoptotic protection of endothelial cells.",
+          "rank": 7
+        },
+        {
+          "doc_id": 24881307,
+          "score": 0.3148612838532797,
+          "lexical_score": 22.683290520895838,
+          "entity_match_score": 11.325920960271892,
+          "title": "Control of synapse development and plasticity by Rho GTPase regulatory proteins",
+          "rank": 8
+        },
+        {
+          "doc_id": 11083121,
+          "score": 0.3141012298167905,
+          "lexical_score": 22.606981226119775,
+          "entity_match_score": 11.325920960271892,
+          "title": "Formins: intermediates in signal-transduction cascades that affect cytoskeletal reorganization.",
+          "rank": 9
+        },
+        {
+          "doc_id": 14188138,
+          "score": 0.3127390147420598,
+          "lexical_score": 22.470215066484364,
+          "entity_match_score": 11.325920960271892,
+          "title": "Abnormal Spine Morphology and Enhanced LTP in LIMK-1 Knockout Mice",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 922,
+      "claim": "Patients in stable partnerships have a faster progression from HIV to AIDS.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "CONTRADICT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 2,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 2,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 2,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47503,
+      "ranked_papers": [
+        {
+          "doc_id": 17077004,
+          "score": 1.4,
+          "lexical_score": 42.08484753199655,
+          "entity_match_score": 11.187770621791074,
+          "title": "Stable partnership and progression to AIDS or death in HIV infected patients receiving highly active antiretroviral therapy: Swiss HIV cohort study.",
+          "rank": 1
+        },
+        {
+          "doc_id": 1259359,
+          "score": 0.8289721034062887,
+          "lexical_score": 18.05322556733352,
+          "entity_match_score": 11.187770621791074,
+          "title": "HIV seropositivity and tuberculosis in a large general hospital in Malawi.",
+          "rank": 2
+        },
+        {
+          "doc_id": 37444589,
+          "score": 0.670884606278164,
+          "lexical_score": 19.103078806172803,
+          "entity_match_score": 6.068425588244111,
+          "title": "Apoptosis occurs predominantly in bystander cells and not in productively infected cells of HIV- and SIV-infected lymph nodes",
+          "rank": 3
+        },
+        {
+          "doc_id": 24596228,
+          "score": 0.6361503276609529,
+          "lexical_score": 17.641291986433586,
+          "entity_match_score": 6.068425588244111,
+          "title": "Hepatitis B and C in HIV-infected patients. Prevalence and prognostic value.",
+          "rank": 4
+        },
+        {
+          "doc_id": 23304931,
+          "score": 0.6182924166246078,
+          "lexical_score": 16.88974452322904,
+          "entity_match_score": 6.068425588244111,
+          "title": "Immunophenotypic analysis of AIDS-related diffuse large B-cell lymphoma and clinical implications in patients from AIDS malignancies consortium clinical trials 010 and 034",
+          "rank": 5
+        },
+        {
+          "doc_id": 22705234,
+          "score": 0.6011800017522797,
+          "lexical_score": 16.169571152422844,
+          "entity_match_score": 6.068425588244111,
+          "title": "The role of the immune response during SIVagm infection of the African green monkey natural host.",
+          "rank": 6
+        },
+        {
+          "doc_id": 11238951,
+          "score": 0.5981099827935097,
+          "lexical_score": 17.468425981038582,
+          "entity_match_score": 5.119345033546964,
+          "title": "Kaposi's sarcoma-associated herpesvirus/human herpesvirus type 8-positive solid lymphomas: a tissue-based variant of primary effusion lymphoma.",
+          "rank": 7
+        },
+        {
+          "doc_id": 21274496,
+          "score": 0.5613881651250605,
+          "lexical_score": 14.494937774948209,
+          "entity_match_score": 6.068425588244111,
+          "title": "The history of SIVS and AIDS: epidemiology, phylogeny and biology of isolates from naturally SIV infected non-human primates (NHP) in Africa.",
+          "rank": 8
+        },
+        {
+          "doc_id": 28821565,
+          "score": 0.5598208914592753,
+          "lexical_score": 15.857035410098636,
+          "entity_match_score": 5.119345033546964,
+          "title": "Concentrations of tenofovir and emtricitabine in saliva: implications for preexposure prophylaxis of oral HIV acquisition.",
+          "rank": 9
+        },
+        {
+          "doc_id": 374902,
+          "score": 0.525504092604655,
+          "lexical_score": 14.41281816251575,
+          "entity_match_score": 5.119345033546964,
+          "title": "Universal voluntary HIV testing with immediate antiretroviral therapy as a strategy for elimination of HIV transmission: a mathematical model.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 1024,
+      "claim": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 1,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 1,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 1,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47502,
+      "ranked_papers": [
+        {
+          "doc_id": 5373138,
+          "score": 1.2828228558916623,
+          "lexical_score": 39.6269180254521,
+          "entity_match_score": 5.557599964478119,
+          "title": "3D Chromosome Regulatory Landscape of Human Pluripotent Cells.",
+          "rank": 1
+        },
+        {
+          "doc_id": 140874,
+          "score": 0.9428924979877691,
+          "lexical_score": 24.039465251143156,
+          "entity_match_score": 6.607422088976797,
+          "title": "CTCF binding at the H19 imprinting control region mediates maternally inherited higher-order chromatin conformation to restrict enhancer access to Igf2.",
+          "rank": 2
+        },
+        {
+          "doc_id": 24995939,
+          "score": 0.933220328203944,
+          "lexical_score": 23.656186971991268,
+          "entity_match_score": 6.607422088976797,
+          "title": "Specific sites in the C terminus of CTCF interact with the SA2 subunit of the cohesin complex and are required for cohesin-dependent insulation activity.",
+          "rank": 3
+        },
+        {
+          "doc_id": 8494570,
+          "score": 0.908049886584738,
+          "lexical_score": 22.658759945282558,
+          "entity_match_score": 6.607422088976797,
+          "title": "Characterization of constitutive CTCF/cohesin loci: a possible role in establishing topological domains in mammalian genomes",
+          "rank": 4
+        },
+        {
+          "doc_id": 14530534,
+          "score": 0.7771122403073383,
+          "lexical_score": 17.470104569802402,
+          "entity_match_score": 6.607422088976797,
+          "title": "Comprehensive Identification and Annotation of Cell Type-Specific and Ubiquitous CTCF-Binding Sites in the Human Genome",
+          "rank": 5
+        },
+        {
+          "doc_id": 4421547,
+          "score": 0.7368342431462657,
+          "lexical_score": 15.874011678071183,
+          "entity_match_score": 6.607422088976797,
+          "title": "CTCF mediates methylation-sensitive enhancer-blocking activity at the H19/Igf2 locus.",
+          "rank": 6
+        },
+        {
+          "doc_id": 6401675,
+          "score": 0.7319150939722621,
+          "lexical_score": 15.679080956997975,
+          "entity_match_score": 6.607422088976797,
+          "title": "Transposable elements have rewired the core regulatory network of human embryonic stem cells",
+          "rank": 7
+        },
+        {
+          "doc_id": 41852733,
+          "score": 0.6228586712366735,
+          "lexical_score": 13.474571380394526,
+          "entity_match_score": 5.557599964478119,
+          "title": "Order of intron removal influences multiple splice outcomes, including a two-exon skip, in a COL5A1 acceptor-site mutation that results in abnormal pro-alpha1(V) N-propeptides and Ehlers-Danlos syndrome type I.",
+          "rank": 8
+        },
+        {
+          "doc_id": 6957332,
+          "score": 0.6113578958453068,
+          "lexical_score": 8.375462012694014,
+          "entity_match_score": 7.860185057472165,
+          "title": "The diagnosis and management of gastro-oesophageal reflux in infants.",
+          "rank": 9
+        },
+        {
+          "doc_id": 25479072,
+          "score": 0.5892987097224363,
+          "lexical_score": 12.14469353653252,
+          "entity_match_score": 5.557599964478119,
+          "title": "Efficient T cell activation requires an optimal dwell-time of interaction between the TCR and the pMHC complex",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 1274,
+      "claim": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 3,
+      "paper_hit_at_1": false,
+      "paper_hit_at_5": false,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 3,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 3,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47724,
+      "ranked_papers": [
+        {
+          "doc_id": 7481159,
+          "score": 1.3819841069904124,
+          "lexical_score": 65.96918911647762,
+          "entity_match_score": 34.249467998744315,
+          "title": "Biochemical analysis of TssK, a core component of the bacterial Type VI secretion system, reveals distinct oligomeric states of TssK and identifies a TssK–TssFG subcomplex",
+          "rank": 1
+        },
+        {
+          "doc_id": 7145763,
+          "score": 1.3328485218604464,
+          "lexical_score": 54.94234164399062,
+          "entity_match_score": 48.58354375256876,
+          "title": "Tit-for-Tat: Type VI Secretion System Counterattack during Bacterial Cell-Cell Interactions",
+          "rank": 2
+        },
+        {
+          "doc_id": 12428814,
+          "score": 1.152490465006868,
+          "lexical_score": 50.829679647435974,
+          "entity_match_score": 34.249467998744315,
+          "title": "Haemolysin coregulated protein is an exported receptor and chaperone of type VI secretion substrates.",
+          "rank": 3
+        },
+        {
+          "doc_id": 27731651,
+          "score": 1.1343314297463651,
+          "lexical_score": 64.71777541364285,
+          "entity_match_score": 6.473890696352274,
+          "title": "A view to a kill: the bacterial type VI secretion system.",
+          "rank": 4
+        },
+        {
+          "doc_id": 22632303,
+          "score": 1.0538237199150666,
+          "lexical_score": 55.137564598159734,
+          "entity_match_score": 14.33407575382444,
+          "title": "Identification of T6SS-dependent effector and immunity proteins by Tn-seq in Vibrio cholerae.",
+          "rank": 5
+        },
+        {
+          "doc_id": 4406819,
+          "score": 1.0292749269595058,
+          "lexical_score": 57.78728311338079,
+          "entity_match_score": 6.473890696352274,
+          "title": "PAAR-repeat proteins sharpen and diversify the Type VI secretion system spike",
+          "rank": 6
+        },
+        {
+          "doc_id": 23440856,
+          "score": 0.9839854533664767,
+          "lexical_score": 35.66458258688058,
+          "entity_match_score": 41.70418794810831,
+          "title": "Screening for inhibition of Vibrio cholerae VipA-VipB interaction identifies small-molecule compounds active against type VI secretion.",
+          "rank": 7
+        },
+        {
+          "doc_id": 19661996,
+          "score": 0.5923101646441788,
+          "lexical_score": 23.50926472907855,
+          "entity_match_score": 28.657345841894468,
+          "title": "Propagation and recovery of intact, infectious Epstein-Barr virus from prokaryotic to human cells.",
+          "rank": 8
+        },
+        {
+          "doc_id": 26625002,
+          "score": 0.5787421119074623,
+          "lexical_score": 26.88337377243544,
+          "entity_match_score": 20.797160784422303,
+          "title": "Metabolic shutdown in Escherichia coli cells lacking the outer membrane channel TolC.",
+          "rank": 9
+        },
+        {
+          "doc_id": 15282056,
+          "score": 0.525948982025286,
+          "lexical_score": 23.40065380318738,
+          "entity_match_score": 20.797160784422303,
+          "title": "Combinatorial modulation of galP and glk gene expression for improved alternative glucose utilization",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 1290,
+      "claim": "There is an inverse relationship between hip fractures and statin use.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 4,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 4,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 4,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47972,
+      "ranked_papers": [
+        {
+          "doc_id": 4687948,
+          "score": 1.0,
+          "lexical_score": 41.12818261476051,
+          "entity_match_score": 0.0,
+          "title": "HMG-CoA reductase inhibitors and the risk of hip fractures in elderly patients.",
+          "rank": 1
+        },
+        {
+          "doc_id": 1522336,
+          "score": 0.7295452571737865,
+          "lexical_score": 13.553597516871706,
+          "entity_match_score": 7.860185057472165,
+          "title": "In vitro Anti-Tumor Effects of Statins on Head and Neck Squamous Cell Carcinoma: A Systematic Review",
+          "rank": 2
+        },
+        {
+          "doc_id": 16812091,
+          "score": 0.6678566865283685,
+          "lexical_score": 27.467731764027608,
+          "entity_match_score": 0.0,
+          "title": "Clinical use of bone densitometry: scientific review.",
+          "rank": 3
+        },
+        {
+          "doc_id": 5691302,
+          "score": 0.567188816884726,
+          "lexical_score": 9.777669661827254,
+          "entity_match_score": 6.473890696352274,
+          "title": "Antidepressant use and risk of adverse outcomes in older people: population based cohort study",
+          "rank": 4
+        },
+        {
+          "doc_id": 5824985,
+          "score": 0.5575669821193798,
+          "lexical_score": 9.381941084509046,
+          "entity_match_score": 6.473890696352274,
+          "title": "Bariatric Surgery in the United Kingdom: A Cohort Study of Weight Loss and Clinical Outcomes in Routine Clinical Care.",
+          "rank": 5
+        },
+        {
+          "doc_id": 4462079,
+          "score": 0.551211116995207,
+          "lexical_score": 9.120535903007275,
+          "entity_match_score": 6.473890696352274,
+          "title": "Estimation of optimal serum concentrations of 25-hydroxyvitamin D for multiple health outcomes.",
+          "rank": 6
+        },
+        {
+          "doc_id": 24724242,
+          "score": 0.5469793241306705,
+          "lexical_score": 8.94648995328678,
+          "entity_match_score": 6.473890696352274,
+          "title": "Evaluation of cortical bone by peripheral quantitative computed tomography in renal transplant recipients.",
+          "rank": 7
+        },
+        {
+          "doc_id": 17482507,
+          "score": 0.543514379245271,
+          "lexical_score": 8.80398306728999,
+          "entity_match_score": 6.473890696352274,
+          "title": "Systematic review of role of bisphosphonates on skeletal morbidity in metastatic cancer.",
+          "rank": 8
+        },
+        {
+          "doc_id": 10430148,
+          "score": 0.5426265114134619,
+          "lexical_score": 8.76746667696557,
+          "entity_match_score": 6.473890696352274,
+          "title": "Comparison of pioglitazone vs glimepiride on progression of coronary atherosclerosis in patients with type 2 diabetes: the PERISCOPE randomized controlled trial.",
+          "rank": 9
+        },
+        {
+          "doc_id": 3758260,
+          "score": 0.5384443942487974,
+          "lexical_score": 8.595463798500928,
+          "entity_match_score": 6.473890696352274,
+          "title": "Parathyroid Hormone Directs Bone Marrow Mesenchymal Cell Fate.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 1352,
+      "claim": "Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "SUPPORT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 2,
+      "paper_hit_at_1": true,
+      "paper_hit_at_5": true,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 2,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 2,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47830,
+      "ranked_papers": [
+        {
+          "doc_id": 12885341,
+          "score": 1.4,
+          "lexical_score": 51.17377976217897,
+          "entity_match_score": 36.0050884213565,
+          "title": "A C-Type Lectin Collaborates with a CD45 Phosphatase Homolog to Facilitate West Nile Virus Infection of Mosquitoes",
+          "rank": 1
+        },
+        {
+          "doc_id": 38376189,
+          "score": 0.8992493271700421,
+          "lexical_score": 34.485775850152166,
+          "entity_match_score": 20.284718306412167,
+          "title": "A Live Attenuated Chimeric West Nile Virus Vaccine, rWN/DEN4&Dgr;30, Is Well Tolerated and Immunogenic in Flavivirus-Naive Older Adult Volunteers",
+          "rank": 2
+        },
+        {
+          "doc_id": 10559501,
+          "score": 0.8486644936032973,
+          "lexical_score": 31.89715871790109,
+          "entity_match_score": 20.284718306412167,
+          "title": "Beta interferon controls West Nile virus infection and pathogenesis in mice.",
+          "rank": 3
+        },
+        {
+          "doc_id": 34287602,
+          "score": 0.8474587687531955,
+          "lexical_score": 31.83545721996819,
+          "entity_match_score": 20.284718306412167,
+          "title": "Genetic variation in West Nile virus from naturally infected mosquitoes and birds suggests quasispecies structure and strong purifying selection.",
+          "rank": 4
+        },
+        {
+          "doc_id": 11016410,
+          "score": 0.7087750832777281,
+          "lexical_score": 24.738488842839324,
+          "entity_match_score": 20.284718306412167,
+          "title": "Experimental Evolution of an RNA Virus in Wild Birds: Evidence for Host-Dependent Impacts on Population Structure and Competitive Fitness",
+          "rank": 5
+        },
+        {
+          "doc_id": 28644298,
+          "score": 0.31828975524424746,
+          "lexical_score": 16.288089835426966,
+          "entity_match_score": 0.0,
+          "title": "Role of NF-kappa B in cell survival and transcription of latent membrane protein 1-expressing or Epstein-Barr virus latency III-infected cells.",
+          "rank": 6
+        },
+        {
+          "doc_id": 26873988,
+          "score": 0.31508508191441464,
+          "lexical_score": 16.124094588236375,
+          "entity_match_score": 0.0,
+          "title": "Viral interleukin-10 expressed by human cytomegalovirus during the latent phase of infection modulates latently infected myeloid cell differentiation.",
+          "rank": 7
+        },
+        {
+          "doc_id": 26071782,
+          "score": 0.3145615238252325,
+          "lexical_score": 16.09730214188786,
+          "entity_match_score": 0.0,
+          "title": "Latent membrane protein 1 of Epstein–Barr virus coordinately regulates proliferation with control of apoptosis",
+          "rank": 8
+        },
+        {
+          "doc_id": 10359591,
+          "score": 0.31027986818220277,
+          "lexical_score": 15.878193638993967,
+          "entity_match_score": 0.0,
+          "title": "Interleukin-2 and inflammation induce distinct transcriptional programs that promote the differentiation of effector cytolytic T cells.",
+          "rank": 9
+        },
+        {
+          "doc_id": 29134911,
+          "score": 0.29590020480738577,
+          "lexical_score": 15.14233191239681,
+          "entity_match_score": 0.0,
+          "title": "Isolation and partial characterization of an unusual human immunodeficiency retrovirus from two persons of west-central African origin.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    },
+    {
+      "id": 1382,
+      "claim": "aPKCz causes tumour enhancement by affecting glutamine metabolism.",
+      "source": "claims_dev.jsonl",
+      "gold_labels": [
+        "CONTRADICT"
+      ],
+      "retrieval_status": "SUCCESS",
+      "gold_sentence_count": 2,
+      "paper_hit_at_1": false,
+      "paper_hit_at_5": false,
+      "paper_hit_at_10": true,
+      "candidate_any": true,
+      "candidate_complete": true,
+      "candidate_gold_sentence_hits": 2,
+      "final_any": true,
+      "final_complete": true,
+      "final_gold_sentence_hits": 2,
+      "candidate_missing_keys": [],
+      "final_missing_keys": [],
+      "final_characters": 47206,
+      "ranked_papers": [
+        {
+          "doc_id": 25513319,
+          "score": 1.2005581918719206,
+          "lexical_score": 18.205470642048063,
+          "entity_match_score": 15.72037011494433,
+          "title": "Coactivator SRC-2-dependent metabolic reprogramming mediates prostate cancer survival and metastasis.",
+          "rank": 1
+        },
+        {
+          "doc_id": 3831884,
+          "score": 1.1566232072203482,
+          "lexical_score": 22.740971021080643,
+          "entity_match_score": 6.15543696523374,
+          "title": "Glutamine supports pancreatic cancer growth through a Kras-regulated metabolic pathway",
+          "rank": 2
+        },
+        {
+          "doc_id": 4138659,
+          "score": 1.1377739015442403,
+          "lexical_score": 22.312319506932777,
+          "entity_match_score": 6.15543696523374,
+          "title": "Macropinocytosis of protein is an amino acid supply route in Ras-transformed cells",
+          "rank": 3
+        },
+        {
+          "doc_id": 4423401,
+          "score": 0.9968402570446507,
+          "lexical_score": 22.66911539809898,
+          "entity_match_score": 0.0,
+          "title": "Succinate is an inflammatory signal that induces IL-1β through HIF-1α",
+          "rank": 4
+        },
+        {
+          "doc_id": 1344498,
+          "score": 0.9878120271582752,
+          "lexical_score": 18.902040867254613,
+          "entity_match_score": 6.15543696523374,
+          "title": "Glutaminolysis activates Rag-mTORC1 signaling.",
+          "rank": 5
+        },
+        {
+          "doc_id": 17755060,
+          "score": 0.9124339989865136,
+          "lexical_score": 17.18787131297438,
+          "entity_match_score": 6.15543696523374,
+          "title": "Control of Nutrient Stress-Induced Metabolic Reprogramming by PKCζ in Tumorigenesis",
+          "rank": 6
+        },
+        {
+          "doc_id": 14782049,
+          "score": 0.9081419799703695,
+          "lexical_score": 17.09026663290632,
+          "entity_match_score": 6.15543696523374,
+          "title": "In vivo effect of chronic hypoxia on the neurochemical profile of the developing rat hippocampus.",
+          "rank": 7
+        },
+        {
+          "doc_id": 22914228,
+          "score": 0.8567104136688143,
+          "lexical_score": 15.920662874073868,
+          "entity_match_score": 6.15543696523374,
+          "title": "Proteomic analysis reveals Warburg effect and anomalous metabolism of glutamine in pancreatic cancer cells.",
+          "rank": 8
+        },
+        {
+          "doc_id": 5256564,
+          "score": 0.8558229670288672,
+          "lexical_score": 15.900481475752073,
+          "entity_match_score": 6.15543696523374,
+          "title": "Pharmacological Blockade of ASCT2-dependent Glutamine Transport Leads To Anti-tumor Efficacy in Preclinical Models",
+          "rank": 9
+        },
+        {
+          "doc_id": 28334217,
+          "score": 0.809934112862186,
+          "lexical_score": 14.856924372956982,
+          "entity_match_score": 6.15543696523374,
+          "title": "Targeted inhibition of tumor-specific glutaminase diminishes cell-autonomous tumorigenesis.",
+          "rank": 10
+        }
+      ],
+      "miss_diagnosis": []
+    }
+  ],
+  "sampling_manifest": "sampling_manifest.json",
+  "frozen_sources": "frozen_sources.json",
+  "independence": "New claims and standard papers are disjoint from prior20 and earlier50 claim audits; no shared standard paper within this batch. Entire corpus is already present in KG by design.",
+  "limitations": [
+    "One small random sample of20 eligible development claims; uncertainty remains.",
+    "Labels/evidence were used for eligibility and exclusions, then scoring only; retrieval inputs were text only.",
+    "Standard sentence coverage is not semantic entailment or model-answer accuracy.",
+    "No rule tuning, prompt change, failed-case replacement or paid model calls in this evaluation."
+  ]
+}

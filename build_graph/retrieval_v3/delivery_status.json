@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETED",
+  "model_api_calls": 0,
+  "new_model_answers": 0,
+  "graph_mutations": 0,
+  "independent_citation_checks_passed": 31,
+  "summary": {
+    "evidence_claims": 16,
+    "gold_sentence_count": 31,
+    "v2_hit_count": 26,
+    "candidate_hit_count": 31,
+    "final_hit_count": 31,
+    "v2_complete": 12,
+    "candidate_complete": 16,
+    "final_complete": 16,
+    "candidate_any": 16,
+    "final_any": 16,
+    "claims": 20,
+    "noinfo_claims": 4,
+    "characters_before_total": 1417106,
+    "characters_after_total": 956252,
+    "character_reduction_percent": 32.52,
+    "model_api_calls": 0
+  },
+  "viewer_url": "http://127.0.0.1:18765",
+  "report": "README.md",
+  "prepared_requests_sent": false,
+  "limitations": [
+    "Same20 previously inspected training cases: development regression, not held-out generalization.",
+    "A retrieved/context sentence need not entail the claim; coverage and citation validity do not measure truth accuracy.",
+    "48k-character budget refers to compact serialized context, not tokens, pretty JSON size or total API cost.",
+    "Neighbor candidates retain contextual roles; no new Finding-EVIDENCED_BY edges are fabricated."
+  ]
+}

@@ -1,0 +1,50 @@
+2026-12-23T11:04:38.3190659+08:00 CREATED [....................] 0/20 0% phase=INITIALIZING
+2026-12-23T11:04:39+08:00 STARTED [....................] 0/20 0.0% {"phase": "INITIALIZING", "model": "deepseek-flash", "thinking": "disabled", "provider": "DeepSeek official", "total": 20}
+2026-12-23T11:04:52+08:00 PROGRESS [#...................] 1/20 5.0% {"phase": "pilot request and reference validation", "claim_id": 109, "label": "SUPPORT", "reused": false}
+2026-12-23T11:05:03+08:00 PROGRESS [##..................] 2/20 10.0% {"phase": "model answers and citation validation", "claim_id": 159, "label": "SUPPORT", "reused": false, "eta_seconds": 216}
+2026-12-23T11:05:05+08:00 PROGRESS [###.................] 3/20 15.0% {"phase": "model answers and citation validation", "claim_id": 164, "label": "NOINFO", "reused": false, "eta_seconds": 150}
+2026-12-23T11:05:07+08:00 PROGRESS [####................] 4/20 20.0% {"phase": "model answers and citation validation", "claim_id": 224, "label": "SUPPORT", "reused": false, "eta_seconds": 114}
+2026-12-23T11:05:08+08:00 RETRY [####................] 4/20 20.0% {"phase": "model answers and citation validation", "claim_id": 119, "attempt": 1, "error": "Remote end closed connection without response"}
+2026-12-23T11:05:10+08:00 PROGRESS [#####...............] 5/20 25.0% {"phase": "model answers and citation validation", "claim_id": 286, "label": "SUPPORT", "reused": false, "eta_seconds": 93}
+2026-12-23T11:05:12+08:00 PROGRESS [######..............] 6/20 30.0% {"phase": "model answers and citation validation", "claim_id": 119, "label": "CONTRADICT", "reused": false, "eta_seconds": 76}
+2026-12-23T11:05:12+08:00 PROGRESS [#######.............] 7/20 35.0% {"phase": "model answers and citation validation", "claim_id": 326, "label": "SUPPORT", "reused": false, "eta_seconds": 61}
+2026-12-23T11:05:14+08:00 PROGRESS [########............] 8/20 40.0% {"phase": "model answers and citation validation", "claim_id": 466, "label": "NOINFO", "reused": false, "eta_seconds": 52}
+2026-12-23T11:05:14+08:00 PROGRESS [#########...........] 9/20 45.0% {"phase": "model answers and citation validation", "claim_id": 413, "label": "NOINFO", "reused": false, "eta_seconds": 43}
+2026-12-23T11:05:15+08:00 PROGRESS [##########..........] 10/20 50.0% {"phase": "model answers and citation validation", "claim_id": 547, "label": "SUPPORT", "reused": false, "eta_seconds": 36}
+2026-12-23T11:05:17+08:00 PROGRESS [###########.........] 11/20 55.0% {"phase": "model answers and citation validation", "claim_id": 548, "label": "NOINFO", "reused": false, "eta_seconds": 31}
+2026-12-23T11:05:18+08:00 PROGRESS [############........] 12/20 60.0% {"phase": "model answers and citation validation", "claim_id": 563, "label": "CONTRADICT", "reused": false, "eta_seconds": 26}
+2026-12-23T11:05:19+08:00 PROGRESS [#############.......] 13/20 65.0% {"phase": "model answers and citation validation", "claim_id": 992, "label": "SUPPORT", "reused": false, "eta_seconds": 22}
+2026-12-23T11:05:21+08:00 RETRY [#############.......] 13/20 65.0% {"phase": "model answers and citation validation", "claim_id": 1025, "attempt": 1, "error": ""}
+2026-12-23T11:05:21+08:00 PROGRESS [##############......] 14/20 70.0% {"phase": "model answers and citation validation", "claim_id": 1042, "label": "NOINFO", "reused": false, "eta_seconds": 18}
+2026-12-23T11:05:23+08:00 RETRY [##############......] 14/20 70.0% {"phase": "model answers and citation validation", "claim_id": 1087, "attempt": 1, "error": ""}
+2026-12-23T11:05:24+08:00 HEARTBEAT [##############......] 14/20 70.0% {"phase": "model answers and citation validation", "elapsed_seconds": 45}
+2026-12-23T11:05:25+08:00 PROGRESS [###############.....] 15/20 75.0% {"phase": "model answers and citation validation", "claim_id": 1025, "label": "NOINFO", "reused": false, "eta_seconds": 15}
+2026-12-23T11:05:27+08:00 PROGRESS [################....] 16/20 80.0% {"phase": "model answers and citation validation", "claim_id": 1212, "label": "NOINFO", "reused": false, "eta_seconds": 12}
+2026-12-23T11:05:28+08:00 PROGRESS [#################...] 17/20 85.0% {"phase": "model answers and citation validation", "claim_id": 1087, "label": "CONTRADICT", "reused": false, "eta_seconds": 9}
+2026-12-23T11:05:30+08:00 PROGRESS [##################..] 18/20 90.0% {"phase": "model answers and citation validation", "claim_id": 1347, "label": "CONTRADICT", "reused": false, "eta_seconds": 6}
+2026-12-23T11:05:30+08:00 PROGRESS [###################.] 19/20 95.0% {"phase": "model answers and citation validation", "claim_id": 1220, "label": "NOINFO", "reused": false, "eta_seconds": 3}
+2026-12-23T11:05:32+08:00 PROGRESS [####################] 20/20 100.0% {"phase": "model answers and citation validation", "claim_id": 1373, "label": "CONTRADICT", "reused": false, "eta_seconds": 0}
+2026-12-23T11:05:32+08:00 FINISHED [####################] 20/20 100.0% {"phase": "COMPLETED", "exit_code": 0, "completed": 20, "label_matches_original_gold": 12, "label_match_rate_original_gold": 0.6, "confusion_matrix": {"SUPPORT": {"SUPPORT": 5, "CONTRADICT": 0, "NOINFO": 3}, "CONTRADICT": {"SUPPORT": 0, "CONTRADICT": 5, "NOINFO": 3}, "NOINFO": {"SUPPORT": 2, "CONTRADICT": 0, "NOINFO": 2}}, "citation_references_valid": 20, "claims_citing_a_gold_sentence": 14, "model_usage_all_attempts": {"prompt_tokens": 228221, "completion_tokens": 4669, "total_tokens": 232890, "prompt_cache_hit_tokens": 24576, "prompt_cache_miss_tokens": 203645}, "estimated_cost_cny_offpeak": 0.222813, "estimated_cost_cny_peak": 0.445625, "cost_note": "Estimated from official published token rates; account billing is authoritative; both normal and retry responses counted.", "api_calls": 22, "elapsed_seconds": 53.27}
+2026-12-23T11:08:10+08:00 AUDIT_STARTED [....................] 0/20 0% phase=request isolation, references and accounting; api_calls=0
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [#...................] 1/20 5% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [##..................] 2/20 10% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [###.................] 3/20 15% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [####................] 4/20 20% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [#####...............] 5/20 25% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [######..............] 6/20 30% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [#######.............] 7/20 35% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [########............] 8/20 40% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [#########...........] 9/20 45% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [##########..........] 10/20 50% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [###########.........] 11/20 55% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [############........] 12/20 60% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [#############.......] 13/20 65% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [##############......] 14/20 70% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [###############.....] 15/20 75% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [################....] 16/20 80% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [#################...] 17/20 85% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [##################..] 18/20 90% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [###################.] 19/20 95% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_PROGRESS [####################] 20/20 100% phase=post-run audit
+2026-12-23T11:08:10+08:00 AUDIT_FINISHED [####################] 20/20 100% phase=COMPLETED exit_code=0; additional_api_calls=0
+2026-12-23T11:09:13+08:00 DELIVERY_COMPLETED [####################] 20/20 100% exit_code=0; no extra API calls

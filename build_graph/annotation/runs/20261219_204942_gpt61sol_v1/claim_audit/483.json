@@ -1,0 +1,59 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 483,
+  "model_review": {
+    "claim_id": 483,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关的核心证据。f5准确记录幽门螺杆菌介导的AID上调导致体外胃细胞中TP53抑癌基因核苷酸改变累积，并保留了体外实验条件；f6保留了感染引起的AID异常表达可能是幽门螺杆菌相关胃癌发生过程中胃黏膜突变累积机制的作者解释及其不确定性。f2还保留了胃上皮细胞中的感染条件及AID诱导途径。因此，标注覆盖了两个备选金标准证据组，且未将原文提出的可能机制夸大为胃癌发生的已证实或唯一原因。",
+    "finding_refs": [
+      {
+        "doc_id": 22703082,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 22703082,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 22703082,
+        "finding_id": "f2"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "幽门螺杆菌介导的AID上调导致胃细胞中TP53抑癌基因核苷酸改变累积。",
+      "TP53核苷酸改变累积的直接实验结果来自体外胃细胞。",
+      "幽门螺杆菌感染引起的AID异常表达可能是相关胃癌发生过程中胃黏膜突变累积的一种机制，原文的推测性得到保留。",
+      "cagPAI阳性幽门螺杆菌通过IκB激酶依赖的NF-κB激活途径诱导胃上皮细胞异常表达AID。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 22703082,
+      "gold_groups": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f5",
+        "f6"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 4143,
+    "completion_tokens": 449,
+    "total_tokens": 4592
+  },
+  "api_seconds": 5.562,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

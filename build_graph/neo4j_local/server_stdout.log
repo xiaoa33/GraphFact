@@ -1,0 +1,142 @@
+Configuration file validation successful (with warnings).
+Directories in use:
+home:         C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35
+config:       C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\conf
+logs:         C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\logs
+plugins:      C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\plugins
+import:       C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35
+data:         C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\data
+certificates: C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\certificates
+licenses:     C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\licenses
+run:          C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\run
+Starting Neo4j.
+2026-12-21 10:20:01.531+0000 INFO  Logging config in use: Embedded default config 'default-user-logs.xml'
+2026-12-21 10:20:01.600+0000 WARN  Config file [C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\conf\neo4j.conf] does not exist.
+2026-12-21 10:20:01.613+0000 INFO  Starting...
+2026-12-21 10:20:08.359+0000 INFO  This instance is ServerId{baa01cf0} (baa01cf0-e65f-4942-9302-1aa807e5dc79)
+2026-12-21 10:20:13.128+0000 INFO  ======== Neo4j 5.26.35 ========
+2026-12-21 10:20:24.090+0000 INFO  Anonymous Usage Data is being sent to Neo4j, see https://neo4j.com/docs/usage-data/
+2026-12-21 10:20:24.252+0000 INFO  Bolt enabled on localhost:7687.
+2026-12-21 10:20:25.206+0000 WARN  [bolt-1] The client is unauthorized due to authentication failure.
+2026-12-21 10:20:27.246+0000 WARN  [bolt-2] The client is unauthorized due to authentication failure.
+2026-12-21 10:20:27.530+0000 INFO  HTTP enabled on localhost:7474.
+2026-12-21 10:20:27.533+0000 INFO  Remote interface available at http://localhost:7474/
+2026-12-21 10:20:27.545+0000 INFO  id: 2A9DE50E45CC6E94F277D0605A514AA6F4138A7436FB87F01D04154D73BD9613
+2026-12-21 10:20:27.546+0000 INFO  name: system
+2026-12-21 10:20:27.547+0000 INFO  creationDate: 2026-12-21T10:20:18.537Z
+2026-12-21 10:20:27.548+0000 INFO  Started.
+2026-12-21 10:20:29.297+0000 WARN  [bolt-3] The client is unauthorized due to authentication failure.
+2026-12-21 10:20:31.330+0000 WARN  [bolt-4] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:33.374+0000 WARN  [bolt-5] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:35.406+0000 WARN  [bolt-6] The client is unauthorized due to authentication failure.
+2026-12-21 10:20:37.444+0000 WARN  [bolt-7] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:39.483+0000 WARN  [bolt-8] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:41.523+0000 WARN  [bolt-9] The client is unauthorized due to authentication failure.
+2026-12-21 10:20:43.551+0000 WARN  [bolt-10] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:45.576+0000 WARN  [bolt-11] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:47.629+0000 WARN  [bolt-12] The client is unauthorized due to authentication failure.
+2026-12-21 10:20:49.659+0000 WARN  [bolt-13] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:51.702+0000 WARN  [bolt-14] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:53.738+0000 WARN  [bolt-15] The client is unauthorized due to authentication failure.
+2026-12-21 10:20:55.757+0000 WARN  [bolt-16] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:57.785+0000 WARN  [bolt-17] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:20:59.827+0000 WARN  [bolt-18] The client is unauthorized due to authentication failure.
+2026-12-21 10:21:01.861+0000 WARN  [bolt-19] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:21:03.890+0000 WARN  [bolt-20] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:21:05.940+0000 WARN  [bolt-21] The client is unauthorized due to authentication failure.
+2026-12-21 10:21:07.969+0000 WARN  [bolt-22] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:21:10.002+0000 WARN  [bolt-23] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:21:12.033+0000 WARN  [bolt-24] The client is unauthorized due to authentication failure.
+2026-12-21 10:21:14.058+0000 WARN  [bolt-25] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:21:16.106+0000 WARN  [bolt-26] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:21:18.134+0000 WARN  [bolt-27] The client is unauthorized due to authentication failure.
+2026-12-21 10:21:20.177+0000 WARN  [bolt-28] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:21:22.214+0000 WARN  [bolt-29] The client has provided incorrect authentication details too many times in a row.
+2026-12-21 10:21:24.257+0000 WARN  [bolt-30] The client is unauthorized due to authentication failure.
+2026-12-21 10:21:26.291+0000 WARN  [bolt-31] The client has provided incorrect authentication details too many times in a row.
+Configuration file validation failed.
+Directories in use:
+home:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35
+config:       C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\conf
+logs:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\logs
+plugins:      C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\plugins
+import:       C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\import
+data:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\data
+certificates: C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\certificates
+licenses:     C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\licenses
+run:          C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\run
+Starting Neo4j.
+2026-12-21 10:24:22.798+0000 INFO  Logging config in use: File 'C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\conf\user-logs.xml'
+2026-12-21 10:24:22.850+0000 INFO  Starting...
+2026-12-21 10:24:24.795+0000 INFO  This instance is ServerId{d9d59cb0} (d9d59cb0-3789-498c-bfc3-52c2cda9428e)
+2026-12-21 10:24:28.465+0000 INFO  ======== Neo4j 5.26.35 ========
+2026-12-21 10:24:39.144+0000 INFO  Bolt enabled on localhost.sangfor.com.cn:7687.
+2026-12-21 10:24:45.780+0000 INFO  HTTP enabled on 127.0.0.1:7474.
+2026-12-21 10:24:45.782+0000 INFO  Remote interface available at http://localhost:7474/
+2026-12-21 10:24:45.796+0000 INFO  id: C34D62256735669CEF372EA5EAA70B22773F354B524CF514F671F51EF7EFC205
+2026-12-21 10:24:45.797+0000 INFO  name: system
+2026-12-21 10:24:45.798+0000 INFO  creationDate: 2026-12-21T10:24:33.692Z
+2026-12-21 10:24:45.799+0000 INFO  Started.
+Directories in use:
+home:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35
+config:       C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\conf
+logs:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\logs
+plugins:      C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\plugins
+import:       C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\import
+data:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\data
+certificates: C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\certificates
+licenses:     C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\licenses
+run:          C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\run
+Starting Neo4j.
+2026-12-23 02:15:02.390+0000 INFO  Logging config in use: File 'C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\conf\user-logs.xml'
+2026-12-23 02:15:02.454+0000 INFO  Starting...
+2026-12-23 02:15:07.285+0000 INFO  This instance is ServerId{d9d59cb0} (d9d59cb0-3789-498c-bfc3-52c2cda9428e)
+2026-12-23 02:15:11.594+0000 INFO  ======== Neo4j 5.26.35 ========
+2026-12-23 02:15:23.501+0000 ERROR Failed to start Neo4j on 127.0.0.1:7474.
+java.l2026-12-23 02:15:25.507+0000 WARN  Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+2026-12-23 02:15:27.642+0000 INFO  HTTP enabled on 127.0.0.1:7474.
+2026-12-23 02:15:27.648+0000 INFO  Remote interface available at http://localhost:7474/
+2026-12-23 02:15:27.677+0000 INFO  id: C34D62256735669CEF372EA5EAA70B22773F354B524CF514F671F51EF7EFC205
+2026-12-23 02:15:27.679+0000 INFO  name: system
+2026-12-23 02:15:27.680+0000 INFO  creationDate: 2026-12-21T10:24:33.692Z
+2026-12-23 02:15:27.680+0000 INFO  Started.
+.start(NeoBootstrapper.java:100)
+	at org.neo4j.server.CommunityEntryPoint.main(CommunityEntryPoint.java:30)
+Caused by: org.neo4j.kernel.lifecycle.LifecycleException: Component 'org.neo4j.kernel.internal.locker.LockerLifecycleAdapter@2a65bb85' was successfully initialized, but failed to start. Please see the attached cause exception "Lock file has been locked by another process: C:\Users\xiamu\Desktop\作业\知识图谱\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\data\databases\store_lock. Please ensure no other process is using this database, and that the directory is writable (required even for read-only access)".
+	at org.neo4j.kernel.lifecycle.LifeSupport$LifecycleInstance.start(LifeSupport.java:364)
+	at org.neo4j.kernel.lifecycle.LifeSupport.start(LifeSupport.java:91)
+	at org.neo4j.graphdb.facade.DatabaseManagementServiceFactory.startDatabaseServer(DatabaseManagementServiceFactory.java:279)
+	... 5 more
+Caused by: org.neo4j.io.locker.FileLockException: Lock file has been locked by another process: C:\Users\xiamu\Desktop\作业\知识图谱\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\data\databases\store_lock. Please ensure no other process is using this database, and that the directory is writable (required even for read-only access)
+	at org.neo4j.io.locker.Locker.storeLockException(Locker.java:151)
+	at org.neo4j.io.locker.Locker.checkLock(Locker.java:82)
+	at org.neo4j.kernel.internal.locker.GlobalFileLocker.checkLock(GlobalFileLocker.java:55)
+	at org.neo4j.kernel.internal.locker.GlobalLocker.checkLock(GlobalLocker.java:28)
+	at org.neo4j.kernel.internal.locker.LockerLifecycleAdapter.start(LockerLifecycleAdapter.java:34)
+	at org.neo4j.kernel.lifecycle.LifeSupport$LifecycleInstance.start(LifeSupport.java:347)
+	... 7 more
+2026-12-23 02:15:23.505+0000 INFO  Neo4j Server shutdown initiated by request
+2026-12-23 02:15:23.506+0000 INFO  Stopped.
+Directories in use:
+home:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35
+config:       C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\conf
+logs:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\logs
+plugins:      C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\plugins
+import:       C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\import
+data:         C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\data
+certificates: C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\certificates
+licenses:     C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\licenses
+run:          C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\run
+Starting Neo4j.
+2026-12-23 12:48:19.061+0000 INFO  Logging config in use: File 'C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\conf\user-logs.xml'
+2026-12-23 12:48:19.076+0000 INFO  Starting...
+2026-12-23 12:48:20.341+0000 INFO  This instance is ServerId{d9d59cb0} (d9d59cb0-3789-498c-bfc3-52c2cda9428e)
+2026-12-23 12:48:21.586+0000 INFO  ======== Neo4j 5.26.35 ========
+2026-12-23 12:48:24.615+0000 WARN  Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+2026-12-23 12:48:25.035+0000 INFO  Bolt enabled on localhost.sangfor.com.cn:7687.
+2026-12-23 12:48:26.309+0000 INFO  HTTP enabled on 127.0.0.1:7474.
+2026-12-23 12:48:26.321+0000 INFO  Remote interface available at http://localhost:7474/
+2026-12-23 12:48:26.324+0000 INFO  id: C34D62256735669CEF372EA5EAA70B22773F354B524CF514F671F51EF7EFC205
+2026-12-23 12:48:26.325+0000 INFO  name: system
+2026-12-23 12:48:26.325+0000 INFO  creationDate: 2026-12-21T10:24:33.692Z
+2026-12-23 12:48:26.325+0000 INFO  Started.

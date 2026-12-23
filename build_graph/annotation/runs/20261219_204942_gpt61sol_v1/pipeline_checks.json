@@ -1,0 +1,10 @@
+{
+  "example_documents_accepted": 6,
+  "negative_cases_rejected": [
+    "nonexistent entity",
+    "fabricated source mention",
+    "invalid evidence index",
+    "fabricated numeric raw text"
+  ],
+  "status": "PASSED"
+}

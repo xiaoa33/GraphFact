@@ -1,0 +1,51 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 241,
+  "model_review": {
+    "claim_id": 241,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准证据句3及其细胞背景。f3记录了对分裂中的NIH3T3成纤维细胞数千个昼夜节律周期的分析，以及昼夜节律与细胞周期振荡器呈1:1锁模同步的结果；f4进一步准确记录细胞分裂紧密发生于昼夜节律Rev-Erbα-YFP报告表达峰值前5小时，保留了时间方向、数值和参照指标。因此，与该主张相关的细胞时钟和有丝分裂时序关联证据已被完整保留。",
+    "finding_refs": [
+      {
+        "doc_id": 2212067,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 2212067,
+        "finding_id": "f4"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究对象为分裂中的NIH3T3成纤维细胞，采用持续数日的单细胞延时成像。",
+      "数千个昼夜节律周期的分析显示，昼夜节律与细胞周期振荡器处于1:1锁模状态。",
+      "细胞分裂紧密发生在昼夜节律Rev-Erbα-YFP报告表达峰值前5小时。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 2212067,
+      "gold_groups": [
+        [
+          3
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f3",
+        "f4"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 4814,
+    "completion_tokens": 342,
+    "total_tokens": 5156
+  },
+  "api_seconds": 5.844,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "READY",
+  "version": "2.0",
+  "source": "C:\\Users\\xiamu\\Desktop\\作业\\知识图谱\\code\\build_graph\\kg_ready\\bundle\\graph.sqlite",
+  "papers": 5183,
+  "findings": 48275,
+  "source_local_forms_processed": 82260,
+  "scientific_atoms": 3206,
+  "transition_records": 1,
+  "original_graph_modified": false,
+  "api_calls": 0,
+  "rules": "atomic scientific identifiers; source-reported forms; local BM25 papers; paper-first Finding expansion; no gold features"
+}

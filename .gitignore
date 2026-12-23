@@ -1,0 +1,33 @@
+**/__pycache__/
+**/.secrets/
+**/password.dpapi
+**/browser_check/
+build_graph/neo4j_local/neo4j/
+build_graph/neo4j_local/java/
+build_graph/neo4j_local/_vendor/
+**/*.sqlite-wal
+**/*.sqlite-shm
+**/*.sqlite-journal
+**/.env
+**/.env.local
+
+# GitHub开发交接：本地保留，可由快照恢复的CSV和重复标注不上传
+build_graph/kg_ready/bundle/nodes.csv
+build_graph/kg_ready/bundle/relationships.csv
+build_graph/annotation/runs/20261219_204942_gpt61sol_v1/原始请求响应_归档.zip
+build_graph/annotation/runs/*/annotations/
+build_graph/annotation/runs/*/state/
+**/._*
+**/*.lock
+**/process.json
+**/*_process.json
+**/live_status.json
+**/progress_bar_status.json
+**/progress_observer.json
+**/progress_observer_*.log
+**/launcher_*.log
+
+# Automatically rebuilt adjacency cache; fingerprint is machine-local.
+build_graph/retrieval/graph_access.sqlite
+**/*.building
+**/*.part

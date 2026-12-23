@@ -1,0 +1,65 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1371,
+  "model_review": {
+    "claim_id": 1371,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关的证据。f1保留了调整相关因素后，血清25-羟维生素D高于18 ng/mL组PTH最低、低于10 ng/mL组最高的关联；f2和f3保留了钙摄入量与维生素D水平分层后的比较、条件及显著性。f4也忠实保留了作者的条件性结论：在确保维生素D状态充足时，为维持钙代谢，超过800 mg/d的钙摄入可能并非必要。标注区分了横断面观察结果与作者解释，未将关联夸大为因果关系。",
+    "finding_refs": [
+      {
+        "doc_id": 16256507,
+        "finding_id": "f1"
+      },
+      {
+        "doc_id": 16256507,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 16256507,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 16256507,
+        "finding_id": "f4"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "调整相关因素后，25-羟维生素D >18 ng/mL组血清PTH最低，<10 ng/mL组最高。",
+      "在25-羟维生素D <10 ng/mL条件下，钙摄入<800 mg/d相较于>1200 mg/d与较高血清PTH显著相关，P=0.04。",
+      "在钙摄入>1200 mg/d条件下，最低与最高维生素D组的血清PTH存在显著差异，P=0.04。",
+      "只要确保维生素D状态充足，超过800 mg/d的钙摄入可能并非维持钙代谢所必需。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 16256507,
+      "gold_groups": [
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 4716,
+    "completion_tokens": 456,
+    "total_tokens": 5172
+  },
+  "api_seconds": 6.86,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

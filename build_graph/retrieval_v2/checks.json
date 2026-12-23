@@ -1,0 +1,20 @@
+{
+  "status": "PASSED",
+  "claim_count": 20,
+  "scientific_identifier_normalization": "PASSED; IL6 and IL18 remain distinct",
+  "frozen_retrieval_contains_no_gold": true,
+  "unique_evidence_sentences_checked_against_original_graph": 928,
+  "evidence_links_checked": 2159,
+  "transition_count": 1,
+  "neo4j_base_counts_unchanged": true,
+  "retrieval_summary": {
+    "paper_hit_at_1": 12,
+    "paper_hit_at_5": 14,
+    "paper_hit_at_10": 16,
+    "finding_evidence_hit": 16,
+    "finding_evidence_complete": 12,
+    "finding_gold_sentences_hit": 26,
+    "gold_sentence_count": 31
+  },
+  "retrieval_code_sha256": "7c428a80d8087d2eb7b9c5a693ac109e3213814998ca62bba05bdcd63f67b639"
+}

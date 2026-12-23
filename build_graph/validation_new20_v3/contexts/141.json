@@ -1,0 +1,1842 @@
+{
+  "claim": "Auditory entrainment is strengthened when people see congruent visual and auditory information.",
+  "papers": [
+    {
+      "doc_id": 14437255,
+      "title": "Congruent Visual Speech Enhances Cortical Entrainment to Continuous Auditory Speech in Noise-Free Conditions.",
+      "rank": 1
+    },
+    {
+      "doc_id": 10624000,
+      "title": "Lip movements entrain the observers’ low-frequency brain oscillations to facilitate speech intelligibility",
+      "rank": 2
+    },
+    {
+      "doc_id": 5698494,
+      "title": "The benefits of statins in people without established cardiovascular disease but with cardiovascular risk factors: meta-analysis of randomised controlled trials",
+      "rank": 3
+    },
+    {
+      "doc_id": 33835579,
+      "title": "Pathology of postprimary tuberculosis in humans and mice: contradiction of long-held beliefs.",
+      "rank": 4
+    },
+    {
+      "doc_id": 8665891,
+      "title": "Dengue is still an imported disease in China: a case study in Guangzhou.",
+      "rank": 5
+    },
+    {
+      "doc_id": 24721347,
+      "title": "The last and the next hundred years of malariology.",
+      "rank": 6
+    },
+    {
+      "doc_id": 6955746,
+      "title": "Auditory Cortex Tracks Both Auditory and Visual Stimulus Dynamics Using Low-Frequency Neuronal Phase Modulation",
+      "rank": 7
+    },
+    {
+      "doc_id": 36860856,
+      "title": "A 40-Hz auditory potential recorded from the human scalp.",
+      "rank": 8
+    },
+    {
+      "doc_id": 38794814,
+      "title": "Frequency modulation entrains slow neural oscillations and optimizes human listening behavior.",
+      "rank": 9
+    },
+    {
+      "doc_id": 23331269,
+      "title": "Acoustic landmarks drive delta-theta oscillations to enable speech comprehension by facilitating perceptual parsing.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "14437255:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:6",
+      "doc_id": 14437255,
+      "sentence_id": 6,
+      "text": "We demonstrate that the cortical representation of the speech envelope is enhanced by the presentation of congruent audiovisual speech in noise-free conditions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:7",
+      "doc_id": 14437255,
+      "sentence_id": 7,
+      "text": "Furthermore, we show that this is likely attributable to the contribution of neural generators that are not particularly active during unimodal stimulation and that it is most prominent at the temporal scale corresponding to syllabic rate (2-6 Hz).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:8": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:8",
+      "doc_id": 14437255,
+      "sentence_id": 8,
+      "text": "Finally, our data suggest that neural entrainment to the speech envelope is inhibited when the auditory and visual streams are incongruent both temporally and contextually.   ",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14437255/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:9": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:9",
+      "doc_id": 14437255,
+      "sentence_id": 9,
+      "text": "SIGNIFICANCE STATEMENT Seeing a speaker's face as he or she talks can greatly help in understanding what the speaker is saying.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:10": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:10",
+      "doc_id": 14437255,
+      "sentence_id": 10,
+      "text": "This is because the speaker's facial movements relay information about what the speaker is saying, but also, importantly, when the speaker is saying it.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10624000:0": {
+      "node_id": "scifact_v1_2dad77882e:S:10624000:0",
+      "doc_id": 10624000,
+      "sentence_id": 0,
+      "text": "During continuous speech, lip movements provide visual temporal signals that facilitate speech processing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10624000:1": {
+      "node_id": "scifact_v1_2dad77882e:S:10624000:1",
+      "doc_id": 10624000,
+      "sentence_id": 1,
+      "text": "Here, using MEG we directly investigated how these visual signals interact with rhythmic brain activity in participants listening to and seeing the speaker.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10624000/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10624000:2": {
+      "node_id": "scifact_v1_2dad77882e:S:10624000:2",
+      "doc_id": 10624000,
+      "sentence_id": 2,
+      "text": "First, we investigated coherence between oscillatory brain activity and speaker's lip movements and demonstrated significant entrainment in visual cortex.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10624000/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10624000:3": {
+      "node_id": "scifact_v1_2dad77882e:S:10624000:3",
+      "doc_id": 10624000,
+      "sentence_id": 3,
+      "text": "We then used partial coherence to remove contributions of the coherent auditory speech signal from the lip-brain coherence.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10624000:4": {
+      "node_id": "scifact_v1_2dad77882e:S:10624000:4",
+      "doc_id": 10624000,
+      "sentence_id": 4,
+      "text": "Comparing this synchronization between different attention conditions revealed that attending visual speech enhances the coherence between activity in visual cortex and the speaker's lips.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:4",
+      "doc_id": 5698494,
+      "sentence_id": 4,
+      "text": "Heterogeneity was assessed using the Q and I(2) statistics.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:5",
+      "doc_id": 5698494,
+      "sentence_id": 5,
+      "text": "Publication bias was assessed by visual examination of funnel plots and the Egger regression test.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:6",
+      "doc_id": 5698494,
+      "sentence_id": 6,
+      "text": "RESULTS 10 trials enrolled a total of 70 388 people, of whom 23 681 (34%) were women and 16 078 (23%) had diabetes mellitus.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5698494/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:7": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:7",
+      "doc_id": 5698494,
+      "sentence_id": 7,
+      "text": "Mean follow-up was 4.1 years.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:8": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:8",
+      "doc_id": 5698494,
+      "sentence_id": 8,
+      "text": "Treatment with statins significantly reduced the risk of all cause mortality (odds ratio 0.88, 95% confidence interval 0.81 to 0.96), major coronary events (0.70, 0.61 to 0.81), and major cerebrovascular events (0.81, 0.71 to 0.93).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:2": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:2",
+      "doc_id": 33835579,
+      "sentence_id": 2,
+      "text": "Unfortunately, tissues of developing lesions are seldom available and there are no recognized models of postprimary tuberculosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:3": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:3",
+      "doc_id": 33835579,
+      "sentence_id": 3,
+      "text": "In the preantibiotic era when tissues were more abundant, several investigators described early postprimary tuberculosis as a lipid pneumonia quite different from the caseating granulomas commonly described today.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:4": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:4",
+      "doc_id": 33835579,
+      "sentence_id": 4,
+      "text": "We used histopathologic, immunohistochemical and acid fast stains to examine tissues from several people with untreated primary and postprimary tuberculosis and compared the findings with those of mice with reactivation tuberculosis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "33835579/f1": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:5": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:5",
+      "doc_id": 33835579,
+      "sentence_id": 5,
+      "text": "The results confirmed that developing postprimary tuberculosis begins as a lipid pneumonia accompanied by bronchial obstruction in which infection is restricted to foamy alveolar macrophages.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "33835579/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:6": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:6",
+      "doc_id": 33835579,
+      "sentence_id": 6,
+      "text": "Cavities result from a combination of caseation of tuberculous pneumonia and microvascular occlusion characteristic of delayed type hypersensitivity (DTH).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8665891:0": {
+      "node_id": "scifact_v1_2dad77882e:S:8665891:0",
+      "doc_id": 8665891,
+      "sentence_id": 0,
+      "text": "Dengue virus and its four serotypes (DENV 1-4) infect approximately 390 million people worldwide each year, with most cases in tropical and subtropical regions.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "8665891/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8665891:1": {
+      "node_id": "scifact_v1_2dad77882e:S:8665891:1",
+      "doc_id": 8665891,
+      "sentence_id": 1,
+      "text": "Because of repeated introduction of DENV from epidemic regions and suitable weather conditions, many regions have shifted from hypo-endemicity to hyper-endemicity over recent decades.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8665891:2": {
+      "node_id": "scifact_v1_2dad77882e:S:8665891:2",
+      "doc_id": 8665891,
+      "sentence_id": 2,
+      "text": "Since the first dengue outbreak in 1978, it is crucial to understand the current situation in China over nearly 40 years.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24721347:4": {
+      "node_id": "scifact_v1_2dad77882e:S:24721347:4",
+      "doc_id": 24721347,
+      "sentence_id": 4,
+      "text": "From the original parasite life cycle, research has analysed a series of other cycles at electron microscope, biochemical and genome levels on decreasing size scales and quantitative epidemiological cycles for control.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24721347:5": {
+      "node_id": "scifact_v1_2dad77882e:S:24721347:5",
+      "doc_id": 24721347,
+      "sentence_id": 5,
+      "text": "Recent additions to these concepts have been stage-specific antigens, cycles of disease rather than parasites alone, considering populations of parasites rather than just cases, and also genetic variation in each component of the parasite-human host-vector triad.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24721347:6": {
+      "node_id": "scifact_v1_2dad77882e:S:24721347:6",
+      "doc_id": 24721347,
+      "sentence_id": 6,
+      "text": "In this volume there emerges for the first time a coherent overall picture of the biomedical aspects of basic malariology as the interacting population genetics of malaria parasites, anophelines and people.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "24721347/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24721347:7": {
+      "node_id": "scifact_v1_2dad77882e:S:24721347:7",
+      "doc_id": 24721347,
+      "sentence_id": 7,
+      "text": "This provides a coherent model for the new century dealing with the great biological malaria problems of drug resistance, vaccine development, insecticidal and net control and can feed, with socio-economic work, into the gathering renewal of control efforts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24721347:8": {
+      "node_id": "scifact_v1_2dad77882e:S:24721347:8",
+      "doc_id": 24721347,
+      "sentence_id": 8,
+      "text": "New work on large-scale changes of malaria in space and time enables us to be precise about effects of local and global environmental changes to predict epidemics.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6955746:0": {
+      "node_id": "scifact_v1_2dad77882e:S:6955746:0",
+      "doc_id": 6955746,
+      "sentence_id": 0,
+      "text": "Integrating information across sensory domains to construct a unified representation of multi-sensory signals is a fundamental characteristic of perception in ecological contexts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6955746:1": {
+      "node_id": "scifact_v1_2dad77882e:S:6955746:1",
+      "doc_id": 6955746,
+      "sentence_id": 1,
+      "text": "One provocative hypothesis deriving from neurophysiology suggests that there exists early and direct cross-modal phase modulation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6955746:2": {
+      "node_id": "scifact_v1_2dad77882e:S:6955746:2",
+      "doc_id": 6955746,
+      "sentence_id": 2,
+      "text": "We provide evidence, based on magnetoencephalography (MEG) recordings from participants viewing audiovisual movies, that low-frequency neuronal information lies at the basis of the synergistic coordination of information across auditory and visual streams.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6955746/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6955746:3": {
+      "node_id": "scifact_v1_2dad77882e:S:6955746:3",
+      "doc_id": 6955746,
+      "sentence_id": 3,
+      "text": "In particular, the phase of the 2-7 Hz delta and theta band responses carries robust (in single trials) and usable information (for parsing the temporal structure) about stimulus dynamics in both sensory modalities concurrently.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6955746:4": {
+      "node_id": "scifact_v1_2dad77882e:S:6955746:4",
+      "doc_id": 6955746,
+      "sentence_id": 4,
+      "text": "These experiments are the first to show in humans that a particular cortical mechanism, delta-theta phase modulation across early sensory areas, plays an important \"active\" role in continuously tracking naturalistic audio-visual streams, carrying dynamic multi-sensory information, and reflecting cross-sensory interaction in real time.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6955746/f1": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36860856:1": {
+      "node_id": "scifact_v1_2dad77882e:S:36860856:1",
+      "doc_id": 36860856,
+      "sentence_id": 1,
+      "text": "The potentials that appear 8 to 80 msec after the stimulus resemble 3 or 4 cycles of a 40-Hz sine wave; we show here that these waves combined to form a single, stable, composite wave when the sounds are repeated at rates around 40 per sec. This phenomenon, the 40-Hz event-related potential (ERP), displays several properties of theoretical and practical interest.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36860856:2": {
+      "node_id": "scifact_v1_2dad77882e:S:36860856:2",
+      "doc_id": 36860856,
+      "sentence_id": 2,
+      "text": "First, it reportedly disappears with surgical anesthesia, and it resembles similar phenomena in the visual and olfactory system, facts which suggest that adequate processing of sensory information may require cyclical brain events in the 30- to 50-Hz range.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36860856:3": {
+      "node_id": "scifact_v1_2dad77882e:S:36860856:3",
+      "doc_id": 36860856,
+      "sentence_id": 3,
+      "text": "Second, latency and amplitude measurements on the 40-Hz ERP indicate it may contain useful information on the number and basilar membrane location of the auditory nerve fibers a given tone excites.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36860856:4": {
+      "node_id": "scifact_v1_2dad77882e:S:36860856:4",
+      "doc_id": 36860856,
+      "sentence_id": 4,
+      "text": "Third, the response is present at sound intensities very close to normal adult thresholds for the audiometric frequencies, a fact that could have application in clinical hearing testing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:1": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:1",
+      "doc_id": 38794814,
+      "sentence_id": 1,
+      "text": "The current experiment goes beyond previous work in this domain by addressing two thus far unanswered questions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:2": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:2",
+      "doc_id": 38794814,
+      "sentence_id": 2,
+      "text": "First, how general is neural entrainment to environmental rhythms: Can neural oscillations be entrained by temporal dynamics of ongoing rhythmic stimuli without abrupt onsets?",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:3": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:3",
+      "doc_id": 38794814,
+      "sentence_id": 3,
+      "text": "Second, does neural entrainment optimize performance of the perceptual system: Does human auditory perception benefit from neural phase reorganization?",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:4": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:4",
+      "doc_id": 38794814,
+      "sentence_id": 4,
+      "text": "In a human electroencephalography study, listeners detected short gaps distributed uniformly with respect to the phase angle of a 3-Hz frequency-modulated stimulus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:5": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:5",
+      "doc_id": 38794814,
+      "sentence_id": 5,
+      "text": "Listeners' ability to detect gaps in the frequency-modulated sound was not uniformly distributed in time, but clustered in certain preferred phases of the modulation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23331269:0": {
+      "node_id": "scifact_v1_2dad77882e:S:23331269:0",
+      "doc_id": 23331269,
+      "sentence_id": 0,
+      "text": "A growing body of research suggests that intrinsic neuronal slow (<10 Hz) oscillations in auditory cortex appear to track incoming speech and other spectro-temporally complex auditory signals.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "23331269:1": {
+      "node_id": "scifact_v1_2dad77882e:S:23331269:1",
+      "doc_id": 23331269,
+      "sentence_id": 1,
+      "text": "Within this framework, several recent studies have identified critical-band temporal envelopes as the specific acoustic feature being reflected by the phase of these oscillations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23331269:2": {
+      "node_id": "scifact_v1_2dad77882e:S:23331269:2",
+      "doc_id": 23331269,
+      "sentence_id": 2,
+      "text": "However, how this alignment between speech acoustics and neural oscillations might underpin intelligibility is unclear.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:0",
+      "doc_id": 14437255,
+      "sentence_id": 0,
+      "text": "UNLABELLED Congruent audiovisual speech enhances our ability to comprehend a speaker, even in noise-free conditions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:1",
+      "doc_id": 14437255,
+      "sentence_id": 1,
+      "text": "When incongruent auditory and visual information is presented concurrently, it can hinder a listener's perception and even cause him or her to perceive information that was not presented in either modality.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14437255/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:2",
+      "doc_id": 14437255,
+      "sentence_id": 2,
+      "text": "Efforts to investigate the neural basis of these effects have often focused on the special case of discrete audiovisual syllables that are spatially and temporally congruent, with less work done on the case of natural, continuous speech.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:3",
+      "doc_id": 14437255,
+      "sentence_id": 3,
+      "text": "Recent electrophysiological studies have demonstrated that cortical response measures to continuous auditory speech can be easily obtained using multivariate analysis methods.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:11": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:11",
+      "doc_id": 14437255,
+      "sentence_id": 11,
+      "text": "Studying how the brain uses this timing relationship to combine information from continuous auditory and visual speech has traditionally been methodologically difficult.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:12": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:12",
+      "doc_id": 14437255,
+      "sentence_id": 12,
+      "text": "Here we introduce a new approach for doing this using relatively inexpensive and noninvasive scalp recordings.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:13": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:13",
+      "doc_id": 14437255,
+      "sentence_id": 13,
+      "text": "Specifically, we show that the brain's representation of auditory speech is enhanced when the accompanying visual speech signal shares the same timing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:14": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:14",
+      "doc_id": 14437255,
+      "sentence_id": 14,
+      "text": "Furthermore, we show that this enhancement is most pronounced at a time scale that corresponds to mean syllable length.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10624000:5": {
+      "node_id": "scifact_v1_2dad77882e:S:10624000:5",
+      "doc_id": 10624000,
+      "sentence_id": 5,
+      "text": "Further, we identified a significant partial coherence between left motor cortex and lip movements and this partial coherence directly predicted comprehension accuracy.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10624000:6": {
+      "node_id": "scifact_v1_2dad77882e:S:10624000:6",
+      "doc_id": 10624000,
+      "sentence_id": 6,
+      "text": "Our results emphasize the importance of visually entrained and attention-modulated rhythmic brain activity for the enhancement of audiovisual speech processing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:4",
+      "doc_id": 14437255,
+      "sentence_id": 4,
+      "text": "Here, we apply such methods to the case of audiovisual speech and, importantly, present a novel framework for indexing multisensory integration in the context of continuous speech.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14437255:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14437255:5",
+      "doc_id": 14437255,
+      "sentence_id": 5,
+      "text": "Specifically, we examine how the temporal and contextual congruency of ongoing audiovisual speech affects the cortical encoding of the speech envelope in humans using electroencephalography.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14437255/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:6": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:6",
+      "doc_id": 38794814,
+      "sentence_id": 6,
+      "text": "Moreover, the optimal stimulus phase was individually determined by the neural delta oscillation entrained by the stimulus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:7": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:7",
+      "doc_id": 38794814,
+      "sentence_id": 7,
+      "text": "Finally, delta phase predicted behavior better than stimulus phase or the event-related potential after the gap.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:8": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:8",
+      "doc_id": 38794814,
+      "sentence_id": 8,
+      "text": "This study demonstrates behavioral benefits of phase realignment in response to frequency-modulated auditory stimuli, overall suggesting that frequency fluctuations in natural environmental input provide a pacing signal for endogenous neural oscillations, thereby influencing perceptual processing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38794814:0": {
+      "node_id": "scifact_v1_2dad77882e:S:38794814:0",
+      "doc_id": 38794814,
+      "sentence_id": 0,
+      "text": "The human ability to continuously track dynamic environmental stimuli, in particular speech, is proposed to profit from \"entrainment\" of endogenous neural oscillations, which involves phase reorganization such that \"optimal\" phase comes into line with temporally expected critical events, resulting in improved processing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36860856:0": {
+      "node_id": "scifact_v1_2dad77882e:S:36860856:0",
+      "doc_id": 36860856,
+      "sentence_id": 0,
+      "text": "Computer techniques readily extract from the brainwaves an orderly sequence of brain potentials locked in time to sound stimuli.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23331269:6": {
+      "node_id": "scifact_v1_2dad77882e:S:23331269:6",
+      "doc_id": 23331269,
+      "sentence_id": 6,
+      "text": "By artificially reinstating these temporal fluctuations, envelope-tracking activity is regained.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23331269:7": {
+      "node_id": "scifact_v1_2dad77882e:S:23331269:7",
+      "doc_id": 23331269,
+      "sentence_id": 7,
+      "text": "These changes in tracking correlate with intelligibility of the stimulus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23331269:8": {
+      "node_id": "scifact_v1_2dad77882e:S:23331269:8",
+      "doc_id": 23331269,
+      "sentence_id": 8,
+      "text": "Together, the results suggest that the sharpness of fluctuations in the stimulus, as reflected in the cochlear output, drive oscillatory activity to track and entrain to the stimulus, at its syllabic rate.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23331269:9": {
+      "node_id": "scifact_v1_2dad77882e:S:23331269:9",
+      "doc_id": 23331269,
+      "sentence_id": 9,
+      "text": "This process likely facilitates parsing of the stimulus into meaningful chunks appropriate for subsequent decoding, enhancing perception and intelligibility.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:0",
+      "doc_id": 5698494,
+      "sentence_id": 0,
+      "text": "OBJECTIVES To investigate whether statins reduce all cause mortality and major coronary and cerebrovascular events in people without established cardiovascular disease but with cardiovascular risk factors, and whether these effects are similar in men and women, in young and older (>65 years) people, and in people with diabetes mellitus.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:1",
+      "doc_id": 5698494,
+      "sentence_id": 1,
+      "text": "DESIGN Meta-analysis of randomised trials.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5698494/f1": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:2",
+      "doc_id": 5698494,
+      "sentence_id": 2,
+      "text": "DATA SOURCES Cochrane controlled trials register, Embase, and Medline.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:3",
+      "doc_id": 5698494,
+      "sentence_id": 3,
+      "text": "Data abstraction Two independent investigators identified studies on the clinical effects of statins compared with a placebo or control group and with follow-up of at least one year, at least 80% or more participants without established cardiovascular disease, and outcome data on mortality and major cardiovascular disease events.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:1": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:1",
+      "doc_id": 33835579,
+      "sentence_id": 1,
+      "text": "Approximately 80% of all disease is due to postprimary (secondary) tuberculosis in the lung.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:9",
+      "doc_id": 5698494,
+      "sentence_id": 9,
+      "text": "No evidence of an increased risk of cancer was observed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:10": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:10",
+      "doc_id": 5698494,
+      "sentence_id": 10,
+      "text": "There was no significant heterogeneity of the treatment effect in clinical subgroups.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5698494:11": {
+      "node_id": "scifact_v1_2dad77882e:S:5698494:11",
+      "doc_id": 5698494,
+      "sentence_id": 11,
+      "text": "CONCLUSION In patients without established cardiovascular disease but with cardiovascular risk factors, statin use was associated with significantly improved survival and large reductions in the risk of major cardiovascular events.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:7": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:7",
+      "doc_id": 33835579,
+      "sentence_id": 7,
+      "text": "Reactivation tuberculosis in the mouse begins as a similar tuberculous lipid pneumonia with bronchial obstruction and evidence for participation of DTH.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:8": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:8",
+      "doc_id": 33835579,
+      "sentence_id": 8,
+      "text": "Developing necrosis in both species is associated with localization of organisms within lipid droplets.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33835579:9": {
+      "node_id": "scifact_v1_2dad77882e:S:33835579:9",
+      "doc_id": 33835579,
+      "sentence_id": 9,
+      "text": "These results suggest that reactivation tuberculosis in mice is a valuable model of developing human postprimary tuberculosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8665891:3": {
+      "node_id": "scifact_v1_2dad77882e:S:8665891:3",
+      "doc_id": 8665891,
+      "sentence_id": 3,
+      "text": "The purpose of the study was to examine whether dengue in China was endemic or not, which is essential for relevant dengue control and prevention strategy implementation in China.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8665891:4": {
+      "node_id": "scifact_v1_2dad77882e:S:8665891:4",
+      "doc_id": 8665891,
+      "sentence_id": 4,
+      "text": "The study, combining epidemiological characteristics of dengue from the disease notification system, phylogenetic and phylogeographic analyses, showed that all four serotypes had been detected in Guangzhou, China, which was dominated by DENV 1-2.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8665891:5": {
+      "node_id": "scifact_v1_2dad77882e:S:8665891:5",
+      "doc_id": 8665891,
+      "sentence_id": 5,
+      "text": "The Maximum Likelihood tree analytic results showed that the virus detected in Guangzhou localized in different clades, except of virus of 2002 and 2003 clustered together.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8665891:6": {
+      "node_id": "scifact_v1_2dad77882e:S:8665891:6",
+      "doc_id": 8665891,
+      "sentence_id": 6,
+      "text": "There existed the mutual introductions between Guangzhou and Southeast Asia.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8665891:7": {
+      "node_id": "scifact_v1_2dad77882e:S:8665891:7",
+      "doc_id": 8665891,
+      "sentence_id": 7,
+      "text": "Most of the viruses were imported from Southeast Asia and the sources of outbreaks in Guangzhou mainly originated from Thailand, Indonesia, and the Philippines.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24721347:1": {
+      "node_id": "scifact_v1_2dad77882e:S:24721347:1",
+      "doc_id": 24721347,
+      "sentence_id": 1,
+      "text": "A hundred years later research and understanding has made immense progress but the world still bears a huge burden of malaria.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24721347:2": {
+      "node_id": "scifact_v1_2dad77882e:S:24721347:2",
+      "doc_id": 24721347,
+      "sentence_id": 2,
+      "text": "For the next century research requires both more specialism and a holistic range if it is to be used in control, requiring multidisciplinary team work.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24721347:3": {
+      "node_id": "scifact_v1_2dad77882e:S:24721347:3",
+      "doc_id": 24721347,
+      "sentence_id": 3,
+      "text": "Environmental changes and interventions produce a dynamic and changing pattern of malaria, not the static one of the past.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "14437255/f7": {
+      "doc_id": 14437255,
+      "statement": "The data suggest that neural entrainment to the speech envelope is inhibited when auditory and visual streams are incongruent both temporally and contextually.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "auditory and visual streams jointly incongruent in timing and context",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "incongruent both temporally and contextually"
+          }
+        ]
+      },
+      "object": {
+        "text": "neural entrainment to the speech envelope",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_c123fb3bcb3af7f696a7c1eb",
+        "entity_19c8255b2c2611d8f138b990",
+        "entity_45c6155292703cc07c34e358",
+        "entity_2506a302ff3c32c712a58a5e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14437255:5",
+        "14437255:8"
+      ]
+    },
+    "10624000/f2": {
+      "doc_id": 10624000,
+      "statement": "Coherence analysis demonstrated significant entrainment between the speaker's lip movements and oscillatory brain activity in visual cortex in participants listening to and seeing the speaker.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "The speaker's lip movements",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "Oscillatory brain activity in visual cortex",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_e0ed7014216ba461d3356d1b",
+        "entity_4e18a3db5a03fe2dad578ea2",
+        "entity_5e27c48cfe9d70775e423b1d",
+        "entity_3b40950d4a9fd15da2c6a428"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "10624000:1",
+        "10624000:2"
+      ]
+    },
+    "5698494/f1": {
+      "doc_id": 5698494,
+      "statement": "The 10 trials enrolled 70 388 people, including 23 681 (34%) women and 16 078 (23%) participants with diabetes mellitus.",
+      "relation_category": "COMPOSITION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "The 10 included trials",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "10 trials"
+          }
+        ]
+      },
+      "object": {
+        "text": "Participants enrolled in the included trials",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_22756038e81c03e1dc2d959d",
+        "entity_974ef10ca75c2ee1f9ece3ff"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5698494:6",
+        "5698494:1"
+      ]
+    },
+    "33835579/f1": {
+      "doc_id": 33835579,
+      "statement": "Developing postprimary tuberculosis in people begins as a lipid pneumonia accompanied by bronchial obstruction.",
+      "relation_category": "CLASSIFICATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "developing postprimary tuberculosis in people",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "development",
+            "state_text": "developing"
+          }
+        ]
+      },
+      "object": {
+        "text": "lipid pneumonia accompanied by bronchial obstruction",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "accompanied by bronchial obstruction"
+          }
+        ]
+      },
+      "condition_ref": "B12",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_f53560e20a45f6640e77bd75",
+        "entity_ea1b3c615546befc62459231",
+        "entity_e3358f74e5ee0ccd7306e6c0",
+        "entity_d3cbffb35cb4e46ee2b38e93"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "33835579:5",
+        "33835579:4"
+      ]
+    },
+    "8665891/f1": {
+      "doc_id": 8665891,
+      "statement": "Dengue virus and its four serotypes (DENV 1-4) infect approximately 390 million people worldwide each year, with most cases in tropical and subtropical regions.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "Dengue virus and its four serotypes (DENV 1-4)",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "and its four serotypes (DENV 1-4)"
+          }
+        ]
+      },
+      "object": {
+        "text": "people worldwide",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B17",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_968c76ce3c7070604f3cb608",
+        "entity_52a7887d6845b569324579fd"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "8665891:0"
+      ]
+    },
+    "24721347/f3": {
+      "doc_id": 24721347,
+      "statement": "The volume presents, for the first time, a coherent overall picture of the biomedical aspects of basic malariology as the interacting population genetics of malaria parasites, anophelines and people.",
+      "relation_category": "CLASSIFICATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "the biomedical aspects of basic malariology",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "the interacting population genetics of malaria parasites, anophelines and people",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B21",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_2e440e0f44e04eeef959a17a",
+        "entity_43501cbca71b5366809fbfc6",
+        "entity_4ebcc2f966b142f9d077a7bc",
+        "entity_010344fbbe80f4f8ddb4212f"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "24721347:6"
+      ]
+    },
+    "6955746/f1": {
+      "doc_id": 6955746,
+      "statement": "Evidence from MEG recordings of participants viewing audiovisual movies indicates that low-frequency neuronal information lies at the basis of synergistic coordination of information across auditory and visual streams.",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "low-frequency neuronal information",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "synergistic coordination of information across auditory and visual streams",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_6467a771ef9277a8dd658a40",
+        "entity_34e3ae3912ea2a99951cf9e2",
+        "entity_c123fb3bcb3af7f696a7c1eb",
+        "entity_b54bae2b6fb167be22cc1c40"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "6955746:2",
+        "6955746:4"
+      ]
+    },
+    "14437255/f2": {
+      "doc_id": 14437255,
+      "statement": "When incongruent auditory and visual information is presented concurrently, it can hinder a listener's perception.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "concurrent presentation of incongruent auditory and visual information",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "incongruent auditory and visual information presented concurrently"
+          }
+        ]
+      },
+      "object": {
+        "text": "a listener's perception",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_3088d7744dc65d87d072058c",
+        "entity_79ac0d24c5a391d3beba5c13"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14437255:1"
+      ]
+    }
+  },
+  "entities": {
+    "entity_c123fb3bcb3af7f696a7c1eb": {
+      "name": "humans",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_19c8255b2c2611d8f138b990": {
+      "name": "neural entrainment to the speech envelope",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": "Homo sapiens"
+    },
+    "entity_45c6155292703cc07c34e358": {
+      "name": "auditory and visual streams",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_2506a302ff3c32c712a58a5e": {
+      "name": "electroencephalography",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_e0ed7014216ba461d3356d1b": {
+      "name": "visual cortex",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_4e18a3db5a03fe2dad578ea2": {
+      "name": "lip movements",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_5e27c48cfe9d70775e423b1d": {
+      "name": "MEG",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_3b40950d4a9fd15da2c6a428": {
+      "name": "participants",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_22756038e81c03e1dc2d959d": {
+      "name": "trials",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_974ef10ca75c2ee1f9ece3ff": {
+      "name": "people",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_f53560e20a45f6640e77bd75": {
+      "name": "people",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_ea1b3c615546befc62459231": {
+      "name": "postprimary tuberculosis",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_e3358f74e5ee0ccd7306e6c0": {
+      "name": "bronchial obstruction",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_d3cbffb35cb4e46ee2b38e93": {
+      "name": "lipid pneumonia",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_968c76ce3c7070604f3cb608": {
+      "name": "Dengue virus",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_52a7887d6845b569324579fd": {
+      "name": "people",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_2e440e0f44e04eeef959a17a": {
+      "name": "basic malariology",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_43501cbca71b5366809fbfc6": {
+      "name": "people",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_4ebcc2f966b142f9d077a7bc": {
+      "name": "Malaria parasites",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_010344fbbe80f4f8ddb4212f": {
+      "name": "anophelines",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_6467a771ef9277a8dd658a40": {
+      "name": "low-frequency neuronal information",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_34e3ae3912ea2a99951cf9e2": {
+      "name": "synergistic coordination of information across auditory and visual streams",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b54bae2b6fb167be22cc1c40": {
+      "name": "magnetoencephalography",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_3088d7744dc65d87d072058c": {
+      "name": "incongruent auditory and visual information",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_79ac0d24c5a391d3beba5c13": {
+      "name": "a listener's perception",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 14437255,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "humans"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "humans"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "electroencephalography"
+            ],
+            "text": "electroencephalography"
+          }
+        ],
+        "other": [
+          {
+            "text": "ongoing audiovisual speech"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B5": {
+      "doc_id": 10624000,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "visual cortex"
+            ],
+            "text": "visual cortex"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "MEG"
+            ],
+            "text": "MEG"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "participants"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "participants listening to and seeing the speaker"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B9": {
+      "doc_id": 5698494,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "people"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "70 388 people"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B12": {
+      "doc_id": 33835579,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "postprimary tuberculosis"
+            ],
+            "text": "untreated primary and postprimary tuberculosis"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "people"
+            ],
+            "role": "HOST",
+            "species_text": "people"
+          }
+        ],
+        "methods": [
+          {
+            "text": "histopathologic, immunohistochemical and acid fast stains"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "postprimary tuberculosis",
+              "people"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "people with untreated primary and postprimary tuberculosis"
+          }
+        ],
+        "setting": "EX_VIVO",
+        "timing": [
+          {
+            "kind": "AGE_OR_STAGE",
+            "text": "developing postprimary tuberculosis"
+          }
+        ]
+      }
+    },
+    "B17": {
+      "doc_id": 8665891,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "people"
+            ],
+            "kind": "GEOGRAPHY",
+            "text": "worldwide"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "OUTCOME_WINDOW",
+            "text": "each year"
+          }
+        ]
+      }
+    },
+    "B21": {
+      "doc_id": 24721347,
+      "value": {
+        "other": [
+          {
+            "text": "In this volume"
+          }
+        ]
+      }
+    },
+    "B25": {
+      "doc_id": 6955746,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "humans"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "humans"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "magnetoencephalography"
+            ],
+            "text": "magnetoencephalography (MEG) recordings"
+          }
+        ],
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "participants viewing audiovisual movies"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B2": {
+      "doc_id": 14437255,
+      "value": {
+        "other": [
+          {
+            "entity_names": [
+              "incongruent auditory and visual information"
+            ],
+            "text": "presented concurrently"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 14437255,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 10624000,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 5698494,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 33835579,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 8665891,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 24721347,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 6955746,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

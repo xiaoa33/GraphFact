@@ -1,0 +1,81 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 469,
+  "model_review": {
+    "claim_id": 469,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句组[6,10]的关键证据：f1和f2分别记录星形胶质细胞Ca2+升高与局灶性癫痫样放电的初始形成及维持相关，并保留大鼠内嗅皮层切片、局部NMDA诱导的体外模型条件；f9和f10记录神经元与星形胶质细胞构成的循环兴奋性回路促进发作启动并维持发作期放电，同时保留“可能涉及胶质递质传递”的限定及作者解释的性质。f5至f8还保留了钙信号干预对发作期放电的双向影响及对发作间期放电无影响的区别。原文直接描述的是钙升高和钙信号，而非明确的传播性钙波，标注未将其夸大为钙波证据；这不影响其对所给科学证据的完整覆盖。",
+    "finding_refs": [
+      {
+        "doc_id": 1410197,
+        "finding_id": "f1"
+      },
+      {
+        "doc_id": 1410197,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 1410197,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 1410197,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 1410197,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 1410197,
+        "finding_id": "f8"
+      },
+      {
+        "doc_id": 1410197,
+        "finding_id": "f9"
+      },
+      {
+        "doc_id": 1410197,
+        "finding_id": "f10"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "星形胶质细胞Ca2+升高与局灶性癫痫样放电的初始形成和维持均相关。",
+      "相关性观察来自局部NMDA诱导的大鼠内嗅皮层切片体外局灶性发作模型。",
+      "神经元募集星形胶质细胞参与循环兴奋性回路，促进发作启动并维持发作期放电。",
+      "该回路可能涉及胶质递质传递，此机制保留为限定性解释。",
+      "选择性抑制星形胶质细胞钙信号阻断发作期放电，选择性刺激则增强发作期放电；两者均不影响发作间期放电的产生。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 1410197,
+      "gold_groups": [
+        [
+          6,
+          10
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f1",
+        "f2",
+        "f9",
+        "f10",
+        "f11"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 7105,
+    "completion_tokens": 608,
+    "total_tokens": 7713
+  },
+  "api_seconds": 7.234,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

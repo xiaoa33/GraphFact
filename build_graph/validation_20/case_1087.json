@@ -1,0 +1,2400 @@
+{
+  "id": 1087,
+  "claim": "Sildenafil worsens erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+  "gold_label": "CONTRADICT",
+  "gold_evidence": {
+    "39281140": [
+      {
+        "sentences": [
+          7
+        ],
+        "label": "CONTRADICT"
+      },
+      {
+        "sentences": [
+          9
+        ],
+        "label": "CONTRADICT"
+      }
+    ]
+  },
+  "paper_hit_at_1": true,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 2,
+  "finding_gold_sentences_hit": 2,
+  "direct_sentence_gold_hits": 2,
+  "retrieval": {
+    "query_text": "Sildenafil worsens erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+    "lucene_query": "\"Sildenafil\" OR \"worsens\" OR \"erectile\" OR \"function\" OR \"men\" OR \"who\" OR \"experience\" OR \"sexual\" OR \"dysfunction\" OR \"result\" OR \"use\" OR \"SSRI\" OR \"antidepressants\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 39281140,
+        "score": 2.0,
+        "title": "Treatment of antidepressant-associated sexual dysfunction with sildenafil: a randomized controlled trial."
+      },
+      {
+        "rank": 2,
+        "doc_id": 27466734,
+        "score": 0.9248184285424592,
+        "title": "Development and validation of QRISK3 risk prediction algorithms to estimate future risk of cardiovascular disease: prospective cohort study"
+      },
+      {
+        "rank": 3,
+        "doc_id": 2496002,
+        "score": 0.7093146607903204,
+        "title": "Familial amyloidotic polyneuropathy: current and emerging treatment options for transthyretin-mediated amyloidosis"
+      },
+      {
+        "rank": 4,
+        "doc_id": 6112053,
+        "score": 0.6714041691422277,
+        "title": "Withdrawal Symptoms after Selective Serotonin Reuptake Inhibitor Discontinuation: A Systematic Review"
+      },
+      {
+        "rank": 5,
+        "doc_id": 6108481,
+        "score": 0.6413518552134543,
+        "title": "Postnatal development of adipocyte cellularity in the normal rat."
+      },
+      {
+        "rank": 6,
+        "doc_id": 39970500,
+        "score": 0.6160983017197754,
+        "title": "How safe are psychiatric medications after a voluntary overdose?"
+      },
+      {
+        "rank": 7,
+        "doc_id": 21323758,
+        "score": 0.6060853970597124,
+        "title": "Monitoring effectiveness and safety of Tafamidis in transthyretin amyloidosis in Italy: a longitudinal multicenter study in a non-endemic area"
+      },
+      {
+        "rank": 8,
+        "doc_id": 4460880,
+        "score": 0.5989067388271903,
+        "title": "Mesenchymal-endothelial-transition contributes to cardiac neovascularization"
+      },
+      {
+        "rank": 9,
+        "doc_id": 39368721,
+        "score": 0.5908757088970915,
+        "title": "Glucose tolerance and blood pressure: long term follow up in middle aged men."
+      },
+      {
+        "rank": 10,
+        "doc_id": 5691302,
+        "score": 0.5895441273865178,
+        "title": "Antidepressant use and risk of adverse outcomes in older people: population based cohort study"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:39281140:f11",
+        "doc_id": 39281140,
+        "finding_id": "f11",
+        "statement": "Improvements in erectile function and other aspects of sexual function with sildenafil may allow patients to maintain adherence with effective antidepressant treatment.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 39281140,
+            "sentence_id": 10,
+            "text": "These improvements may allow patients to maintain adherence with effective antidepressant treatment.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 9,
+            "text": "CONCLUSION In our study, sildenafil effectively improved erectile function and other aspects of sexual function in men with sexual dysfunction associated with the use of SRI antidepressants.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants",
+            "taxon": null,
+            "entity_id": "entity_bcb274882945a206ab0d05d0",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "adherence with effective antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_f297fee7daff69cf0fcc6546",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "sexual dysfunction",
+            "taxon": null,
+            "entity_id": "entity_3cedfb5fb2f1995e302b9f21",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39281140:f2",
+        "doc_id": 39281140,
+        "finding_id": "f2",
+        "statement": "Sexual dysfunction as an adverse effect of antidepressants frequently results in treatment noncompliance.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 39281140,
+            "sentence_id": 0,
+            "text": "CONTEXT Sexual dysfunction is a common adverse effect of antidepressants that frequently results in treatment noncompliance.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "treatment noncompliance",
+            "taxon": null,
+            "entity_id": "entity_1e5e7f5e7408955e366e8369",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "sexual dysfunction",
+            "taxon": null,
+            "entity_id": "entity_3cedfb5fb2f1995e302b9f21",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39281140:f1",
+        "doc_id": 39281140,
+        "finding_id": "f1",
+        "statement": "Sexual dysfunction is a common adverse effect of antidepressants.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 39281140,
+            "sentence_id": 0,
+            "text": "CONTEXT Sexual dysfunction is a common adverse effect of antidepressants that frequently results in treatment noncompliance.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "sexual dysfunction",
+            "taxon": null,
+            "entity_id": "entity_3cedfb5fb2f1995e302b9f21",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39281140:f5",
+        "doc_id": 39281140,
+        "finding_id": "f5",
+        "statement": "Erectile function domain measures improved significantly in sildenafil compared with placebo patients.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 39281140,
+            "sentence_id": 3,
+            "text": "INTERVENTION Patients were randomly assigned to take sildenafil (n = 45) or placebo (n = 45) at a flexible dose starting at 50 mg and adjustable to 100 mg before sexual activity for 6 weeks.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 7,
+            "text": "Erectile function, arousal, ejaculation, orgasm, and overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 9,
+            "text": "CONCLUSION In our study, sildenafil effectively improved erectile function and other aspects of sexual function in men with sexual dysfunction associated with the use of SRI antidepressants.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PATIENTS Prospective, parallel-group, randomized, double-blind, placebo-controlled trial conducted between November 1, 2000, and January 1, 2001, at 3 US university medical centers among 90 male outpatients (mean [SD] age, 45 [8] years) with major depression in remission and sexual dysfunction associated with SRI antidepressant treatment.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants",
+            "taxon": null,
+            "entity_id": "entity_bcb274882945a206ab0d05d0",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "sildenafil",
+            "taxon": null,
+            "entity_id": "entity_9156ef0763542871beae5854",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Erectile function",
+            "taxon": null,
+            "entity_id": "entity_0cf37e25e4950955fa992e5a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "male outpatients",
+            "taxon": null,
+            "entity_id": "entity_a0f7a0c5fb8a0fde527f85ad",
+            "type": "POPULATION"
+          },
+          {
+            "name": "sexual dysfunction",
+            "taxon": null,
+            "entity_id": "entity_3cedfb5fb2f1995e302b9f21",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "placebo",
+            "taxon": null,
+            "entity_id": "entity_64db5bdba8a1274810d2d0c0",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "major depression",
+            "taxon": null,
+            "entity_id": "entity_ea1509a44a735b1a9a42afe2",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27466734:f2",
+        "doc_id": 27466734,
+        "finding_id": "f2",
+        "statement": "All new risk factors considered other than HIV/AIDS met the model inclusion criteria: chronic kidney disease (stage 3, 4, or 5), systolic blood pressure variability measured by the standard deviation of repeated measures, migraine, corticosteroids, systemic lupus erythematosus, atypical antipsychotics, severe mental illness, and erectile dysfunction diagnosis or treatment, with the erectile dysfunction variable considered in men.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 27466734,
+            "sentence_id": 8,
+            "text": "We also considered erectile dysfunction diagnosis or treatment in men.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 4,
+            "text": "7.89 million patients aged 25-84 years were in the derivation cohort and 2.67 million patients in the validation cohort.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 5,
+            "text": "Patients were free of cardiovascular disease and not prescribed statins at baseline.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 6,
+            "text": "Methods Cox proportional hazards models in the derivation cohort to derive separate risk equations in men and women for evaluation at 10 years.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 1,
+            "text": "Design Prospective open cohort study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 7,
+            "text": "Risk factors considered included those already in QRISK2 (age, ethnicity, deprivation, systolic blood pressure, body mass index, total cholesterol: high density lipoprotein cholesterol ratio, smoking, family history of coronary heart disease in a first degree relative aged less than 60 years, type 1 diabetes, type 2 diabetes, treated hypertension, rheumatoid arthritis, atrial fibrillation, chronic kidney disease (stage 4 or 5)) and new risk factors (chronic kidney disease (stage 3, 4, or 5), a measure of systolic blood pressure variability (standard deviation of repeated measures), migraine, corticosteroids, systemic lupus erythematosus (SLE), atypical antipsychotics, severe mental illness, and HIV/AIDs).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 12,
+            "text": "All new risk factors considered met the model inclusion criteria except for HIV/AIDS, which was not statistically significant.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "model inclusion criteria",
+            "taxon": null,
+            "entity_id": "entity_234c2dde73deef1e1b9b1ff1",
+            "type": "OTHER"
+          },
+          {
+            "name": "derivation cohort",
+            "taxon": null,
+            "entity_id": "entity_0add6cf6990b39a0030acfe9",
+            "type": "POPULATION"
+          },
+          {
+            "name": "erectile dysfunction diagnosis or treatment",
+            "taxon": null,
+            "entity_id": "entity_05db4223842d30d91564580f",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "a measure of systolic blood pressure variability (standard deviation of repeated measures)",
+            "taxon": null,
+            "entity_id": "entity_2fba44e2cd246f0473cbb8eb",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "corticosteroids",
+            "taxon": null,
+            "entity_id": "entity_4e849a77a87c31520a9da9a0",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "chronic kidney disease (stage 3, 4, or 5)",
+            "taxon": null,
+            "entity_id": "entity_6d88e0f14599887605f707c1",
+            "type": "DISEASE"
+          },
+          {
+            "name": "atypical antipsychotics",
+            "taxon": null,
+            "entity_id": "entity_a368baa4ce836f3487c7932e",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "systemic lupus erythematosus",
+            "taxon": null,
+            "entity_id": "entity_c3f661cc98133a4c81e6773e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "HIV/AIDS",
+            "taxon": null,
+            "entity_id": "entity_83e66b481ec9efc12b3461a9",
+            "type": "DISEASE"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "severe mental illness",
+            "taxon": null,
+            "entity_id": "entity_f513c5e825d494606100c3f2",
+            "type": "DISEASE"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4460880:f7",
+        "doc_id": 4460880,
+        "finding_id": "f7",
+        "statement": "Loss of p53 in cardiac fibroblasts worsens cardiac function.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4460880,
+            "sentence_id": 4,
+            "text": "Loss of p53 in cardiac fibroblasts severely decreases the formation of fibroblast-derived endothelial cells, reduces post-infarct vascular density and worsens cardiac function.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "p53",
+            "taxon": null,
+            "entity_id": "entity_32fe1beb27c237d4a23732eb",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "cardiac function",
+            "taxon": null,
+            "entity_id": "entity_c3ed99a5a7933d096b2b1248",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "cardiac fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_c239d4d5adce38a5173f870d",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6108481:f6",
+        "doc_id": 6108481,
+        "finding_id": "f6",
+        "statement": "Experiments using in vivo injection of [(3)H]thymidine show that synthesis of new adipocytes in the Sprague-Dawley rat ceases before sexual maturity.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 6108481,
+            "sentence_id": 2,
+            "text": "The experiments reported here using in vivo injection of [(3)H]thymidine show that synthesis of new adipocytes in the Sprague-Dawley rat continues after birth and ceases before sexual maturity.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "[(3)H]thymidine",
+            "taxon": null,
+            "entity_id": "entity_e97996c6ac785132f468f8e2",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Sprague-Dawley rat",
+            "taxon": null,
+            "entity_id": "entity_846f40be6fdaae4bbf8e6ac0",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "synthesis of new adipocytes",
+            "taxon": null,
+            "entity_id": "entity_635e065cdf80c124e12c7aa1",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2496002:f8",
+        "doc_id": 2496002,
+        "finding_id": "f8",
+        "statement": "In the description of autonomic neuropathy in TTR-FAP, symptoms include orthostatic hypotension, constipation alternating with diarrhea, erectile dysfunction, anhydrosis, and urinary retention or incontinence.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 2496002,
+            "sentence_id": 4,
+            "text": "The main clinical feature of TTR-FAP is progressive sensorimotor and autonomic neuropathy.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2496002,
+            "sentence_id": 6,
+            "text": "Autonomic neuropathy typically accompanies sensory deficits early in the disease course.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2496002,
+            "sentence_id": 7,
+            "text": "The symptoms include orthostatic hypotension, constipation alternating with diarrhea, erectile dysfunction, anhydrosis, and urinary retention or incontinence.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Transthyretin familial amyloid polyneuropathy",
+            "taxon": null,
+            "entity_id": "entity_0220ff83a70eec0ab1328176",
+            "type": "DISEASE"
+          },
+          {
+            "name": "autonomic neuropathy",
+            "taxon": null,
+            "entity_id": "entity_dbe811ab6b2350ddc94a3c4f",
+            "type": "DISEASE"
+          },
+          {
+            "name": "orthostatic hypotension, constipation alternating with diarrhea, erectile dysfunction, anhydrosis, and urinary retention or incontinence",
+            "taxon": null,
+            "entity_id": "entity_2662a70293fee6d8c217764c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39368721:f1",
+        "doc_id": 39368721,
+        "finding_id": "f1",
+        "statement": "Men who were hypertensive in 1986 had significantly higher blood pressures at all examinations than men who were normotensive in 1986.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 39368721,
+            "sentence_id": 16,
+            "text": "In 1986 blood pressure and body weight were recorded.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 11,
+            "text": "The study comprised all of the men who did not have an intervention (n = 1203).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 15,
+            "text": "MAIN OUTCOME MEASURES Blood glucose concentration one hour after a glucose load, blood pressure, and body weight were measured in 1968, 1974, and 1979.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 13,
+            "text": "There were two groups for analysis: one comprising all subjects and the other comprising only men who were normotensive in 1968 and for whom complete information was available.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 17,
+            "text": "RESULTS Men who were hypertensive in 1986 had significantly higher blood pressures (p less than 0.0001) and (after adjustment for body mass index and alcohol intake) significantly higher blood glucose concentrations one hour after a glucose load at all examinations than those who were normotensive in 1986.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 6,
+            "text": "SUBJECTS In all, 3490 men born during 1919-34 participated in a health check up in the late 1960s.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "hypertension",
+            "taxon": null,
+            "entity_id": "entity_526933a181b08cbe425e44e0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "blood pressure",
+            "taxon": null,
+            "entity_id": "entity_a2fc8888e088536494bb7cec",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "men who did not have an intervention",
+            "taxon": null,
+            "entity_id": "entity_0d9c5fa3c062bcb56a72d128",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6112053:f6",
+        "doc_id": 6112053,
+        "finding_id": "f6",
+        "statement": "The authors argue that the currently used term 'discontinuation syndrome' minimizes the potential vulnerabilities induced by SSRI and should be replaced by 'withdrawal syndrome'.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 6112053,
+            "sentence_id": 12,
+            "text": "The term ‘discontinuation syndrome' that is currently used minimizes the potential vulnerabilities induced by SSRI and should be replaced by ‘withdrawal syndrome'.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "potential vulnerabilities",
+            "taxon": null,
+            "entity_id": "entity_8b0de81a504f3504e7158ee3",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "withdrawal syndrome",
+            "taxon": null,
+            "entity_id": "entity_41071d0a6381ba75bcd0761e",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21323758:f4",
+        "doc_id": 21323758,
+        "finding_id": "f4",
+        "statement": "Neurological function worsened in Tafamidis-treated symptomatic ATTR patients, particularly in the first 6 months.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 21323758,
+            "sentence_id": 3,
+            "text": "We performed a multi-center observational study on symptomatic ATTR patients prescribed to receive Tafamidis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21323758,
+            "sentence_id": 9,
+            "text": "Neurological function worsened particularly in the first 6 months but progression slowed significantly thereafter.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Tafamidis",
+            "taxon": null,
+            "entity_id": "entity_ecba83db3caa004df0d6fb5b",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "symptomatic ATTR patients",
+            "taxon": null,
+            "entity_id": "entity_a830d82583d0bd8dddad4984",
+            "type": "POPULATION"
+          },
+          {
+            "name": "neurological function",
+            "taxon": null,
+            "entity_id": "entity_5ce18fa7ba9b582e8a50b337",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39970500:f3",
+        "doc_id": 39970500,
+        "finding_id": "f3",
+        "statement": "New antidepressants were used in 11% of overdoses in the study's self-poisoning sample.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 39970500,
+            "sentence_id": 4,
+            "text": "RESULTS Benzodiazepines were the drugs most often used in self-poisoning (65% of overdoses), followed by new antidepressants (11%), tricyclic antidepressants (TCAs) (10%), and antipsychotics (8%).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 1,
+            "text": "MATERIALS AND METHODS During 1996-98, 563 suicide attempts were studied in a general hospital in Madrid (Spain).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "new antidepressants",
+            "taxon": null,
+            "entity_id": "entity_6b06a3570bfc71b4447b5e91",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "self-poisoning",
+            "taxon": null,
+            "entity_id": "entity_160595aef74af365a389a526",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f9",
+        "doc_id": 5691302,
+        "finding_id": "f9",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for fracture, 1.64 (interval 1.46 to 1.84), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "fracture",
+            "taxon": null,
+            "entity_id": "entity_7cda2c6073cb7fd3ed83a17c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f10",
+        "doc_id": 5691302,
+        "finding_id": "f10",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for epilepsy/seizures, 2.24 (interval 1.60 to 3.15), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "epilepsy/seizures",
+            "taxon": null,
+            "entity_id": "entity_3224c23b110d656a6c64e277",
+            "type": "DISEASE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21323758:f6",
+        "doc_id": 21323758,
+        "finding_id": "f6",
+        "statement": "Among Tafamidis-treated patients, autonomic function remained stable in 33%, worsened in 56%, and improved in 10%.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 21323758,
+            "sentence_id": 10,
+            "text": "Autonomic function remained stable in 33 %, worsened in 56 % and improved in 10 %.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21323758,
+            "sentence_id": 3,
+            "text": "We performed a multi-center observational study on symptomatic ATTR patients prescribed to receive Tafamidis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Autonomic function",
+            "taxon": null,
+            "entity_id": "entity_f643ed05decac832f4b8410a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "symptomatic ATTR patients",
+            "taxon": null,
+            "entity_id": "entity_a830d82583d0bd8dddad4984",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Tafamidis",
+            "taxon": null,
+            "entity_id": "entity_ecba83db3caa004df0d6fb5b",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39970500:f4",
+        "doc_id": 39970500,
+        "finding_id": "f4",
+        "statement": "Tricyclic antidepressants (TCAs) were used in 10% of overdoses in the study's self-poisoning sample.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 39970500,
+            "sentence_id": 4,
+            "text": "RESULTS Benzodiazepines were the drugs most often used in self-poisoning (65% of overdoses), followed by new antidepressants (11%), tricyclic antidepressants (TCAs) (10%), and antipsychotics (8%).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 1,
+            "text": "MATERIALS AND METHODS During 1996-98, 563 suicide attempts were studied in a general hospital in Madrid (Spain).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "self-poisoning",
+            "taxon": null,
+            "entity_id": "entity_160595aef74af365a389a526",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f6",
+        "doc_id": 5691302,
+        "finding_id": "f6",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for all cause mortality, 1.66 (interval 1.56 to 1.77), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "all cause mortality",
+            "taxon": null,
+            "entity_id": "entity_2c8915f75237342a1c8b18db",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f8",
+        "doc_id": 5691302,
+        "finding_id": "f8",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for stroke/transient ischaemic attack, 1.37 (interval 1.22 to 1.55), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "stroke/transient ischaemic attack",
+            "taxon": null,
+            "entity_id": "entity_1be6afc6814cb6cadb3343b7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f7",
+        "doc_id": 5691302,
+        "finding_id": "f7",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for attempted suicide/self harm, 5.16 (interval 3.90 to 6.83), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "attempted suicide/self harm",
+            "taxon": null,
+            "entity_id": "entity_76633bb8e3b8a37f9535b7e9",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6112053:f4",
+        "doc_id": 6112053,
+        "finding_id": "f4",
+        "statement": "Withdrawal symptoms after SSRI discontinuation may be easily misidentified as signs of impending relapse.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 6112053,
+            "sentence_id": 8,
+            "text": "Symptoms typically occur within a few days from drug discontinuation and last a few weeks, also with gradual tapering.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6112053,
+            "sentence_id": 10,
+            "text": "Symptoms may be easily misidentified as signs of impending relapse.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6112053,
+            "sentence_id": 11,
+            "text": "Conclusions: Clinicians need to add SSRI to the list of drugs potentially inducing withdrawal symptoms upon discontinuation, together with benzodiazepines, barbiturates, and other psychotropic drugs.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Selective serotonin reuptake inhibitors",
+            "taxon": null,
+            "entity_id": "entity_7fdee3d065c7c3b27d8a0a46",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "impending relapse",
+            "taxon": null,
+            "entity_id": "entity_deb32ba7ef6619f3bee01858",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "withdrawal symptoms",
+            "taxon": null,
+            "entity_id": "entity_e262e100416e85f5e8b52505",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39281140:f6",
+        "doc_id": 39281140,
+        "finding_id": "f6",
+        "statement": "Arousal domain measures improved significantly in sildenafil compared with placebo patients.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 39281140,
+            "sentence_id": 3,
+            "text": "INTERVENTION Patients were randomly assigned to take sildenafil (n = 45) or placebo (n = 45) at a flexible dose starting at 50 mg and adjustable to 100 mg before sexual activity for 6 weeks.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 7,
+            "text": "Erectile function, arousal, ejaculation, orgasm, and overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PATIENTS Prospective, parallel-group, randomized, double-blind, placebo-controlled trial conducted between November 1, 2000, and January 1, 2001, at 3 US university medical centers among 90 male outpatients (mean [SD] age, 45 [8] years) with major depression in remission and sexual dysfunction associated with SRI antidepressant treatment.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants",
+            "taxon": null,
+            "entity_id": "entity_bcb274882945a206ab0d05d0",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "placebo",
+            "taxon": null,
+            "entity_id": "entity_64db5bdba8a1274810d2d0c0",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "male outpatients",
+            "taxon": null,
+            "entity_id": "entity_a0f7a0c5fb8a0fde527f85ad",
+            "type": "POPULATION"
+          },
+          {
+            "name": "sildenafil",
+            "taxon": null,
+            "entity_id": "entity_9156ef0763542871beae5854",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "sexual dysfunction",
+            "taxon": null,
+            "entity_id": "entity_3cedfb5fb2f1995e302b9f21",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "major depression",
+            "taxon": null,
+            "entity_id": "entity_ea1509a44a735b1a9a42afe2",
+            "type": "DISEASE"
+          },
+          {
+            "name": "arousal",
+            "taxon": null,
+            "entity_id": "entity_4ac77f83d3db274bd2051587",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39281140:f7",
+        "doc_id": 39281140,
+        "finding_id": "f7",
+        "statement": "Ejaculation domain measures improved significantly in sildenafil compared with placebo patients.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 39281140,
+            "sentence_id": 3,
+            "text": "INTERVENTION Patients were randomly assigned to take sildenafil (n = 45) or placebo (n = 45) at a flexible dose starting at 50 mg and adjustable to 100 mg before sexual activity for 6 weeks.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PATIENTS Prospective, parallel-group, randomized, double-blind, placebo-controlled trial conducted between November 1, 2000, and January 1, 2001, at 3 US university medical centers among 90 male outpatients (mean [SD] age, 45 [8] years) with major depression in remission and sexual dysfunction associated with SRI antidepressant treatment.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 7,
+            "text": "Erectile function, arousal, ejaculation, orgasm, and overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "placebo",
+            "taxon": null,
+            "entity_id": "entity_64db5bdba8a1274810d2d0c0",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "major depression",
+            "taxon": null,
+            "entity_id": "entity_ea1509a44a735b1a9a42afe2",
+            "type": "DISEASE"
+          },
+          {
+            "name": "sildenafil",
+            "taxon": null,
+            "entity_id": "entity_9156ef0763542871beae5854",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants",
+            "taxon": null,
+            "entity_id": "entity_bcb274882945a206ab0d05d0",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "sexual dysfunction",
+            "taxon": null,
+            "entity_id": "entity_3cedfb5fb2f1995e302b9f21",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "male outpatients",
+            "taxon": null,
+            "entity_id": "entity_a0f7a0c5fb8a0fde527f85ad",
+            "type": "POPULATION"
+          },
+          {
+            "name": "ejaculation",
+            "taxon": null,
+            "entity_id": "entity_52c692c658af2e3f03993fee",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39281140:f8",
+        "doc_id": 39281140,
+        "finding_id": "f8",
+        "statement": "Orgasm domain measures improved significantly in sildenafil compared with placebo patients.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 39281140,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PATIENTS Prospective, parallel-group, randomized, double-blind, placebo-controlled trial conducted between November 1, 2000, and January 1, 2001, at 3 US university medical centers among 90 male outpatients (mean [SD] age, 45 [8] years) with major depression in remission and sexual dysfunction associated with SRI antidepressant treatment.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 7,
+            "text": "Erectile function, arousal, ejaculation, orgasm, and overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 3,
+            "text": "INTERVENTION Patients were randomly assigned to take sildenafil (n = 45) or placebo (n = 45) at a flexible dose starting at 50 mg and adjustable to 100 mg before sexual activity for 6 weeks.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "sildenafil",
+            "taxon": null,
+            "entity_id": "entity_9156ef0763542871beae5854",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "male outpatients",
+            "taxon": null,
+            "entity_id": "entity_a0f7a0c5fb8a0fde527f85ad",
+            "type": "POPULATION"
+          },
+          {
+            "name": "placebo",
+            "taxon": null,
+            "entity_id": "entity_64db5bdba8a1274810d2d0c0",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants",
+            "taxon": null,
+            "entity_id": "entity_bcb274882945a206ab0d05d0",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "major depression",
+            "taxon": null,
+            "entity_id": "entity_ea1509a44a735b1a9a42afe2",
+            "type": "DISEASE"
+          },
+          {
+            "name": "sexual dysfunction",
+            "taxon": null,
+            "entity_id": "entity_3cedfb5fb2f1995e302b9f21",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "orgasm",
+            "taxon": null,
+            "entity_id": "entity_8fe466a1fe70d363fb19e8be",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39368721:f2",
+        "doc_id": 39368721,
+        "finding_id": "f2",
+        "statement": "After adjustment for body mass index and alcohol intake, men who were hypertensive in 1986 had significantly higher blood glucose concentrations one hour after a glucose load at all examinations than men who were normotensive in 1986.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 39368721,
+            "sentence_id": 13,
+            "text": "There were two groups for analysis: one comprising all subjects and the other comprising only men who were normotensive in 1968 and for whom complete information was available.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 6,
+            "text": "SUBJECTS In all, 3490 men born during 1919-34 participated in a health check up in the late 1960s.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 11,
+            "text": "The study comprised all of the men who did not have an intervention (n = 1203).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 17,
+            "text": "RESULTS Men who were hypertensive in 1986 had significantly higher blood pressures (p less than 0.0001) and (after adjustment for body mass index and alcohol intake) significantly higher blood glucose concentrations one hour after a glucose load at all examinations than those who were normotensive in 1986.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39368721,
+            "sentence_id": 15,
+            "text": "MAIN OUTCOME MEASURES Blood glucose concentration one hour after a glucose load, blood pressure, and body weight were measured in 1968, 1974, and 1979.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Blood glucose concentration one hour after a glucose load",
+            "taxon": null,
+            "entity_id": "entity_41c37e8326b8fedc97718a80",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "hypertension",
+            "taxon": null,
+            "entity_id": "entity_526933a181b08cbe425e44e0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "men who did not have an intervention",
+            "taxon": null,
+            "entity_id": "entity_0d9c5fa3c062bcb56a72d128",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21323758:f10",
+        "doc_id": 21323758,
+        "finding_id": "f10",
+        "statement": "Among subjects in whom Tafamidis did not prevent functional disease progression, 16 patients worsened in their walking ability during follow-up.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 21323758,
+            "sentence_id": 3,
+            "text": "We performed a multi-center observational study on symptomatic ATTR patients prescribed to receive Tafamidis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21323758,
+            "sentence_id": 12,
+            "text": "Overall, Tafamidis was not able to prevent functional progression of the disease in 23 (43 %) subjects, including 16 patients who worsened in their walking ability and 12 patients who reached a higher NYHA score during the follow-up period.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "walking ability",
+            "taxon": null,
+            "entity_id": "entity_abdc7f34c28a4e862ea56b0b",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "symptomatic ATTR patients",
+            "taxon": null,
+            "entity_id": "entity_a830d82583d0bd8dddad4984",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Tafamidis",
+            "taxon": null,
+            "entity_id": "entity_ecba83db3caa004df0d6fb5b",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6112053:f5",
+        "doc_id": 6112053,
+        "finding_id": "f5",
+        "statement": "The authors conclude that SSRI should be recognized as drugs potentially inducing withdrawal symptoms upon discontinuation.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6112053,
+            "sentence_id": 2,
+            "text": "Methods: The PRISMA guidelines were followed to conduct a systematic review of the literature.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6112053,
+            "sentence_id": 11,
+            "text": "Conclusions: Clinicians need to add SSRI to the list of drugs potentially inducing withdrawal symptoms upon discontinuation, together with benzodiazepines, barbiturates, and other psychotropic drugs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "withdrawal symptoms",
+            "taxon": null,
+            "entity_id": "entity_e262e100416e85f5e8b52505",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Selective serotonin reuptake inhibitors",
+            "taxon": null,
+            "entity_id": "entity_7fdee3d065c7c3b27d8a0a46",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39281140:f9",
+        "doc_id": 39281140,
+        "finding_id": "f9",
+        "statement": "Overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 39281140,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PATIENTS Prospective, parallel-group, randomized, double-blind, placebo-controlled trial conducted between November 1, 2000, and January 1, 2001, at 3 US university medical centers among 90 male outpatients (mean [SD] age, 45 [8] years) with major depression in remission and sexual dysfunction associated with SRI antidepressant treatment.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 3,
+            "text": "INTERVENTION Patients were randomly assigned to take sildenafil (n = 45) or placebo (n = 45) at a flexible dose starting at 50 mg and adjustable to 100 mg before sexual activity for 6 weeks.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39281140,
+            "sentence_id": 7,
+            "text": "Erectile function, arousal, ejaculation, orgasm, and overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants",
+            "taxon": null,
+            "entity_id": "entity_bcb274882945a206ab0d05d0",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "sexual dysfunction",
+            "taxon": null,
+            "entity_id": "entity_3cedfb5fb2f1995e302b9f21",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "sildenafil",
+            "taxon": null,
+            "entity_id": "entity_9156ef0763542871beae5854",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "placebo",
+            "taxon": null,
+            "entity_id": "entity_64db5bdba8a1274810d2d0c0",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "major depression",
+            "taxon": null,
+            "entity_id": "entity_ea1509a44a735b1a9a42afe2",
+            "type": "DISEASE"
+          },
+          {
+            "name": "overall satisfaction",
+            "taxon": null,
+            "entity_id": "entity_6ab151e7909aa8282a8f772c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "male outpatients",
+            "taxon": null,
+            "entity_id": "entity_a0f7a0c5fb8a0fde527f85ad",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39970500:f9",
+        "doc_id": 39970500,
+        "finding_id": "f9",
+        "statement": "The study suggests that psychiatric medications, particularly benzodiazepines, new antidepressants and antipsychotics, are relatively safe when used for self-poisoning.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 39970500,
+            "sentence_id": 7,
+            "text": "However, all patients who overdosed on psychiatric medications recovered well and were discharged without any sequelae.   ",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 1,
+            "text": "MATERIALS AND METHODS During 1996-98, 563 suicide attempts were studied in a general hospital in Madrid (Spain).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 8,
+            "text": "DISCUSSION This study suggests that psychiatric medications, particularly benzodiazepines, new antidepressants and antipsychotics, are relatively safe when they are used for self-poisoning.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "antipsychotics",
+            "taxon": null,
+            "entity_id": "entity_4538725ed0966f0f7a46a419",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "psychiatric medications",
+            "taxon": null,
+            "entity_id": "entity_7b35227b132fb0127bf2e0b7",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Benzodiazepines",
+            "taxon": null,
+            "entity_id": "entity_38e6b5f95ca048951e54b5e5",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "self-poisoning",
+            "taxon": null,
+            "entity_id": "entity_160595aef74af365a389a526",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "new antidepressants",
+            "taxon": null,
+            "entity_id": "entity_6b06a3570bfc71b4447b5e91",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39970500:f6",
+        "doc_id": 39970500,
+        "finding_id": "f6",
+        "statement": "An overdose with any of new antidepressants, tricyclic antidepressants, or antipsychotics was significantly more frequent in patients prescribed those medications.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 39970500,
+            "sentence_id": 4,
+            "text": "RESULTS Benzodiazepines were the drugs most often used in self-poisoning (65% of overdoses), followed by new antidepressants (11%), tricyclic antidepressants (TCAs) (10%), and antipsychotics (8%).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 5,
+            "text": "An overdose with any of the three latter psychiatric medications was significantly more frequent in patients prescribed those medications.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 1,
+            "text": "MATERIALS AND METHODS During 1996-98, 563 suicide attempts were studied in a general hospital in Madrid (Spain).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "new antidepressants",
+            "taxon": null,
+            "entity_id": "entity_6b06a3570bfc71b4447b5e91",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "antipsychotics",
+            "taxon": null,
+            "entity_id": "entity_4538725ed0966f0f7a46a419",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f12",
+        "doc_id": 5691302,
+        "finding_id": "f12",
+        "statement": "Significantly different associations existed between individual antidepressant drugs for the same seven outcomes that differed between antidepressant classes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 8,
+            "text": "The associations with the adverse outcomes differed significantly between the antidepressant classes for seven outcomes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 12,
+            "text": "Significantly different associations also existed between the individual drugs for the same seven outcomes; trazodone (tricyclic antidepressant), mirtazapine, and venlafaxine (both in the group of other antidepressants) were associated with the highest rates for some of these outcomes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adverse outcomes",
+            "taxon": null,
+            "entity_id": "entity_76848576a293f6603765f69a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "individual drugs",
+            "taxon": null,
+            "entity_id": "entity_0382f0878de24ae13bfadbc3",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f2",
+        "doc_id": 5691302,
+        "finding_id": "f2",
+        "statement": "A total of 1,398,359 antidepressant prescriptions were issued, distributed as 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for other antidepressants.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 7,
+            "text": "A total of 1,398,359 antidepressant prescriptions were issued: 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for the group of other antidepressants.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "monoamine oxidase inhibitors",
+            "taxon": null,
+            "entity_id": "entity_50f7885ae0d9bbdefda5a131",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "selective serotonin reuptake inhibitors",
+            "taxon": null,
+            "entity_id": "entity_f0ad35bd06c19fabd67eede4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:39281140:9",
+        "sentence_id": 9,
+        "text": "CONCLUSION In our study, sildenafil effectively improved erectile function and other aspects of sexual function in men with sexual dysfunction associated with the use of SRI antidepressants.",
+        "doc_id": 39281140,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 21.83995819091797
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39281140:1",
+        "sentence_id": 1,
+        "text": "OBJECTIVE To assess the efficacy of sildenafil citrate in men with sexual dysfunction associated with the use of selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants.   \n",
+        "doc_id": 39281140,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 15.899065971374512
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39281140:0",
+        "sentence_id": 0,
+        "text": "CONTEXT Sexual dysfunction is a common adverse effect of antidepressants that frequently results in treatment noncompliance.   \n",
+        "doc_id": 39281140,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 11.228952407836914
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:27466734:8",
+        "sentence_id": 8,
+        "text": "We also considered erectile dysfunction diagnosis or treatment in men.",
+        "doc_id": 27466734,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.913413047790527
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39281140:7",
+        "sentence_id": 7,
+        "text": "Erectile function, arousal, ejaculation, orgasm, and overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+        "doc_id": 39281140,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.925604820251465
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39281140:4",
+        "sentence_id": 4,
+        "text": "MAIN OUTCOME MEASURES The primary outcome measure was score on the Clinical Global Impression-Sexual Function (CGI-SF); secondary measures were scores on the International Index of Erectile Function, Arizona Sexual Experience Scale, Massachusetts General Hospital-Sexual Functioning Questionnaire, and Hamilton Rating Scale for Depression (HAM-D).   \n",
+        "doc_id": 39281140,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.426704406738281
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6112053:3",
+        "sentence_id": 3,
+        "text": "Titles, abstracts, and topics were searched using the following terms: ‘withdrawal symptoms' OR ‘withdrawal syndrome' OR ‘discontinuation syndrome' OR ‘discontinuation symptoms', AND ‘SSRI' OR ‘serotonin' OR ‘antidepressant' OR ‘paroxetine' OR ‘fluoxetine' OR ‘sertraline' OR ‘fluvoxamine' OR ‘citalopram' OR ‘escitalopram'.",
+        "doc_id": 6112053,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.130160331726074
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2496002:7",
+        "sentence_id": 7,
+        "text": "The symptoms include orthostatic hypotension, constipation alternating with diarrhea, erectile dysfunction, anhydrosis, and urinary retention or incontinence.",
+        "doc_id": 2496002,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.041257858276367
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6112053:0",
+        "sentence_id": 0,
+        "text": "Background: Selective serotonin reuptake inhibitors (SSRI) are widely used in medical practice.",
+        "doc_id": 6112053,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.456489562988281
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39970500:4",
+        "sentence_id": 4,
+        "text": "RESULTS Benzodiazepines were the drugs most often used in self-poisoning (65% of overdoses), followed by new antidepressants (11%), tricyclic antidepressants (TCAs) (10%), and antipsychotics (8%).",
+        "doc_id": 39970500,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.171916961669922
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21323758:12",
+        "sentence_id": 12,
+        "text": "Overall, Tafamidis was not able to prevent functional progression of the disease in 23 (43 %) subjects, including 16 patients who worsened in their walking ability and 12 patients who reached a higher NYHA score during the follow-up period.",
+        "doc_id": 21323758,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.930190086364746
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39281140:3",
+        "sentence_id": 3,
+        "text": "INTERVENTION Patients were randomly assigned to take sildenafil (n = 45) or placebo (n = 45) at a flexible dose starting at 50 mg and adjustable to 100 mg before sexual activity for 6 weeks.   \n",
+        "doc_id": 39281140,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.879388809204102
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39281140:2",
+        "sentence_id": 2,
+        "text": "DESIGN, SETTING, AND PATIENTS Prospective, parallel-group, randomized, double-blind, placebo-controlled trial conducted between November 1, 2000, and January 1, 2001, at 3 US university medical centers among 90 male outpatients (mean [SD] age, 45 [8] years) with major depression in remission and sexual dysfunction associated with SRI antidepressant treatment.   \n",
+        "doc_id": 39281140,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.822994709014893
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6112053:12",
+        "sentence_id": 12,
+        "text": "The term ‘discontinuation syndrome' that is currently used minimizes the potential vulnerabilities induced by SSRI and should be replaced by ‘withdrawal syndrome'.",
+        "doc_id": 6112053,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.796592712402344
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21323758:10",
+        "sentence_id": 10,
+        "text": "Autonomic function remained stable in 33 %, worsened in 56 % and improved in 10 %.",
+        "doc_id": 21323758,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.740376949310303
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:5",
+        "sentence_id": 5,
+        "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.600675582885742
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6108481:2",
+        "sentence_id": 2,
+        "text": "The experiments reported here using in vivo injection of [(3)H]thymidine show that synthesis of new adipocytes in the Sprague-Dawley rat continues after birth and ceases before sexual maturity.",
+        "doc_id": 6108481,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.523714065551758
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21323758:9",
+        "sentence_id": 9,
+        "text": "Neurological function worsened particularly in the first 6 months but progression slowed significantly thereafter.",
+        "doc_id": 21323758,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.422670364379883
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:0",
+        "sentence_id": 0,
+        "text": "OBJECTIVES To investigate the association between antidepressant treatment and risk of several potential adverse outcomes in older people with depression and to examine risks by class of antidepressant, duration of use, and dose.   \n",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.046449184417725
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39368721:11",
+        "sentence_id": 11,
+        "text": "The study comprised all of the men who did not have an intervention (n = 1203).",
+        "doc_id": 39368721,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.962340354919434
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:6",
+        "sentence_id": 6,
+        "text": "RESULTS 54,038 (89.0%) patients received at least one prescription for an antidepressant during follow-up.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.915607452392578
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39368721:7",
+        "sentence_id": 7,
+        "text": "In 1974, 1815 of these men who were clinically healthy were entered into a primary prevention trial for cardiovascular disease.",
+        "doc_id": 39368721,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.455155372619629
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4460880:4",
+        "sentence_id": 4,
+        "text": "Loss of p53 in cardiac fibroblasts severely decreases the formation of fibroblast-derived endothelial cells, reduces post-infarct vascular density and worsens cardiac function.",
+        "doc_id": 4460880,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.439776420593262
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:7",
+        "sentence_id": 7,
+        "text": "A total of 1,398,359 antidepressant prescriptions were issued: 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for the group of other antidepressants.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.363415718078613
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39970500:8",
+        "sentence_id": 8,
+        "text": "DISCUSSION This study suggests that psychiatric medications, particularly benzodiazepines, new antidepressants and antipsychotics, are relatively safe when they are used for self-poisoning.",
+        "doc_id": 39970500,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.360009670257568
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:13",
+        "sentence_id": 13,
+        "text": "Absolute risks over 1 year for all cause mortality were 7.04% for patients while not taking antidepressants, 8.12% for those taking tricyclic antidepressants, 10.61% for selective serotonin reuptake inhibitors, and 11.43% for other antidepressants.   \n",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.315364837646484
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:27466734:18",
+        "sentence_id": 18,
+        "text": "The inclusion of additional clinical variables in QRISK3 (chronic kidney disease, a measure of systolic blood pressure variability (standard deviation of repeated measures), migraine, corticosteroids, SLE, atypical antipsychotics, severe mental illness, and erectile dysfunction) can help enable doctors to identify those at most risk of heart disease and stroke.",
+        "doc_id": 27466734,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.253143310546875
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21323758:15",
+        "sentence_id": 15,
+        "text": "However, worsening of neurological function slowed after the first 6 months and also subjects with more advanced neuropathy, as well as patients with non-Val30Met mutation, benefited from treatment.",
+        "doc_id": 21323758,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.1572065353393555
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39368721:17",
+        "sentence_id": 17,
+        "text": "RESULTS Men who were hypertensive in 1986 had significantly higher blood pressures (p less than 0.0001) and (after adjustment for body mass index and alcohol intake) significantly higher blood glucose concentrations one hour after a glucose load at all examinations than those who were normotensive in 1986.",
+        "doc_id": 39368721,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.150376319885254
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:14",
+        "sentence_id": 14,
+        "text": "CONCLUSIONS Selective serotonin reuptake inhibitors and drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.1159162521362305
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

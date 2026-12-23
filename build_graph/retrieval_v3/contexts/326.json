@@ -1,0 +1,1929 @@
+{
+  "claim": "Deletion of ATM and Rad3 related protein leads to acute tissue loss.",
+  "papers": [
+    {
+      "doc_id": 14178995,
+      "title": "Summary",
+      "rank": 1
+    },
+    {
+      "doc_id": 12909503,
+      "title": "Distinct roles for DNA-PK, ATM and ATR in RPA phosphorylation and checkpoint activation in response to replication stress",
+      "rank": 2
+    },
+    {
+      "doc_id": 40349336,
+      "title": "Deletion of the developmentally essential gene ATR in adult mice leads to age-related phenotypes and stem cell loss.",
+      "rank": 3
+    },
+    {
+      "doc_id": 13791206,
+      "title": "53BP1 Inhibits Homologous Recombination in Brca1-Deficient Cells by Blocking Resection of DNA Breaks",
+      "rank": 4
+    },
+    {
+      "doc_id": 3113630,
+      "title": "Nuclear accumulation of HDAC4 in ATM deficiency promotes neurodegeneration in ataxia-telangiectasia",
+      "rank": 5
+    },
+    {
+      "doc_id": 39225849,
+      "title": "Endogenous gamma-H2AX-ATM-Chk2 checkpoint activation in Bloom's syndrome helicase deficient cells is related to DNA replication arrested forks.",
+      "rank": 6
+    },
+    {
+      "doc_id": 43192375,
+      "title": "Obesity induces a phenotypic switch in adipose tissue macrophage polarization.",
+      "rank": 7
+    },
+    {
+      "doc_id": 29366489,
+      "title": "Deleted in liver cancer-1 (DLC-1): a tumor suppressor not just for liver.",
+      "rank": 8
+    },
+    {
+      "doc_id": 1617327,
+      "title": "Bone progenitor dysfunction induces myelodysplasia and secondary leukemia",
+      "rank": 9
+    },
+    {
+      "doc_id": 10145528,
+      "title": "Global analysis of ATM polymorphism reveals significant functional constraint.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "14178995:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:2",
+      "doc_id": 14178995,
+      "sentence_id": 2,
+      "text": "The mechanism by which accumulation of farnesylated prelamin A leads to these accelerated aging phenotypes is not understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:3",
+      "doc_id": 14178995,
+      "sentence_id": 3,
+      "text": "Here we present evidence that in HGPS and RD fibroblasts, DNA damage checkpoints are persistently activated because of the compromise in genomic integrity.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14178995/f4": [
+          "context_sentence_ids"
+        ],
+        "14178995/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:4",
+      "doc_id": 14178995,
+      "sentence_id": 4,
+      "text": "Inactivation of checkpoint kinases Ataxia-telangiectasia-mutated (ATM) and ATR (ATM- and Rad3-related) in these patient cells can partially overcome their early replication arrest.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14178995/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:5",
+      "doc_id": 14178995,
+      "sentence_id": 5,
+      "text": "Treatment of patient cells with a protein farnesyltransferase inhibitor (FTI) did not result in reduction of DNA double-strand breaks and damage checkpoint signaling, although the treatment significantly reversed the aberrant shape of their nuclei.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14178995/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:6",
+      "doc_id": 14178995,
+      "sentence_id": 6,
+      "text": "This suggests that DNA damage accumulation and aberrant nuclear morphology are independent phenotypes arising from prelamin A accumulation in these progeroid syndromes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:1": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:1",
+      "doc_id": 12909503,
+      "sentence_id": 1,
+      "text": "Damage checkpoint systems cause cell cycle arrest, promote repair and induce programed cell death when damage is severe.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:2": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:2",
+      "doc_id": 12909503,
+      "sentence_id": 2,
+      "text": "Checkpoints are critical parts of the DNA damage response network that act to suppress cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:3": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:3",
+      "doc_id": 12909503,
+      "sentence_id": 3,
+      "text": "DNA damage and perturbation of replication machinery causes replication stress, characterized by accumulation of single-stranded DNA bound by replication protein A (RPA), which triggers activation of ataxia telangiectasia and Rad3 related (ATR) and phosphorylation of the RPA32, subunit of RPA, leading to Chk1 activation and arrest.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:4": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:4",
+      "doc_id": 12909503,
+      "sentence_id": 4,
+      "text": "DNA-dependent protein kinase catalytic subunit (DNA-PKcs) [a kinase related to ataxia telangiectasia mutated (ATM) and ATR] has well characterized roles in DNA double-strand break repair, but poorly understood roles in replication stress-induced RPA phosphorylation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:5",
+      "doc_id": 12909503,
+      "sentence_id": 5,
+      "text": "We show that DNA-PKcs mutant cells fail to arrest replication following stress, and mutations in RPA32 phosphorylation sites targeted by DNA-PKcs increase the proportion of cells in mitosis, impair ATR signaling to Chk1 and confer a G2/M arrest defect.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12909503/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40349336:1": {
+      "node_id": "scifact_v1_2dad77882e:S:40349336:1",
+      "doc_id": 40349336,
+      "sentence_id": 1,
+      "text": "Mutations in the ATR checkpoint regulator cause developmental defects in mice (pregastrulation lethality) and humans (Seckel syndrome).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40349336:2": {
+      "node_id": "scifact_v1_2dad77882e:S:40349336:2",
+      "doc_id": 40349336,
+      "sentence_id": 2,
+      "text": "Here we show that eliminating ATR in adult mice leads to defects in tissue homeostasis and the rapid appearance of age-related phenotypes, such as hair graying, alopecia, kyphosis, osteoporosis, thymic involution, fibrosis, and other abnormalities.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "40349336/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40349336:3": {
+      "node_id": "scifact_v1_2dad77882e:S:40349336:3",
+      "doc_id": 40349336,
+      "sentence_id": 3,
+      "text": "Histological and genetic analyses indicate that ATR deletion causes acute cellular loss in tissues in which continuous cell proliferation is required for maintenance.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "40349336/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40349336:4": {
+      "node_id": "scifact_v1_2dad77882e:S:40349336:4",
+      "doc_id": 40349336,
+      "sentence_id": 4,
+      "text": "Importantly, thymic involution, alopecia, and hair graying in ATR knockout mice were associated with dramatic reductions in tissue-specific stem and progenitor cells and exhaustion of tissue renewal and homeostatic capacity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40349336:5": {
+      "node_id": "scifact_v1_2dad77882e:S:40349336:5",
+      "doc_id": 40349336,
+      "sentence_id": 5,
+      "text": "In aggregate, these studies suggest that reduced regenerative capacity in adults via deletion of a developmentally essential DDR gene is sufficient to cause the premature appearance of age-related phenotypes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791206:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13791206:1",
+      "doc_id": 13791206,
+      "sentence_id": 1,
+      "text": "Here, we show that DNA breaks in Brca1-deficient cells are aberrantly joined into complex chromosome rearrangements by a process dependent on the nonhomologous end-joining (NHEJ) factors 53BP1 and DNA ligase 4.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791206:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13791206:2",
+      "doc_id": 13791206,
+      "sentence_id": 2,
+      "text": "Loss of 53BP1 alleviates hypersensitivity of Brca1 mutant cells to PARP inhibition and restores error-free repair by HR.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791206:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13791206:3",
+      "doc_id": 13791206,
+      "sentence_id": 3,
+      "text": "Mechanistically, 53BP1 deletion promotes ATM-dependent processing of broken DNA ends to produce recombinogenic single-stranded DNA competent for HR.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13791206/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791206:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13791206:4",
+      "doc_id": 13791206,
+      "sentence_id": 4,
+      "text": "In contrast, Lig4 deficiency does not rescue the HR defect in Brca1 mutant cells but prevents the joining of chromatid breaks into chromosome rearrangements.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791206:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13791206:5",
+      "doc_id": 13791206,
+      "sentence_id": 5,
+      "text": "Our results illustrate that HR and NHEJ compete to process DNA breaks that arise during DNA replication and that shifting the balance between these pathways can be exploited to selectively protect or kill cells harboring Brca1 mutations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:4": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:4",
+      "doc_id": 3113630,
+      "sentence_id": 4,
+      "text": "Full rescue of the neurodegeneration, however, also requires the presence of HDAC4 in the cytoplasm, suggesting that the ataxia telangiectasia phenotype results both from a loss of cytoplasmic HDAC4 as well as its nuclear accumulation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:5": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:5",
+      "doc_id": 3113630,
+      "sentence_id": 5,
+      "text": "To remain cytoplasmic, HDAC4 must be phosphorylated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:6": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:6",
+      "doc_id": 3113630,
+      "sentence_id": 6,
+      "text": "The activity of the HDAC4 phosphatase, protein phosphatase 2A (PP2A), is downregulated by ATM-mediated phosphorylation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3113630/f14": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:7": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:7",
+      "doc_id": 3113630,
+      "sentence_id": 7,
+      "text": "In ATM deficiency, enhanced PP2A activity leads to HDAC4 dephosphorylation and the nuclear accumulation of HDAC4.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:8": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:8",
+      "doc_id": 3113630,
+      "sentence_id": 8,
+      "text": "Our results define a crucial role of the cellular localization of HDAC4 in the events leading to ataxia telangiectasia neurodegeneration.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:0": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:0",
+      "doc_id": 39225849,
+      "sentence_id": 0,
+      "text": "The Bloom syndrome helicase (BLM) is critical for genomic stability.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:1": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:1",
+      "doc_id": 39225849,
+      "sentence_id": 1,
+      "text": "A defect in BLM activity results in the cancer-predisposing Bloom syndrome (BS).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:2": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:2",
+      "doc_id": 39225849,
+      "sentence_id": 2,
+      "text": "Here, we report that BLM-deficient cell lines and primary fibroblasts display an endogenously activated DNA double-strand break checkpoint response with prominent levels of phosphorylated histone H2AX (gamma-H2AX), Chk2 (p(T68)Chk2), and ATM (p(S1981)ATM) colocalizing in nuclear foci.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "39225849/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:3": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:3",
+      "doc_id": 39225849,
+      "sentence_id": 3,
+      "text": "Interestingly, the mitotic fraction of gamma-H2AX foci did not seem to be higher in BLM-deficient cells, indicating that these lesions form transiently during interphase.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:4": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:4",
+      "doc_id": 39225849,
+      "sentence_id": 4,
+      "text": "Pulse labeling with iododeoxyuridine and immunofluorescence microscopy showed the colocalization of gamma-H2AX, ATM, and Chk2 together with replication foci.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "39225849/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:0": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:0",
+      "doc_id": 43192375,
+      "sentence_id": 0,
+      "text": "Adipose tissue macrophages (ATMs) infiltrate adipose tissue during obesity and contribute to insulin resistance.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "43192375/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:1": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:1",
+      "doc_id": 43192375,
+      "sentence_id": 1,
+      "text": "We hypothesized that macrophages migrating to adipose tissue upon high-fat feeding may differ from those that reside there under normal diet conditions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:2": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:2",
+      "doc_id": 43192375,
+      "sentence_id": 2,
+      "text": "To this end, we found a novel F4/80(+)CD11c(+) population of ATMs in adipose tissue of obese mice that was not seen in lean mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29366489:1": {
+      "node_id": "scifact_v1_2dad77882e:S:29366489:1",
+      "doc_id": 29366489,
+      "sentence_id": 1,
+      "text": "Further studies have indicated that down-expression of DLC-1 either by genomic deletion or DNA methylation is associated with a variety of cancer types including lung, breast, prostate, kidney, colon, uterus, ovary, and stomach.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29366489:2": {
+      "node_id": "scifact_v1_2dad77882e:S:29366489:2",
+      "doc_id": 29366489,
+      "sentence_id": 2,
+      "text": "Re-expression of DLC-1 in cancer cells regulates the structure of actin cytoskeleton and focal adhesions and significantly inhibits cell growth, supporting its role as a tumor suppressor.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "29366489/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29366489:3": {
+      "node_id": "scifact_v1_2dad77882e:S:29366489:3",
+      "doc_id": 29366489,
+      "sentence_id": 3,
+      "text": "This tumor suppressive function relies on DLC-1's RhoGTPase activating protein (RhoGAP) activity and steroidogenic acute regulatory (StAR)-related lipid transfer (START) domain, as well as its focal adhesion localization, which is recruited by the Src Homology 2 (SH2) domains of tensins in a phosphotyrosine-independent fashion.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "29366489/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29366489:4": {
+      "node_id": "scifact_v1_2dad77882e:S:29366489:4",
+      "doc_id": 29366489,
+      "sentence_id": 4,
+      "text": "Therefore, the expression and subcellular localization of DLC-1 could be a useful molecular marker for cancer prognosis, whereas DLC-1 and its downstream signaling molecules might be therapeutic targets for the treatment of cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1617327:0": {
+      "node_id": "scifact_v1_2dad77882e:S:1617327:0",
+      "doc_id": 1617327,
+      "sentence_id": 0,
+      "text": "Mesenchymal cells contribute to the 'stroma' of most normal and malignant tissues, with specific mesenchymal cells participating in the regulatory niches of stem cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1617327:1": {
+      "node_id": "scifact_v1_2dad77882e:S:1617327:1",
+      "doc_id": 1617327,
+      "sentence_id": 1,
+      "text": "By examining how mesenchymal osteolineage cells modulate haematopoiesis, here we show that deletion of Dicer1 specifically in mouse osteoprogenitors, but not in mature osteoblasts, disrupts the integrity of haematopoiesis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1617327/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1617327:2": {
+      "node_id": "scifact_v1_2dad77882e:S:1617327:2",
+      "doc_id": 1617327,
+      "sentence_id": 2,
+      "text": "Myelodysplasia resulted and acute myelogenous leukaemia emerged that had acquired several genetic abnormalities while having intact Dicer1.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1617327/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1617327:3": {
+      "node_id": "scifact_v1_2dad77882e:S:1617327:3",
+      "doc_id": 1617327,
+      "sentence_id": 3,
+      "text": "Examining gene expression altered in osteoprogenitors as a result of Dicer1 deletion showed reduced expression of Sbds, the gene mutated in Schwachman-Bodian-Diamond syndrome-a human bone marrow failure and leukaemia pre-disposition condition.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1617327/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1617327:4": {
+      "node_id": "scifact_v1_2dad77882e:S:1617327:4",
+      "doc_id": 1617327,
+      "sentence_id": 4,
+      "text": "Deletion of Sbds in mouse osteoprogenitors induced bone marrow dysfunction with myelodysplasia.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1617327/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:5": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:5",
+      "doc_id": 10145528,
+      "sentence_id": 5,
+      "text": "In human ATM, 88 variant sites were discovered by denaturing high-performance liquid chromatography, which is 96%-100% sensitive for detection of DNA sequence variation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:6": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:6",
+      "doc_id": 10145528,
+      "sentence_id": 6,
+      "text": "ATM was compared to 14 other autosomal genes for nucleotide diversity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:7": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:7",
+      "doc_id": 10145528,
+      "sentence_id": 7,
+      "text": "The noncoding regions of ATM had diversity values comparable to other genes, but the coding regions had very low diversity, especially in the last 29% of the protein sequence.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:8": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:8",
+      "doc_id": 10145528,
+      "sentence_id": 8,
+      "text": "A test of the neutral evolution hypothesis, through use of the Hudson/Kreitman/Aguadé statistic, revealed that this region of the human ATM gene was significantly constrained relative to that of the orangutan, the Old World monkey, and the mouse, but not relative to that of the chimpanzee or the gorilla.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:9": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:9",
+      "doc_id": 10145528,
+      "sentence_id": 9,
+      "text": "ATM displayed extensive linkage disequilibrium, consistent with suppression of meiotic recombination at this locus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:3": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:3",
+      "doc_id": 43192375,
+      "sentence_id": 3,
+      "text": "ATMs from lean mice expressed many genes characteristic of M2 or \"alternatively activated\" macrophages, including Ym1, arginase 1, and Il10.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:4": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:4",
+      "doc_id": 43192375,
+      "sentence_id": 4,
+      "text": "Diet-induced obesity decreased expression of these genes in ATMs while increasing expression of genes such as those encoding TNF-alpha and iNOS that are characteristic of M1 or \"classically activated\" macrophages.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:6",
+      "doc_id": 12909503,
+      "sentence_id": 6,
+      "text": "Inhibition of ATR and DNA-PK (but not ATM), mimic the defects observed in cells expressing mutant RPA32.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12909503/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:7": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:7",
+      "doc_id": 12909503,
+      "sentence_id": 7,
+      "text": "Cells expressing mutant RPA32 or DNA-PKcs show sustained H2AX phosphorylation in response to replication stress that persists in cells entering mitosis, indicating inappropriate mitotic entry with unrepaired damage.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:5": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:5",
+      "doc_id": 39225849,
+      "sentence_id": 5,
+      "text": "Those foci costained for Rad51, indicating homologous recombination at these replication sites.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:6": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:6",
+      "doc_id": 39225849,
+      "sentence_id": 6,
+      "text": "We therefore analyzed replication in BS cells using a single molecule approach on combed DNA fibers.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:1": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:1",
+      "doc_id": 3113630,
+      "sentence_id": 1,
+      "text": "Here we report that ataxia telangiectasia mutated (ATM) deficiency causes nuclear accumulation of histone deacetylase 4 (HDAC4) in neurons and promotes neurodegeneration.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:2": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:2",
+      "doc_id": 3113630,
+      "sentence_id": 2,
+      "text": "Nuclear HDAC4 binds to chromatin, as well as to myocyte enhancer factor 2A (MEF2A) and cAMP-responsive element binding protein (CREB), leading to histone deacetylation and altered neuronal gene expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:3": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:3",
+      "doc_id": 3113630,
+      "sentence_id": 3,
+      "text": "Blocking either HDAC4 activity or its nuclear accumulation blunts these neurodegenerative changes and rescues several behavioral abnormalities of ATM-deficient mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:5": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:5",
+      "doc_id": 43192375,
+      "sentence_id": 5,
+      "text": "Interestingly, ATMs from obese C-C motif chemokine receptor 2-KO (Ccr2-KO) mice express M2 markers at levels similar to those from lean mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:6": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:6",
+      "doc_id": 43192375,
+      "sentence_id": 6,
+      "text": "The antiinflammatory cytokine IL-10, which was overexpressed in ATMs from lean mice, protected adipocytes from TNF-alpha-induced insulin resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:7": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:7",
+      "doc_id": 43192375,
+      "sentence_id": 7,
+      "text": "Thus, diet-induced obesity leads to a shift in the activation state of ATMs from an M2-polarized state in lean animals that may protect adipocytes from inflammation to an M1 proinflammatory state that contributes to insulin resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29366489:0": {
+      "node_id": "scifact_v1_2dad77882e:S:29366489:0",
+      "doc_id": 29366489,
+      "sentence_id": 0,
+      "text": "Deleted in liver cancer 1 (DLC-1), as its name implied, was originally isolated as a potential tumor suppressor gene often deleted in hepatocellular carcinoma.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40349336:0": {
+      "node_id": "scifact_v1_2dad77882e:S:40349336:0",
+      "doc_id": 40349336,
+      "sentence_id": 0,
+      "text": "Developmental abnormalities, cancer, and premature aging each have been linked to defects in the DNA damage response (DDR).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:4": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:4",
+      "doc_id": 10145528,
+      "sentence_id": 4,
+      "text": "In addition, the coding sequence was analyzed in one chimpanzee, one gorilla, one orangutan, and one Old World monkey.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3113630:0": {
+      "node_id": "scifact_v1_2dad77882e:S:3113630:0",
+      "doc_id": 3113630,
+      "sentence_id": 0,
+      "text": "Ataxia telangiectasia is a neurodegenerative disease caused by mutation of the Atm gene.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:10": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:10",
+      "doc_id": 10145528,
+      "sentence_id": 10,
+      "text": "Seven haplotypes were defined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:11": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:11",
+      "doc_id": 10145528,
+      "sentence_id": 11,
+      "text": "Two haplotypes accounted for 82% of all chromosomes analyzed in all major populations; two others carrying the same D126E missense polymorphism accounted for 33% of chromosomes in Africa but were never observed outside of Africa.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:0": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:0",
+      "doc_id": 10145528,
+      "sentence_id": 0,
+      "text": "ATM, the gene that is mutated in ataxia-telangiectasia, is associated with cerebellar degeneration, abnormal proliferation of small blood vessels, and cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:1": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:1",
+      "doc_id": 10145528,
+      "sentence_id": 1,
+      "text": "These clinically important manifestations have stimulated interest in defining the sequence variation in the ATM gene.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:2": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:2",
+      "doc_id": 10145528,
+      "sentence_id": 2,
+      "text": "Therefore, we undertook a comprehensive survey of sequence variation in ATM in diverse human populations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:3": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:3",
+      "doc_id": 10145528,
+      "sentence_id": 3,
+      "text": "The protein-encoding exons of the gene (9,168 bp) and the adjacent intron and untranslated sequences (14,661 bp) were analyzed in 93 individuals from seven major human populations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:7",
+      "doc_id": 14178995,
+      "sentence_id": 7,
+      "text": "Since DNA damage accumulation is an important contributor to the symptoms of HGPS, our results call into question the possibility of treatment of HGPS with FTIs alone.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791206:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13791206:0",
+      "doc_id": 13791206,
+      "sentence_id": 0,
+      "text": "Defective DNA repair by homologous recombination (HR) is thought to be a major contributor to tumorigenesis in individuals carrying Brca1 mutations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:7": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:7",
+      "doc_id": 39225849,
+      "sentence_id": 7,
+      "text": "In addition to a higher frequency of replication fork barriers, BS cells displayed a reduced average fork velocity and global reduction of interorigin distances indicative of an elevated frequency of origin firing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:8": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:8",
+      "doc_id": 39225849,
+      "sentence_id": 8,
+      "text": "Because BS is one of the most penetrant cancer-predisposing hereditary diseases, it is likely that the lack of BLM engages the cells in a situation similar to precancerous tissues with replication stress.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39225849:9": {
+      "node_id": "scifact_v1_2dad77882e:S:39225849:9",
+      "doc_id": 39225849,
+      "sentence_id": 9,
+      "text": "To our knowledge, this is the first report of high ATM-Chk2 kinase activation and its linkage to replication defects in a BS model.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1617327:5": {
+      "node_id": "scifact_v1_2dad77882e:S:1617327:5",
+      "doc_id": 1617327,
+      "sentence_id": 5,
+      "text": "Therefore, perturbation of specific mesenchymal subsets of stromal cells can disorder differentiation, proliferation and apoptosis of heterologous cells, and disrupt tissue homeostasis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1617327/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1617327:6": {
+      "node_id": "scifact_v1_2dad77882e:S:1617327:6",
+      "doc_id": 1617327,
+      "sentence_id": 6,
+      "text": "Furthermore, primary stromal dysfunction can result in secondary neoplastic disease, supporting the concept of niche-induced oncogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:0",
+      "doc_id": 14178995,
+      "sentence_id": 0,
+      "text": "The genetic diseases Hutchinson-Gilford progeria syndrome (HGPS) and restrictive dermopathy (RD) arise from accumulation of farnesylated prelamin A because of defects in the lamin A maturation pathway.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "14178995:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:1",
+      "doc_id": 14178995,
+      "sentence_id": 1,
+      "text": "Both of these diseases exhibit symptoms that can be viewed as accelerated aging.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10145528:12": {
+      "node_id": "scifact_v1_2dad77882e:S:10145528:12",
+      "doc_id": 10145528,
+      "sentence_id": 12,
+      "text": "The high frequency of this polymorphism may be due either to a population expansion within Africa or to selective pressure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "14178995/f4": {
+      "doc_id": 14178995,
+      "statement": "Inactivation of checkpoint kinases ATM and ATR in HGPS and RD patient cells can partially overcome their early replication arrest.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Inactivation of checkpoint kinases ATM and ATR",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": "INHIBITION",
+            "aspect": "kinase activity",
+            "state_text": "Inactivation"
+          },
+          {
+            "operation": "INHIBITION",
+            "aspect": "kinase activity",
+            "state_text": "Inactivation"
+          }
+        ]
+      },
+      "object": {
+        "text": "Early replication arrest",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_9bcf37eac89fe83c8c436331",
+        "entity_33f874e85e377900e9f268ed",
+        "entity_3ed1307f0ed635eeb268f90a",
+        "entity_1985d27e84113a7f026c57c4"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14178995:4",
+        "14178995:3"
+      ]
+    },
+    "12909503/f12": {
+      "doc_id": 12909503,
+      "statement": "ATM inhibition does not mimic the defects observed in cells expressing mutant RPA32.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "NEGATED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ATM inhibition",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "INHIBITION",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "defects observed in cells expressing mutant RPA32",
+        "combination": "COMPOSITE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "increased proportion of cells in mitosis"
+          },
+          {
+            "operation": null,
+            "aspect": "signaling to Chk1",
+            "state_text": "impaired ATR signaling to Chk1"
+          },
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "G2/M arrest defect"
+          }
+        ]
+      },
+      "condition_ref": "B4",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_9cc3c6bed6221c598d95c082",
+        "entity_c64820b562dfc5cc85a66944",
+        "entity_ba6dd09b152c3d35a091a6f5",
+        "entity_e523e8c19e46e02f8828f10c",
+        "entity_7009ba931c17f8c32babafcf"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12909503:6",
+        "12909503:5"
+      ]
+    },
+    "40349336/f8": {
+      "doc_id": 40349336,
+      "statement": "Histological and genetic analyses indicate that ATR deletion in adult mice causes acute cellular loss in tissues in which continuous cell proliferation is required for maintenance.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ATR deletion",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKOUT",
+            "aspect": null,
+            "state_text": "ATR deletion"
+          }
+        ]
+      },
+      "object": {
+        "text": "acute cellular loss",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "acute cellular loss"
+          }
+        ]
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_7d5fca0e104118a921f7c833",
+        "entity_999574931d01140c67d85637",
+        "entity_15175b52aeef86654313b58c",
+        "entity_40e775b230674e345b8d1306"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "40349336:3",
+        "40349336:2"
+      ]
+    },
+    "13791206/f5": {
+      "doc_id": 13791206,
+      "statement": "53BP1 deletion promotes ATM-dependent processing of broken DNA ends to produce recombinogenic single-stranded DNA competent for HR.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "53BP1 deletion",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKOUT",
+            "aspect": null,
+            "state_text": "53BP1 deletion"
+          }
+        ]
+      },
+      "object": {
+        "text": "ATM-dependent processing of broken DNA ends to produce recombinogenic single-stranded DNA competent for HR",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "ATM-dependent processing"
+          }
+        ]
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_0455d967e86b1b15bee1d70f",
+        "entity_c89f8171eab4ee2e2044acda",
+        "entity_6feeb732e243a62dae44c927",
+        "entity_9f24a4f1ce41b313a99ad012",
+        "entity_c61d2a0064ca816e73fcc93c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13791206:3"
+      ]
+    },
+    "3113630/f14": {
+      "doc_id": 3113630,
+      "statement": "ATM-mediated phosphorylation downregulates the activity of protein phosphatase 2A (PP2A), an HDAC4 phosphatase.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ATM-mediated phosphorylation",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "mediated phosphorylation",
+            "state_text": "ATM-mediated phosphorylation"
+          }
+        ]
+      },
+      "object": {
+        "text": "PP2A activity",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_c7d73dd7c75c664c61ca031e",
+        "entity_745d24b362a21e4827f60402",
+        "entity_6b75713930b4c5faa7f1403b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "3113630:6"
+      ]
+    },
+    "39225849/f6": {
+      "doc_id": 39225849,
+      "statement": "Pulse labeling with iododeoxyuridine and immunofluorescence microscopy showed gamma-H2AX, ATM, and Chk2 colocalizing together with replication foci in the BLM-deficient cell context.",
+      "relation_category": "LOCATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "gamma-H2AX, ATM, and Chk2",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "object": {
+        "text": "replication foci",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B20",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_f585d82638b9ab69a5e760d7",
+        "entity_5dd739f04c21f5790cb254d4",
+        "entity_8e4912394e691d7c98c519cd",
+        "entity_8d5365229cb357a74b8312f0",
+        "entity_9303d01364fce7390d8f05f8"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "39225849:4",
+        "39225849:2"
+      ]
+    },
+    "43192375/f1": {
+      "doc_id": 43192375,
+      "statement": "Adipose tissue macrophages infiltrate adipose tissue during obesity.",
+      "relation_category": "LOCATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Adipose tissue macrophages",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "adipose tissue",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_2fce8afaf37a6d1fdb5361cc",
+        "entity_915f2f44877faeb0b5dc4c19",
+        "entity_61d29922c2ba0eb300d344b5"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "43192375:0"
+      ]
+    },
+    "29366489/f6": {
+      "doc_id": 29366489,
+      "statement": "DLC-1's tumor suppressive function relies on its RhoGAP activity, START domain, and focal adhesion localization.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "DLC-1's tumor suppressive function",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "DLC-1's RhoGAP activity, START domain, and focal adhesion localization",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B29",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_f02e991dc003a34ae70c54b5",
+        "entity_89c0a3f93a2b68c949ceace8",
+        "entity_bf945f69d14140868b12cb8b",
+        "entity_c2c64808c39318a898d79c82"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "29366489:2",
+        "29366489:3"
+      ]
+    },
+    "1617327/f9": {
+      "doc_id": 1617327,
+      "statement": "Perturbation of specific mesenchymal subsets of stromal cells can disrupt tissue homeostasis.",
+      "relation_category": "CAPABILITY",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "perturbation of specific mesenchymal subsets of stromal cells",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": null,
+            "state_text": "perturbation"
+          }
+        ]
+      },
+      "object": {
+        "text": "tissue homeostasis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B33",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_70a5cade7aef25bc25635bde",
+        "entity_18a1aa31139362829ff3c39f"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "1617327:1",
+        "1617327:3",
+        "1617327:5",
+        "1617327:2",
+        "1617327:4"
+      ]
+    },
+    "14178995/f6": {
+      "doc_id": 14178995,
+      "statement": "Treatment of HGPS and RD patient cells with a protein farnesyltransferase inhibitor did not reduce damage checkpoint signaling.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "NEGATED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Treatment with a protein farnesyltransferase inhibitor",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "Damage checkpoint signaling",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_e49b2da85eb220ab2c30130c",
+        "entity_1985d27e84113a7f026c57c4",
+        "entity_3a1f27ce407d89ee29561be3"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14178995:3",
+        "14178995:5"
+      ]
+    }
+  },
+  "entities": {
+    "entity_9bcf37eac89fe83c8c436331": {
+      "name": "ATR",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_33f874e85e377900e9f268ed": {
+      "name": "early replication arrest",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_3ed1307f0ed635eeb268f90a": {
+      "name": "Ataxia-telangiectasia-mutated",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_1985d27e84113a7f026c57c4": {
+      "name": "HGPS and RD fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_9cc3c6bed6221c598d95c082": {
+      "name": "RPA32",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_c64820b562dfc5cc85a66944": {
+      "name": "ataxia telangiectasia mutated",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_ba6dd09b152c3d35a091a6f5": {
+      "name": "proportion of cells in mitosis",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_e523e8c19e46e02f8828f10c": {
+      "name": "ataxia telangiectasia and Rad3 related",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_7009ba931c17f8c32babafcf": {
+      "name": "G2/M arrest defect",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_7d5fca0e104118a921f7c833": {
+      "name": "tissues",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_999574931d01140c67d85637": {
+      "name": "ATR",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_15175b52aeef86654313b58c": {
+      "name": "mice",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_40e775b230674e345b8d1306": {
+      "name": "cellular loss",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_0455d967e86b1b15bee1d70f": {
+      "name": "53BP1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_c89f8171eab4ee2e2044acda": {
+      "name": "recombinogenic single-stranded DNA",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_6feeb732e243a62dae44c927": {
+      "name": "homologous recombination",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_9f24a4f1ce41b313a99ad012": {
+      "name": "ATM",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_c61d2a0064ca816e73fcc93c": {
+      "name": "processing of broken DNA ends",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_c7d73dd7c75c664c61ca031e": {
+      "name": "histone deacetylase 4",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_745d24b362a21e4827f60402": {
+      "name": "protein phosphatase 2A",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_6b75713930b4c5faa7f1403b": {
+      "name": "ataxia telangiectasia mutated",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_f585d82638b9ab69a5e760d7": {
+      "name": "ATM",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_5dd739f04c21f5790cb254d4": {
+      "name": "replication foci",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_8e4912394e691d7c98c519cd": {
+      "name": "phosphorylated histone H2AX",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_8d5365229cb357a74b8312f0": {
+      "name": "Chk2",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_9303d01364fce7390d8f05f8": {
+      "name": "Bloom syndrome helicase",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_2fce8afaf37a6d1fdb5361cc": {
+      "name": "adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_915f2f44877faeb0b5dc4c19": {
+      "name": "Adipose tissue macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_61d29922c2ba0eb300d344b5": {
+      "name": "obesity",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_f02e991dc003a34ae70c54b5": {
+      "name": "Deleted in liver cancer 1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_89c0a3f93a2b68c949ceace8": {
+      "name": "RhoGTPase activating protein (RhoGAP) activity",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_bf945f69d14140868b12cb8b": {
+      "name": "tumor suppressive function",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_c2c64808c39318a898d79c82": {
+      "name": "steroidogenic acute regulatory (StAR)-related lipid transfer (START) domain",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_70a5cade7aef25bc25635bde": {
+      "name": "tissue homeostasis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_18a1aa31139362829ff3c39f": {
+      "name": "specific mesenchymal subsets of stromal cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_e49b2da85eb220ab2c30130c": {
+      "name": "protein farnesyltransferase inhibitor",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_3a1f27ce407d89ee29561be3": {
+      "name": "damage checkpoint signaling",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 14178995,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "HGPS and RD fibroblasts"
+            ],
+            "text": "these patient cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B4": {
+      "doc_id": 12909503,
+      "value": {}
+    },
+    "B6": {
+      "doc_id": 40349336,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "tissues"
+            ],
+            "text": "tissues in which continuous cell proliferation is required for maintenance"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice"
+          }
+        ],
+        "methods": [
+          {
+            "text": "Histological and genetic analyses"
+          }
+        ],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "kind": "AGE_OR_STAGE",
+            "text": "adult mice"
+          },
+          {
+            "anchor_text": "ATR deletion",
+            "kind": "OUTCOME_WINDOW",
+            "text": "acute"
+          }
+        ]
+      }
+    },
+    "B11": {
+      "doc_id": 13791206,
+      "value": {}
+    },
+    "B16": {
+      "doc_id": 3113630,
+      "value": {}
+    },
+    "B20": {
+      "doc_id": 39225849,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Bloom syndrome helicase"
+            ],
+            "text": "BLM-deficient"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "text": "cell lines and primary fibroblasts"
+          }
+        ],
+        "methods": [
+          {
+            "text": "Pulse labeling with iododeoxyuridine and immunofluorescence microscopy"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B25": {
+      "doc_id": 43192375,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "adipose tissue"
+            ],
+            "text": "adipose tissue"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "obesity"
+            ],
+            "text": "during obesity"
+          }
+        ]
+      }
+    },
+    "B29": {
+      "doc_id": 29366489,
+      "value": {}
+    },
+    "B33": {
+      "doc_id": 1617327,
+      "value": {}
+    },
+    "B2": {
+      "doc_id": 14178995,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "protein farnesyltransferase inhibitor"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "HGPS and RD fibroblasts"
+            ],
+            "text": "patient cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 14178995,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 12909503,
+      "value": {
+        "kind": "OTHER",
+        "reference_entity_names": [
+          "RPA32"
+        ],
+        "reference_text": "defects observed in cells expressing mutant RPA32"
+      }
+    },
+    "C4": {
+      "doc_id": 40349336,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 13791206,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 3113630,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 39225849,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 43192375,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 29366489,
+      "value": {}
+    },
+    "C12": {
+      "doc_id": 1617327,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

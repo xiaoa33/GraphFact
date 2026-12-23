@@ -1,0 +1,51 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 299,
+  "model_review": {
+    "claim_id": 299,
+    "coverage": "COMPLETE",
+    "explanation": "原文第0句描述线粒体途径的凋亡涉及线粒体外膜通透化（MOMP），并由此释放细胞色素c及其他线粒体膜间隙蛋白。f1保留了凋亡的线粒体途径条件及其与MOMP的关系，f2保留了MOMP导致这些蛋白释放的关系和膜间隙来源信息，两者共同完整覆盖关键证据。这一证据与主张所说的从细胞质转移至线粒体膜间隙方向相反；标注未将该方向颠倒。原文未明确写出释放的目的地为细胞质，因此不要求标注补充这一信息。",
+    "finding_refs": [
+      {
+        "doc_id": 39381118,
+        "finding_id": "f1"
+      },
+      {
+        "doc_id": 39381118,
+        "finding_id": "f2"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "线粒体途径的凋亡涉及线粒体外膜通透化（MOMP）。",
+      "MOMP导致细胞色素c及其他线粒体膜间隙蛋白释放，而非转移进入膜间隙。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 39381118,
+      "gold_groups": [
+        [
+          0
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 3937,
+    "completion_tokens": 328,
+    "total_tokens": 4265
+  },
+  "api_seconds": 6.703,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

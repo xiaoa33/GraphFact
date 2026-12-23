@@ -1,0 +1,65 @@
+{
+  "status": "READY_TO_IMPORT",
+  "api_calls": 0,
+  "namespace": "scifact_v1_2dad77882e",
+  "nodes": {
+    "Paper": 5183,
+    "Sentence": 45952,
+    "Entity": 58455,
+    "SourceEntity": 71789,
+    "LexicalForm": 56033,
+    "Finding": 48275,
+    "ParticipantGroup": 96550,
+    "AlignmentCandidate": 4646
+  },
+  "relationships": {
+    "HAS_SENTENCE": 45952,
+    "RESOLVES_TO": 71789,
+    "HAS_SOURCE_ENTITY": 71789,
+    "MENTIONED_IN": 111499,
+    "HAS_FORM": 81925,
+    "HAS_FINDING": 48275,
+    "HAS_SUBJECT": 48275,
+    "HAS_MEMBER": 107092,
+    "HAS_OBJECT": 48275,
+    "REFERENCES": 168693,
+    "EVIDENCED_BY": 103170,
+    "HAS_CANDIDATE": 16157
+  },
+  "total_nodes": 386883,
+  "total_relationships": 922891,
+  "inputs_sha256": {
+    "annotation\\runs\\20261219_204942_gpt61sol_v1\\annotations.jsonl": "2dad77882e149781c4c93eee8fa1df2fcd8acb99d3ed6b116c3952d56770e32b",
+    "annotation\\data\\corpus.jsonl": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+    "entity\\results\\entities_raw.jsonl": "f5699a12b628492f4018760880e5854d02d8db54d7da773191fd9b490247a9a0",
+    "entity\\round2\\entities.jsonl": "817f3f94f0da1af074e7e5d4652e18c92378e8326c21d040d146ae9bb85f810a",
+    "entity\\round2\\entity_mapping.csv": "f7d4e244801da7d4b95a9a78c757c482d2febf928ca34399ad63e20a3a21bf69",
+    "entity\\round2\\candidate_group_decisions.jsonl": "9e1b9eb7c836b4a0aa279b621aab66c667adcbd2c628bf6c99a2f7166db4e7a6"
+  },
+  "alignment": {
+    "status": "COMPLETED",
+    "api_calls": 0,
+    "source_entities": 71789,
+    "round2_entities": 58480,
+    "final_entities": 58455,
+    "taxon_enriched_records": 80,
+    "taxon_surface_normalized_records": 116,
+    "type_refined_records": 75,
+    "context_conflict_records": 26,
+    "candidate_groups_retained": 4646,
+    "round2_clusters_split": 0,
+    "policy": "Keep explicit provenance and all sources; unresolved candidate links are not SAME_AS."
+  },
+  "checks": {
+    "sqlite_integrity": "ok",
+    "foreign_keys": "passed",
+    "all_entity_sources_mapped": true,
+    "all_original_findings_preserved": true,
+    "original_source_hashes_unchanged": true,
+    "joint_factor_groups_preserved": true,
+    "direction_negation_numeric_regressions": "passed"
+  },
+  "neo4j_import_test": "Not executed: no local Neo4j instance detected. Dry-run importer and SQLite graph checks are provided.",
+  "elapsed_seconds": 361.81,
+  "paper_metadata_preserved": true
+}

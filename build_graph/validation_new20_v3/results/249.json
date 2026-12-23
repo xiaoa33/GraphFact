@@ -1,0 +1,3920 @@
+{
+  "id": 249,
+  "claim": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+    "ranked_papers": [
+      {
+        "doc_id": 25050364,
+        "score": 1.3616190782629247,
+        "lexical_score": 30.919449517900496,
+        "entity_match_score": 43.00222726147332,
+        "title": "Interleukin-18 null mutation increases weight and food intake and reduces energy expenditure and lipid substrate utilization in high-fat diet fed mice",
+        "rank": 1
+      },
+      {
+        "doc_id": 1568684,
+        "score": 1.107543146184364,
+        "lexical_score": 32.15353170171457,
+        "entity_match_score": 11.561487031584658,
+        "title": "The Bile Acid Chenodeoxycholic Acid Increases Human Brown Adipose Tissue Activity.",
+        "rank": 2
+      },
+      {
+        "doc_id": 23369842,
+        "score": 0.9688403264726118,
+        "lexical_score": 27.693746190995547,
+        "entity_match_score": 11.561487031584658,
+        "title": "Metabolic effects of isoenergetic nutrient exchange over 24 hours in relation to obesity in women.",
+        "rank": 3
+      },
+      {
+        "doc_id": 26902591,
+        "score": 0.9369898589319643,
+        "lexical_score": 26.66964117321291,
+        "entity_match_score": 11.561487031584658,
+        "title": "A switch from white to brown fat increases energy expenditure in cancer-associated cachexia.",
+        "rank": 4
+      },
+      {
+        "doc_id": 45154987,
+        "score": 0.855472059153244,
+        "lexical_score": 24.048556013773805,
+        "entity_match_score": 11.561487031584658,
+        "title": "Glutamate mediates the function of melanocortin receptor 4 on Sim1 neurons in body weight regulation.",
+        "rank": 5
+      },
+      {
+        "doc_id": 14865329,
+        "score": 0.8070661347384009,
+        "lexical_score": 22.49213458855035,
+        "entity_match_score": 11.561487031584658,
+        "title": "Brown Fat and Browning for the Treatment of Obesity and Related Metabolic Disorders",
+        "rank": 6
+      },
+      {
+        "doc_id": 4319174,
+        "score": 0.7743642446752024,
+        "lexical_score": 21.44065332969731,
+        "entity_match_score": 11.561487031584658,
+        "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis",
+        "rank": 7
+      },
+      {
+        "doc_id": 29691654,
+        "score": 0.7491524231035804,
+        "lexical_score": 20.63000422553619,
+        "entity_match_score": 11.561487031584658,
+        "title": "Uncoupling Mitochondrial Respiration for Diabesity.",
+        "rank": 8
+      },
+      {
+        "doc_id": 597790,
+        "score": 0.7436722518947211,
+        "lexical_score": 20.453797366841307,
+        "entity_match_score": 11.561487031584658,
+        "title": "Deficiency and pharmacological stabilization of mast cells reduce diet-induced obesity and diabetes in mice",
+        "rank": 9
+      },
+      {
+        "doc_id": 13441037,
+        "score": 0.7404255326738195,
+        "lexical_score": 20.349403877445482,
+        "entity_match_score": 11.561487031584658,
+        "title": "Preventing obesity in children and adolescents.",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "597790:1": {
+        "node_id": "scifact_v1_2dad77882e:S:597790:1",
+        "doc_id": 597790,
+        "sentence_id": 1,
+        "text": "This study presents evidence that mast cells also contribute to diet-induced obesity and diabetes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "597790:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "597790:2": {
+        "node_id": "scifact_v1_2dad77882e:S:597790:2",
+        "doc_id": 597790,
+        "sentence_id": 2,
+        "text": "For example, white adipose tissue (WAT) from obese humans and mice contain more mast cells than WAT from their lean counterparts.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "597790:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "597790:3": {
+        "node_id": "scifact_v1_2dad77882e:S:597790:3",
+        "doc_id": 597790,
+        "sentence_id": 3,
+        "text": "Furthermore, in the context of mice on a Western diet, genetically induced deficiency of mast cells, or their pharmacological stabilization, reduces body weight gain and levels of inflammatory cytokines, chemokines and proteases in serum and WAT, in concert with improved glucose homeostasis and energy expenditure.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "597790/f8": [
+            "result_sentence_ids"
+          ],
+          "597790/f3": [
+            "result_sentence_ids"
+          ],
+          "597790/f5": [
+            "result_sentence_ids"
+          ],
+          "597790/f6": [
+            "result_sentence_ids"
+          ],
+          "597790/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.5601485596324004,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "597790:4": {
+        "node_id": "scifact_v1_2dad77882e:S:597790:4",
+        "doc_id": 597790,
+        "sentence_id": 4,
+        "text": "Mechanistic studies reveal that mast cells contribute to WAT and muscle angiogenesis and associated cell apoptosis and cathepsin activity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "597790:3",
+          "597790:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "597790:5": {
+        "node_id": "scifact_v1_2dad77882e:S:597790:5",
+        "doc_id": 597790,
+        "sentence_id": 5,
+        "text": "Adoptive transfer experiments of cytokine-deficient mast cells show that these cells, by producing interleukin-6 (IL-6) and interferon-gamma (IFN-gamma), contribute to mouse adipose tissue cysteine protease cathepsin expression, apoptosis and angiogenesis, thereby promoting diet-induced obesity and glucose intolerance.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "597790:3",
+          "597790:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "597790:6": {
+        "node_id": "scifact_v1_2dad77882e:S:597790:6",
+        "doc_id": 597790,
+        "sentence_id": 6,
+        "text": "Our results showing reduced obesity and diabetes in mice treated with clinically available mast cell-stabilizing agents suggest the potential of developing new therapies for these common human metabolic disorders.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.11571568200240982,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1568684:0": {
+        "node_id": "scifact_v1_2dad77882e:S:1568684:0",
+        "doc_id": 1568684,
+        "sentence_id": 0,
+        "text": "The interest in brown adipose tissue (BAT) as a target to combat metabolic disease has recently been renewed with the discovery of functional BAT in humans.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1568684:1",
+          "1568684:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1568684:1": {
+        "node_id": "scifact_v1_2dad77882e:S:1568684:1",
+        "doc_id": 1568684,
+        "sentence_id": 1,
+        "text": "In rodents, BAT can be activated by bile acids, which activate type 2 iodothyronine deiodinase (D2) in BAT via the G-coupled protein receptor TGR5, resulting in increased oxygen consumption and energy expenditure.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1568684/f3": [
+            "result_sentence_ids"
+          ],
+          "1568684/f1": [
+            "result_sentence_ids"
+          ],
+          "1568684/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1568684:2",
+          "1568684:3"
+        ],
+        "score": 0.592749079086864,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1568684:2": {
+        "node_id": "scifact_v1_2dad77882e:S:1568684:2",
+        "doc_id": 1568684,
+        "sentence_id": 2,
+        "text": "Here we examined the effects of oral supplementation of the bile acid chenodeoxycholic acid (CDCA) on human BAT activity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1568684/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1568684:1",
+          "1568684:3",
+          "1568684:4"
+        ],
+        "score": 0.25846343137295147,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1568684:3": {
+        "node_id": "scifact_v1_2dad77882e:S:1568684:3",
+        "doc_id": 1568684,
+        "sentence_id": 3,
+        "text": "Treatment of 12 healthy female subjects with CDCA for 2 days resulted in increased BAT activity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1568684/f5": [
+            "context_sentence_ids"
+          ],
+          "1568684/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1568684:1",
+          "1568684:2",
+          "1568684:4",
+          "1568684:5"
+        ],
+        "score": 0.18713364763964568,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1568684:4": {
+        "node_id": "scifact_v1_2dad77882e:S:1568684:4",
+        "doc_id": 1568684,
+        "sentence_id": 4,
+        "text": "Whole-body energy expenditure was also increased upon CDCA treatment.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1568684/f5": [
+            "result_sentence_ids"
+          ],
+          "1568684/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1568684:2",
+          "1568684:3",
+          "1568684:5",
+          "1568684:6"
+        ],
+        "score": 1.175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1568684:5": {
+        "node_id": "scifact_v1_2dad77882e:S:1568684:5",
+        "doc_id": 1568684,
+        "sentence_id": 5,
+        "text": "In vitro treatment of primary human brown adipocytes derived with CDCA or specific TGR5 agonists increased mitochondrial uncoupling and D2 expression, an effect that was absent in human primary white adipocytes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1568684/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1568684:3",
+          "1568684:4",
+          "1568684:6"
+        ],
+        "score": 0.1614415625750481,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1568684:6": {
+        "node_id": "scifact_v1_2dad77882e:S:1568684:6",
+        "doc_id": 1568684,
+        "sentence_id": 6,
+        "text": "These findings identify bile acids as a target to activate BAT in humans.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1568684/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1568684:4",
+          "1568684:5"
+        ],
+        "score": 0.32956456042460414,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4319174:0": {
+        "node_id": "scifact_v1_2dad77882e:S:4319174:0",
+        "doc_id": 4319174,
+        "sentence_id": 0,
+        "text": "All homeotherms use thermogenesis to maintain their core body temperature, ensuring that cellular functions and physiological processes can continue in cold environments.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.16326667344258278,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4319174:1": {
+        "node_id": "scifact_v1_2dad77882e:S:4319174:1",
+        "doc_id": 4319174,
+        "sentence_id": 1,
+        "text": "In the prevailing model of thermogenesis, when the hypothalamus senses cold temperatures it triggers sympathetic discharge, resulting in the release of noradrenaline in brown adipose tissue and white adipose tissue.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4319174:0"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4319174:2": {
+        "node_id": "scifact_v1_2dad77882e:S:4319174:2",
+        "doc_id": 4319174,
+        "sentence_id": 2,
+        "text": "Acting via the β(3)-adrenergic receptors, noradrenaline induces lipolysis in white adipocytes, whereas it stimulates the expression of thermogenic genes, such as PPAR-γ coactivator 1a (Ppargc1a), uncoupling protein 1 (Ucp1) and acyl-CoA synthetase long-chain family member 1 (Acsl1), in brown adipocytes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4319174:0",
+          "4319174:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4319174:3": {
+        "node_id": "scifact_v1_2dad77882e:S:4319174:3",
+        "doc_id": 4319174,
+        "sentence_id": 3,
+        "text": "However, the precise nature of all the cell types involved in this efferent loop is not well established.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4319174:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4319174:4": {
+        "node_id": "scifact_v1_2dad77882e:S:4319174:4",
+        "doc_id": 4319174,
+        "sentence_id": 4,
+        "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4319174/f9": [
+            "context_sentence_ids"
+          ],
+          "4319174/f8": [
+            "context_sentence_ids"
+          ],
+          "4319174/f6": [
+            "context_sentence_ids"
+          ],
+          "4319174/f7": [
+            "context_sentence_ids"
+          ],
+          "4319174/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4319174:6"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4319174:5": {
+        "node_id": "scifact_v1_2dad77882e:S:4319174:5",
+        "doc_id": 4319174,
+        "sentence_id": 5,
+        "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4319174:4",
+          "4319174:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4319174:6": {
+        "node_id": "scifact_v1_2dad77882e:S:4319174:6",
+        "doc_id": 4319174,
+        "sentence_id": 6,
+        "text": "Absence of alternatively activated macrophages impaired metabolic adaptations to cold, whereas administration of IL-4 increased thermogenic gene expression, fatty acid mobilization and energy expenditure, all in a macrophage-dependent manner.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4319174/f9": [
+            "result_sentence_ids"
+          ],
+          "4319174/f8": [
+            "result_sentence_ids"
+          ],
+          "4319174/f6": [
+            "result_sentence_ids"
+          ],
+          "4319174/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4319174:4"
+        ],
+        "score": 0.5586175400946182,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4319174:7": {
+        "node_id": "scifact_v1_2dad77882e:S:4319174:7",
+        "doc_id": 4319174,
+        "sentence_id": 7,
+        "text": "Thus, we have discovered a role for alternatively activated macrophages in the orchestration of an important mammalian stress response, the response to cold.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4319174:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13441037:0": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:0",
+        "doc_id": 13441037,
+        "sentence_id": 0,
+        "text": "In this review, we address the natural history of obesity in children, the most promising family- and school-based approaches to the prevention of obesity, and the barriers and opportunities associated with secondary prevention.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13441037:1": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:1",
+        "doc_id": 13441037,
+        "sentence_id": 1,
+        "text": "In childhood, the most important periods of risk appear to be the periods of adiposity rebound and adolescence.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13441037:2": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:2",
+        "doc_id": 13441037,
+        "sentence_id": 2,
+        "text": "Caution regarding the period of adiposity rebound is still warranted, because it is not yet clear that early rebound is attributable to changes in body fat.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:4"
+        ],
+        "score": 0.14745538506796685,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13441037:3": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:3",
+        "doc_id": 13441037,
+        "sentence_id": 3,
+        "text": "Families and schools represent the most important foci for preventive efforts in children and adolescents.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:2",
+          "13441037:4",
+          "13441037:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13441037:4": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:4",
+        "doc_id": 13441037,
+        "sentence_id": 4,
+        "text": "One productive approach is to proceed from an examination of factors that affect energy balance to the identification of more proximal influences on those factors.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13441037/f7": [
+            "context_sentence_ids"
+          ],
+          "13441037/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:2",
+          "13441037:5",
+          "13441037:6"
+        ],
+        "score": 0.1676577628791175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13441037:5": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:5",
+        "doc_id": 13441037,
+        "sentence_id": 5,
+        "text": "This approach may help to narrow the strategies necessary to prevent or treat childhood obesity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13441037/f7": [
+            "context_sentence_ids"
+          ],
+          "13441037/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:4",
+          "13441037:6",
+          "13441037:7"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13441037:6": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:6",
+        "doc_id": 13441037,
+        "sentence_id": 6,
+        "text": "For example, television viewing affects both energy intake and energy expenditure, and therefore represents a logical target for interventions.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13441037/f6": [
+            "result_sentence_ids"
+          ],
+          "13441037/f7": [
+            "result_sentence_ids"
+          ],
+          "13441037/f5": [
+            "result_sentence_ids"
+          ],
+          "13441037/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:4",
+          "13441037:5",
+          "13441037:7"
+        ],
+        "score": 0.5621320775247879,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13441037:7": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:7",
+        "doc_id": 13441037,
+        "sentence_id": 7,
+        "text": "Anticipatory guidance by pediatricians may offer an effective mechanism by which to change parental attitudes and practices regarding television viewing.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13441037/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:5",
+          "13441037:6"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13441037:8": {
+        "node_id": "scifact_v1_2dad77882e:S:13441037:8",
+        "doc_id": 13441037,
+        "sentence_id": 8,
+        "text": "A similar process is used to emphasize the potential influence of school-based interventions directed at changes in food choices and sedentary behavior.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13441037:6",
+          "13441037:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14865329:0": {
+        "node_id": "scifact_v1_2dad77882e:S:14865329:0",
+        "doc_id": 14865329,
+        "sentence_id": 0,
+        "text": "Brown fat is a specialized fat depot that can increase energy expenditure and produce heat.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14865329/f1": [
+            "result_sentence_ids"
+          ],
+          "14865329/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14865329:2"
+        ],
+        "score": 0.5464412009490384,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14865329:1": {
+        "node_id": "scifact_v1_2dad77882e:S:14865329:1",
+        "doc_id": 14865329,
+        "sentence_id": 1,
+        "text": "After the recent discovery of the presence of active brown fat in human adults and novel transcription factors controlling brown adipocyte differentiation, the field of the study of brown fat has gained great interest and is rapidly growing.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14865329:0",
+          "14865329:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14865329:2": {
+        "node_id": "scifact_v1_2dad77882e:S:14865329:2",
+        "doc_id": 14865329,
+        "sentence_id": 2,
+        "text": "Brown fat expansion and/or activation results in increased energy expenditure and a negative energy balance in mice and limits weight gain.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14865329/f4": [
+            "result_sentence_ids"
+          ],
+          "14865329/f5": [
+            "result_sentence_ids"
+          ],
+          "14865329/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14865329:0"
+        ],
+        "score": 0.5522304769073645,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14865329:3": {
+        "node_id": "scifact_v1_2dad77882e:S:14865329:3",
+        "doc_id": 14865329,
+        "sentence_id": 3,
+        "text": "Brown fat is also able to utilize blood glucose and lipid and results in improved glucose metabolism and blood lipid independent of weight loss.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14865329:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14865329:4": {
+        "node_id": "scifact_v1_2dad77882e:S:14865329:4",
+        "doc_id": 14865329,
+        "sentence_id": 4,
+        "text": "Prolonged cold exposure and beta adrenergic agonists can induce browning of white adipose tissue.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14865329:2",
+          "14865329:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14865329:5": {
+        "node_id": "scifact_v1_2dad77882e:S:14865329:5",
+        "doc_id": 14865329,
+        "sentence_id": 5,
+        "text": "The inducible brown adipocyte, beige adipocyte evolving by thermogenic activation of white adipose tissue have different origin and molecular signature from classical brown adipocytes but share the characteristics of high mitochondria content, UCP1 expression and thermogenic capacity when activated.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14865329:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14865329:6": {
+        "node_id": "scifact_v1_2dad77882e:S:14865329:6",
+        "doc_id": 14865329,
+        "sentence_id": 6,
+        "text": "Increasing browning may also be an efficient way to increase whole brown fat activity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.23032412998384047,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14865329:7": {
+        "node_id": "scifact_v1_2dad77882e:S:14865329:7",
+        "doc_id": 14865329,
+        "sentence_id": 7,
+        "text": "Recent human studies have shown possibilities that findings in mice can be reproduced in human, making brown fat a good candidate organ to treat obesity and its related disorders.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14865329:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23369842:0": {
+        "node_id": "scifact_v1_2dad77882e:S:23369842:0",
+        "doc_id": 23369842,
+        "sentence_id": 0,
+        "text": "Twenty-four hour whole body indirect calorimetry has been used to study the effects of feeding, during a sedentary test day, isoenergetic diets which varied in fat (3 or 40 per cent of total energy) and carbohydrate (82 or 45 per cent) content.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23369842/f1": [
+            "context_sentence_ids"
+          ],
+          "23369842/f2": [
+            "context_sentence_ids"
+          ],
+          "23369842/f6": [
+            "context_sentence_ids"
+          ],
+          "23369842/f7": [
+            "context_sentence_ids"
+          ],
+          "23369842/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23369842:1",
+          "23369842:2"
+        ],
+        "score": 0.39903686780011544,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23369842:1": {
+        "node_id": "scifact_v1_2dad77882e:S:23369842:1",
+        "doc_id": 23369842,
+        "sentence_id": 1,
+        "text": "Three groups of women were studied: lean, obese and 'post-obese' after slimming.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23369842/f1": [
+            "context_sentence_ids"
+          ],
+          "23369842/f2": [
+            "context_sentence_ids"
+          ],
+          "23369842/f6": [
+            "context_sentence_ids"
+          ],
+          "23369842/f7": [
+            "context_sentence_ids"
+          ],
+          "23369842/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23369842:0",
+          "23369842:2",
+          "23369842:3"
+        ],
+        "score": 0.049999999999999996,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23369842:2": {
+        "node_id": "scifact_v1_2dad77882e:S:23369842:2",
+        "doc_id": 23369842,
+        "sentence_id": 2,
+        "text": "Energy expenditure was greater in absolute terms in the obese women.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23369842/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23369842:0",
+          "23369842:1",
+          "23369842:3",
+          "23369842:4"
+        ],
+        "score": 0.6085172016825176,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23369842:3": {
+        "node_id": "scifact_v1_2dad77882e:S:23369842:3",
+        "doc_id": 23369842,
+        "sentence_id": 3,
+        "text": "Twenty-four hour energy expenditure was lower by only 3-7 per cent when fasting compared to that when fed to achieve energy balance.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23369842/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23369842:1",
+          "23369842:2",
+          "23369842:4",
+          "23369842:5"
+        ],
+        "score": 0.5649513832116444,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23369842:4": {
+        "node_id": "scifact_v1_2dad77882e:S:23369842:4",
+        "doc_id": 23369842,
+        "sentence_id": 4,
+        "text": "There were no large differences in energy expenditure between the two diets or between the groups but the thermogenic effect of the high carbohydrate diet was significantly greater than that of the high fat diet (5.8 vs 3.5 per cent of energy expenditure: P less than 0.01).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23369842/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23369842:2",
+          "23369842:3",
+          "23369842:5",
+          "23369842:6"
+        ],
+        "score": 0.5256981473397101,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23369842:5": {
+        "node_id": "scifact_v1_2dad77882e:S:23369842:5",
+        "doc_id": 23369842,
+        "sentence_id": 5,
+        "text": "The post-obese tended to have lower energy expenditure per kg FFM than controls when fasting and when high-fat fed, but this pattern was not shown by the obese.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23369842/f6": [
+            "result_sentence_ids"
+          ],
+          "23369842/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23369842:3",
+          "23369842:4",
+          "23369842:6"
+        ],
+        "score": 0.4733826914189192,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23369842:6": {
+        "node_id": "scifact_v1_2dad77882e:S:23369842:6",
+        "doc_id": 23369842,
+        "sentence_id": 6,
+        "text": "Sleeping energy expenditure was particularly low in the post-obese group when high-fat fed.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23369842:4",
+          "23369842:5"
+        ],
+        "score": 0.47144120094903835,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23369842:7": {
+        "node_id": "scifact_v1_2dad77882e:S:23369842:7",
+        "doc_id": 23369842,
+        "sentence_id": 7,
+        "text": "Dirunal variations in RQ appear to show more marked rise in morning RQ from the nocturnal minimum in the obese and post-obese, which might be evidence for an energy-saving mechanism through greater availability of stored dietary carbohydrate.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23369842:5",
+          "23369842:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25050364:0": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:0",
+        "doc_id": 25050364,
+        "sentence_id": 0,
+        "text": "OBJECTIVE The proinflammatory cytokine interleukin-18 (IL-18) putatively modulates food intake and energy metabolism, but the effects of IL-18 in high-fat diet fed animals are unknown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25050364:1": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:1",
+        "doc_id": 25050364,
+        "sentence_id": 1,
+        "text": "Whether IL-18 alters basal metabolic rate or metabolic processes of living is unknown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:2",
+          "25050364:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25050364:2": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:2",
+        "doc_id": 25050364,
+        "sentence_id": 2,
+        "text": "Here, we tested the hypothesis that IL-18 modulates weight gain, energy intake, whole-body energy expenditure, and utilization of lipid as a fuel substrate in high-fat diet fed mice.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:3",
+          "25050364:4"
+        ],
+        "score": 0.8107292800243162,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25050364:3": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:3",
+        "doc_id": 25050364,
+        "sentence_id": 3,
+        "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25050364/f5": [
+            "context_sentence_ids"
+          ],
+          "25050364/f7": [
+            "context_sentence_ids"
+          ],
+          "25050364/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:2",
+          "25050364:4",
+          "25050364:5"
+        ],
+        "score": 0.3978465759776073,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25050364:4": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:4",
+        "doc_id": 25050364,
+        "sentence_id": 4,
+        "text": "RESULTS Chow-reared IL-18 knockout mice were overweight at 6 months of age and then gained excess weight on both low-fat and high-fat diets, ate more high-fat diet, and showed reduced whole-body energy expenditure and increased respiratory exchange ratios.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25050364/f5": [
+            "result_sentence_ids"
+          ],
+          "25050364/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:2",
+          "25050364:3",
+          "25050364:5",
+          "25050364:6"
+        ],
+        "score": 0.8633925880271662,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "25050364:5": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:5",
+        "doc_id": 25050364,
+        "sentence_id": 5,
+        "text": "Reductions in energy expenditure of IL-18 knockout mice were seen across fasting vs. feeding conditions, low- vs. high-fat diets, high vs. low levels of physical activity and times of day, suggesting actions on basal metabolic rate.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25050364/f5": [
+            "result_sentence_ids"
+          ],
+          "25050364/f13": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:3",
+          "25050364:4",
+          "25050364:6"
+        ],
+        "score": 0.5417085904633023,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25050364:6": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:6",
+        "doc_id": 25050364,
+        "sentence_id": 6,
+        "text": "The circadian amplitude of energy expenditure, but not respiratory exchange ratio, food intake, or motor activity, also was blunted in IL-18 knockout mice.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25050364/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:4",
+          "25050364:5",
+          "25050364:8"
+        ],
+        "score": 0.612773066267634,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25050364:7": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:7",
+        "doc_id": 25050364,
+        "sentence_id": 7,
+        "text": "Central IL-18 administration reduced high-fat diet intake in wildtype mice, but not in mice lacking the IL-18 receptor.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:5",
+          "25050364:6",
+          "25050364:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25050364:8": {
+        "node_id": "scifact_v1_2dad77882e:S:25050364:8",
+        "doc_id": 25050364,
+        "sentence_id": 8,
+        "text": "CONCLUSION The loss-of-function results support the hypothesis that endogenous IL-18 suppresses appetite and promote energy expenditure and lipid fuel substrate utilization not only during sickness, but also in healthy adults consuming high-fat diets.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25050364/f15": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25050364:6"
+        ],
+        "score": 0.6258481906991831,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "26902591:0": {
+        "node_id": "scifact_v1_2dad77882e:S:26902591:0",
+        "doc_id": 26902591,
+        "sentence_id": 0,
+        "text": "Cancer-associated cachexia (CAC) is a wasting syndrome characterized by systemic inflammation, body weight loss, atrophy of white adipose tissue (WAT) and skeletal muscle.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26902591:2"
+        ],
+        "score": 0.17448626693210909,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "26902591:1": {
+        "node_id": "scifact_v1_2dad77882e:S:26902591:1",
+        "doc_id": 26902591,
+        "sentence_id": 1,
+        "text": "Limited therapeutic options are available and the underlying mechanisms are poorly defined.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26902591:0",
+          "26902591:2",
+          "26902591:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "26902591:2": {
+        "node_id": "scifact_v1_2dad77882e:S:26902591:2",
+        "doc_id": 26902591,
+        "sentence_id": 2,
+        "text": "Here we show that a phenotypic switch from WAT to brown fat, a phenomenon termed WAT browning, takes place in the initial stages of CAC, before skeletal muscle atrophy.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26902591/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26902591:0",
+          "26902591:3",
+          "26902591:4"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "26902591:3": {
+        "node_id": "scifact_v1_2dad77882e:S:26902591:3",
+        "doc_id": 26902591,
+        "sentence_id": 3,
+        "text": "WAT browning is associated with increased expression of uncoupling protein 1 (UCP1), which uncouples mitochondrial respiration toward thermogenesis instead of ATP synthesis, leading to increased lipid mobilization and energy expenditure in cachectic mice.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26902591/f6": [
+            "result_sentence_ids"
+          ],
+          "26902591/f11": [
+            "context_sentence_ids"
+          ],
+          "26902591/f4": [
+            "result_sentence_ids"
+          ],
+          "26902591/f3": [
+            "result_sentence_ids"
+          ],
+          "26902591/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26902591:2",
+          "26902591:4",
+          "26902591:5"
+        ],
+        "score": 0.44650327138875645,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "26902591:4": {
+        "node_id": "scifact_v1_2dad77882e:S:26902591:4",
+        "doc_id": 26902591,
+        "sentence_id": 4,
+        "text": "Chronic inflammation and the cytokine interleukin-6 increase UCP1 expression in WAT, and treatments that reduce inflammation or β-adrenergic blockade reduce WAT browning and ameliorate the severity of cachexia.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26902591/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26902591:2",
+          "26902591:3",
+          "26902591:5",
+          "26902591:6"
+        ],
+        "score": 0.26859406880266334,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "26902591:5": {
+        "node_id": "scifact_v1_2dad77882e:S:26902591:5",
+        "doc_id": 26902591,
+        "sentence_id": 5,
+        "text": "Importantly, UCP1 staining is observed in WAT from CAC patients.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26902591/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26902591:3",
+          "26902591:4",
+          "26902591:6"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "26902591:6": {
+        "node_id": "scifact_v1_2dad77882e:S:26902591:6",
+        "doc_id": 26902591,
+        "sentence_id": 6,
+        "text": "Thus, inhibition of WAT browning represents a promising approach to ameliorate cachexia in cancer patients.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26902591/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26902591:4",
+          "26902591:5"
+        ],
+        "score": 0.1375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29691654:0": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:0",
+        "doc_id": 29691654,
+        "sentence_id": 0,
+        "text": "Until recently, the mechanism of adaptive thermogenesis was ascribed to the expression of uncoupling protein 1 (UCP1) in brown and beige adipocytes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29691654:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "29691654:1": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:1",
+        "doc_id": 29691654,
+        "sentence_id": 1,
+        "text": "UCP1 is known to catalyze a proton leak of the inner mitochondrial membrane, resulting in uncoupled oxidative metabolism with no production of adenosine triphosphate and increased energy expenditure.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29691654/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.4524862689477953,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29691654:2": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:2",
+        "doc_id": 29691654,
+        "sentence_id": 2,
+        "text": "Thus increasing brown and beige adipose tissue with augmented UCP1 expression is a viable target for obesity-related disorders.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29691654:1",
+          "29691654:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "29691654:3": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:3",
+        "doc_id": 29691654,
+        "sentence_id": 3,
+        "text": "Recent work demonstrates an UCP1-independent pathway to uncouple mitochondrial respiration.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29691654:1",
+          "29691654:4",
+          "29691654:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "29691654:4": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:4",
+        "doc_id": 29691654,
+        "sentence_id": 4,
+        "text": "A secreted enzyme, PM20D1, enriched in UCP1+ adipocytes, exhibits catalytic and hydrolytic activity to reversibly form N-acyl amino acids.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29691654:5",
+          "29691654:6"
+        ],
+        "score": 0.15345050143822542,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29691654:5": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:5",
+        "doc_id": 29691654,
+        "sentence_id": 5,
+        "text": "N-acyl amino acids act as endogenous uncouplers of mitochondrial respiration at physiological concentrations.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29691654:4",
+          "29691654:6",
+          "29691654:7"
+        ],
+        "score": 0.17012554612440808,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29691654:6": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:6",
+        "doc_id": 29691654,
+        "sentence_id": 6,
+        "text": "Administration of PM20D1 or its products, N-acyl amino acids, to diet-induced obese mice improves glucose tolerance by increasing energy expenditure.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29691654/f9": [
+            "result_sentence_ids"
+          ],
+          "29691654/f8": [
+            "result_sentence_ids"
+          ],
+          "29691654/f10": [
+            "context_sentence_ids"
+          ],
+          "29691654/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29691654:4",
+          "29691654:5",
+          "29691654:7"
+        ],
+        "score": 0.6178771124843863,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29691654:7": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:7",
+        "doc_id": 29691654,
+        "sentence_id": 7,
+        "text": "In short-term studies, treated animals exhibit no toxicity while experiencing 10% weight loss primarily of adipose tissue.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29691654/f10": [
+            "result_sentence_ids"
+          ],
+          "29691654/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29691654:5",
+          "29691654:6"
+        ],
+        "score": 0.11875000000000001,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29691654:8": {
+        "node_id": "scifact_v1_2dad77882e:S:29691654:8",
+        "doc_id": 29691654,
+        "sentence_id": 8,
+        "text": "Further study of this metabolic pathway may identify novel therapies for diabesity, the disease state associated with diabetes and obesity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29691654:6",
+          "29691654:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "45154987:0": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:0",
+        "doc_id": 45154987,
+        "sentence_id": 0,
+        "text": "The melanocortin receptor 4 (MC4R) is a well-established mediator of body weight homeostasis.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.19524961287485898,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45154987:1": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:1",
+        "doc_id": 45154987,
+        "sentence_id": 1,
+        "text": "However, the neurotransmitter(s) that mediate MC4R function remain largely unknown; as a result, little is known about the second-order neurons of the MC4R neural pathway.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45154987:0",
+          "45154987:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "45154987:2": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:2",
+        "doc_id": 45154987,
+        "sentence_id": 2,
+        "text": "Single-minded 1 (Sim1)-expressing brain regions, which include the paraventricular nucleus of hypothalamus (PVH), represent key brain sites that mediate melanocortin action.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45154987:0",
+          "45154987:3",
+          "45154987:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "45154987:3": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:3",
+        "doc_id": 45154987,
+        "sentence_id": 3,
+        "text": "We conditionally restored MC4R expression in Sim1 neurons in the background of Mc4r-null mice.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45154987/f9": [
+            "context_sentence_ids"
+          ],
+          "45154987/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45154987:4",
+          "45154987:5"
+        ],
+        "score": 0.03,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45154987:4": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:4",
+        "doc_id": 45154987,
+        "sentence_id": 4,
+        "text": "The restoration dramatically reduced obesity in Mc4r-null mice.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45154987/f9": [
+            "context_sentence_ids"
+          ],
+          "45154987/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45154987:3",
+          "45154987:5",
+          "45154987:6"
+        ],
+        "score": 0.1769011846400261,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45154987:5": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:5",
+        "doc_id": 45154987,
+        "sentence_id": 5,
+        "text": "The anti-obesity effect was completely reversed by selective disruption of glutamate release from those same Sim1 neurons.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45154987/f9": [
+            "context_sentence_ids"
+          ],
+          "45154987/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45154987:3",
+          "45154987:4",
+          "45154987:6",
+          "45154987:7"
+        ],
+        "score": 0.03,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45154987:6": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:6",
+        "doc_id": 45154987,
+        "sentence_id": 6,
+        "text": "The reversal was caused by lower energy expenditure and hyperphagia.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45154987/f9": [
+            "context_sentence_ids"
+          ],
+          "45154987/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45154987:4",
+          "45154987:5",
+          "45154987:7",
+          "45154987:8"
+        ],
+        "score": 0.5988284163121759,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45154987:7": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:7",
+        "doc_id": 45154987,
+        "sentence_id": 7,
+        "text": "Corroboratively, selective disruption of glutamate release from adult PVH neurons led to rapid obesity development via reduced energy expenditure and hyperphagia.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45154987/f6": [
+            "result_sentence_ids"
+          ],
+          "45154987/f7": [
+            "result_sentence_ids"
+          ],
+          "45154987/f9": [
+            "context_sentence_ids"
+          ],
+          "45154987/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45154987:5",
+          "45154987:6",
+          "45154987:8"
+        ],
+        "score": 0.6209738919315138,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45154987:8": {
+        "node_id": "scifact_v1_2dad77882e:S:45154987:8",
+        "doc_id": 45154987,
+        "sentence_id": 8,
+        "text": "Thus, this study establishes glutamate as the primary neurotransmitter that mediates MC4Rs on Sim1 neurons in body weight regulation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45154987/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45154987:6",
+          "45154987:7"
+        ],
+        "score": 0.2797964278374948,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      }
+    },
+    "context": {
+      "claim": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+      "papers": [
+        {
+          "doc_id": 25050364,
+          "title": "Interleukin-18 null mutation increases weight and food intake and reduces energy expenditure and lipid substrate utilization in high-fat diet fed mice",
+          "rank": 1
+        },
+        {
+          "doc_id": 1568684,
+          "title": "The Bile Acid Chenodeoxycholic Acid Increases Human Brown Adipose Tissue Activity.",
+          "rank": 2
+        },
+        {
+          "doc_id": 23369842,
+          "title": "Metabolic effects of isoenergetic nutrient exchange over 24 hours in relation to obesity in women.",
+          "rank": 3
+        },
+        {
+          "doc_id": 26902591,
+          "title": "A switch from white to brown fat increases energy expenditure in cancer-associated cachexia.",
+          "rank": 4
+        },
+        {
+          "doc_id": 45154987,
+          "title": "Glutamate mediates the function of melanocortin receptor 4 on Sim1 neurons in body weight regulation.",
+          "rank": 5
+        },
+        {
+          "doc_id": 14865329,
+          "title": "Brown Fat and Browning for the Treatment of Obesity and Related Metabolic Disorders",
+          "rank": 6
+        },
+        {
+          "doc_id": 4319174,
+          "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis",
+          "rank": 7
+        },
+        {
+          "doc_id": 29691654,
+          "title": "Uncoupling Mitochondrial Respiration for Diabesity.",
+          "rank": 8
+        },
+        {
+          "doc_id": 597790,
+          "title": "Deficiency and pharmacological stabilization of mast cells reduce diet-induced obesity and diabetes in mice",
+          "rank": 9
+        },
+        {
+          "doc_id": 13441037,
+          "title": "Preventing obesity in children and adolescents.",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "25050364:2": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:2",
+          "doc_id": 25050364,
+          "sentence_id": 2,
+          "text": "Here, we tested the hypothesis that IL-18 modulates weight gain, energy intake, whole-body energy expenditure, and utilization of lipid as a fuel substrate in high-fat diet fed mice.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25050364:3": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:3",
+          "doc_id": 25050364,
+          "sentence_id": 3,
+          "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25050364/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25050364:4": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:4",
+          "doc_id": 25050364,
+          "sentence_id": 4,
+          "text": "RESULTS Chow-reared IL-18 knockout mice were overweight at 6 months of age and then gained excess weight on both low-fat and high-fat diets, ate more high-fat diet, and showed reduced whole-body energy expenditure and increased respiratory exchange ratios.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25050364/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25050364:5": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:5",
+          "doc_id": 25050364,
+          "sentence_id": 5,
+          "text": "Reductions in energy expenditure of IL-18 knockout mice were seen across fasting vs. feeding conditions, low- vs. high-fat diets, high vs. low levels of physical activity and times of day, suggesting actions on basal metabolic rate.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25050364/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25050364:6": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:6",
+          "doc_id": 25050364,
+          "sentence_id": 6,
+          "text": "The circadian amplitude of energy expenditure, but not respiratory exchange ratio, food intake, or motor activity, also was blunted in IL-18 knockout mice.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1568684:2": {
+          "node_id": "scifact_v1_2dad77882e:S:1568684:2",
+          "doc_id": 1568684,
+          "sentence_id": 2,
+          "text": "Here we examined the effects of oral supplementation of the bile acid chenodeoxycholic acid (CDCA) on human BAT activity.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1568684/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1568684:3": {
+          "node_id": "scifact_v1_2dad77882e:S:1568684:3",
+          "doc_id": 1568684,
+          "sentence_id": 3,
+          "text": "Treatment of 12 healthy female subjects with CDCA for 2 days resulted in increased BAT activity.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1568684/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1568684:4": {
+          "node_id": "scifact_v1_2dad77882e:S:1568684:4",
+          "doc_id": 1568684,
+          "sentence_id": 4,
+          "text": "Whole-body energy expenditure was also increased upon CDCA treatment.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1568684/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1568684:5": {
+          "node_id": "scifact_v1_2dad77882e:S:1568684:5",
+          "doc_id": 1568684,
+          "sentence_id": 5,
+          "text": "In vitro treatment of primary human brown adipocytes derived with CDCA or specific TGR5 agonists increased mitochondrial uncoupling and D2 expression, an effect that was absent in human primary white adipocytes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1568684:6": {
+          "node_id": "scifact_v1_2dad77882e:S:1568684:6",
+          "doc_id": 1568684,
+          "sentence_id": 6,
+          "text": "These findings identify bile acids as a target to activate BAT in humans.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23369842:0": {
+          "node_id": "scifact_v1_2dad77882e:S:23369842:0",
+          "doc_id": 23369842,
+          "sentence_id": 0,
+          "text": "Twenty-four hour whole body indirect calorimetry has been used to study the effects of feeding, during a sedentary test day, isoenergetic diets which varied in fat (3 or 40 per cent of total energy) and carbohydrate (82 or 45 per cent) content.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23369842/f1": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23369842:1": {
+          "node_id": "scifact_v1_2dad77882e:S:23369842:1",
+          "doc_id": 23369842,
+          "sentence_id": 1,
+          "text": "Three groups of women were studied: lean, obese and 'post-obese' after slimming.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23369842/f1": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23369842:2": {
+          "node_id": "scifact_v1_2dad77882e:S:23369842:2",
+          "doc_id": 23369842,
+          "sentence_id": 2,
+          "text": "Energy expenditure was greater in absolute terms in the obese women.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23369842/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23369842:3": {
+          "node_id": "scifact_v1_2dad77882e:S:23369842:3",
+          "doc_id": 23369842,
+          "sentence_id": 3,
+          "text": "Twenty-four hour energy expenditure was lower by only 3-7 per cent when fasting compared to that when fed to achieve energy balance.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23369842:4": {
+          "node_id": "scifact_v1_2dad77882e:S:23369842:4",
+          "doc_id": 23369842,
+          "sentence_id": 4,
+          "text": "There were no large differences in energy expenditure between the two diets or between the groups but the thermogenic effect of the high carbohydrate diet was significantly greater than that of the high fat diet (5.8 vs 3.5 per cent of energy expenditure: P less than 0.01).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26902591:1": {
+          "node_id": "scifact_v1_2dad77882e:S:26902591:1",
+          "doc_id": 26902591,
+          "sentence_id": 1,
+          "text": "Limited therapeutic options are available and the underlying mechanisms are poorly defined.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26902591:2": {
+          "node_id": "scifact_v1_2dad77882e:S:26902591:2",
+          "doc_id": 26902591,
+          "sentence_id": 2,
+          "text": "Here we show that a phenotypic switch from WAT to brown fat, a phenomenon termed WAT browning, takes place in the initial stages of CAC, before skeletal muscle atrophy.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26902591:3": {
+          "node_id": "scifact_v1_2dad77882e:S:26902591:3",
+          "doc_id": 26902591,
+          "sentence_id": 3,
+          "text": "WAT browning is associated with increased expression of uncoupling protein 1 (UCP1), which uncouples mitochondrial respiration toward thermogenesis instead of ATP synthesis, leading to increased lipid mobilization and energy expenditure in cachectic mice.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "26902591/f6": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26902591:4": {
+          "node_id": "scifact_v1_2dad77882e:S:26902591:4",
+          "doc_id": 26902591,
+          "sentence_id": 4,
+          "text": "Chronic inflammation and the cytokine interleukin-6 increase UCP1 expression in WAT, and treatments that reduce inflammation or β-adrenergic blockade reduce WAT browning and ameliorate the severity of cachexia.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26902591:5": {
+          "node_id": "scifact_v1_2dad77882e:S:26902591:5",
+          "doc_id": 26902591,
+          "sentence_id": 5,
+          "text": "Importantly, UCP1 staining is observed in WAT from CAC patients.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45154987:5": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:5",
+          "doc_id": 45154987,
+          "sentence_id": 5,
+          "text": "The anti-obesity effect was completely reversed by selective disruption of glutamate release from those same Sim1 neurons.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45154987:6": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:6",
+          "doc_id": 45154987,
+          "sentence_id": 6,
+          "text": "The reversal was caused by lower energy expenditure and hyperphagia.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45154987:7": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:7",
+          "doc_id": 45154987,
+          "sentence_id": 7,
+          "text": "Corroboratively, selective disruption of glutamate release from adult PVH neurons led to rapid obesity development via reduced energy expenditure and hyperphagia.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "45154987/f6": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45154987:8": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:8",
+          "doc_id": 45154987,
+          "sentence_id": 8,
+          "text": "Thus, this study establishes glutamate as the primary neurotransmitter that mediates MC4Rs on Sim1 neurons in body weight regulation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14865329:0": {
+          "node_id": "scifact_v1_2dad77882e:S:14865329:0",
+          "doc_id": 14865329,
+          "sentence_id": 0,
+          "text": "Brown fat is a specialized fat depot that can increase energy expenditure and produce heat.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "14865329/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14865329:1": {
+          "node_id": "scifact_v1_2dad77882e:S:14865329:1",
+          "doc_id": 14865329,
+          "sentence_id": 1,
+          "text": "After the recent discovery of the presence of active brown fat in human adults and novel transcription factors controlling brown adipocyte differentiation, the field of the study of brown fat has gained great interest and is rapidly growing.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14865329:2": {
+          "node_id": "scifact_v1_2dad77882e:S:14865329:2",
+          "doc_id": 14865329,
+          "sentence_id": 2,
+          "text": "Brown fat expansion and/or activation results in increased energy expenditure and a negative energy balance in mice and limits weight gain.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14865329:3": {
+          "node_id": "scifact_v1_2dad77882e:S:14865329:3",
+          "doc_id": 14865329,
+          "sentence_id": 3,
+          "text": "Brown fat is also able to utilize blood glucose and lipid and results in improved glucose metabolism and blood lipid independent of weight loss.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14865329:4": {
+          "node_id": "scifact_v1_2dad77882e:S:14865329:4",
+          "doc_id": 14865329,
+          "sentence_id": 4,
+          "text": "Prolonged cold exposure and beta adrenergic agonists can induce browning of white adipose tissue.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4319174:4": {
+          "node_id": "scifact_v1_2dad77882e:S:4319174:4",
+          "doc_id": 4319174,
+          "sentence_id": 4,
+          "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4319174/f9": [
+              "context_sentence_ids"
+            ],
+            "4319174/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4319174:5": {
+          "node_id": "scifact_v1_2dad77882e:S:4319174:5",
+          "doc_id": 4319174,
+          "sentence_id": 5,
+          "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4319174:6": {
+          "node_id": "scifact_v1_2dad77882e:S:4319174:6",
+          "doc_id": 4319174,
+          "sentence_id": 6,
+          "text": "Absence of alternatively activated macrophages impaired metabolic adaptations to cold, whereas administration of IL-4 increased thermogenic gene expression, fatty acid mobilization and energy expenditure, all in a macrophage-dependent manner.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4319174/f9": [
+              "result_sentence_ids"
+            ],
+            "4319174/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4319174:7": {
+          "node_id": "scifact_v1_2dad77882e:S:4319174:7",
+          "doc_id": 4319174,
+          "sentence_id": 7,
+          "text": "Thus, we have discovered a role for alternatively activated macrophages in the orchestration of an important mammalian stress response, the response to cold.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29691654:4": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:4",
+          "doc_id": 29691654,
+          "sentence_id": 4,
+          "text": "A secreted enzyme, PM20D1, enriched in UCP1+ adipocytes, exhibits catalytic and hydrolytic activity to reversibly form N-acyl amino acids.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29691654:5": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:5",
+          "doc_id": 29691654,
+          "sentence_id": 5,
+          "text": "N-acyl amino acids act as endogenous uncouplers of mitochondrial respiration at physiological concentrations.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29691654:6": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:6",
+          "doc_id": 29691654,
+          "sentence_id": 6,
+          "text": "Administration of PM20D1 or its products, N-acyl amino acids, to diet-induced obese mice improves glucose tolerance by increasing energy expenditure.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "29691654/f9": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29691654:7": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:7",
+          "doc_id": 29691654,
+          "sentence_id": 7,
+          "text": "In short-term studies, treated animals exhibit no toxicity while experiencing 10% weight loss primarily of adipose tissue.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29691654:8": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:8",
+          "doc_id": 29691654,
+          "sentence_id": 8,
+          "text": "Further study of this metabolic pathway may identify novel therapies for diabesity, the disease state associated with diabetes and obesity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "597790:1": {
+          "node_id": "scifact_v1_2dad77882e:S:597790:1",
+          "doc_id": 597790,
+          "sentence_id": 1,
+          "text": "This study presents evidence that mast cells also contribute to diet-induced obesity and diabetes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "597790:2": {
+          "node_id": "scifact_v1_2dad77882e:S:597790:2",
+          "doc_id": 597790,
+          "sentence_id": 2,
+          "text": "For example, white adipose tissue (WAT) from obese humans and mice contain more mast cells than WAT from their lean counterparts.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "597790:3": {
+          "node_id": "scifact_v1_2dad77882e:S:597790:3",
+          "doc_id": 597790,
+          "sentence_id": 3,
+          "text": "Furthermore, in the context of mice on a Western diet, genetically induced deficiency of mast cells, or their pharmacological stabilization, reduces body weight gain and levels of inflammatory cytokines, chemokines and proteases in serum and WAT, in concert with improved glucose homeostasis and energy expenditure.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "597790/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "597790:4": {
+          "node_id": "scifact_v1_2dad77882e:S:597790:4",
+          "doc_id": 597790,
+          "sentence_id": 4,
+          "text": "Mechanistic studies reveal that mast cells contribute to WAT and muscle angiogenesis and associated cell apoptosis and cathepsin activity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "597790:5": {
+          "node_id": "scifact_v1_2dad77882e:S:597790:5",
+          "doc_id": 597790,
+          "sentence_id": 5,
+          "text": "Adoptive transfer experiments of cytokine-deficient mast cells show that these cells, by producing interleukin-6 (IL-6) and interferon-gamma (IFN-gamma), contribute to mouse adipose tissue cysteine protease cathepsin expression, apoptosis and angiogenesis, thereby promoting diet-induced obesity and glucose intolerance.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:4": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:4",
+          "doc_id": 13441037,
+          "sentence_id": 4,
+          "text": "One productive approach is to proceed from an examination of factors that affect energy balance to the identification of more proximal influences on those factors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:5": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:5",
+          "doc_id": 13441037,
+          "sentence_id": 5,
+          "text": "This approach may help to narrow the strategies necessary to prevent or treat childhood obesity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:6": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:6",
+          "doc_id": 13441037,
+          "sentence_id": 6,
+          "text": "For example, television viewing affects both energy intake and energy expenditure, and therefore represents a logical target for interventions.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "13441037/f6": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:7": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:7",
+          "doc_id": 13441037,
+          "sentence_id": 7,
+          "text": "Anticipatory guidance by pediatricians may offer an effective mechanism by which to change parental attitudes and practices regarding television viewing.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:8": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:8",
+          "doc_id": 13441037,
+          "sentence_id": 8,
+          "text": "A similar process is used to emphasize the potential influence of school-based interventions directed at changes in food choices and sedentary behavior.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25050364:0": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:0",
+          "doc_id": 25050364,
+          "sentence_id": 0,
+          "text": "OBJECTIVE The proinflammatory cytokine interleukin-18 (IL-18) putatively modulates food intake and energy metabolism, but the effects of IL-18 in high-fat diet fed animals are unknown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25050364:1": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:1",
+          "doc_id": 25050364,
+          "sentence_id": 1,
+          "text": "Whether IL-18 alters basal metabolic rate or metabolic processes of living is unknown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25050364:7": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:7",
+          "doc_id": 25050364,
+          "sentence_id": 7,
+          "text": "Central IL-18 administration reduced high-fat diet intake in wildtype mice, but not in mice lacking the IL-18 receptor.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25050364:8": {
+          "node_id": "scifact_v1_2dad77882e:S:25050364:8",
+          "doc_id": 25050364,
+          "sentence_id": 8,
+          "text": "CONCLUSION The loss-of-function results support the hypothesis that endogenous IL-18 suppresses appetite and promote energy expenditure and lipid fuel substrate utilization not only during sickness, but also in healthy adults consuming high-fat diets.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45154987:4": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:4",
+          "doc_id": 45154987,
+          "sentence_id": 4,
+          "text": "The restoration dramatically reduced obesity in Mc4r-null mice.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1568684:0": {
+          "node_id": "scifact_v1_2dad77882e:S:1568684:0",
+          "doc_id": 1568684,
+          "sentence_id": 0,
+          "text": "The interest in brown adipose tissue (BAT) as a target to combat metabolic disease has recently been renewed with the discovery of functional BAT in humans.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1568684:1": {
+          "node_id": "scifact_v1_2dad77882e:S:1568684:1",
+          "doc_id": 1568684,
+          "sentence_id": 1,
+          "text": "In rodents, BAT can be activated by bile acids, which activate type 2 iodothyronine deiodinase (D2) in BAT via the G-coupled protein receptor TGR5, resulting in increased oxygen consumption and energy expenditure.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23369842:5": {
+          "node_id": "scifact_v1_2dad77882e:S:23369842:5",
+          "doc_id": 23369842,
+          "sentence_id": 5,
+          "text": "The post-obese tended to have lower energy expenditure per kg FFM than controls when fasting and when high-fat fed, but this pattern was not shown by the obese.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23369842:6": {
+          "node_id": "scifact_v1_2dad77882e:S:23369842:6",
+          "doc_id": 23369842,
+          "sentence_id": 6,
+          "text": "Sleeping energy expenditure was particularly low in the post-obese group when high-fat fed.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23369842:7": {
+          "node_id": "scifact_v1_2dad77882e:S:23369842:7",
+          "doc_id": 23369842,
+          "sentence_id": 7,
+          "text": "Dirunal variations in RQ appear to show more marked rise in morning RQ from the nocturnal minimum in the obese and post-obese, which might be evidence for an energy-saving mechanism through greater availability of stored dietary carbohydrate.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29691654:0": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:0",
+          "doc_id": 29691654,
+          "sentence_id": 0,
+          "text": "Until recently, the mechanism of adaptive thermogenesis was ascribed to the expression of uncoupling protein 1 (UCP1) in brown and beige adipocytes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29691654:1": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:1",
+          "doc_id": 29691654,
+          "sentence_id": 1,
+          "text": "UCP1 is known to catalyze a proton leak of the inner mitochondrial membrane, resulting in uncoupled oxidative metabolism with no production of adenosine triphosphate and increased energy expenditure.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "29691654:2": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:2",
+          "doc_id": 29691654,
+          "sentence_id": 2,
+          "text": "Thus increasing brown and beige adipose tissue with augmented UCP1 expression is a viable target for obesity-related disorders.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29691654:3": {
+          "node_id": "scifact_v1_2dad77882e:S:29691654:3",
+          "doc_id": 29691654,
+          "sentence_id": 3,
+          "text": "Recent work demonstrates an UCP1-independent pathway to uncouple mitochondrial respiration.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26902591:6": {
+          "node_id": "scifact_v1_2dad77882e:S:26902591:6",
+          "doc_id": 26902591,
+          "sentence_id": 6,
+          "text": "Thus, inhibition of WAT browning represents a promising approach to ameliorate cachexia in cancer patients.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14865329:5": {
+          "node_id": "scifact_v1_2dad77882e:S:14865329:5",
+          "doc_id": 14865329,
+          "sentence_id": 5,
+          "text": "The inducible brown adipocyte, beige adipocyte evolving by thermogenic activation of white adipose tissue have different origin and molecular signature from classical brown adipocytes but share the characteristics of high mitochondria content, UCP1 expression and thermogenic capacity when activated.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14865329:6": {
+          "node_id": "scifact_v1_2dad77882e:S:14865329:6",
+          "doc_id": 14865329,
+          "sentence_id": 6,
+          "text": "Increasing browning may also be an efficient way to increase whole brown fat activity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        },
+        "14865329:7": {
+          "node_id": "scifact_v1_2dad77882e:S:14865329:7",
+          "doc_id": 14865329,
+          "sentence_id": 7,
+          "text": "Recent human studies have shown possibilities that findings in mice can be reproduced in human, making brown fat a good candidate organ to treat obesity and its related disorders.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45154987:0": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:0",
+          "doc_id": 45154987,
+          "sentence_id": 0,
+          "text": "The melanocortin receptor 4 (MC4R) is a well-established mediator of body weight homeostasis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        },
+        "45154987:1": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:1",
+          "doc_id": 45154987,
+          "sentence_id": 1,
+          "text": "However, the neurotransmitter(s) that mediate MC4R function remain largely unknown; as a result, little is known about the second-order neurons of the MC4R neural pathway.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45154987:2": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:2",
+          "doc_id": 45154987,
+          "sentence_id": 2,
+          "text": "Single-minded 1 (Sim1)-expressing brain regions, which include the paraventricular nucleus of hypothalamus (PVH), represent key brain sites that mediate melanocortin action.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45154987:3": {
+          "node_id": "scifact_v1_2dad77882e:S:45154987:3",
+          "doc_id": 45154987,
+          "sentence_id": 3,
+          "text": "We conditionally restored MC4R expression in Sim1 neurons in the background of Mc4r-null mice.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26902591:0": {
+          "node_id": "scifact_v1_2dad77882e:S:26902591:0",
+          "doc_id": 26902591,
+          "sentence_id": 0,
+          "text": "Cancer-associated cachexia (CAC) is a wasting syndrome characterized by systemic inflammation, body weight loss, atrophy of white adipose tissue (WAT) and skeletal muscle.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:2": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:2",
+          "doc_id": 13441037,
+          "sentence_id": 2,
+          "text": "Caution regarding the period of adiposity rebound is still warranted, because it is not yet clear that early rebound is attributable to changes in body fat.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:3": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:3",
+          "doc_id": 13441037,
+          "sentence_id": 3,
+          "text": "Families and schools represent the most important foci for preventive efforts in children and adolescents.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4319174:0": {
+          "node_id": "scifact_v1_2dad77882e:S:4319174:0",
+          "doc_id": 4319174,
+          "sentence_id": 0,
+          "text": "All homeotherms use thermogenesis to maintain their core body temperature, ensuring that cellular functions and physiological processes can continue in cold environments.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        },
+        "4319174:1": {
+          "node_id": "scifact_v1_2dad77882e:S:4319174:1",
+          "doc_id": 4319174,
+          "sentence_id": 1,
+          "text": "In the prevailing model of thermogenesis, when the hypothalamus senses cold temperatures it triggers sympathetic discharge, resulting in the release of noradrenaline in brown adipose tissue and white adipose tissue.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4319174:2": {
+          "node_id": "scifact_v1_2dad77882e:S:4319174:2",
+          "doc_id": 4319174,
+          "sentence_id": 2,
+          "text": "Acting via the β(3)-adrenergic receptors, noradrenaline induces lipolysis in white adipocytes, whereas it stimulates the expression of thermogenic genes, such as PPAR-γ coactivator 1a (Ppargc1a), uncoupling protein 1 (Ucp1) and acyl-CoA synthetase long-chain family member 1 (Acsl1), in brown adipocytes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:0": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:0",
+          "doc_id": 13441037,
+          "sentence_id": 0,
+          "text": "In this review, we address the natural history of obesity in children, the most promising family- and school-based approaches to the prevention of obesity, and the barriers and opportunities associated with secondary prevention.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13441037:1": {
+          "node_id": "scifact_v1_2dad77882e:S:13441037:1",
+          "doc_id": 13441037,
+          "sentence_id": 1,
+          "text": "In childhood, the most important periods of risk appear to be the periods of adiposity rebound and adolescence.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4319174:3": {
+          "node_id": "scifact_v1_2dad77882e:S:4319174:3",
+          "doc_id": 4319174,
+          "sentence_id": 3,
+          "text": "However, the precise nature of all the cell types involved in this efferent loop is not well established.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "597790:6": {
+          "node_id": "scifact_v1_2dad77882e:S:597790:6",
+          "doc_id": 597790,
+          "sentence_id": 6,
+          "text": "Our results showing reduced obesity and diabetes in mice treated with clinically available mast cell-stabilizing agents suggest the potential of developing new therapies for these common human metabolic disorders.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        }
+      },
+      "findings": {
+        "25050364/f5": {
+          "doc_id": 25050364,
+          "statement": "IL-18 knockout mice had reduced whole-body energy expenditure relative to wildtype littermates; the reduction was observed across fasting and feeding conditions, low-fat and high-fat diets, high and low physical activity levels, and times of day.",
+          "relation_category": "EFFECT",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "IL-18 knockout",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "KNOCKOUT",
+                "aspect": null,
+                "state_text": "IL-18 knockout"
+              }
+            ]
+          },
+          "object": {
+            "text": "whole-body energy expenditure",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "entity_15175b52aeef86654313b58c",
+            "entity_42271cbb20efc2aac89bff87",
+            "entity_197034100cca86ee3afb7560",
+            "entity_4dc5cf5e7010a42d4f189db2"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "25050364:4",
+            "25050364:5",
+            "25050364:3"
+          ]
+        },
+        "1568684/f5": {
+          "doc_id": 1568684,
+          "statement": "CDCA treatment also increased whole-body energy expenditure in the study of healthy female subjects treated for 2 days.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "CDCA treatment",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": "CDCA treatment"
+              }
+            ]
+          },
+          "object": {
+            "text": "whole-body energy expenditure",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B6",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_8074e73e522452f5d7afd737",
+            "entity_e638d0a555fd891455a75de7",
+            "entity_d80c384509dc3ddc0af03c3d"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "1568684:2",
+            "1568684:3",
+            "1568684:4"
+          ]
+        },
+        "23369842/f1": {
+          "doc_id": 23369842,
+          "statement": "Energy expenditure was greater in absolute terms in the obese women; the comparator was not explicitly specified.",
+          "relation_category": "ASSOCIATION",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "obese women",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "obese"
+              }
+            ]
+          },
+          "object": {
+            "text": "absolute energy expenditure",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B9",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_59af7501542de5ee01b05ee2",
+            "entity_55cb07576809a6ac10c3fb61",
+            "entity_e638d0a555fd891455a75de7",
+            "entity_76e00c2bfa84cf144f209fc7"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "23369842:1",
+            "23369842:2",
+            "23369842:0"
+          ]
+        },
+        "26902591/f6": {
+          "doc_id": 26902591,
+          "statement": "In cachectic mice, UCP1-mediated uncoupling of mitochondrial respiration toward thermogenesis instead of ATP synthesis leads to increased energy expenditure.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "UCP1-mediated uncoupling of mitochondrial respiration toward thermogenesis instead of ATP synthesis",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "energy expenditure",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "increased"
+              }
+            ]
+          },
+          "condition_ref": "B14",
+          "comparison_ref": "C8",
+          "entity_ids": [
+            "entity_23aa374156e848f010aaf614",
+            "entity_e638d0a555fd891455a75de7",
+            "entity_b406819f273bc0353c211941",
+            "entity_c05544e995e4eee9195dc49b",
+            "entity_15175b52aeef86654313b58c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "26902591:3"
+          ]
+        },
+        "45154987/f6": {
+          "doc_id": 45154987,
+          "statement": "Selective disruption of glutamate release from adult PVH neurons led to rapid obesity development via reduced energy expenditure and hyperphagia.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "selective disruption of glutamate release from adult PVH neurons",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "INHIBITION",
+                "aspect": "release from adult PVH neurons",
+                "state_text": "selective disruption of glutamate release"
+              }
+            ]
+          },
+          "object": {
+            "text": "rapid obesity development",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "development",
+                "state_text": "rapid"
+              }
+            ]
+          },
+          "condition_ref": "B18",
+          "comparison_ref": "C9",
+          "entity_ids": [
+            "entity_a6753a51449fde869afd4700",
+            "entity_0b683d44163c5444427e8d9b",
+            "entity_e638d0a555fd891455a75de7",
+            "entity_9fea909f9a3a81bc79f17756",
+            "entity_4a2c9dc43cc3a7616c1e7176",
+            "entity_e9b5e4b67f091c957ef6876e"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "45154987:7"
+          ]
+        },
+        "14865329/f1": {
+          "doc_id": 14865329,
+          "statement": "Brown fat is a specialized fat depot capable of increasing energy expenditure.",
+          "relation_category": "CAPABILITY",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "Brown fat",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "a specialized fat depot"
+              }
+            ]
+          },
+          "object": {
+            "text": "energy expenditure",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B21",
+          "comparison_ref": "C10",
+          "entity_ids": [
+            "entity_e638d0a555fd891455a75de7",
+            "entity_fd7651157d594346b6486c81"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "14865329:0"
+          ]
+        },
+        "4319174/f9": {
+          "doc_id": 4319174,
+          "statement": "In mice, administration of IL-4 increased energy expenditure in a macrophage-dependent manner.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "administration of IL-4",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              }
+            ]
+          },
+          "object": {
+            "text": "energy expenditure",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B23",
+          "comparison_ref": "C11",
+          "entity_ids": [
+            "entity_c292829e0cd87077692cb758",
+            "entity_e638d0a555fd891455a75de7",
+            "entity_15175b52aeef86654313b58c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "4319174:6",
+            "4319174:4"
+          ]
+        },
+        "29691654/f9": {
+          "doc_id": 29691654,
+          "statement": "Administration of PM20D1 or N-acyl amino acids increases energy expenditure in diet-induced obese mice.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "administration of PM20D1 or N-acyl amino acids",
+            "combination": "ANY_OF",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              },
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": "products of PM20D1"
+              }
+            ]
+          },
+          "object": {
+            "text": "energy expenditure",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B26",
+          "comparison_ref": "C12",
+          "entity_ids": [
+            "entity_b6dcf2fc5f88cd8f8a36a214",
+            "entity_15175b52aeef86654313b58c",
+            "entity_f1002ad510879984831cc8df",
+            "entity_e638d0a555fd891455a75de7"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "29691654:6"
+          ]
+        },
+        "597790/f8": {
+          "doc_id": 597790,
+          "statement": "In mice on a Western diet, genetically induced mast cell deficiency or pharmacological mast cell stabilization is accompanied by improved energy expenditure.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "genetically induced deficiency of mast cells, or their pharmacological stabilization",
+            "combination": "ANY_OF",
+            "states": [
+              {
+                "operation": "DEFICIENCY",
+                "aspect": null,
+                "state_text": "genetically induced deficiency"
+              },
+              {
+                "operation": "OTHER",
+                "aspect": null,
+                "state_text": "pharmacological stabilization"
+              }
+            ]
+          },
+          "object": {
+            "text": "energy expenditure",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B29",
+          "comparison_ref": "C13",
+          "entity_ids": [
+            "entity_8338aaa8de3921d7520e2e78",
+            "entity_e638d0a555fd891455a75de7",
+            "entity_15175b52aeef86654313b58c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "597790:3"
+          ]
+        },
+        "13441037/f6": {
+          "doc_id": 13441037,
+          "statement": "Television viewing affects energy expenditure.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "television viewing",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "energy expenditure",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B31",
+          "comparison_ref": "C14",
+          "entity_ids": [
+            "entity_004300341812bc05924035e7",
+            "entity_e638d0a555fd891455a75de7"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "13441037:6"
+          ]
+        },
+        "4319174/f8": {
+          "doc_id": 4319174,
+          "statement": "In mice, administration of IL-4 increased fatty acid mobilization in a macrophage-dependent manner.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "administration of IL-4",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              }
+            ]
+          },
+          "object": {
+            "text": "fatty acid mobilization",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B23",
+          "comparison_ref": "C11",
+          "entity_ids": [
+            "entity_c292829e0cd87077692cb758",
+            "entity_4eece9b51cf0a90cff7cc8c5",
+            "entity_15175b52aeef86654313b58c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "4319174:4",
+            "4319174:6"
+          ]
+        }
+      },
+      "entities": {
+        "entity_3e1a25ce8be4cf7f4ca4ecb1": {
+          "name": "IL-18 knockout mice",
+          "type": "ORGANISM",
+          "taxon": "Mus musculus"
+        },
+        "entity_15175b52aeef86654313b58c": {
+          "name": "mice",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_42271cbb20efc2aac89bff87": {
+          "name": "wildtype mice",
+          "type": "ORGANISM",
+          "taxon": "Mus musculus"
+        },
+        "entity_197034100cca86ee3afb7560": {
+          "name": "interleukin-18",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_4dc5cf5e7010a42d4f189db2": {
+          "name": "whole-body energy expenditure",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_8074e73e522452f5d7afd737": {
+          "name": "healthy female subjects",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_e638d0a555fd891455a75de7": {
+          "name": "energy expenditure",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_d80c384509dc3ddc0af03c3d": {
+          "name": "chenodeoxycholic acid",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_59af7501542de5ee01b05ee2": {
+          "name": "obese women",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_55cb07576809a6ac10c3fb61": {
+          "name": "Twenty-four hour whole body indirect calorimetry",
+          "type": "METHOD_OR_TOOL",
+          "taxon": null
+        },
+        "entity_76e00c2bfa84cf144f209fc7": {
+          "name": "women",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_23aa374156e848f010aaf614": {
+          "name": "uncoupling protein 1",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_b406819f273bc0353c211941": {
+          "name": "Cancer-associated cachexia",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_c05544e995e4eee9195dc49b": {
+          "name": "WAT browning",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_a6753a51449fde869afd4700": {
+          "name": "glutamate",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_0b683d44163c5444427e8d9b": {
+          "name": "adult PVH neurons",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_9fea909f9a3a81bc79f17756": {
+          "name": "paraventricular nucleus of hypothalamus",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_4a2c9dc43cc3a7616c1e7176": {
+          "name": "hyperphagia",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_e9b5e4b67f091c957ef6876e": {
+          "name": "obesity",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_fd7651157d594346b6486c81": {
+          "name": "brown fat",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_c292829e0cd87077692cb758": {
+          "name": "interleukin-4",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_b6dcf2fc5f88cd8f8a36a214": {
+          "name": "PM20D1",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_f1002ad510879984831cc8df": {
+          "name": "N-acyl amino acids",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_8338aaa8de3921d7520e2e78": {
+          "name": "mast cells",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_004300341812bc05924035e7": {
+          "name": "television viewing",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_4eece9b51cf0a90cff7cc8c5": {
+          "name": "fatty acid mobilization",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 25050364,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mice",
+                  "IL-18 knockout mice"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "mice",
+                "strain_or_genotype_text": "IL-18 knockout"
+              }
+            ],
+            "environment": [
+              {
+                "text": "Chow-reared"
+              },
+              {
+                "text": "fasting vs. feeding conditions"
+              },
+              {
+                "text": "low- vs. high-fat diets"
+              }
+            ],
+            "other": [
+              {
+                "text": "high vs. low levels of physical activity"
+              }
+            ],
+            "setting": "IN_VIVO",
+            "timing": [
+              {
+                "kind": "OTHER",
+                "text": "times of day"
+              }
+            ]
+          }
+        },
+        "B6": {
+          "doc_id": 1568684,
+          "value": {
+            "administration": [
+              {
+                "duration_text": "2 days",
+                "entity_name": "chenodeoxycholic acid",
+                "route_text": "oral supplementation"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "healthy female subjects"
+                ],
+                "role": "HOST",
+                "species_text": "human"
+              }
+            ],
+            "population": [
+              {
+                "entity_names": [
+                  "healthy female subjects"
+                ],
+                "kind": "SEX",
+                "text": "female"
+              },
+              {
+                "entity_names": [
+                  "healthy female subjects"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "12 healthy female subjects"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION",
+            "timing": [
+              {
+                "anchor_text": "Treatment",
+                "kind": "EXPOSURE_DURATION",
+                "text": "2 days"
+              }
+            ]
+          }
+        },
+        "B9": {
+          "doc_id": 23369842,
+          "value": {
+            "methods": [
+              {
+                "entity_names": [
+                  "Twenty-four hour whole body indirect calorimetry"
+                ],
+                "text": "Twenty-four hour whole body indirect calorimetry"
+              }
+            ],
+            "population": [
+              {
+                "entity_names": [
+                  "obese women"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "obese women"
+              },
+              {
+                "entity_names": [
+                  "women"
+                ],
+                "kind": "SEX",
+                "text": "women"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B14": {
+          "doc_id": 26902591,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "Cancer-associated cachexia"
+                ],
+                "text": "cachectic mice"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mice"
+                ],
+                "role": "HOST",
+                "species_text": "mice"
+              }
+            ],
+            "setting": "IN_VIVO"
+          }
+        },
+        "B18": {
+          "doc_id": 45154987,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "paraventricular nucleus of hypothalamus"
+                ],
+                "text": "PVH"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "adult PVH neurons"
+                ],
+                "text": "adult PVH neurons"
+              }
+            ],
+            "setting": "IN_VIVO",
+            "timing": [
+              {
+                "kind": "AGE_OR_STAGE",
+                "text": "adult"
+              }
+            ]
+          }
+        },
+        "B21": {
+          "doc_id": 14865329,
+          "value": {}
+        },
+        "B23": {
+          "doc_id": 4319174,
+          "value": {
+            "administration": [
+              {
+                "entity_name": "interleukin-4"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mice"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "mice"
+              }
+            ],
+            "setting": "IN_VIVO"
+          }
+        },
+        "B26": {
+          "doc_id": 29691654,
+          "value": {
+            "administration": [
+              {
+                "entity_name": "PM20D1"
+              },
+              {
+                "entity_name": "N-acyl amino acids"
+              }
+            ],
+            "background_conditions": [
+              {
+                "text": "diet-induced obese"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mice"
+                ],
+                "role": "HOST",
+                "species_text": "mice"
+              }
+            ],
+            "setting": "IN_VIVO"
+          }
+        },
+        "B29": {
+          "doc_id": 597790,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mice"
+                ],
+                "role": "HOST",
+                "species_text": "mice"
+              }
+            ],
+            "environment": [
+              {
+                "text": "on a Western diet"
+              }
+            ],
+            "setting": "IN_VIVO"
+          }
+        },
+        "B31": {
+          "doc_id": 13441037,
+          "value": {}
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 25050364,
+          "value": {
+            "kind": "BETWEEN_GROUPS",
+            "reference_entity_names": [
+              "wildtype mice"
+            ],
+            "reference_text": "wildtype littermates"
+          }
+        },
+        "C3": {
+          "doc_id": 1568684,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 23369842,
+          "value": {}
+        },
+        "C8": {
+          "doc_id": 26902591,
+          "value": {}
+        },
+        "C9": {
+          "doc_id": 45154987,
+          "value": {}
+        },
+        "C10": {
+          "doc_id": 14865329,
+          "value": {}
+        },
+        "C11": {
+          "doc_id": 4319174,
+          "value": {}
+        },
+        "C12": {
+          "doc_id": 29691654,
+          "value": {}
+        },
+        "C13": {
+          "doc_id": 597790,
+          "value": {}
+        },
+        "C14": {
+          "doc_id": 13441037,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47960,
+      "candidate_sentences": 80,
+      "final_sentences": 80,
+      "findings_in_context": 11,
+      "candidate_blocks": 50,
+      "accepted_seeds": 28,
+      "budget_rejected_blocks": 0,
+      "dropped_blocks": [],
+      "metadata_dropped": [
+        "25050364/f7",
+        "1568684/f10",
+        "23369842/f2",
+        "26902591/f11",
+        "45154987/f7",
+        "14865329/f4",
+        "29691654/f8",
+        "597790/f3",
+        "13441037/f7"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

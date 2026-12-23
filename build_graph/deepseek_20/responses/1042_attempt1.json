@@ -1,0 +1,32 @@
+{
+  "id": "a699ed98-99ac-4267-823b-35dbb5be01ba",
+  "object": "chat.completion",
+  "created": 1797995118,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"NOINFO\",\"explanation_zh\":\"上下文仅显示IL-18在人颈动脉斑块中高表达并提示与斑块不稳定相关；无任何证据直接检验“抑制IL-18”对斑块组成或进展的效应。\",\"citations\":[{\"finding_id\":\"17421851/f2\",\"doc_id\":17421851,\"sentence_ids\":[3],\"reason_zh\":\"显示IL-18在斑块中高表达，属关联而非抑制干预效应。\"},{\"finding_id\":\"17421851/f7\",\"doc_id\":17421851,\"sentence_ids\":[7],\"reason_zh\":\"仅提示IL-18与斑块不稳定相关，未检验抑制IL-18的后果。\"}],\"limitations_zh\":[\"缺乏IL-18抑制/敲除的直接动脉粥样硬化实验证据\",\"IL-18在肝脏代谢中的负调控作用与动脉粥样硬化结局无直接联系\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10152,
+    "completion_tokens": 194,
+    "total_tokens": 10346,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 10024
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

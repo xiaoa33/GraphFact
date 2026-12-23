@@ -1,0 +1,67 @@
+{
+  "status": "COMPLETED",
+  "api_calls": 0,
+  "old_entities": 59007,
+  "new_entities": 58480,
+  "reduction": 527,
+  "merge_components": 517,
+  "candidate_groups": 5080,
+  "group_classification": {
+    "REVIEW": 4354,
+    "KEEP_SEPARATE": 294,
+    "MERGED": 432
+  },
+  "unique_candidate_pairs": 62764,
+  "pair_classification": {
+    "REVIEW": 54302,
+    "KEEP": 7926,
+    "MERGE": 536
+  },
+  "pair_reason_counts": {
+    "CHEMICAL_FORMULATION_OR_SYMBOL_NEEDS_CONTEXT": 281,
+    "UNKNOWN_OR_INCOMPATIBLE_PROVENANCE_SCOPE": 38979,
+    "UNSPECIFIED_ENTITY_TYPE": 2710,
+    "SOURCE_TYPE_DISAGREEMENT": 11410,
+    "NO_SUFFICIENT_LOCAL_IDENTITY_EVIDENCE": 872,
+    "QUALIFIED_AND_GENERAL_NAMES_KEPT_SEPARATE": 228,
+    "GENE_AND_PROTEIN_REMAIN_DISTINCT": 890,
+    "CASE_ONLY_NONMOLECULAR_NAME": 533,
+    "ABBREVIATION_SOURCE_CONTEXT_INSUFFICIENT": 35,
+    "STUDY_POPULATIONS_REMAIN_SCOPED": 6599,
+    "MOLECULAR_SYMBOL_NEEDS_CONTEXT": 11,
+    "EXPLICIT_DIFFERENT_TAXA": 209,
+    "CURATED_INFLECTION_OR_SPELLING": 3,
+    "TAXON_OR_ENTITY_AMBIGUITY": 4
+  },
+  "transitive_merges_blocked": 0,
+  "parenthetical_definition_records": 1166,
+  "merged_rule_edge_counts": {
+    "CASE_ONLY_NONMOLECULAR_NAME": 533,
+    "CURATED_INFLECTION_OR_SPELLING": 3
+  },
+  "original_entity_mapping_rows": 71789,
+  "finding_entity_link_rows": 168693,
+  "elapsed_seconds": 13.19,
+  "input_sha256": {
+    "entities.jsonl": "795dcac5ab8ab1f12c62f8c83b5c29cc40d4e0560c9092210740699cc7532d0b",
+    "entities_raw.jsonl": "f5699a12b628492f4018760880e5854d02d8db54d7da773191fd9b490247a9a0",
+    "candidate_groups.jsonl": "721c14376d1e3a5a7e0ad4c5f329cacf25809e44f10115c1be70b941c11f8fcc",
+    "entity_mapping.csv": "0d866f1f76ec7c94af10a65b04f236cf0be42a0679c9fd243c1ab8358d8d3eeb",
+    "finding_entity_links.csv": "7d318d00374f876b193e4cbd6e2936582ba31a2ca070e0007ae7201a35606bae"
+  },
+  "corpus_sha256": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+  "code_sha256": "7cb7057d8a0678f2c62e624c4adf50ad8129eb186fb93ffcca0e312614f3a333",
+  "validation": {
+    "all_raw_entities_mapped": true,
+    "no_missing_finding_links": true,
+    "no_cross_type_or_scope_merge": true,
+    "round1_inputs_unchanged": true,
+    "global_ids_unique": true
+  },
+  "limitations": [
+    "KEEP is a conservative policy decision, not always proof of biological nonidentity.",
+    "Gene/protein ambiguity and missing taxon were not guessed.",
+    "Pooled aliases remain source-reported aliases, not globally certified synonyms.",
+    "Group classification can contain partial merges; see pair_decision_counts."
+  ]
+}

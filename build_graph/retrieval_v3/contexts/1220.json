@@ -1,0 +1,1996 @@
+{
+  "claim": "The generation of reactive oxygen species by activated oncogenes contributes to the increased genomic instability of leukaemia cells.",
+  "papers": [
+    {
+      "doc_id": 13023410,
+      "title": "BCR/ABL oncogenic kinase promotes unfaithful repair of the reactive oxygen species-dependent DNA double-strand breaks.",
+      "rank": 1
+    },
+    {
+      "doc_id": 5765455,
+      "title": "Reactive oxygen species, DNA damage, and error-prone repair: a model for genomic instability with progression in myeloid leukemia?",
+      "rank": 2
+    },
+    {
+      "doc_id": 1941721,
+      "title": "Oxygen Metabolism Causes Chromosome Breaks and Is Associated with the Neuronal Apoptosis Observed in DNA Double-Strand Break Repair Mutants",
+      "rank": 3
+    },
+    {
+      "doc_id": 2686003,
+      "title": "Cyanidin-3-rutinoside, a natural polyphenol antioxidant, selectively kills leukemic cells by induction of oxidative stress.",
+      "rank": 4
+    },
+    {
+      "doc_id": 35543846,
+      "title": "Metabolic analysis of senescent human fibroblasts reveals a role for AMP in cellular senescence.",
+      "rank": 5
+    },
+    {
+      "doc_id": 10993232,
+      "title": "Cell death from antibiotics without the involvement of reactive oxygen species.",
+      "rank": 6
+    },
+    {
+      "doc_id": 21793890,
+      "title": "BCR/ABL modifies the kinetics and fidelity of DNA double-strand breaks repair in hematopoietic cells.",
+      "rank": 7
+    },
+    {
+      "doc_id": 3831884,
+      "title": "Glutamine supports pancreatic cancer growth through a Kras-regulated metabolic pathway",
+      "rank": 8
+    },
+    {
+      "doc_id": 14092737,
+      "title": "Alpha-Synuclein Induces Lysosomal Rupture and Cathepsin Dependent Reactive Oxygen Species Following Endocytosis",
+      "rank": 9
+    },
+    {
+      "doc_id": 52944377,
+      "title": "ROS-induced R loops trigger a transcription-coupled but BRCA1/2-independent homologous recombination pathway through CSB",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "13023410:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13023410:0",
+      "doc_id": 13023410,
+      "sentence_id": 0,
+      "text": "The oncogenic BCR/ABL tyrosine kinase induces constitutive DNA damage in Philadelphia chromosome (Ph)-positive leukemia cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13023410:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13023410:1",
+      "doc_id": 13023410,
+      "sentence_id": 1,
+      "text": "We find that BCR/ABL-induced reactive oxygen species (ROSs) cause chronic oxidative DNA damage resulting in double-strand breaks (DSBs) in S and G(2)/M cell cycle phases.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13023410/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13023410:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13023410:2",
+      "doc_id": 13023410,
+      "sentence_id": 2,
+      "text": "These lesions are repaired by BCR/ABL-stimulated homologous recombination repair (HRR) and nonhomologous end-joining (NHEJ) mechanisms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13023410:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13023410:3",
+      "doc_id": 13023410,
+      "sentence_id": 3,
+      "text": "A high mutation rate is detected in HRR products in BCR/ABL-positive cells, but not in the normal counterparts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5765455:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5765455:1",
+      "doc_id": 5765455,
+      "sentence_id": 1,
+      "text": "The molecular basis for MDS progression is unknown, but a key element in MDS disease progression is loss of chromosomal material (genomic instability).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5765455:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5765455:2",
+      "doc_id": 5765455,
+      "sentence_id": 2,
+      "text": "Using our two-step mouse model for myeloid leukemic disease progression involving overexpression of human mutant NRAS and BCL2 genes, we show that there is a stepwise increase in the frequency of DNA damage leading to an increased frequency of error-prone repair of double-strand breaks (DSB) by nonhomologous end-joining.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5765455/f5": [
+          "context_sentence_ids"
+        ],
+        "5765455/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5765455:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5765455:3",
+      "doc_id": 5765455,
+      "sentence_id": 3,
+      "text": "There is a concomitant increase in reactive oxygen species (ROS) in these transgenic mice with disease progression.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5765455/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5765455:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5765455:4",
+      "doc_id": 5765455,
+      "sentence_id": 4,
+      "text": "Importantly, RAC1, an essential component of the ROS-producing NADPH oxidase, is downstream of RAS, and we show that ROS production in NRAS/BCL2 mice is in part dependent on RAC1 activity.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5765455/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5765455:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5765455:5",
+      "doc_id": 5765455,
+      "sentence_id": 5,
+      "text": "DNA damage and error-prone repair can be decreased or reversed in vivo by N-acetyl cysteine antioxidant treatment.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1941721:3": {
+      "node_id": "scifact_v1_2dad77882e:S:1941721:3",
+      "doc_id": 1941721,
+      "sentence_id": 3,
+      "text": "The effect of SOD1 can also be modulated by cellular oxygen tension.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1941721/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1941721:4": {
+      "node_id": "scifact_v1_2dad77882e:S:1941721:4",
+      "doc_id": 1941721,
+      "sentence_id": 4,
+      "text": "The elevated chromosome breakage correlates histologically with a significant increase in the amount of neuronal cell death in Ku86(-/-) SOD1 transgenic embryos over that seen in Ku86(-/-) embryos.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1941721/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1941721:5": {
+      "node_id": "scifact_v1_2dad77882e:S:1941721:5",
+      "doc_id": 1941721,
+      "sentence_id": 5,
+      "text": "Therefore, oxygen metabolism is a major source of the genomic instability observed in NHEJ-deficient cells and, presumably, in all cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1941721/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:3": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:3",
+      "doc_id": 2686003,
+      "sentence_id": 3,
+      "text": "We found that cyanidin-3-rutinoside extracted and purified from the black raspberry cultivar Jewel induced apoptosis in HL-60 cells in a dose- and time-dependent manner.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:4": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:4",
+      "doc_id": 2686003,
+      "sentence_id": 4,
+      "text": "Paradoxically, this compound induced the accumulation of peroxides, which are involved in the induction of apoptosis in HL-60 cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:5": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:5",
+      "doc_id": 2686003,
+      "sentence_id": 5,
+      "text": "In addition, cyanidin-3-rutinoside treatment resulted in reactive oxygen species (ROS)-dependent activation of p38 MAPK and JNK, which contributed to cell death by activating the mitochondrial pathway mediated by Bim.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2686003/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:6": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:6",
+      "doc_id": 2686003,
+      "sentence_id": 6,
+      "text": "Down-regulation of Bim or overexpression of Bcl-2 or Bcl-x(L) considerably blocked apoptosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:7": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:7",
+      "doc_id": 2686003,
+      "sentence_id": 7,
+      "text": "Notably, cyanidin-3-rutinoside treatment did not lead to increased ROS accumulation in normal human peripheral blood mononuclear cells and had no cytotoxic effects on these cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:0": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:0",
+      "doc_id": 35543846,
+      "sentence_id": 0,
+      "text": "Cellular senescence is considered a major tumour-suppressor mechanism in mammals, and many oncogenic insults, such as the activation of the ras proto-oncogene, trigger initiation of the senescence programme.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:1": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:1",
+      "doc_id": 35543846,
+      "sentence_id": 1,
+      "text": "Although it was shown that activation of the senescence programme involves the up-regulation of cell-cycle regulators such as the inhibitors of cyclin-dependent kinases p16INK4A and p21CIP-1, the mechanisms underlying the senescence response remain to be resolved.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:2": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:2",
+      "doc_id": 35543846,
+      "sentence_id": 2,
+      "text": "In the case of stress-induced premature senescence, reactive oxygen species are considered important intermediates contributing to the phenotype.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "35543846/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:3": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:3",
+      "doc_id": 35543846,
+      "sentence_id": 3,
+      "text": "Moreover, distinct alterations of the cellular carbohydrate metabolism are known to contribute to oncogenic transformation, as is best documented for the phenomenon of aerobic glycolysis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:4": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:4",
+      "doc_id": 35543846,
+      "sentence_id": 4,
+      "text": "These findings suggest that metabolic alterations are involved in tumourigenesis and tumour suppression; however, little is known about the metabolic pathways that contribute to these processes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10993232:0": {
+      "node_id": "scifact_v1_2dad77882e:S:10993232:0",
+      "doc_id": 10993232,
+      "sentence_id": 0,
+      "text": "Recent observations have suggested that classic antibiotics kill bacteria by stimulating the formation of reactive oxygen species (ROS).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10993232/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10993232:1": {
+      "node_id": "scifact_v1_2dad77882e:S:10993232:1",
+      "doc_id": 10993232,
+      "sentence_id": 1,
+      "text": "If true, this notion might guide new strategies to improve antibiotic efficacy.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10993232:2": {
+      "node_id": "scifact_v1_2dad77882e:S:10993232:2",
+      "doc_id": 10993232,
+      "sentence_id": 2,
+      "text": "In this study, the model was directly tested.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21793890:2": {
+      "node_id": "scifact_v1_2dad77882e:S:21793890:2",
+      "doc_id": 21793890,
+      "sentence_id": 2,
+      "text": "These lesions are efficiently repaired in a time-dependent fashion by BCR/ABL-stimulated non-homologous end-joining (NHEJ) followed by homologous recombination repair (HRR) mechanisms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21793890:3": {
+      "node_id": "scifact_v1_2dad77882e:S:21793890:3",
+      "doc_id": 21793890,
+      "sentence_id": 3,
+      "text": "However, mutations and large deletions were detected in HRR and NHEJ products, respectively, in BCR/ABL-positive leukemia cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "21793890/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21793890:4": {
+      "node_id": "scifact_v1_2dad77882e:S:21793890:4",
+      "doc_id": 21793890,
+      "sentence_id": 4,
+      "text": "We propose that unfaithful repair of DSBs may contribute to genomic instability in the Philadelphia chromosome-positive leukemias.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "21793890/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:4": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:4",
+      "doc_id": 3831884,
+      "sentence_id": 4,
+      "text": "Whereas most cells use glutamate dehydrogenase (GLUD1) to convert glutamine-derived glutamate into α-ketoglutarate in the mitochondria to fuel the tricarboxylic acid cycle, PDAC relies on a distinct pathway in which glutamine-derived aspartate is transported into the cytoplasm where it can be converted into oxaloacetate by aspartate transaminase (GOT1).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3831884/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:5": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:5",
+      "doc_id": 3831884,
+      "sentence_id": 5,
+      "text": "Subsequently, this oxaloacetate is converted into malate and then pyruvate, ostensibly increasing the NADPH/NADP(+) ratio which can potentially maintain the cellular redox state.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3831884/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:6": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:6",
+      "doc_id": 3831884,
+      "sentence_id": 6,
+      "text": "Importantly, PDAC cells are strongly dependent on this series of reactions, as glutamine deprivation or genetic inhibition of any enzyme in this pathway leads to an increase in reactive oxygen species and a reduction in reduced glutathione.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3831884/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:7": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:7",
+      "doc_id": 3831884,
+      "sentence_id": 7,
+      "text": "Moreover, knockdown of any component enzyme in this series of reactions also results in a pronounced suppression of PDAC growth in vitro and in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:8": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:8",
+      "doc_id": 3831884,
+      "sentence_id": 8,
+      "text": "Furthermore, we establish that the reprogramming of glutamine metabolism is mediated by oncogenic KRAS, the signature genetic alteration in PDAC, through the transcriptional upregulation and repression of key metabolic enzymes in this pathway.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14092737:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:4",
+      "doc_id": 14092737,
+      "sentence_id": 4,
+      "text": "Using this approach, we demonstrate that α-synuclein aggregates can induce the rupture of lysosomes following their endocytosis in neuronal cell lines.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14092737:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:5",
+      "doc_id": 14092737,
+      "sentence_id": 5,
+      "text": "This rupture can be induced by the addition of α-synuclein aggregates directly into cells as well as by cell-to-cell transfer of α-synuclein.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14092737:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:6",
+      "doc_id": 14092737,
+      "sentence_id": 6,
+      "text": "We also observe that lysosomal rupture by α-synuclein induces a cathepsin B dependent increase in reactive oxygen species (ROS) in target cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14092737/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14092737:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:7",
+      "doc_id": 14092737,
+      "sentence_id": 7,
+      "text": "Finally, we observe that α-synuclein aggregates can induce inflammasome activation in THP-1 cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14092737:8": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:8",
+      "doc_id": 14092737,
+      "sentence_id": 8,
+      "text": "Lysosomal rupture is known to induce mitochondrial dysfunction and inflammation, both of which are well established aspects of Parkinson's disease, thus connecting these aspects of Parkinson's disease to the propagation of α-synuclein pathology in cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "52944377:0": {
+      "node_id": "scifact_v1_2dad77882e:S:52944377:0",
+      "doc_id": 52944377,
+      "sentence_id": 0,
+      "text": "Actively transcribed regions of the genome are protected by transcription-coupled DNA repair mechanisms, including transcription-coupled homologous recombination (TC-HR).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "52944377:1": {
+      "node_id": "scifact_v1_2dad77882e:S:52944377:1",
+      "doc_id": 52944377,
+      "sentence_id": 1,
+      "text": "Here we used reactive oxygen species (ROS) to induce and characterize TC-HR at a transcribed locus in human cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "52944377/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "52944377:2": {
+      "node_id": "scifact_v1_2dad77882e:S:52944377:2",
+      "doc_id": 52944377,
+      "sentence_id": 2,
+      "text": "As canonical HR, TC-HR requires RAD51.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "52944377:3": {
+      "node_id": "scifact_v1_2dad77882e:S:52944377:3",
+      "doc_id": 52944377,
+      "sentence_id": 3,
+      "text": "However, the localization of RAD51 to damage sites during TC-HR does not require BRCA1 and BRCA2, but relies on RAD52 and Cockayne Syndrome Protein B (CSB).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1941721:0": {
+      "node_id": "scifact_v1_2dad77882e:S:1941721:0",
+      "doc_id": 1941721,
+      "sentence_id": 0,
+      "text": "Cells deficient in a major DNA double-strand break repair pathway (nonhomologous DNA end joining [NHEJ]) have increased spontaneous chromosome breaks; however, the source of these chromosome breaks has remained undefined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1941721:1": {
+      "node_id": "scifact_v1_2dad77882e:S:1941721:1",
+      "doc_id": 1941721,
+      "sentence_id": 1,
+      "text": "Here, we show that the observed spontaneous chromosome breaks are partially suppressed by reducing the cellular oxygen tension.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1941721/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1941721:2": {
+      "node_id": "scifact_v1_2dad77882e:S:1941721:2",
+      "doc_id": 1941721,
+      "sentence_id": 2,
+      "text": "Conversely, elevating the level of reactive oxygen species by overexpressing the antioxidant enzyme superoxide dismutase 1 (SOD1), in a transgenic mouse, increases chromosome breakage.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1941721/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13023410:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13023410:4",
+      "doc_id": 13023410,
+      "sentence_id": 4,
+      "text": "In addition, large deletions are found in NHEJ products exclusively in BCR/ABL cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13023410:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13023410:5",
+      "doc_id": 13023410,
+      "sentence_id": 5,
+      "text": "We propose that the following series of events may contribute to genomic instability of Ph-positive leukemias: BCR/ABL --> ROSs --> oxidative DNA damage --> DSBs in proliferating cells --> unfaithful HRR and NHEJ repair.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13023410/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5765455:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5765455:0",
+      "doc_id": 5765455,
+      "sentence_id": 0,
+      "text": "Myelodysplastic syndromes (MDS) comprise a heterogeneous group of disorders characterized by ineffective hematopoiesis, with an increased propensity to develop acute myelogenous leukemia (AML).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21793890:0": {
+      "node_id": "scifact_v1_2dad77882e:S:21793890:0",
+      "doc_id": 21793890,
+      "sentence_id": 0,
+      "text": "The oncogenic BCR/ABL tyrosine kinase facilitates the repair of DNA double-strand breaks (DSBs).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21793890:1": {
+      "node_id": "scifact_v1_2dad77882e:S:21793890:1",
+      "doc_id": 21793890,
+      "sentence_id": 1,
+      "text": "We find that after gamma-irradiation BCR/ABL-positive leukemia cells accumulate more DSBs in comparison to normal cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:5": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:5",
+      "doc_id": 35543846,
+      "sentence_id": 5,
+      "text": "Using the human fibroblast model of in vitro senescence, we analysed age-dependent changes in the cellular carbohydrate metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10993232:3": {
+      "node_id": "scifact_v1_2dad77882e:S:10993232:3",
+      "doc_id": 10993232,
+      "sentence_id": 3,
+      "text": "Contrary to the hypothesis, antibiotic treatment did not accelerate the formation of hydrogen peroxide in Escherichia coli and did not elevate intracellular free iron, an essential reactant for the production of lethal damage.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10993232:4": {
+      "node_id": "scifact_v1_2dad77882e:S:10993232:4",
+      "doc_id": 10993232,
+      "sentence_id": 4,
+      "text": "Lethality persisted in the absence of oxygen, and DNA repair mutants were not hypersensitive, undermining the idea that toxicity arose from oxidative DNA lesions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10993232:5": {
+      "node_id": "scifact_v1_2dad77882e:S:10993232:5",
+      "doc_id": 10993232,
+      "sentence_id": 5,
+      "text": "We conclude that these antibiotic exposures did not produce ROS and that lethality more likely resulted from the direct inhibition of cell-wall assembly, protein synthesis, and DNA replication.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:8": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:8",
+      "doc_id": 2686003,
+      "sentence_id": 8,
+      "text": "These results indicate that cyanidin-3-rutinoside has the potential to be used in leukemia therapy with the advantages of being widely available and selective against tumors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:0": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:0",
+      "doc_id": 2686003,
+      "sentence_id": 0,
+      "text": "Anthocyanins are a group of naturally occurring phenolic compounds widely available in fruits and vegetables in human diets.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:1": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:1",
+      "doc_id": 2686003,
+      "sentence_id": 1,
+      "text": "They have broad biological activities including anti-mutagenesis and anticarcinogenesis, which are generally attributed to their antioxidant activities.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2686003:2": {
+      "node_id": "scifact_v1_2dad77882e:S:2686003:2",
+      "doc_id": 2686003,
+      "sentence_id": 2,
+      "text": "We studied the effects and the mechanisms of the most common type of anthocyanins, cyanidin-3-rutinoside, in several leukemia and lymphoma cell lines.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2686003/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:9": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:9",
+      "doc_id": 3831884,
+      "sentence_id": 9,
+      "text": "The essentiality of this pathway in PDAC and the fact that it is dispensable in normal cells may provide novel therapeutic approaches to treat these refractory tumours.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5765455:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5765455:6",
+      "doc_id": 5765455,
+      "sentence_id": 6,
+      "text": "Our data link gene abnormalities to constitutive DNA damage and increased DSB repair errors in vivo and provide a mechanism for an increase in the error rate of DNA repair with MDS disease progression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:6": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:6",
+      "doc_id": 35543846,
+      "sentence_id": 6,
+      "text": "Here we show that senescent fibroblasts enter into a metabolic imbalance, associated with a strong reduction in the levels of ribonucleotide triphosphates, including ATP, which are required for nucleotide biosynthesis and hence proliferation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:7": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:7",
+      "doc_id": 35543846,
+      "sentence_id": 7,
+      "text": "ATP depletion in senescent fibroblasts is due to dysregulation of glycolytic enzymes, and finally leads to a drastic increase in cellular AMP, which is shown here to induce premature senescence.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35543846:8": {
+      "node_id": "scifact_v1_2dad77882e:S:35543846:8",
+      "doc_id": 35543846,
+      "sentence_id": 8,
+      "text": "These results suggest that metabolic regulation plays an important role during cellular senescence and hence tumour suppression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5765455:7": {
+      "node_id": "scifact_v1_2dad77882e:S:5765455:7",
+      "doc_id": 5765455,
+      "sentence_id": 7,
+      "text": "These data suggest treatment strategies that target RAS/RAC pathways and ROS production in human MDS/AML.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14092737:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:3",
+      "doc_id": 14092737,
+      "sentence_id": 3,
+      "text": "Recent studies of viruses and bacteria, which achieve their cytoplasmic entry by rupturing intracellular vesicles, have utilized the redistribution of galectin proteins as a tool to measure vesicle rupture by these organisms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14092737:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:0",
+      "doc_id": 14092737,
+      "sentence_id": 0,
+      "text": "α-synuclein dysregulation is a critical aspect of Parkinson's disease pathology.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14092737:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:1",
+      "doc_id": 14092737,
+      "sentence_id": 1,
+      "text": "Recent studies have observed that α-synuclein aggregates are cytotoxic to cells in culture and that this toxicity can be spread between cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "14092737:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14092737:2",
+      "doc_id": 14092737,
+      "sentence_id": 2,
+      "text": "However, the molecular mechanisms governing this cytotoxicity and spread are poorly characterized.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "52944377:5": {
+      "node_id": "scifact_v1_2dad77882e:S:52944377:5",
+      "doc_id": 52944377,
+      "sentence_id": 5,
+      "text": "CSB in turn is recruited by R loops, which are strongly induced by ROS in transcribed regions.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "52944377/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "52944377:6": {
+      "node_id": "scifact_v1_2dad77882e:S:52944377:6",
+      "doc_id": 52944377,
+      "sentence_id": 6,
+      "text": "Notably, CSB displays a strong affinity for DNA:RNA hybrids in vitro, suggesting that it is a sensor of ROS-induced R loops.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "52944377:7": {
+      "node_id": "scifact_v1_2dad77882e:S:52944377:7",
+      "doc_id": 52944377,
+      "sentence_id": 7,
+      "text": "Thus, TC-HR is triggered by R loops, initiated by CSB, and carried out by the CSB-RAD52-RAD51 axis, establishing a BRCA1/2-independent alternative HR pathway protecting the transcribed genome.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:0": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:0",
+      "doc_id": 3831884,
+      "sentence_id": 0,
+      "text": "Cancer cells have metabolic dependencies that distinguish them from their normal counterparts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:1": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:1",
+      "doc_id": 3831884,
+      "sentence_id": 1,
+      "text": "Among these dependencies is an increased use of the amino acid glutamine to fuel anabolic processes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:2": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:2",
+      "doc_id": 3831884,
+      "sentence_id": 2,
+      "text": "Indeed, the spectrum of glutamine-dependent tumours and the mechanisms whereby glutamine supports cancer metabolism remain areas of active investigation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:3": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:3",
+      "doc_id": 3831884,
+      "sentence_id": 3,
+      "text": "Here we report the identification of a non-canonical pathway of glutamine use in human pancreatic ductal adenocarcinoma (PDAC) cells that is required for tumour growth.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3831884/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "52944377:4": {
+      "node_id": "scifact_v1_2dad77882e:S:52944377:4",
+      "doc_id": 52944377,
+      "sentence_id": 4,
+      "text": "During TC-HR, RAD52 is recruited by CSB through an acidic domain.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "13023410/f9": {
+      "doc_id": 13023410,
+      "statement": "The authors propose that the sequence BCR/ABL --> ROSs --> oxidative DNA damage --> DSBs in proliferating cells --> unfaithful HRR and NHEJ repair may contribute to genomic instability of Ph-positive leukemias.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "BCR/ABL --> ROSs --> oxidative DNA damage --> DSBs in proliferating cells --> unfaithful HRR and NHEJ repair",
+        "combination": "UNRESOLVED",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "in proliferating cells"
+          },
+          {
+            "operation": null,
+            "aspect": "repair",
+            "state_text": "unfaithful"
+          },
+          {
+            "operation": null,
+            "aspect": "repair",
+            "state_text": "unfaithful"
+          }
+        ]
+      },
+      "object": {
+        "text": "genomic instability of Ph-positive leukemias",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_72497e660373e375cfc19691",
+        "entity_b85cab178aa4749ccdd4f9a6",
+        "entity_b22a87b61cd8b5000b2cd223",
+        "entity_5a61d31fffb92bd42f0f3cbf",
+        "entity_e161552aeff805e0ad0003a3",
+        "entity_e1c49d90a1c61f5b3e127ad1",
+        "entity_70391135ba5cedd225c32291",
+        "entity_4d0b3722513d5d1ca09cb1d8"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13023410:5"
+      ]
+    },
+    "5765455/f5": {
+      "doc_id": 5765455,
+      "statement": "Reactive oxygen species increase concomitantly with disease progression in transgenic mice from the model involving overexpression of human mutant NRAS and BCL2 genes.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "myeloid leukemic disease progression",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "reactive oxygen species",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_fb488a03c29ee2de917fe5a5",
+        "entity_15175b52aeef86654313b58c",
+        "entity_bc8242b94aef73a1590d6fd1",
+        "entity_4d0b3722513d5d1ca09cb1d8",
+        "entity_73fce507855a94f210642bf1"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5765455:3",
+        "5765455:2"
+      ]
+    },
+    "1941721/f8": {
+      "doc_id": 1941721,
+      "statement": "The authors conclude that oxygen metabolism is a major source of the genomic instability observed in NHEJ-deficient cells.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "oxygen metabolism",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "genomic instability observed in NHEJ-deficient cells",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "observed in NHEJ-deficient cells"
+          }
+        ]
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_b85cab178aa4749ccdd4f9a6",
+        "entity_f7c90f742885a1d17eb0ddfc",
+        "entity_aea2e09cd0496c1f7f21613f",
+        "entity_18f7cb8bbd183cc7b054af74"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "1941721:4",
+        "1941721:1",
+        "1941721:2",
+        "1941721:3",
+        "1941721:5"
+      ]
+    },
+    "2686003/f4": {
+      "doc_id": 2686003,
+      "statement": "Cyanidin-3-rutinoside treatment resulted in ROS-dependent activation of p38 MAPK and JNK.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "cyanidin-3-rutinoside treatment",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "activation of p38 MAPK and JNK",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B13",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_c4475642a702030d77bae60f",
+        "entity_f7caf946da7ba443ea27a03c",
+        "entity_29b08249db050d76111d6578",
+        "entity_4d0b3722513d5d1ca09cb1d8"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "2686003:2",
+        "2686003:5"
+      ]
+    },
+    "35543846/f3": {
+      "doc_id": 35543846,
+      "statement": "Reactive oxygen species are considered important intermediates contributing to the phenotype of stress-induced premature senescence.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "reactive oxygen species",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "the phenotype of stress-induced premature senescence",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B17",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_4d0b3722513d5d1ca09cb1d8",
+        "entity_f1b0deddf18febba58e48eb8"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "35543846:2"
+      ]
+    },
+    "10993232/f1": {
+      "doc_id": 10993232,
+      "statement": "Recent observations suggested that classic antibiotics kill bacteria by stimulating the formation of reactive oxygen species.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "classic antibiotics",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "classic antibiotics"
+          }
+        ]
+      },
+      "object": {
+        "text": "formation of reactive oxygen species in bacteria",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B20",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_357561046c54343b811f0cbd",
+        "entity_3aed3784bbfaa93b32e74c3b",
+        "entity_4d0b3722513d5d1ca09cb1d8"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "10993232:0"
+      ]
+    },
+    "21793890/f6": {
+      "doc_id": 21793890,
+      "statement": "The authors propose that unfaithful repair of DSBs may contribute to genomic instability in Philadelphia chromosome-positive leukemias.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "unfaithful repair of DSBs",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "unfaithful"
+          }
+        ]
+      },
+      "object": {
+        "text": "genomic instability",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_b85cab178aa4749ccdd4f9a6",
+        "entity_45f474f8599651e59db77088",
+        "entity_01f89760cb731eb058b061ef"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "21793890:3",
+        "21793890:4"
+      ]
+    },
+    "3831884/f9": {
+      "doc_id": 3831884,
+      "statement": "In PDAC cells, glutamine deprivation or genetic inhibition of any enzyme in the non-canonical glutamine-use pathway leads to an increase in reactive oxygen species.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "glutamine deprivation or genetic inhibition of any enzyme in this pathway",
+        "combination": "ANY_OF",
+        "states": [
+          {
+            "operation": "DEFICIENCY",
+            "aspect": null,
+            "state_text": "glutamine deprivation"
+          },
+          {
+            "operation": "INHIBITION",
+            "aspect": null,
+            "state_text": "genetic inhibition of any enzyme in this pathway"
+          }
+        ]
+      },
+      "object": {
+        "text": "reactive oxygen species",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B29",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_5afd5c2d70409f5d2fd855f9",
+        "entity_4ec85bdb59c9dede4711b156",
+        "entity_72c0a8c69879793162f5d11d",
+        "entity_4d0b3722513d5d1ca09cb1d8"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "3831884:6",
+        "3831884:5",
+        "3831884:3",
+        "3831884:4"
+      ]
+    },
+    "14092737/f7": {
+      "doc_id": 14092737,
+      "statement": "Lysosomal rupture by α-synuclein induces a cathepsin B dependent increase in reactive oxygen species in target cells.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "lysosomal rupture by α-synuclein",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "lysosomal rupture by α-synuclein"
+          }
+        ]
+      },
+      "object": {
+        "text": "reactive oxygen species in target cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B33",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_f6b38a54cb16bb4ed28ebff5",
+        "entity_6461634c96e1c037ccf854d9",
+        "entity_4d0b3722513d5d1ca09cb1d8"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14092737:6"
+      ]
+    },
+    "52944377/f8": {
+      "doc_id": 52944377,
+      "statement": "ROS strongly induce R loops in transcribed regions in human cells.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ROS exposure",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "R loops",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B37",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_f400ad5293e3ac45c61c4832",
+        "entity_4d0b3722513d5d1ca09cb1d8",
+        "entity_c974e3e492c36635bbb5b2c5",
+        "entity_e57395e5f30a8a9fda7d04e3"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "52944377:5",
+        "52944377:1"
+      ]
+    },
+    "13023410/f2": {
+      "doc_id": 13023410,
+      "statement": "BCR/ABL induces reactive oxygen species.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "BCR/ABL",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "reactive oxygen species",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_4d0b3722513d5d1ca09cb1d8",
+        "entity_72497e660373e375cfc19691"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13023410:1"
+      ]
+    },
+    "5765455/f8": {
+      "doc_id": 5765455,
+      "statement": "ROS production in NRAS/BCL2 mice is in part dependent on RAC1 activity.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ROS production",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "RAC1 activity",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_73fce507855a94f210642bf1",
+        "entity_bc8242b94aef73a1590d6fd1",
+        "entity_4ce16187a87b3af547e413f7",
+        "entity_4d0b3722513d5d1ca09cb1d8",
+        "entity_15175b52aeef86654313b58c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5765455:2",
+        "5765455:4"
+      ]
+    }
+  },
+  "entities": {
+    "entity_72497e660373e375cfc19691": {
+      "name": "BCR/ABL tyrosine kinase",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_b85cab178aa4749ccdd4f9a6": {
+      "name": "genomic instability",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_b22a87b61cd8b5000b2cd223": {
+      "name": "homologous recombination repair",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_5a61d31fffb92bd42f0f3cbf": {
+      "name": "Ph-positive leukemias",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_e161552aeff805e0ad0003a3": {
+      "name": "double-strand breaks",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_e1c49d90a1c61f5b3e127ad1": {
+      "name": "nonhomologous end-joining",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_70391135ba5cedd225c32291": {
+      "name": "oxidative DNA damage",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_4d0b3722513d5d1ca09cb1d8": {
+      "name": "reactive oxygen species",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_fb488a03c29ee2de917fe5a5": {
+      "name": "myeloid leukemic disease progression",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_15175b52aeef86654313b58c": {
+      "name": "mice",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_bc8242b94aef73a1590d6fd1": {
+      "name": "BCL2",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_73fce507855a94f210642bf1": {
+      "name": "NRAS",
+      "type": "GENE",
+      "taxon": "Homo sapiens"
+    },
+    "entity_f7c90f742885a1d17eb0ddfc": {
+      "name": "nonhomologous DNA end joining",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_aea2e09cd0496c1f7f21613f": {
+      "name": "oxygen metabolism",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_18f7cb8bbd183cc7b054af74": {
+      "name": "NHEJ-deficient cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_c4475642a702030d77bae60f": {
+      "name": "cyanidin-3-rutinoside",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_f7caf946da7ba443ea27a03c": {
+      "name": "JNK",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_29b08249db050d76111d6578": {
+      "name": "p38 MAPK",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_f1b0deddf18febba58e48eb8": {
+      "name": "stress-induced premature senescence",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_357561046c54343b811f0cbd": {
+      "name": "antibiotics",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_3aed3784bbfaa93b32e74c3b": {
+      "name": "bacteria",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_45f474f8599651e59db77088": {
+      "name": "Philadelphia chromosome-positive leukemias",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_01f89760cb731eb058b061ef": {
+      "name": "unfaithful repair of DSBs",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_5afd5c2d70409f5d2fd855f9": {
+      "name": "any enzyme in this pathway",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_4ec85bdb59c9dede4711b156": {
+      "name": "glutamine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_72c0a8c69879793162f5d11d": {
+      "name": "human pancreatic ductal adenocarcinoma (PDAC) cells",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_f6b38a54cb16bb4ed28ebff5": {
+      "name": "lysosomal rupture",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_6461634c96e1c037ccf854d9": {
+      "name": "cathepsin B",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_f400ad5293e3ac45c61c4832": {
+      "name": "R loops",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_c974e3e492c36635bbb5b2c5": {
+      "name": "human cells",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_e57395e5f30a8a9fda7d04e3": {
+      "name": "Actively transcribed regions of the genome",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_4ce16187a87b3af547e413f7": {
+      "name": "RAC1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 13023410,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Ph-positive leukemias"
+            ],
+            "text": "Ph-positive leukemias"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "text": "proliferating cells"
+          }
+        ]
+      }
+    },
+    "B5": {
+      "doc_id": 5765455,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "NRAS",
+              "BCL2"
+            ],
+            "text": "overexpression of human mutant NRAS and BCL2 genes"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mouse"
+            ],
+            "role": "HOST",
+            "species_text": "mouse",
+            "strain_or_genotype_text": "overexpression of human mutant NRAS and BCL2 genes"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B9": {
+      "doc_id": 1941721,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "nonhomologous DNA end joining",
+              "NHEJ-deficient cells"
+            ],
+            "text": "NHEJ-deficient cells"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "NHEJ-deficient cells"
+            ],
+            "text": "NHEJ-deficient cells"
+          }
+        ]
+      }
+    },
+    "B13": {
+      "doc_id": 2686003,
+      "value": {
+        "setting": "IN_VITRO"
+      }
+    },
+    "B17": {
+      "doc_id": 35543846,
+      "value": {}
+    },
+    "B20": {
+      "doc_id": 10993232,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "bacteria"
+            ],
+            "role": "STUDIED_ORGANISM"
+          }
+        ]
+      }
+    },
+    "B25": {
+      "doc_id": 21793890,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Philadelphia chromosome-positive leukemias"
+            ],
+            "text": "Philadelphia chromosome-positive leukemias"
+          }
+        ]
+      }
+    },
+    "B29": {
+      "doc_id": 3831884,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "human pancreatic ductal adenocarcinoma (PDAC) cells"
+            ],
+            "text": "PDAC cells"
+          }
+        ]
+      }
+    },
+    "B33": {
+      "doc_id": 14092737,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "text": "target cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B37": {
+      "doc_id": 52944377,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "reactive oxygen species"
+          }
+        ],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "Actively transcribed regions of the genome"
+            ],
+            "text": "transcribed regions"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "human cells"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "human cells"
+            ],
+            "text": "human cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B2": {
+      "doc_id": 13023410,
+      "value": {}
+    },
+    "B6": {
+      "doc_id": 5765455,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "NRAS",
+              "BCL2"
+            ],
+            "text": "overexpression of human mutant NRAS and BCL2 genes"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mouse"
+            ],
+            "role": "HOST",
+            "species_text": "mice",
+            "strain_or_genotype_text": "NRAS/BCL2"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 13023410,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 5765455,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 1941721,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 2686003,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 35543846,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 10993232,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 21793890,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 3831884,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 14092737,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 52944377,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

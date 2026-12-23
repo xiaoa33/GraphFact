@@ -1,0 +1,1772 @@
+{
+  "id": 1373,
+  "claim": "Walking in traffic areas in London improves lung function in elderly adults.",
+  "gold_label": "CONTRADICT",
+  "gold_evidence": {
+    "21003930": [
+      {
+        "sentences": [
+          10
+        ],
+        "label": "CONTRADICT"
+      },
+      {
+        "sentences": [
+          11,
+          12
+        ],
+        "label": "CONTRADICT"
+      },
+      {
+        "sentences": [
+          15
+        ],
+        "label": "CONTRADICT"
+      }
+    ]
+  },
+  "paper_hit_at_1": true,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 4,
+  "finding_gold_sentences_hit": 4,
+  "direct_sentence_gold_hits": 3,
+  "retrieval": {
+    "query_text": "Walking in traffic areas in London improves lung function in elderly adults.",
+    "lucene_query": "\"Walking\" OR \"traffic\" OR \"areas\" OR \"London\" OR \"improves\" OR \"lung\" OR \"function\" OR \"elderly\" OR \"adults\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 21003930,
+        "score": 1.8793756481083257,
+        "title": "Respiratory and cardiovascular responses to walking down a traffic-polluted road compared with walking in a traffic-free area in participants aged 60 years and older with chronic lung or heart disease and age-matched healthy controls: a randomised, crossover study"
+      },
+      {
+        "rank": 2,
+        "doc_id": 2248870,
+        "score": 1.5821150242649575,
+        "title": "Lung dendritic cells imprint T cell lung homing and promote lung immunity through the chemokine receptor CCR4"
+      },
+      {
+        "rank": 3,
+        "doc_id": 40164383,
+        "score": 1.448227456543703,
+        "title": "Comparison of allogeneic vs autologous bone marrow–derived mesenchymal stem cells delivered by transendocardial injection in patients with ischemic cardiomyopathy: the POSEIDON randomized trial."
+      },
+      {
+        "rank": 4,
+        "doc_id": 53779698,
+        "score": 1.438351881513131,
+        "title": "Exercise as a therapeutic approach to improve blood pressure in patients with peripheral arterial disease: current literature and future directions."
+      },
+      {
+        "rank": 5,
+        "doc_id": 51865482,
+        "score": 1.4047062872244234,
+        "title": "The Long Noncoding RNA CAREL Controls Cardiac Regeneration."
+      },
+      {
+        "rank": 6,
+        "doc_id": 16390264,
+        "score": 1.374096534063972,
+        "title": "Social variations in access to hospital care for patients with colorectal, breast, and lung cancer between 1999 and 2006: retrospective analysis of hospital episode statistics"
+      },
+      {
+        "rank": 7,
+        "doc_id": 1800734,
+        "score": 1.34649842558071,
+        "title": "CXCR2 mediates NADPH oxidase–independent neutrophil extracellular trap formation in cystic fibrosis airway inflammation"
+      },
+      {
+        "rank": 8,
+        "doc_id": 600437,
+        "score": 1.2407987334449335,
+        "title": "Endosome-ER Contacts Control Actin Nucleation and Retromer Function through VAP-Dependent Regulation of PI4P"
+      },
+      {
+        "rank": 9,
+        "doc_id": 6993046,
+        "score": 1.2353277644871716,
+        "title": "Breathing more with weaker respiratory muscles in pulmonary arterial hypertension."
+      },
+      {
+        "rank": 10,
+        "doc_id": 12145359,
+        "score": 1.2254308312502187,
+        "title": "Relationship between reduced forced expiratory volume in one second and the risk of lung cancer: a systematic review and meta-analysis."
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:2248870:f7",
+        "doc_id": 2248870,
+        "finding_id": "f7",
+        "statement": "Lung DC-activated, CCR4-deficient T cells traffic into the lung less efficiently than lung DC-activated, CCR4-sufficient T cells.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 2248870,
+            "sentence_id": 4,
+            "text": "Lung DC-activated, CCR4-deficient T cells fail to traffic into the lung as efficiently and to protect against influenza as effectively as lung DC-activated, CCR4-sufficient T cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "T cells",
+            "taxon": null,
+            "entity_id": "entity_eddcf8a924ce75a7ed09b263",
+            "type": "CELL"
+          },
+          {
+            "name": "T cell lung homing",
+            "taxon": null,
+            "entity_id": "entity_edf76a01adb3be0b676f6faa",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "CCR4",
+            "taxon": null,
+            "entity_id": "entity_817109b5f2d2f15b62ae6323",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "lung",
+            "taxon": null,
+            "entity_id": "entity_a1961678dce43f8a082252b7",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2248870:f3",
+        "doc_id": 2248870,
+        "finding_id": "f3",
+        "statement": "At homeostasis, lung DC-activated T cells traffic more efficiently into the lung than T cells activated by DCs from other tissues.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 2248870,
+            "sentence_id": 1,
+            "text": "Here, we show that lung dendritic cells (DCs) imprint T cell lung homing, as lung DC-activated T cells traffic more efficiently into the lung in response to inhaled antigen and at homeostasis compared with T cells activated by DCs from other tissues.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lung",
+            "taxon": null,
+            "entity_id": "entity_a1961678dce43f8a082252b7",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "T cell lung homing",
+            "taxon": null,
+            "entity_id": "entity_edf76a01adb3be0b676f6faa",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "lung dendritic cells",
+            "taxon": null,
+            "entity_id": "entity_3b63e906033239ccbd6b44de",
+            "type": "CELL"
+          },
+          {
+            "name": "T cells",
+            "taxon": null,
+            "entity_id": "entity_eddcf8a924ce75a7ed09b263",
+            "type": "CELL"
+          },
+          {
+            "name": "DCs from other tissues",
+            "taxon": null,
+            "entity_id": "entity_c52f42204835c415c8ad7cf0",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16390264:f11",
+        "doc_id": 16390264,
+        "finding_id": "f11",
+        "statement": "The lower likelihood of receiving preferred procedures for rectal, breast, and lung cancer among patients from deprived areas did not improve with time.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 16390264,
+            "sentence_id": 1,
+            "text": "DESIGN Repeated cross sectional study with data from individual patients, 1 April 1999 to 31 March 2006.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 8,
+            "text": "Patients from deprived areas were less likely to receive preferred procedures for rectal, breast, and lung cancer.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 564 821 patients aged 50 and over admitted with a diagnosis of colorectal, breast, or lung cancer.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 9,
+            "text": "These findings did not improve with time.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "rectal cancer",
+            "taxon": null,
+            "entity_id": "entity_ff2e0aae3f7bd3064d4049df",
+            "type": "DISEASE"
+          },
+          {
+            "name": "1 April 1999 to 31 March 2006",
+            "taxon": null,
+            "entity_id": "entity_6d2d5803c94b0489272705d6",
+            "type": "OTHER"
+          },
+          {
+            "name": "lung cancer",
+            "taxon": null,
+            "entity_id": "entity_ca4c5860b0fd0d46d439c854",
+            "type": "DISEASE"
+          },
+          {
+            "name": "preferred procedures",
+            "taxon": null,
+            "entity_id": "entity_505c993d834bd6d214377dcc",
+            "type": "OTHER"
+          },
+          {
+            "name": "deprivation",
+            "taxon": null,
+            "entity_id": "entity_9c95f45a0c1fe2fe67c4d006",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1800734:f8",
+        "doc_id": 1800734,
+        "finding_id": "f8",
+        "statement": "Pulmonary blockade of CXCR2 by intra-airway delivery of small-molecule antagonists improved lung function in vivo in the cystic fibrosis lung disease context.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 1800734,
+            "sentence_id": 7,
+            "text": "Pulmonary blockade of CXCR2 by intra-airway delivery of small-molecule antagonists inhibited NET formation and improved lung function in vivo without affecting neutrophil recruitment, proteolytic activity or antibacterial host defense.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1800734,
+            "sentence_id": 5,
+            "text": "We show the pathophysiological relevance of this mechanism in cystic fibrosis lung disease, characterized by chronic neutrophilic inflammation.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "small-molecule antagonists",
+            "taxon": null,
+            "entity_id": "entity_f7d4dff1730bcfcb08731207",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "CXCR2",
+            "taxon": null,
+            "entity_id": "entity_be764389d34852d61d13b05c",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "cystic fibrosis lung disease",
+            "taxon": null,
+            "entity_id": "entity_fb859c0f0a02a32ae5b8c013",
+            "type": "DISEASE"
+          },
+          {
+            "name": "lung function",
+            "taxon": null,
+            "entity_id": "entity_e5f2bd28fa536112838f9e33",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:51865482:f6",
+        "doc_id": 51865482,
+        "finding_id": "f6",
+        "statement": "Silencing of CAREL in vivo improved heart functions after myocardial infarction in neonatal and adult mice.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 51865482,
+            "sentence_id": 4,
+            "text": "METHODS Myh6-driving cardiomyocyte-specific lncRNA-CAREL transgenic mice and adenovirus-mediated in vivo silencing of endogenous CAREL were used in this study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 51865482,
+            "sentence_id": 8,
+            "text": "Conversely, silencing of CAREL in vivo markedly promoted cardiac regeneration and improved heart functions after myocardial infarction in neonatal and adult mice.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "heart functions",
+            "taxon": null,
+            "entity_id": "entity_4dc0fef6694f2d77754d8417",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "myocardial infarction",
+            "taxon": null,
+            "entity_id": "entity_2691ef52ceb9e1bdd8faf5f6",
+            "type": "DISEASE"
+          },
+          {
+            "name": "CAREL",
+            "taxon": null,
+            "entity_id": "entity_09a205689ad6a1ceed67a420",
+            "type": "RNA"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40164383:f5",
+        "doc_id": 40164383,
+        "finding_id": "f5",
+        "statement": "Relative to baseline, autologous MSC therapy was associated with an improvement in the 6-minute walk test.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 40164383,
+            "sentence_id": 10,
+            "text": "Relative to baseline, autologous but not allogeneic MSC therapy was associated with an improvement in the 6-minute walk test and the MLHFQ score, but neither improved exercise VO2 max.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40164383,
+            "sentence_id": 3,
+            "text": "DESIGN, SETTING, AND PATIENTS A phase 1/2 randomized comparison (POSEIDON study) in a US tertiary-care referral hospital of allogeneic and autologous MSCs in 30 patients with LV dysfunction due to ICM between April 2, 2010, and September 14, 2011, with 13-month follow-up.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ischemic cardiomyopathy",
+            "taxon": null,
+            "entity_id": "entity_23b8b370f99b020facc005d6",
+            "type": "DISEASE"
+          },
+          {
+            "name": "6-minute walk test",
+            "taxon": null,
+            "entity_id": "entity_7cdaa78ee6c7bf5f068b4836",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "left ventricular (LV) dysfunction",
+            "taxon": null,
+            "entity_id": "entity_4b52dc97baa6d1755e830d3e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "autologous MSCs",
+            "taxon": null,
+            "entity_id": "entity_c8f314153ce814b2233a69b7",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40164383:f6",
+        "doc_id": 40164383,
+        "finding_id": "f6",
+        "statement": "Relative to baseline, allogeneic MSC therapy was not associated with an improvement in the 6-minute walk test.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 40164383,
+            "sentence_id": 3,
+            "text": "DESIGN, SETTING, AND PATIENTS A phase 1/2 randomized comparison (POSEIDON study) in a US tertiary-care referral hospital of allogeneic and autologous MSCs in 30 patients with LV dysfunction due to ICM between April 2, 2010, and September 14, 2011, with 13-month follow-up.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40164383,
+            "sentence_id": 10,
+            "text": "Relative to baseline, autologous but not allogeneic MSC therapy was associated with an improvement in the 6-minute walk test and the MLHFQ score, but neither improved exercise VO2 max.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "left ventricular (LV) dysfunction",
+            "taxon": null,
+            "entity_id": "entity_4b52dc97baa6d1755e830d3e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "ischemic cardiomyopathy",
+            "taxon": null,
+            "entity_id": "entity_23b8b370f99b020facc005d6",
+            "type": "DISEASE"
+          },
+          {
+            "name": "allogeneic MSCs",
+            "taxon": null,
+            "entity_id": "entity_df18e730ce15eda77f219f1d",
+            "type": "CELL"
+          },
+          {
+            "name": "6-minute walk test",
+            "taxon": null,
+            "entity_id": "entity_7cdaa78ee6c7bf5f068b4836",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2248870:f2",
+        "doc_id": 2248870,
+        "finding_id": "f2",
+        "statement": "In response to inhaled antigen, lung DC-activated T cells traffic more efficiently into the lung than T cells activated by DCs from other tissues.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 2248870,
+            "sentence_id": 1,
+            "text": "Here, we show that lung dendritic cells (DCs) imprint T cell lung homing, as lung DC-activated T cells traffic more efficiently into the lung in response to inhaled antigen and at homeostasis compared with T cells activated by DCs from other tissues.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "T cell lung homing",
+            "taxon": null,
+            "entity_id": "entity_edf76a01adb3be0b676f6faa",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "DCs from other tissues",
+            "taxon": null,
+            "entity_id": "entity_c52f42204835c415c8ad7cf0",
+            "type": "CELL"
+          },
+          {
+            "name": "lung",
+            "taxon": null,
+            "entity_id": "entity_a1961678dce43f8a082252b7",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "T cells",
+            "taxon": null,
+            "entity_id": "entity_eddcf8a924ce75a7ed09b263",
+            "type": "CELL"
+          },
+          {
+            "name": "inhaled antigen",
+            "taxon": null,
+            "entity_id": "entity_f0d0955be8a80af846e8c4ab",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "lung dendritic cells",
+            "taxon": null,
+            "entity_id": "entity_3b63e906033239ccbd6b44de",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:53779698:f3",
+        "doc_id": 53779698,
+        "finding_id": "f3",
+        "statement": "Exercise has been a cornerstone of clinical treatment to improve walking capacity in patients with symptomatic PAD.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 53779698,
+            "sentence_id": 1,
+            "text": "Although exercise has been a cornerstone for clinical treatment to improve walking capacity in patients with symptomatic PAD, its effects on cardiovascular parameters have been poorly explored.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "peripheral artery disease",
+            "taxon": null,
+            "entity_id": "entity_fda5ff7f132f8f05431fa3ef",
+            "type": "DISEASE"
+          },
+          {
+            "name": "walking capacity",
+            "taxon": null,
+            "entity_id": "entity_2feadf013ded21e9c6b2e45b",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "exercise",
+            "taxon": null,
+            "entity_id": "entity_26e2f2d41796c1b7d5ecfcc1",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f18",
+        "doc_id": 21003930,
+        "finding_id": "f18",
+        "statement": "The authors interpret short-term exposure to traffic pollution as preventing the beneficial cardiopulmonary effects of walking in people with COPD, ischaemic heart disease, and those free from chronic cardiopulmonary diseases.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 15,
+            "text": "INTERPRETATION Short-term exposure to traffic pollution prevents the beneficial cardiopulmonary effects of walking in people with COPD, ischaemic heart disease, and those free from chronic cardiopulmonary diseases.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "traffic pollution",
+            "taxon": null,
+            "entity_id": "entity_41d1dfc16c086654cd1b1427",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "healthy volunteers",
+            "taxon": null,
+            "entity_id": "entity_facef9a765421b941c83b936",
+            "type": "POPULATION"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ischaemic heart disease",
+            "taxon": null,
+            "entity_id": "entity_911c89fc0c6d3eb3c46629da",
+            "type": "DISEASE"
+          },
+          {
+            "name": "beneficial cardiopulmonary effects of walking",
+            "taxon": null,
+            "entity_id": "entity_45ae5d391f6d7d7b51e51b0e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:600437:f3",
+        "doc_id": 600437,
+        "finding_id": "f3",
+        "statement": "VAP affects the function of the retromer, a protein coat responsible for endosome-to-Golgi traffic, by regulating PI4P levels on endosomes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 600437,
+            "sentence_id": 1,
+            "text": "Here, we report that by regulating PI4P levels on endosomes, VAP affects WASH-dependent actin nucleation on these organelles and the function of the retromer, a protein coat responsible for endosome-to-Golgi traffic.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "endosomes",
+            "taxon": null,
+            "entity_id": "entity_c0f38d0f703f9e79bac543cf",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "VAP (VAPA and VAPB)",
+            "taxon": null,
+            "entity_id": "entity_7bbc5e4efa78b1177fa76eaa",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "PI4P",
+            "taxon": null,
+            "entity_id": "entity_07765e97a543cace25c89827",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "retromer",
+            "taxon": null,
+            "entity_id": "entity_4dc98fe7ae70108f8ceb040c",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6993046:f5",
+        "doc_id": 6993046,
+        "finding_id": "f5",
+        "statement": "In both pulmonary hypertension and heart failure, ergospirometric variables and walk distances correlate better with functional class and prognosis than with haemodynamic function.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 6993046,
+            "sentence_id": 4,
+            "text": "However, in both pulmonary hypertension and heart failure, ergospirometric variables and walk distances are better correlated to functional class and prognosis than to haemodynamic function 3, 6, 7, 10–12.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "functional class and prognosis",
+            "taxon": null,
+            "entity_id": "entity_d8d7fc6dde81513f8eef29f6",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "ergospirometric variables and walk distances",
+            "taxon": null,
+            "entity_id": "entity_c8452e90cb10b4020bb54ee2",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Pulmonary hypertension",
+            "taxon": null,
+            "entity_id": "entity_9c96557a4ef5c4073a29f278",
+            "type": "DISEASE"
+          },
+          {
+            "name": "haemodynamic function",
+            "taxon": null,
+            "entity_id": "entity_6f421146750a764b906d896b",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "heart failure",
+            "taxon": null,
+            "entity_id": "entity_344bc580a2107ee37f3cd33d",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:12145359:f1",
+        "doc_id": 12145359,
+        "finding_id": "f1",
+        "statement": "Individuals with severely impaired lung function have an increased risk of lung cancer.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 12145359,
+            "sentence_id": 0,
+            "text": "BACKGROUND Individuals with severely impaired lung function have an increased risk of lung cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lung function",
+            "taxon": null,
+            "entity_id": "entity_e5f2bd28fa536112838f9e33",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "lung cancer",
+            "taxon": null,
+            "entity_id": "entity_ca4c5860b0fd0d46d439c854",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16390264:f10",
+        "doc_id": 16390264,
+        "finding_id": "f10",
+        "statement": "Patients from deprived areas were less likely to receive preferred procedures for lung cancer.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 16390264,
+            "sentence_id": 8,
+            "text": "Patients from deprived areas were less likely to receive preferred procedures for rectal, breast, and lung cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 564 821 patients aged 50 and over admitted with a diagnosis of colorectal, breast, or lung cancer.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 1,
+            "text": "DESIGN Repeated cross sectional study with data from individual patients, 1 April 1999 to 31 March 2006.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lung cancer",
+            "taxon": null,
+            "entity_id": "entity_ca4c5860b0fd0d46d439c854",
+            "type": "DISEASE"
+          },
+          {
+            "name": "deprivation",
+            "taxon": null,
+            "entity_id": "entity_9c95f45a0c1fe2fe67c4d006",
+            "type": "OTHER"
+          },
+          {
+            "name": "preferred procedures",
+            "taxon": null,
+            "entity_id": "entity_505c993d834bd6d214377dcc",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16390264:f7",
+        "doc_id": 16390264,
+        "finding_id": "f7",
+        "statement": "Emergency-admission disparities for patients living in deprived areas did not improve over time.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 16390264,
+            "sentence_id": 5,
+            "text": "RESULTS Patients from deprived areas, older people, and women were more likely to be admitted as emergencies.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 564 821 patients aged 50 and over admitted with a diagnosis of colorectal, breast, or lung cancer.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 6,
+            "text": "For example, the adjusted odds ratio for patients with breast cancer in the least compared with most deprived fifth of deprivation was 0.63 (95% confidence interval 0.60 to 0.66) and the adjusted odds ratio for patients with lung cancer aged 80-89 compared with those aged 50-59 was 3.13 (2.93 to 3.34).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 1,
+            "text": "DESIGN Repeated cross sectional study with data from individual patients, 1 April 1999 to 31 March 2006.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16390264,
+            "sentence_id": 7,
+            "text": "There were some improvements in disparities between age groups but not for patients living in deprived areas over time.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "1 April 1999 to 31 March 2006",
+            "taxon": null,
+            "entity_id": "entity_6d2d5803c94b0489272705d6",
+            "type": "OTHER"
+          },
+          {
+            "name": "patients living in deprived areas",
+            "taxon": null,
+            "entity_id": "entity_f208574f07ef3efa0d046aed",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f7",
+        "doc_id": 21003930,
+        "finding_id": "f7",
+        "statement": "Walking in Hyde Park increased FVC up to 26 h after the walk in all participants, irrespective of disease status.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 6,
+            "text": "Baseline measurements of participants were taken before the walk in the hospital laboratory.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 11,
+            "text": "In all participants, irrespective of their disease status, walking in Hyde Park led to an increase in lung function (forced expiratory volume in the first second [FEV1] and forced vital capacity [FVC]) and a decrease in pulse wave velocity (PWV) and augmentation index up to 26 h after the walk.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ischaemic heart disease",
+            "taxon": null,
+            "entity_id": "entity_911c89fc0c6d3eb3c46629da",
+            "type": "DISEASE"
+          },
+          {
+            "name": "forced vital capacity",
+            "taxon": null,
+            "entity_id": "entity_b171c83350786d22899a9beb",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "healthy volunteers",
+            "taxon": null,
+            "entity_id": "entity_facef9a765421b941c83b936",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f3",
+        "doc_id": 21003930,
+        "finding_id": "f3",
+        "statement": "Participants with COPD reported more sputum after walking down Oxford Street than after walking in Hyde Park.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 10,
+            "text": "Participants with COPD reported more cough (odds ratio [OR] 1·95, 95% CI 0·96-3·95; p<0·1), sputum (3·15, 1·39-7·13; p<0·05), shortness of breath (1·86, 0·97-3·57; p<0·1), and wheeze (4·00, 1·52-10·50; p<0·05) after walking down Oxford Street compared with Hyde Park.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "sputum",
+            "taxon": null,
+            "entity_id": "entity_bc780d505751d462f4ac1ee6",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Oxford Street",
+            "taxon": null,
+            "entity_id": "entity_4520d4907d4ec18b37560a6e",
+            "type": "OTHER"
+          },
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f2",
+        "doc_id": 21003930,
+        "finding_id": "f2",
+        "statement": "Participants with COPD reported more cough after walking down Oxford Street than after walking in Hyde Park.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 10,
+            "text": "Participants with COPD reported more cough (odds ratio [OR] 1·95, 95% CI 0·96-3·95; p<0·1), sputum (3·15, 1·39-7·13; p<0·05), shortness of breath (1·86, 0·97-3·57; p<0·1), and wheeze (4·00, 1·52-10·50; p<0·05) after walking down Oxford Street compared with Hyde Park.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Oxford Street",
+            "taxon": null,
+            "entity_id": "entity_4520d4907d4ec18b37560a6e",
+            "type": "OTHER"
+          },
+          {
+            "name": "cough",
+            "taxon": null,
+            "entity_id": "entity_97c37b1d10def73812d58cc4",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f5",
+        "doc_id": 21003930,
+        "finding_id": "f5",
+        "statement": "Participants with COPD reported more wheeze after walking down Oxford Street than after walking in Hyde Park.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 10,
+            "text": "Participants with COPD reported more cough (odds ratio [OR] 1·95, 95% CI 0·96-3·95; p<0·1), sputum (3·15, 1·39-7·13; p<0·05), shortness of breath (1·86, 0·97-3·57; p<0·1), and wheeze (4·00, 1·52-10·50; p<0·05) after walking down Oxford Street compared with Hyde Park.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "wheeze",
+            "taxon": null,
+            "entity_id": "entity_8652d40d47848ec742da335b",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Oxford Street",
+            "taxon": null,
+            "entity_id": "entity_4520d4907d4ec18b37560a6e",
+            "type": "OTHER"
+          },
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f6",
+        "doc_id": 21003930,
+        "finding_id": "f6",
+        "statement": "Walking in Hyde Park increased FEV1 up to 26 h after the walk in all participants, irrespective of disease status.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 11,
+            "text": "In all participants, irrespective of their disease status, walking in Hyde Park led to an increase in lung function (forced expiratory volume in the first second [FEV1] and forced vital capacity [FVC]) and a decrease in pulse wave velocity (PWV) and augmentation index up to 26 h after the walk.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 6,
+            "text": "Baseline measurements of participants were taken before the walk in the hospital laboratory.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ischaemic heart disease",
+            "taxon": null,
+            "entity_id": "entity_911c89fc0c6d3eb3c46629da",
+            "type": "DISEASE"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          },
+          {
+            "name": "forced expiratory volume in the first second",
+            "taxon": null,
+            "entity_id": "entity_a7cd037a1a38d14fb62246d8",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "healthy volunteers",
+            "taxon": null,
+            "entity_id": "entity_facef9a765421b941c83b936",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f4",
+        "doc_id": 21003930,
+        "finding_id": "f4",
+        "statement": "Participants with COPD reported more shortness of breath after walking down Oxford Street than after walking in Hyde Park.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 10,
+            "text": "Participants with COPD reported more cough (odds ratio [OR] 1·95, 95% CI 0·96-3·95; p<0·1), sputum (3·15, 1·39-7·13; p<0·05), shortness of breath (1·86, 0·97-3·57; p<0·1), and wheeze (4·00, 1·52-10·50; p<0·05) after walking down Oxford Street compared with Hyde Park.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Oxford Street",
+            "taxon": null,
+            "entity_id": "entity_4520d4907d4ec18b37560a6e",
+            "type": "OTHER"
+          },
+          {
+            "name": "shortness of breath",
+            "taxon": null,
+            "entity_id": "entity_3eccc9363d94fff8f656428f",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f9",
+        "doc_id": 21003930,
+        "finding_id": "f9",
+        "statement": "Walking in Hyde Park decreased augmentation index up to 26 h after the walk in all participants, irrespective of disease status.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 11,
+            "text": "In all participants, irrespective of their disease status, walking in Hyde Park led to an increase in lung function (forced expiratory volume in the first second [FEV1] and forced vital capacity [FVC]) and a decrease in pulse wave velocity (PWV) and augmentation index up to 26 h after the walk.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 6,
+            "text": "Baseline measurements of participants were taken before the walk in the hospital laboratory.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          },
+          {
+            "name": "augmentation index",
+            "taxon": null,
+            "entity_id": "entity_2a927151fa4cdcc74ba027b5",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "healthy volunteers",
+            "taxon": null,
+            "entity_id": "entity_facef9a765421b941c83b936",
+            "type": "POPULATION"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ischaemic heart disease",
+            "taxon": null,
+            "entity_id": "entity_911c89fc0c6d3eb3c46629da",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f8",
+        "doc_id": 21003930,
+        "finding_id": "f8",
+        "statement": "Walking in Hyde Park decreased pulse wave velocity up to 26 h after the walk in all participants, irrespective of disease status.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 11,
+            "text": "In all participants, irrespective of their disease status, walking in Hyde Park led to an increase in lung function (forced expiratory volume in the first second [FEV1] and forced vital capacity [FVC]) and a decrease in pulse wave velocity (PWV) and augmentation index up to 26 h after the walk.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 6,
+            "text": "Baseline measurements of participants were taken before the walk in the hospital laboratory.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "healthy volunteers",
+            "taxon": null,
+            "entity_id": "entity_facef9a765421b941c83b936",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Pulse wave velocity",
+            "taxon": null,
+            "entity_id": "entity_3bd9058e6fc582f4609d4838",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ischaemic heart disease",
+            "taxon": null,
+            "entity_id": "entity_911c89fc0c6d3eb3c46629da",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21003930:f10",
+        "doc_id": 21003930,
+        "finding_id": "f10",
+        "statement": "The beneficial increases in FEV1 and FVC and decreases in PWV and augmentation index seen after walking in Hyde Park were attenuated after walking on Oxford Street.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21003930,
+            "sentence_id": 11,
+            "text": "In all participants, irrespective of their disease status, walking in Hyde Park led to an increase in lung function (forced expiratory volume in the first second [FEV1] and forced vital capacity [FVC]) and a decrease in pulse wave velocity (PWV) and augmentation index up to 26 h after the walk.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 5,
+            "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 4,
+            "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 12,
+            "text": "By contrast, these beneficial responses were attenuated after walking on Oxford Street.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21003930,
+            "sentence_id": 2,
+            "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ischaemic heart disease",
+            "taxon": null,
+            "entity_id": "entity_911c89fc0c6d3eb3c46629da",
+            "type": "DISEASE"
+          },
+          {
+            "name": "forced vital capacity",
+            "taxon": null,
+            "entity_id": "entity_b171c83350786d22899a9beb",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "augmentation index",
+            "taxon": null,
+            "entity_id": "entity_2a927151fa4cdcc74ba027b5",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Pulse wave velocity",
+            "taxon": null,
+            "entity_id": "entity_3bd9058e6fc582f4609d4838",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "chronic obstructive pulmonary disease",
+            "taxon": null,
+            "entity_id": "entity_ba0929b75f79533beb5d0a9c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Hyde Park",
+            "taxon": null,
+            "entity_id": "entity_471ddb5b05d289302a912774",
+            "type": "OTHER"
+          },
+          {
+            "name": "healthy volunteers",
+            "taxon": null,
+            "entity_id": "entity_facef9a765421b941c83b936",
+            "type": "POPULATION"
+          },
+          {
+            "name": "forced expiratory volume in the first second",
+            "taxon": null,
+            "entity_id": "entity_a7cd037a1a38d14fb62246d8",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Oxford Street",
+            "taxon": null,
+            "entity_id": "entity_4520d4907d4ec18b37560a6e",
+            "type": "OTHER"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:21003930:1",
+        "sentence_id": 1,
+        "text": "We aimed to assess the effects on respiratory and cardiovascular responses of walking down a busy street with high levels of pollution compared with walking in a traffic-free area with lower pollution levels in older adults.   \n",
+        "doc_id": 21003930,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.771842002868652
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2248870:4",
+        "sentence_id": 4,
+        "text": "Lung DC-activated, CCR4-deficient T cells fail to traffic into the lung as efficiently and to protect against influenza as effectively as lung DC-activated, CCR4-sufficient T cells.",
+        "doc_id": 2248870,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.270451068878174
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21003930:15",
+        "sentence_id": 15,
+        "text": "INTERPRETATION Short-term exposure to traffic pollution prevents the beneficial cardiopulmonary effects of walking in people with COPD, ischaemic heart disease, and those free from chronic cardiopulmonary diseases.",
+        "doc_id": 21003930,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.185056686401367
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21003930:11",
+        "sentence_id": 11,
+        "text": "In all participants, irrespective of their disease status, walking in Hyde Park led to an increase in lung function (forced expiratory volume in the first second [FEV1] and forced vital capacity [FVC]) and a decrease in pulse wave velocity (PWV) and augmentation index up to 26 h after the walk.",
+        "doc_id": 21003930,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.095150947570801
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21003930:5",
+        "sentence_id": 5,
+        "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+        "doc_id": 21003930,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.053701877593994
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:53779698:2",
+        "sentence_id": 2,
+        "text": "Areas covered: This review examines the role of exercise in improving blood pressure in patients with symptomatic PAD and summarizes the current evidence on the acute (single bout of exercise) and chronic effects of walking and resistance exercise on blood pressure and its determinants.",
+        "doc_id": 53779698,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.922324180603027
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40164383:10",
+        "sentence_id": 10,
+        "text": "Relative to baseline, autologous but not allogeneic MSC therapy was associated with an improvement in the 6-minute walk test and the MLHFQ score, but neither improved exercise VO2 max.",
+        "doc_id": 40164383,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.723822593688965
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2248870:1",
+        "sentence_id": 1,
+        "text": "Here, we show that lung dendritic cells (DCs) imprint T cell lung homing, as lung DC-activated T cells traffic more efficiently into the lung in response to inhaled antigen and at homeostasis compared with T cells activated by DCs from other tissues.",
+        "doc_id": 2248870,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.623093128204346
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:51865482:8",
+        "sentence_id": 8,
+        "text": "Conversely, silencing of CAREL in vivo markedly promoted cardiac regeneration and improved heart functions after myocardial infarction in neonatal and adult mice.",
+        "doc_id": 51865482,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.241458415985107
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:12145359:0",
+        "sentence_id": 0,
+        "text": "BACKGROUND Individuals with severely impaired lung function have an increased risk of lung cancer.",
+        "doc_id": 12145359,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.8031005859375
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:53779698:1",
+        "sentence_id": 1,
+        "text": "Although exercise has been a cornerstone for clinical treatment to improve walking capacity in patients with symptomatic PAD, its effects on cardiovascular parameters have been poorly explored.",
+        "doc_id": 53779698,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.800592422485352
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6993046:4",
+        "sentence_id": 4,
+        "text": "However, in both pulmonary hypertension and heart failure, ergospirometric variables and walk distances are better correlated to functional class and prognosis than to haemodynamic function 3, 6, 7, 10–12.",
+        "doc_id": 6993046,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.673389911651611
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:16390264:8",
+        "sentence_id": 8,
+        "text": "Patients from deprived areas were less likely to receive preferred procedures for rectal, breast, and lung cancer.",
+        "doc_id": 16390264,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.642154693603516
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:16390264:7",
+        "sentence_id": 7,
+        "text": "There were some improvements in disparities between age groups but not for patients living in deprived areas over time.",
+        "doc_id": 16390264,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.534320831298828
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1800734:7",
+        "sentence_id": 7,
+        "text": "Pulmonary blockade of CXCR2 by intra-airway delivery of small-molecule antagonists inhibited NET formation and improved lung function in vivo without affecting neutrophil recruitment, proteolytic activity or antibacterial host defense.",
+        "doc_id": 1800734,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.517399787902832
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:600437:1",
+        "sentence_id": 1,
+        "text": "Here, we report that by regulating PI4P levels on endosomes, VAP affects WASH-dependent actin nucleation on these organelles and the function of the retromer, a protein coat responsible for endosome-to-Golgi traffic.",
+        "doc_id": 600437,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.414363861083984
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:53779698:4",
+        "sentence_id": 4,
+        "text": "These effects were observed particularly after walking and resistance exercise.",
+        "doc_id": 53779698,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.278329849243164
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21003930:12",
+        "sentence_id": 12,
+        "text": "By contrast, these beneficial responses were attenuated after walking on Oxford Street.",
+        "doc_id": 21003930,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.152999401092529
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21003930:6",
+        "sentence_id": 6,
+        "text": "Baseline measurements of participants were taken before the walk in the hospital laboratory.",
+        "doc_id": 21003930,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.152999401092529
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1800734:6",
+        "sentence_id": 6,
+        "text": "We found abundant NETs in airway fluids of individuals with cystic fibrosis and mouse cystic fibrosis lung disease, and NET amounts correlated with impaired obstructive lung function.",
+        "doc_id": 1800734,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.966209888458252
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

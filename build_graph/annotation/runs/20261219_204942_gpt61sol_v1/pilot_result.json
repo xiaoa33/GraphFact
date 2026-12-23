@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "validated_pilot": 3,
+  "total_pilot": 3,
+  "elapsed_seconds": 246.78,
+  "summary": {
+    "time": "2026-12-19T20:56:51+08:00",
+    "model": "gpt-6.1-sol",
+    "total_documents": 5183,
+    "validated_documents": 3,
+    "failed_documents": 0,
+    "not_yet_processed": 5180,
+    "finding_count": 27,
+    "extraction_status_counts": {
+      "COMPLETED": 3,
+      "NO_ASSERTIONS": 0,
+      "UNUSABLE": 0
+    },
+    "documents_with_warnings": 1,
+    "response_count_including_retries_and_audits": 3,
+    "reported_usage_sum": {
+      "prompt_tokens": 4475,
+      "completion_tokens": 24127,
+      "total_tokens": 28602
+    },
+    "note": "Schema/reference validation is not a semantic accuracy guarantee. Provider prices were not assumed."
+  }
+}

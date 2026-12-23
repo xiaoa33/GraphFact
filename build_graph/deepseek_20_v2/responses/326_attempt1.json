@@ -1,0 +1,32 @@
+{
+  "id": "474f48fe-a8c5-4a89-9769-34aa78a14f95",
+  "object": "chat.completion",
+  "created": 1797996608,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"SUPPORT\",\"explanation_zh\":\"证据表明，在小鼠中敲除ATR会导致细胞急性丢失，该现象发生在需要持续细胞增殖以维持组织的组织中。\",\"citations\":[{\"finding_id\":\"40349336/f8\",\"doc_id\":40349336,\"sentence_ids\":[3],\"reason_zh\":\"ATR缺失在依赖持续增殖的组织中引起急性细胞丢失。\"}],\"limitations_zh\":[\"该结论基于小鼠实验数据，原文强调细胞丢失局限于需要持续细胞增殖的组织；未说明其他组织或人类的直接适用性。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 21982,
+    "completion_tokens": 121,
+    "total_tokens": 22103,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 21854
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

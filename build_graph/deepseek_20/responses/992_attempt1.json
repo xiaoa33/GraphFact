@@ -1,0 +1,32 @@
+{
+  "id": "661a9966-a766-4960-bf70-11a2cbdc9cde",
+  "object": "chat.completion",
+  "created": 1797995116,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"SUPPORT\",\"explanation_zh\":\"证据明确支持：PDS处理HR缺陷细胞后诱导G2/M进程失调。\",\"citations\":[{\"finding_id\":\"16472469/f11\",\"doc_id\":16472469,\"sentence_ids\":[5],\"reason_zh\":\"直接陈述PDS在HR缺陷细胞中诱导G2/M进程失调。\"},{\"finding_id\":\"16472469/f8\",\"doc_id\":16472469,\"sentence_ids\":[5],\"reason_zh\":\"同句进一步说明失调G2/M进程参与PDS对增殖的抑制。\"}],\"limitations_zh\":[\"证据仅限HR缺陷细胞（HR-defective cells），未必适用于HR正常背景。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8283,
+    "completion_tokens": 148,
+    "total_tokens": 8431,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 8155
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

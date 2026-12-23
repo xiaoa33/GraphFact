@@ -1,0 +1,4011 @@
+{
+  "id": 718,
+  "claim": "Low nucleosome occupancy correlates with low methylation levels across species.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "Low nucleosome occupancy correlates with low methylation levels across species.",
+    "ranked_papers": [
+      {
+        "doc_id": 4305576,
+        "score": 1.323010623690278,
+        "lexical_score": 21.124373601241096,
+        "entity_match_score": 14.909439898728001,
+        "title": "Chromatin remodelling at promoters suppresses antisense transcription",
+        "rank": 1
+      },
+      {
+        "doc_id": 175735,
+        "score": 1.1705257260868174,
+        "lexical_score": 22.886381867181534,
+        "entity_match_score": 6.3561076606958915,
+        "title": "Inferring nucleosome positions with their histone mark annotation from ChIP data",
+        "rank": 2
+      },
+      {
+        "doc_id": 5116145,
+        "score": 1.1642149217978623,
+        "lexical_score": 17.490114528864147,
+        "entity_match_score": 14.909439898728001,
+        "title": "A library of yeast transcription factor motifs reveals a widespread function for Rsc3 in targeting nucleosome exclusion at promoters.",
+        "rank": 3
+      },
+      {
+        "doc_id": 17587795,
+        "score": 0.9669911529626594,
+        "lexical_score": 22.130928788889573,
+        "entity_match_score": 0.0,
+        "title": "Dnmt1-Independent CG Methylation Contributes to Nucleosome Positioning in Diverse Eukaryotes",
+        "rank": 4
+      },
+      {
+        "doc_id": 29788648,
+        "score": 0.8932157652793591,
+        "lexical_score": 20.4424770939702,
+        "entity_match_score": 0.0,
+        "title": "NuA4 lysine acetyltransferase Esa1 is targeted to coding regions and stimulates transcription elongation with Gcn5.",
+        "rank": 5
+      },
+      {
+        "doc_id": 18895793,
+        "score": 0.8659240559743099,
+        "lexical_score": 19.817868613006734,
+        "entity_match_score": 0.0,
+        "title": "Activator Control of Nucleosome Occupancy in Activation and Repression of Transcription",
+        "rank": 6
+      },
+      {
+        "doc_id": 23208167,
+        "score": 0.8455458732255834,
+        "lexical_score": 19.351485740860166,
+        "entity_match_score": 0.0,
+        "title": "Catalytic-Independent Functions of PARP-1 Determine Sox2 Pioneer Activity at Intractable Genomic Loci.",
+        "rank": 7
+      },
+      {
+        "doc_id": 22038539,
+        "score": 0.8413600812924822,
+        "lexical_score": 19.255688108262646,
+        "entity_match_score": 0.0,
+        "title": "Caloric restriction delays age-related methylation drift",
+        "rank": 8
+      },
+      {
+        "doc_id": 21380232,
+        "score": 0.8283358031741324,
+        "lexical_score": 14.982572598896045,
+        "entity_match_score": 6.473890696352274,
+        "title": "Conservation of methylation reprogramming in mammalian development: aberrant reprogramming in cloned embryos.",
+        "rank": 9
+      },
+      {
+        "doc_id": 18694784,
+        "score": 0.7731092659948771,
+        "lexical_score": 17.69367388661518,
+        "entity_match_score": 0.0,
+        "title": "Preferential occupancy of histone variant H2AZ at inactive promoters influences local histone modifications and chromatin remodeling.",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "175735:0": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:0",
+        "doc_id": 175735,
+        "sentence_id": 0,
+        "text": "MOTIVATION The nucleosome is the basic repeating unit of chromatin.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "175735/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:2"
+        ],
+        "score": 0.5713258129742474,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "175735:1": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:1",
+        "doc_id": 175735,
+        "sentence_id": 1,
+        "text": "It contains two copies each of the four core histones H2A, H2B, H3 and H4 and about 147 bp of DNA.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:0",
+          "175735:2",
+          "175735:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "175735:2": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:2",
+        "doc_id": 175735,
+        "sentence_id": 2,
+        "text": "The residues of the histone proteins are subject to numerous post-translational modifications, such as methylation or acetylation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "175735/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:0",
+          "175735:3",
+          "175735:4"
+        ],
+        "score": 0.35628898319181374,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "175735:3": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:3",
+        "doc_id": 175735,
+        "sentence_id": 3,
+        "text": "Chromatin immunoprecipitiation followed by sequencing (ChIP-seq) is a technique that provides genome-wide occupancy data of these modified histone proteins, and it requires appropriate computational methods.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "175735/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:2",
+          "175735:4",
+          "175735:5"
+        ],
+        "score": 0.5236758462761113,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "175735:4": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:4",
+        "doc_id": 175735,
+        "sentence_id": 4,
+        "text": "RESULTS We present NucHunter, an algorithm that uses the data from ChIP-seq experiments directed against many histone modifications to infer positioned nucleosomes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "175735/f8": [
+            "context_sentence_ids"
+          ],
+          "175735/f7": [
+            "context_sentence_ids"
+          ],
+          "175735/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:2",
+          "175735:3",
+          "175735:5",
+          "175735:6"
+        ],
+        "score": 0.41167153570730897,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "175735:5": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:5",
+        "doc_id": 175735,
+        "sentence_id": 5,
+        "text": "NucHunter annotates each of these nucleosomes with the intensities of the histone modifications.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "175735/f8": [
+            "context_sentence_ids"
+          ],
+          "175735/f7": [
+            "context_sentence_ids"
+          ],
+          "175735/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:3",
+          "175735:4",
+          "175735:6"
+        ],
+        "score": 0.5462777378233318,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "175735:6": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:6",
+        "doc_id": 175735,
+        "sentence_id": 6,
+        "text": "We demonstrate that these annotations can be used to infer nucleosomal states with distinct correlations to underlying genomic features and chromatin-related processes, such as transcriptional start sites, enhancers, elongation by RNA polymerase II and chromatin-mediated repression.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "175735/f8": [
+            "result_sentence_ids"
+          ],
+          "175735/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:4",
+          "175735:5"
+        ],
+        "score": 0.6073759816630669,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "175735:7": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:7",
+        "doc_id": 175735,
+        "sentence_id": 7,
+        "text": "Thus, NucHunter is a versatile tool that can be used to predict positioned nucleosomes from a panel of histone modification ChIP-seq experiments and infer distinct histone modification patterns associated to different chromatin states.   ",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:5",
+          "175735:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "175735:8": {
+        "node_id": "scifact_v1_2dad77882e:S:175735:8",
+        "doc_id": 175735,
+        "sentence_id": 8,
+        "text": "AVAILABILITY The software is available at http://epigen.molgen.mpg.de/nuchunter/.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "175735:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4305576:0": {
+        "node_id": "scifact_v1_2dad77882e:S:4305576:0",
+        "doc_id": 4305576,
+        "sentence_id": 0,
+        "text": "Chromatin allows the eukaryotic cell to package its DNA efficiently.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4305576:1",
+          "4305576:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4305576:1": {
+        "node_id": "scifact_v1_2dad77882e:S:4305576:1",
+        "doc_id": 4305576,
+        "sentence_id": 1,
+        "text": "To understand how chromatin structure is controlled across the Saccharomyces cerevisiae genome, we have investigated the role of the ATP-dependent chromatin remodelling complex Isw2 in positioning nucleosomes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4305576/f4": [
+            "context_sentence_ids"
+          ],
+          "4305576/f3": [
+            "context_sentence_ids"
+          ],
+          "4305576/f6": [
+            "context_sentence_ids"
+          ],
+          "4305576/f7": [
+            "context_sentence_ids"
+          ],
+          "4305576/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4305576:2",
+          "4305576:3"
+        ],
+        "score": 0.690056338155562,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4305576:2": {
+        "node_id": "scifact_v1_2dad77882e:S:4305576:2",
+        "doc_id": 4305576,
+        "sentence_id": 2,
+        "text": "We find that Isw2 functions adjacent to promoter regions where it repositions nucleosomes at the interface between genic and intergenic sequences.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4305576/f3": [
+            "result_sentence_ids"
+          ],
+          "4305576/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4305576:1",
+          "4305576:3"
+        ],
+        "score": 0.5677291743229779,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4305576:3": {
+        "node_id": "scifact_v1_2dad77882e:S:4305576:3",
+        "doc_id": 4305576,
+        "sentence_id": 3,
+        "text": "Nucleosome repositioning by Isw2 is directional and results in increased nucleosome occupancy of the intergenic region.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4305576/f4": [
+            "result_sentence_ids"
+          ],
+          "4305576/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4305576:1",
+          "4305576:2",
+          "4305576:5"
+        ],
+        "score": 1.1325429251424866,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4305576:4": {
+        "node_id": "scifact_v1_2dad77882e:S:4305576:4",
+        "doc_id": 4305576,
+        "sentence_id": 4,
+        "text": "Loss of Isw2 activity leads to inappropriate transcription, resulting in the generation of both coding and noncoding transcripts.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4305576:2",
+          "4305576:3",
+          "4305576:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4305576:5": {
+        "node_id": "scifact_v1_2dad77882e:S:4305576:5",
+        "doc_id": 4305576,
+        "sentence_id": 5,
+        "text": "Here we show that Isw2 repositions nucleosomes to enforce directionality on transcription by preventing transcription initiation from cryptic sites.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4305576/f6": [
+            "result_sentence_ids"
+          ],
+          "4305576/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4305576:3"
+        ],
+        "score": 0.5796140499052284,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4305576:6": {
+        "node_id": "scifact_v1_2dad77882e:S:4305576:6",
+        "doc_id": 4305576,
+        "sentence_id": 6,
+        "text": "Our analyses reveal how chromatin is organized on a global scale and advance our understanding of how transcription is regulated.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4305576:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5116145:0": {
+        "node_id": "scifact_v1_2dad77882e:S:5116145:0",
+        "doc_id": 5116145,
+        "sentence_id": 0,
+        "text": "The sequence specificity of DNA-binding proteins is the primary mechanism by which the cell recognizes genomic features.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5116145/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5116145:1",
+          "5116145:2"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5116145:1": {
+        "node_id": "scifact_v1_2dad77882e:S:5116145:1",
+        "doc_id": 5116145,
+        "sentence_id": 1,
+        "text": "Here, we describe systematic determination of yeast transcription factor DNA-binding specificities.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5116145/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5116145:0",
+          "5116145:2"
+        ],
+        "score": 0.049999999999999996,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5116145:2": {
+        "node_id": "scifact_v1_2dad77882e:S:5116145:2",
+        "doc_id": 5116145,
+        "sentence_id": 2,
+        "text": "We obtained binding specificities for 112 DNA-binding proteins representing 19 distinct structural classes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5116145/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5116145:0",
+          "5116145:1"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5116145:3": {
+        "node_id": "scifact_v1_2dad77882e:S:5116145:3",
+        "doc_id": 5116145,
+        "sentence_id": 3,
+        "text": "One-third of the binding specificities have not been previously reported.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5116145:1",
+          "5116145:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5116145:4": {
+        "node_id": "scifact_v1_2dad77882e:S:5116145:4",
+        "doc_id": 5116145,
+        "sentence_id": 4,
+        "text": "Several binding sequences have striking genomic distributions relative to transcription start sites, supporting their biological relevance and suggesting a role in promoter architecture.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5116145:2",
+          "5116145:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5116145:5": {
+        "node_id": "scifact_v1_2dad77882e:S:5116145:5",
+        "doc_id": 5116145,
+        "sentence_id": 5,
+        "text": "Among these are Rsc3 binding sequences, containing the core CGCG, which are found preferentially approximately 100 bp upstream of transcription start sites.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5116145:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5116145:6": {
+        "node_id": "scifact_v1_2dad77882e:S:5116145:6",
+        "doc_id": 5116145,
+        "sentence_id": 6,
+        "text": "Mutation of RSC3 results in a dramatic increase in nucleosome occupancy in hundreds of proximal promoters containing a Rsc3 binding element, but has little impact on promoters lacking Rsc3 binding sequences, indicating that Rsc3 plays a broad role in targeting nucleosome exclusion at yeast promoters.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5116145/f8": [
+            "result_sentence_ids"
+          ],
+          "5116145/f9": [
+            "result_sentence_ids"
+          ],
+          "5116145/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.7522798403165925,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17587795:1": {
+        "node_id": "scifact_v1_2dad77882e:S:17587795:1",
+        "doc_id": 17587795,
+        "sentence_id": 1,
+        "text": "Their genomes are typically depleted of CG dinucleotides because of imperfect repair of deaminated methylcytosines.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17587795:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "17587795:2": {
+        "node_id": "scifact_v1_2dad77882e:S:17587795:2",
+        "doc_id": 17587795,
+        "sentence_id": 2,
+        "text": "Here, we extensively survey diverse species lacking Dnmt1 and show that, surprisingly, symmetrical CG methylation is nonetheless frequently present and catalyzed by a different DNA methyltransferase family, Dnmt5.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17587795:3",
+          "17587795:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "17587795:3": {
+        "node_id": "scifact_v1_2dad77882e:S:17587795:3",
+        "doc_id": 17587795,
+        "sentence_id": 3,
+        "text": "Numerous Dnmt5-containing organisms that diverged more than a billion years ago exhibit clustered methylation, specifically in nucleosome linkers.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17587795/f7": [
+            "context_sentence_ids"
+          ],
+          "17587795/f6": [
+            "context_sentence_ids"
+          ],
+          "17587795/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17587795:4"
+        ],
+        "score": 0.7431421303564989,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17587795:4": {
+        "node_id": "scifact_v1_2dad77882e:S:17587795:4",
+        "doc_id": 17587795,
+        "sentence_id": 4,
+        "text": "Clustered methylation occurs at unprecedented densities and directly disfavors nucleosomes, contributing to nucleosome positioning between clusters.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17587795/f7": [
+            "result_sentence_ids"
+          ],
+          "17587795/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17587795:3",
+          "17587795:6"
+        ],
+        "score": 0.8878056968289543,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17587795:5": {
+        "node_id": "scifact_v1_2dad77882e:S:17587795:5",
+        "doc_id": 17587795,
+        "sentence_id": 5,
+        "text": "Dense methylation is enabled by a regime of genomic sequence evolution that enriches CG dinucleotides and drives the highest CG frequencies known.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17587795:3",
+          "17587795:4",
+          "17587795:6",
+          "17587795:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "17587795:6": {
+        "node_id": "scifact_v1_2dad77882e:S:17587795:6",
+        "doc_id": 17587795,
+        "sentence_id": 6,
+        "text": "Species with linker methylation have small, transcriptionally active nuclei that approach the physical limits of chromatin compaction.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17587795/f11": [
+            "context_sentence_ids"
+          ],
+          "17587795/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17587795:4",
+          "17587795:7"
+        ],
+        "score": 0.7255677194585012,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17587795:7": {
+        "node_id": "scifact_v1_2dad77882e:S:17587795:7",
+        "doc_id": 17587795,
+        "sentence_id": 7,
+        "text": "These features constitute a previously unappreciated genome architecture, in which dense methylation influences nucleosome positions, likely facilitating nuclear processes under extreme spatial constraints.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17587795/f11": [
+            "result_sentence_ids"
+          ],
+          "17587795/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17587795:6"
+        ],
+        "score": 0.7009869091862932,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18694784:0": {
+        "node_id": "scifact_v1_2dad77882e:S:18694784:0",
+        "doc_id": 18694784,
+        "sentence_id": 0,
+        "text": "The yeast histone variant H2AZ (Htz1) is implicated in transcription activation, prevention of the ectopic spread of heterochromatin, and genome integrity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18694784/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18694784:1",
+          "18694784:2"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18694784:1": {
+        "node_id": "scifact_v1_2dad77882e:S:18694784:1",
+        "doc_id": 18694784,
+        "sentence_id": 1,
+        "text": "Our genome-wide localization analysis revealed that Htz1 is widely, but nonrandomly, distributed throughout the genome in an SWR1-dependent manner.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18694784/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18694784:0",
+          "18694784:2",
+          "18694784:3"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18694784:2": {
+        "node_id": "scifact_v1_2dad77882e:S:18694784:2",
+        "doc_id": 18694784,
+        "sentence_id": 2,
+        "text": "We found that Htz1 is enriched in intergenic regions compared with coding regions.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18694784/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18694784:0",
+          "18694784:1",
+          "18694784:3",
+          "18694784:4"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18694784:3": {
+        "node_id": "scifact_v1_2dad77882e:S:18694784:3",
+        "doc_id": 18694784,
+        "sentence_id": 3,
+        "text": "Its occupancy is inversely proportional to transcription rates and the enrichment of the RNA polymerase II under different growth conditions.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18694784/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18694784:1",
+          "18694784:2",
+          "18694784:4",
+          "18694784:5"
+        ],
+        "score": 0.4084863614325447,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18694784:4": {
+        "node_id": "scifact_v1_2dad77882e:S:18694784:4",
+        "doc_id": 18694784,
+        "sentence_id": 4,
+        "text": "However, Htz1 does not seem to directly regulate transcription repression genome-wide; instead, the presence of Htz1 under the inactivated condition is essential for optimal activation of a subset of genes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18694784/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18694784:2",
+          "18694784:3",
+          "18694784:5",
+          "18694784:6"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18694784:5": {
+        "node_id": "scifact_v1_2dad77882e:S:18694784:5",
+        "doc_id": 18694784,
+        "sentence_id": 5,
+        "text": "In addition, Htz1 is not generally responsible for nucleosome positioning, even at those promoters where Htz1 is highly enriched.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18694784/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18694784:3",
+          "18694784:4",
+          "18694784:6",
+          "18694784:7"
+        ],
+        "score": 0.3446140499052284,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18694784:6": {
+        "node_id": "scifact_v1_2dad77882e:S:18694784:6",
+        "doc_id": 18694784,
+        "sentence_id": 6,
+        "text": "Finally, using a biochemical approach, we demonstrate that incorporation of Htz1 into nucleosomes inhibits activities of histone modifiers associated with transcription, Dot1, Set2, and NuA4 and reduces the nucleosome mobilization driven by chromatin remodeling complexes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18694784/f12": [
+            "result_sentence_ids"
+          ],
+          "18694784/f13": [
+            "context_sentence_ids"
+          ],
+          "18694784/f9": [
+            "result_sentence_ids"
+          ],
+          "18694784/f10": [
+            "result_sentence_ids"
+          ],
+          "18694784/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18694784:4",
+          "18694784:5",
+          "18694784:7"
+        ],
+        "score": 0.48223201010957717,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18694784:7": {
+        "node_id": "scifact_v1_2dad77882e:S:18694784:7",
+        "doc_id": 18694784,
+        "sentence_id": 7,
+        "text": "These lines of evidence collectively suggest that Htz1 may serve to mark quiescent promoters for proper activation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18694784/f13": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18694784:5",
+          "18694784:6"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:0": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:0",
+        "doc_id": 18895793,
+        "sentence_id": 0,
+        "text": "The relationship between chromatin structure and gene expression is a subject of intense study.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "18895793:1": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:1",
+        "doc_id": 18895793,
+        "sentence_id": 1,
+        "text": "The universal transcriptional activator Gal4 removes promoter nucleosomes as it triggers transcription, but how it does so has remained obscure.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "18895793:2": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:2",
+        "doc_id": 18895793,
+        "sentence_id": 2,
+        "text": "The reverse process, repression of transcription, has often been correlated with the presence of nucleosomes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:4"
+        ],
+        "score": 0.65840865805582,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:3": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:3",
+        "doc_id": 18895793,
+        "sentence_id": 3,
+        "text": "But it is not known whether nucleosomes are required for that effect.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:2",
+          "18895793:4",
+          "18895793:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "18895793:4": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:4",
+        "doc_id": 18895793,
+        "sentence_id": 4,
+        "text": "A new quantitative assay describes, for any given location, the fraction of DNA molecules in the population that bears a nucleosome at any given instant.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:2",
+          "18895793:5",
+          "18895793:6"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:5": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:5",
+        "doc_id": 18895793,
+        "sentence_id": 5,
+        "text": "This allows us to follow the time courses of nucleosome removal and reformation, in wild-type and mutant cells, upon activation (by galactose) and repression (by glucose) of the GAL genes of yeast.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f3": [
+            "context_sentence_ids"
+          ],
+          "18895793/f8": [
+            "context_sentence_ids"
+          ],
+          "18895793/f10": [
+            "context_sentence_ids"
+          ],
+          "18895793/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:4",
+          "18895793:6",
+          "18895793:7"
+        ],
+        "score": 0.024999999999999998,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:6": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:6",
+        "doc_id": 18895793,
+        "sentence_id": 6,
+        "text": "We show that upon being freed of its inhibitor Gal80 by the action of galactose, Gal4 quickly recruits SWI/SNF to the genes, and that nucleosome \"remodeler\" rapidly removes promoter nucleosomes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f3": [
+            "result_sentence_ids"
+          ],
+          "18895793/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:4",
+          "18895793:5",
+          "18895793:7",
+          "18895793:8"
+        ],
+        "score": 0.508201826785722,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:7": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:7",
+        "doc_id": 18895793,
+        "sentence_id": 7,
+        "text": "In the absence of SWI/SNF, Gal4's action also results in nucleosome removal and the activation of transcription, but both processes are significantly delayed.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:5",
+          "18895793:6",
+          "18895793:8",
+          "18895793:9"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:8": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:8",
+        "doc_id": 18895793,
+        "sentence_id": 8,
+        "text": "Addition of glucose to cells growing in galactose represses transcription.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:6",
+          "18895793:7",
+          "18895793:9"
+        ],
+        "score": 0.024999999999999998,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:9": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:9",
+        "doc_id": 18895793,
+        "sentence_id": 9,
+        "text": "But if galactose remains present, Gal4 continues to work, recruiting SWI/SNF and maintaining the promoter nucleosome-free despite it being repressed.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:7",
+          "18895793:8"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:10": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:10",
+        "doc_id": 18895793,
+        "sentence_id": 10,
+        "text": "This requirement for galactose is obviated in a mutant in which Gal4 works constitutively.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:8",
+          "18895793:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "18895793:11": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:11",
+        "doc_id": 18895793,
+        "sentence_id": 11,
+        "text": "These results show how an activator's recruiting function can control chromatin structure both during gene activation and repression.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:13",
+          "18895793:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "18895793:12": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:12",
+        "doc_id": 18895793,
+        "sentence_id": 12,
+        "text": "Thus, both under activating and repressing conditions, the activator can recruit an enzymatic machine that removes promoter nucleosomes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:13"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "18895793:13": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:13",
+        "doc_id": 18895793,
+        "sentence_id": 13,
+        "text": "Our results show that whereas promoter nucleosome removal invariably accompanies activation, reformation of nucleosomes is not required for repression.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:15"
+        ],
+        "score": 0.565695380534415,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:14": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:14",
+        "doc_id": 18895793,
+        "sentence_id": 14,
+        "text": "The finding that there are two routes to nucleosome removal and activation of transcription-one that requires the action of SWI/SNF recruited by the activator, and a slower one that does not-clarifies our understanding of the early events of gene activation, and in particular corrects earlier reports that SWI/SNF plays no role in GAL gene induction.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:13",
+          "18895793:15",
+          "18895793:16"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "18895793:15": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:15",
+        "doc_id": 18895793,
+        "sentence_id": 15,
+        "text": "Our finding that chromatin structure is irrelevant for repression as studied here-that is, repression sets in as efficiently whether or not promoter nucleosomes are allowed to reform-contradicts the widely held, but little tested, idea that nucleosomes are required for repression.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:13",
+          "18895793:16"
+        ],
+        "score": 0.46727001667322887,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:16": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:16",
+        "doc_id": 18895793,
+        "sentence_id": 16,
+        "text": "These findings were made possible by our nucleosome occupancy assay.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18895793/f1": [
+            "context_sentence_ids"
+          ],
+          "18895793/f3": [
+            "context_sentence_ids"
+          ],
+          "18895793/f8": [
+            "context_sentence_ids"
+          ],
+          "18895793/f10": [
+            "context_sentence_ids"
+          ],
+          "18895793/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:15"
+        ],
+        "score": 0.9033000721712832,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18895793:17": {
+        "node_id": "scifact_v1_2dad77882e:S:18895793:17",
+        "doc_id": 18895793,
+        "sentence_id": 17,
+        "text": "The assay, we believe, will prove useful in studying other outstanding issues in the field.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18895793:15",
+          "18895793:16"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21380232:0": {
+        "node_id": "scifact_v1_2dad77882e:S:21380232:0",
+        "doc_id": 21380232,
+        "sentence_id": 0,
+        "text": "Mouse embryos undergo genome-wide methylation reprogramming by demethylation in early preimplantation development, followed by remethylation thereafter.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21380232/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21380232:1"
+        ],
+        "score": 0.3034209872567205,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21380232:1": {
+        "node_id": "scifact_v1_2dad77882e:S:21380232:1",
+        "doc_id": 21380232,
+        "sentence_id": 1,
+        "text": "Here we show that genome-wide reprogramming is conserved in several mammalian species and ask whether it also occurs in embryos cloned with the use of highly methylated somatic donor nuclei.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21380232/f2": [
+            "result_sentence_ids"
+          ],
+          "21380232/f6": [
+            "context_sentence_ids"
+          ],
+          "21380232/f7": [
+            "context_sentence_ids"
+          ],
+          "21380232/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21380232:0",
+          "21380232:3"
+        ],
+        "score": 0.5789787325448658,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21380232:2": {
+        "node_id": "scifact_v1_2dad77882e:S:21380232:2",
+        "doc_id": 21380232,
+        "sentence_id": 2,
+        "text": "Normal bovine, rat, and pig zygotes showed a demethylated paternal genome, suggesting active demethylation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21380232:0",
+          "21380232:1",
+          "21380232:3",
+          "21380232:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21380232:3": {
+        "node_id": "scifact_v1_2dad77882e:S:21380232:3",
+        "doc_id": 21380232,
+        "sentence_id": 3,
+        "text": "In bovine embryos methylation was further reduced during cleavage up to the eight-cell stage, and this reduction in methylation was followed by de novo methylation by the 16-cell stage.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21380232/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21380232:1",
+          "21380232:4",
+          "21380232:5"
+        ],
+        "score": 0.49031763600854117,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21380232:4": {
+        "node_id": "scifact_v1_2dad77882e:S:21380232:4",
+        "doc_id": 21380232,
+        "sentence_id": 4,
+        "text": "In cloned one-cell embryos there was a reduction in methylation consistent with active demethylation, but no further demethylation occurred subsequently.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21380232/f6": [
+            "result_sentence_ids"
+          ],
+          "21380232/f7": [
+            "result_sentence_ids"
+          ],
+          "21380232/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21380232:3",
+          "21380232:5"
+        ],
+        "score": 0.38274201787501205,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21380232:5": {
+        "node_id": "scifact_v1_2dad77882e:S:21380232:5",
+        "doc_id": 21380232,
+        "sentence_id": 5,
+        "text": "Instead, de novo methylation and nuclear reorganization of methylation patterns resembling those of differentiated cells occurred precociously in many cloned embryos.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21380232/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21380232:3",
+          "21380232:4"
+        ],
+        "score": 0.4767141133992866,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21380232:6": {
+        "node_id": "scifact_v1_2dad77882e:S:21380232:6",
+        "doc_id": 21380232,
+        "sentence_id": 6,
+        "text": "Cloned, but not normal, morulae had highly methylated nuclei in all blastomeres that resembled those of the fibroblast donor cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21380232:4",
+          "21380232:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21380232:7": {
+        "node_id": "scifact_v1_2dad77882e:S:21380232:7",
+        "doc_id": 21380232,
+        "sentence_id": 7,
+        "text": "Our study shows that epigenetic reprogramming occurs aberrantly in most cloned embryos; incomplete reprogramming may contribute to the low efficiency of cloning.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21380232:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "22038539:0": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:0",
+        "doc_id": 22038539,
+        "sentence_id": 0,
+        "text": "In mammals, caloric restriction consistently results in extended lifespan.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22038539:1",
+          "22038539:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "22038539:1": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:1",
+        "doc_id": 22038539,
+        "sentence_id": 1,
+        "text": "Epigenetic information encoded by DNA methylation is tightly regulated, but shows a striking drift associated with age that includes both gains and losses of DNA methylation at various sites.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22038539:2",
+          "22038539:3"
+        ],
+        "score": 0.3467866569966396,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22038539:2": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:2",
+        "doc_id": 22038539,
+        "sentence_id": 2,
+        "text": "Here, we report that epigenetic drift is conserved across species and the rate of drift correlates with lifespan when comparing mice, rhesus monkeys, and humans.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22038539/f3": [
+            "result_sentence_ids"
+          ],
+          "22038539/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22038539:1",
+          "22038539:3"
+        ],
+        "score": 0.881010022711493,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22038539:3": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:3",
+        "doc_id": 22038539,
+        "sentence_id": 3,
+        "text": "Twenty-two to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7-14 years of age showed attenuation of age-related methylation drift compared to ad libitum-fed controls such that their blood methylation age appeared 7 years younger than their chronologic age.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22038539/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22038539:1",
+          "22038539:2",
+          "22038539:5"
+        ],
+        "score": 0.3946596814582922,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22038539:4": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:4",
+        "doc_id": 22038539,
+        "sentence_id": 4,
+        "text": "Even more pronounced effects were seen in 2.7-3.2-year-old mice exposed to 40% caloric restriction starting at 0.3 years of age.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22038539:2",
+          "22038539:3",
+          "22038539:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "22038539:5": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:5",
+        "doc_id": 22038539,
+        "sentence_id": 5,
+        "text": "The effects of caloric restriction on DNA methylation were detectable across different tissues and correlated with gene expression.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22038539/f8": [
+            "result_sentence_ids"
+          ],
+          "22038539/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22038539:3"
+        ],
+        "score": 0.9684254419053189,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22038539:6": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:6",
+        "doc_id": 22038539,
+        "sentence_id": 6,
+        "text": "We propose that epigenetic drift is a determinant of lifespan in mammals.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22038539:5",
+          "22038539:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "22038539:7": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:7",
+        "doc_id": 22038539,
+        "sentence_id": 7,
+        "text": "Caloric restriction has been shown to increase lifespan in mammals.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22038539:5",
+          "22038539:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "22038539:8": {
+        "node_id": "scifact_v1_2dad77882e:S:22038539:8",
+        "doc_id": 22038539,
+        "sentence_id": 8,
+        "text": "Here, the authors provide evidence that age-related methylation drift correlates with lifespan and that caloric restriction in mice and rhesus monkeys results in attenuation of age-related methylation drift.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22038539/f4": [
+            "result_sentence_ids"
+          ],
+          "22038539/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.6558391702324036,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23208167:0": {
+        "node_id": "scifact_v1_2dad77882e:S:23208167:0",
+        "doc_id": 23208167,
+        "sentence_id": 0,
+        "text": "Pioneer transcription factors (TFs) function as genomic first responders, binding to inaccessible regions of chromatin to promote enhancer formation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23208167/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23208167:2"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23208167:1": {
+        "node_id": "scifact_v1_2dad77882e:S:23208167:1",
+        "doc_id": 23208167,
+        "sentence_id": 1,
+        "text": "The mechanism by which pioneer TFs gain access to chromatin remains an important unanswered question.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23208167:0",
+          "23208167:2",
+          "23208167:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23208167:2": {
+        "node_id": "scifact_v1_2dad77882e:S:23208167:2",
+        "doc_id": 23208167,
+        "sentence_id": 2,
+        "text": "Here we show that PARP-1, a nucleosome-binding protein, cooperates with intrinsic properties of the pioneer TF Sox2 to facilitate its binding to intractable genomic loci in embryonic stem cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23208167/f3": [
+            "context_sentence_ids"
+          ],
+          "23208167/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23208167:0",
+          "23208167:3",
+          "23208167:4"
+        ],
+        "score": 0.39062562866900363,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23208167:3": {
+        "node_id": "scifact_v1_2dad77882e:S:23208167:3",
+        "doc_id": 23208167,
+        "sentence_id": 3,
+        "text": "These actions of PARP-1 occur independently of its poly(ADP-ribosyl) transferase activity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23208167/f3": [
+            "result_sentence_ids"
+          ],
+          "23208167/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23208167:2",
+          "23208167:4",
+          "23208167:5"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23208167:4": {
+        "node_id": "scifact_v1_2dad77882e:S:23208167:4",
+        "doc_id": 23208167,
+        "sentence_id": 4,
+        "text": "PARP-1-dependent Sox2-binding sites reside in euchromatic regions of the genome with relatively high nucleosome occupancy and low co-occupancy by other transcription factors.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23208167/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23208167:2",
+          "23208167:3",
+          "23208167:5"
+        ],
+        "score": 1.1214285714285714,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23208167:5": {
+        "node_id": "scifact_v1_2dad77882e:S:23208167:5",
+        "doc_id": 23208167,
+        "sentence_id": 5,
+        "text": "PARP-1 stabilizes Sox2 binding to nucleosomes at suboptimal sites through cooperative interactions on DNA.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23208167/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23208167:3",
+          "23208167:4"
+        ],
+        "score": 0.47769542893012873,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23208167:6": {
+        "node_id": "scifact_v1_2dad77882e:S:23208167:6",
+        "doc_id": 23208167,
+        "sentence_id": 6,
+        "text": "Our results define intrinsic and extrinsic features that determine Sox2 pioneer activity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23208167:4",
+          "23208167:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23208167:7": {
+        "node_id": "scifact_v1_2dad77882e:S:23208167:7",
+        "doc_id": 23208167,
+        "sentence_id": 7,
+        "text": "The conditional pioneer activity observed with Sox2 at a subset of binding sites may be a key feature of other pioneer TFs operating at intractable genomic loci.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23208167:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "29788648:0": {
+        "node_id": "scifact_v1_2dad77882e:S:29788648:0",
+        "doc_id": 29788648,
+        "sentence_id": 0,
+        "text": "NuA4, the major H4 lysine acetyltransferase (KAT) complex in Saccharomyces cerevisiae, is recruited to promoters and stimulates transcription initiation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29788648:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "29788648:1": {
+        "node_id": "scifact_v1_2dad77882e:S:29788648:1",
+        "doc_id": 29788648,
+        "sentence_id": 1,
+        "text": "NuA4 subunits contain domains that bind methylated histones, suggesting that histone methylation should target NuA4 to coding sequences during transcription elongation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29788648/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29788648:3"
+        ],
+        "score": 0.4900474467326199,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29788648:2": {
+        "node_id": "scifact_v1_2dad77882e:S:29788648:2",
+        "doc_id": 29788648,
+        "sentence_id": 2,
+        "text": "We show that NuA4 is cotranscriptionally recruited, dependent on its physical association with elongating polymerase II (Pol II) phosphorylated on the C-terminal domain by cyclin-dependent kinase 7/Kin28, but independently of subunits (Eaf1 and Tra1) required for NuA4 recruitment to promoters.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29788648:1",
+          "29788648:3",
+          "29788648:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "29788648:3": {
+        "node_id": "scifact_v1_2dad77882e:S:29788648:3",
+        "doc_id": 29788648,
+        "sentence_id": 3,
+        "text": "Whereas histone methylation by Set1 and Set2 is dispensable for NuA4's interaction with Pol II and targeting to some coding regions, it stimulates NuA4-histone interaction and H4 acetylation in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29788648/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29788648:1",
+          "29788648:4",
+          "29788648:5"
+        ],
+        "score": 0.3520415765123833,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29788648:4": {
+        "node_id": "scifact_v1_2dad77882e:S:29788648:4",
+        "doc_id": 29788648,
+        "sentence_id": 4,
+        "text": "The NuA4 KAT, Esa1, mediates increased H4 acetylation and enhanced RSC occupancy and histone eviction in coding sequences and stimulates the rate of transcription elongation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29788648/f11": [
+            "result_sentence_ids"
+          ],
+          "29788648/f14": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29788648:3",
+          "29788648:5",
+          "29788648:6"
+        ],
+        "score": 0.49040238563355576,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29788648:5": {
+        "node_id": "scifact_v1_2dad77882e:S:29788648:5",
+        "doc_id": 29788648,
+        "sentence_id": 5,
+        "text": "Esa1 cooperates with the H3 KAT in SAGA, Gcn5, to enhance these functions.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29788648/f14": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29788648:3",
+          "29788648:4",
+          "29788648:6"
+        ],
+        "score": 0.13,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29788648:6": {
+        "node_id": "scifact_v1_2dad77882e:S:29788648:6",
+        "doc_id": 29788648,
+        "sentence_id": 6,
+        "text": "Our findings delineate a pathway for acetylation-mediated nucleosome remodeling and eviction in coding sequences that stimulates transcription elongation by Pol II in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29788648/f15": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29788648:4",
+          "29788648:5"
+        ],
+        "score": 0.4314264016620911,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      }
+    },
+    "context": {
+      "claim": "Low nucleosome occupancy correlates with low methylation levels across species.",
+      "papers": [
+        {
+          "doc_id": 4305576,
+          "title": "Chromatin remodelling at promoters suppresses antisense transcription",
+          "rank": 1
+        },
+        {
+          "doc_id": 175735,
+          "title": "Inferring nucleosome positions with their histone mark annotation from ChIP data",
+          "rank": 2
+        },
+        {
+          "doc_id": 5116145,
+          "title": "A library of yeast transcription factor motifs reveals a widespread function for Rsc3 in targeting nucleosome exclusion at promoters.",
+          "rank": 3
+        },
+        {
+          "doc_id": 17587795,
+          "title": "Dnmt1-Independent CG Methylation Contributes to Nucleosome Positioning in Diverse Eukaryotes",
+          "rank": 4
+        },
+        {
+          "doc_id": 29788648,
+          "title": "NuA4 lysine acetyltransferase Esa1 is targeted to coding regions and stimulates transcription elongation with Gcn5.",
+          "rank": 5
+        },
+        {
+          "doc_id": 18895793,
+          "title": "Activator Control of Nucleosome Occupancy in Activation and Repression of Transcription",
+          "rank": 6
+        },
+        {
+          "doc_id": 23208167,
+          "title": "Catalytic-Independent Functions of PARP-1 Determine Sox2 Pioneer Activity at Intractable Genomic Loci.",
+          "rank": 7
+        },
+        {
+          "doc_id": 22038539,
+          "title": "Caloric restriction delays age-related methylation drift",
+          "rank": 8
+        },
+        {
+          "doc_id": 21380232,
+          "title": "Conservation of methylation reprogramming in mammalian development: aberrant reprogramming in cloned embryos.",
+          "rank": 9
+        },
+        {
+          "doc_id": 18694784,
+          "title": "Preferential occupancy of histone variant H2AZ at inactive promoters influences local histone modifications and chromatin remodeling.",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "4305576:1": {
+          "node_id": "scifact_v1_2dad77882e:S:4305576:1",
+          "doc_id": 4305576,
+          "sentence_id": 1,
+          "text": "To understand how chromatin structure is controlled across the Saccharomyces cerevisiae genome, we have investigated the role of the ATP-dependent chromatin remodelling complex Isw2 in positioning nucleosomes.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4305576/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4305576:2": {
+          "node_id": "scifact_v1_2dad77882e:S:4305576:2",
+          "doc_id": 4305576,
+          "sentence_id": 2,
+          "text": "We find that Isw2 functions adjacent to promoter regions where it repositions nucleosomes at the interface between genic and intergenic sequences.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4305576:3": {
+          "node_id": "scifact_v1_2dad77882e:S:4305576:3",
+          "doc_id": 4305576,
+          "sentence_id": 3,
+          "text": "Nucleosome repositioning by Isw2 is directional and results in increased nucleosome occupancy of the intergenic region.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4305576/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4305576:4": {
+          "node_id": "scifact_v1_2dad77882e:S:4305576:4",
+          "doc_id": 4305576,
+          "sentence_id": 4,
+          "text": "Loss of Isw2 activity leads to inappropriate transcription, resulting in the generation of both coding and noncoding transcripts.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4305576:5": {
+          "node_id": "scifact_v1_2dad77882e:S:4305576:5",
+          "doc_id": 4305576,
+          "sentence_id": 5,
+          "text": "Here we show that Isw2 repositions nucleosomes to enforce directionality on transcription by preventing transcription initiation from cryptic sites.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:4": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:4",
+          "doc_id": 175735,
+          "sentence_id": 4,
+          "text": "RESULTS We present NucHunter, an algorithm that uses the data from ChIP-seq experiments directed against many histone modifications to infer positioned nucleosomes.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "175735/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:5": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:5",
+          "doc_id": 175735,
+          "sentence_id": 5,
+          "text": "NucHunter annotates each of these nucleosomes with the intensities of the histone modifications.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "175735/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:6": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:6",
+          "doc_id": 175735,
+          "sentence_id": 6,
+          "text": "We demonstrate that these annotations can be used to infer nucleosomal states with distinct correlations to underlying genomic features and chromatin-related processes, such as transcriptional start sites, enhancers, elongation by RNA polymerase II and chromatin-mediated repression.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "175735/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:7": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:7",
+          "doc_id": 175735,
+          "sentence_id": 7,
+          "text": "Thus, NucHunter is a versatile tool that can be used to predict positioned nucleosomes from a panel of histone modification ChIP-seq experiments and infer distinct histone modification patterns associated to different chromatin states.   ",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:8": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:8",
+          "doc_id": 175735,
+          "sentence_id": 8,
+          "text": "AVAILABILITY The software is available at http://epigen.molgen.mpg.de/nuchunter/.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5116145:4": {
+          "node_id": "scifact_v1_2dad77882e:S:5116145:4",
+          "doc_id": 5116145,
+          "sentence_id": 4,
+          "text": "Several binding sequences have striking genomic distributions relative to transcription start sites, supporting their biological relevance and suggesting a role in promoter architecture.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5116145:5": {
+          "node_id": "scifact_v1_2dad77882e:S:5116145:5",
+          "doc_id": 5116145,
+          "sentence_id": 5,
+          "text": "Among these are Rsc3 binding sequences, containing the core CGCG, which are found preferentially approximately 100 bp upstream of transcription start sites.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5116145:6": {
+          "node_id": "scifact_v1_2dad77882e:S:5116145:6",
+          "doc_id": 5116145,
+          "sentence_id": 6,
+          "text": "Mutation of RSC3 results in a dramatic increase in nucleosome occupancy in hundreds of proximal promoters containing a Rsc3 binding element, but has little impact on promoters lacking Rsc3 binding sequences, indicating that Rsc3 plays a broad role in targeting nucleosome exclusion at yeast promoters.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "5116145/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "17587795:2": {
+          "node_id": "scifact_v1_2dad77882e:S:17587795:2",
+          "doc_id": 17587795,
+          "sentence_id": 2,
+          "text": "Here, we extensively survey diverse species lacking Dnmt1 and show that, surprisingly, symmetrical CG methylation is nonetheless frequently present and catalyzed by a different DNA methyltransferase family, Dnmt5.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17587795:3": {
+          "node_id": "scifact_v1_2dad77882e:S:17587795:3",
+          "doc_id": 17587795,
+          "sentence_id": 3,
+          "text": "Numerous Dnmt5-containing organisms that diverged more than a billion years ago exhibit clustered methylation, specifically in nucleosome linkers.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17587795:4": {
+          "node_id": "scifact_v1_2dad77882e:S:17587795:4",
+          "doc_id": 17587795,
+          "sentence_id": 4,
+          "text": "Clustered methylation occurs at unprecedented densities and directly disfavors nucleosomes, contributing to nucleosome positioning between clusters.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17587795:5": {
+          "node_id": "scifact_v1_2dad77882e:S:17587795:5",
+          "doc_id": 17587795,
+          "sentence_id": 5,
+          "text": "Dense methylation is enabled by a regime of genomic sequence evolution that enriches CG dinucleotides and drives the highest CG frequencies known.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17587795:6": {
+          "node_id": "scifact_v1_2dad77882e:S:17587795:6",
+          "doc_id": 17587795,
+          "sentence_id": 6,
+          "text": "Species with linker methylation have small, transcriptionally active nuclei that approach the physical limits of chromatin compaction.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17587795/f11": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29788648:2": {
+          "node_id": "scifact_v1_2dad77882e:S:29788648:2",
+          "doc_id": 29788648,
+          "sentence_id": 2,
+          "text": "We show that NuA4 is cotranscriptionally recruited, dependent on its physical association with elongating polymerase II (Pol II) phosphorylated on the C-terminal domain by cyclin-dependent kinase 7/Kin28, but independently of subunits (Eaf1 and Tra1) required for NuA4 recruitment to promoters.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29788648:3": {
+          "node_id": "scifact_v1_2dad77882e:S:29788648:3",
+          "doc_id": 29788648,
+          "sentence_id": 3,
+          "text": "Whereas histone methylation by Set1 and Set2 is dispensable for NuA4's interaction with Pol II and targeting to some coding regions, it stimulates NuA4-histone interaction and H4 acetylation in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29788648:4": {
+          "node_id": "scifact_v1_2dad77882e:S:29788648:4",
+          "doc_id": 29788648,
+          "sentence_id": 4,
+          "text": "The NuA4 KAT, Esa1, mediates increased H4 acetylation and enhanced RSC occupancy and histone eviction in coding sequences and stimulates the rate of transcription elongation.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "29788648/f11": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29788648:5": {
+          "node_id": "scifact_v1_2dad77882e:S:29788648:5",
+          "doc_id": 29788648,
+          "sentence_id": 5,
+          "text": "Esa1 cooperates with the H3 KAT in SAGA, Gcn5, to enhance these functions.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29788648:6": {
+          "node_id": "scifact_v1_2dad77882e:S:29788648:6",
+          "doc_id": 29788648,
+          "sentence_id": 6,
+          "text": "Our findings delineate a pathway for acetylation-mediated nucleosome remodeling and eviction in coding sequences that stimulates transcription elongation by Pol II in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:14": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:14",
+          "doc_id": 18895793,
+          "sentence_id": 14,
+          "text": "The finding that there are two routes to nucleosome removal and activation of transcription-one that requires the action of SWI/SNF recruited by the activator, and a slower one that does not-clarifies our understanding of the early events of gene activation, and in particular corrects earlier reports that SWI/SNF plays no role in GAL gene induction.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:15": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:15",
+          "doc_id": 18895793,
+          "sentence_id": 15,
+          "text": "Our finding that chromatin structure is irrelevant for repression as studied here-that is, repression sets in as efficiently whether or not promoter nucleosomes are allowed to reform-contradicts the widely held, but little tested, idea that nucleosomes are required for repression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:16": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:16",
+          "doc_id": 18895793,
+          "sentence_id": 16,
+          "text": "These findings were made possible by our nucleosome occupancy assay.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "18895793/f1": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:17": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:17",
+          "doc_id": 18895793,
+          "sentence_id": 17,
+          "text": "The assay, we believe, will prove useful in studying other outstanding issues in the field.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23208167:2": {
+          "node_id": "scifact_v1_2dad77882e:S:23208167:2",
+          "doc_id": 23208167,
+          "sentence_id": 2,
+          "text": "Here we show that PARP-1, a nucleosome-binding protein, cooperates with intrinsic properties of the pioneer TF Sox2 to facilitate its binding to intractable genomic loci in embryonic stem cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23208167:3": {
+          "node_id": "scifact_v1_2dad77882e:S:23208167:3",
+          "doc_id": 23208167,
+          "sentence_id": 3,
+          "text": "These actions of PARP-1 occur independently of its poly(ADP-ribosyl) transferase activity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23208167:4": {
+          "node_id": "scifact_v1_2dad77882e:S:23208167:4",
+          "doc_id": 23208167,
+          "sentence_id": 4,
+          "text": "PARP-1-dependent Sox2-binding sites reside in euchromatic regions of the genome with relatively high nucleosome occupancy and low co-occupancy by other transcription factors.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23208167/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23208167:5": {
+          "node_id": "scifact_v1_2dad77882e:S:23208167:5",
+          "doc_id": 23208167,
+          "sentence_id": 5,
+          "text": "PARP-1 stabilizes Sox2 binding to nucleosomes at suboptimal sites through cooperative interactions on DNA.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23208167:6": {
+          "node_id": "scifact_v1_2dad77882e:S:23208167:6",
+          "doc_id": 23208167,
+          "sentence_id": 6,
+          "text": "Our results define intrinsic and extrinsic features that determine Sox2 pioneer activity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:3": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:3",
+          "doc_id": 22038539,
+          "sentence_id": 3,
+          "text": "Twenty-two to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7-14 years of age showed attenuation of age-related methylation drift compared to ad libitum-fed controls such that their blood methylation age appeared 7 years younger than their chronologic age.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:4": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:4",
+          "doc_id": 22038539,
+          "sentence_id": 4,
+          "text": "Even more pronounced effects were seen in 2.7-3.2-year-old mice exposed to 40% caloric restriction starting at 0.3 years of age.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:5": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:5",
+          "doc_id": 22038539,
+          "sentence_id": 5,
+          "text": "The effects of caloric restriction on DNA methylation were detectable across different tissues and correlated with gene expression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:6": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:6",
+          "doc_id": 22038539,
+          "sentence_id": 6,
+          "text": "We propose that epigenetic drift is a determinant of lifespan in mammals.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:7": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:7",
+          "doc_id": 22038539,
+          "sentence_id": 7,
+          "text": "Caloric restriction has been shown to increase lifespan in mammals.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21380232:0": {
+          "node_id": "scifact_v1_2dad77882e:S:21380232:0",
+          "doc_id": 21380232,
+          "sentence_id": 0,
+          "text": "Mouse embryos undergo genome-wide methylation reprogramming by demethylation in early preimplantation development, followed by remethylation thereafter.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "21380232/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21380232:1": {
+          "node_id": "scifact_v1_2dad77882e:S:21380232:1",
+          "doc_id": 21380232,
+          "sentence_id": 1,
+          "text": "Here we show that genome-wide reprogramming is conserved in several mammalian species and ask whether it also occurs in embryos cloned with the use of highly methylated somatic donor nuclei.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "21380232/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21380232:2": {
+          "node_id": "scifact_v1_2dad77882e:S:21380232:2",
+          "doc_id": 21380232,
+          "sentence_id": 2,
+          "text": "Normal bovine, rat, and pig zygotes showed a demethylated paternal genome, suggesting active demethylation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21380232:3": {
+          "node_id": "scifact_v1_2dad77882e:S:21380232:3",
+          "doc_id": 21380232,
+          "sentence_id": 3,
+          "text": "In bovine embryos methylation was further reduced during cleavage up to the eight-cell stage, and this reduction in methylation was followed by de novo methylation by the 16-cell stage.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18694784:4": {
+          "node_id": "scifact_v1_2dad77882e:S:18694784:4",
+          "doc_id": 18694784,
+          "sentence_id": 4,
+          "text": "However, Htz1 does not seem to directly regulate transcription repression genome-wide; instead, the presence of Htz1 under the inactivated condition is essential for optimal activation of a subset of genes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18694784:5": {
+          "node_id": "scifact_v1_2dad77882e:S:18694784:5",
+          "doc_id": 18694784,
+          "sentence_id": 5,
+          "text": "In addition, Htz1 is not generally responsible for nucleosome positioning, even at those promoters where Htz1 is highly enriched.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18694784:6": {
+          "node_id": "scifact_v1_2dad77882e:S:18694784:6",
+          "doc_id": 18694784,
+          "sentence_id": 6,
+          "text": "Finally, using a biochemical approach, we demonstrate that incorporation of Htz1 into nucleosomes inhibits activities of histone modifiers associated with transcription, Dot1, Set2, and NuA4 and reduces the nucleosome mobilization driven by chromatin remodeling complexes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18694784:7": {
+          "node_id": "scifact_v1_2dad77882e:S:18694784:7",
+          "doc_id": 18694784,
+          "sentence_id": 7,
+          "text": "These lines of evidence collectively suggest that Htz1 may serve to mark quiescent promoters for proper activation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:0": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:0",
+          "doc_id": 22038539,
+          "sentence_id": 0,
+          "text": "In mammals, caloric restriction consistently results in extended lifespan.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:1": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:1",
+          "doc_id": 22038539,
+          "sentence_id": 1,
+          "text": "Epigenetic information encoded by DNA methylation is tightly regulated, but shows a striking drift associated with age that includes both gains and losses of DNA methylation at various sites.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:2": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:2",
+          "doc_id": 22038539,
+          "sentence_id": 2,
+          "text": "Here, we report that epigenetic drift is conserved across species and the rate of drift correlates with lifespan when comparing mice, rhesus monkeys, and humans.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "22038539/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17587795:1": {
+          "node_id": "scifact_v1_2dad77882e:S:17587795:1",
+          "doc_id": 17587795,
+          "sentence_id": 1,
+          "text": "Their genomes are typically depleted of CG dinucleotides because of imperfect repair of deaminated methylcytosines.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17587795:7": {
+          "node_id": "scifact_v1_2dad77882e:S:17587795:7",
+          "doc_id": 17587795,
+          "sentence_id": 7,
+          "text": "These features constitute a previously unappreciated genome architecture, in which dense methylation influences nucleosome positions, likely facilitating nuclear processes under extreme spatial constraints.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17587795/f11": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4305576:0": {
+          "node_id": "scifact_v1_2dad77882e:S:4305576:0",
+          "doc_id": 4305576,
+          "sentence_id": 0,
+          "text": "Chromatin allows the eukaryotic cell to package its DNA efficiently.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:0": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:0",
+          "doc_id": 18895793,
+          "sentence_id": 0,
+          "text": "The relationship between chromatin structure and gene expression is a subject of intense study.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:1": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:1",
+          "doc_id": 18895793,
+          "sentence_id": 1,
+          "text": "The universal transcriptional activator Gal4 removes promoter nucleosomes as it triggers transcription, but how it does so has remained obscure.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:2": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:2",
+          "doc_id": 18895793,
+          "sentence_id": 2,
+          "text": "The reverse process, repression of transcription, has often been correlated with the presence of nucleosomes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:3": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:3",
+          "doc_id": 18895793,
+          "sentence_id": 3,
+          "text": "But it is not known whether nucleosomes are required for that effect.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:4": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:4",
+          "doc_id": 18895793,
+          "sentence_id": 4,
+          "text": "A new quantitative assay describes, for any given location, the fraction of DNA molecules in the population that bears a nucleosome at any given instant.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "18895793/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22038539:8": {
+          "node_id": "scifact_v1_2dad77882e:S:22038539:8",
+          "doc_id": 22038539,
+          "sentence_id": 8,
+          "text": "Here, the authors provide evidence that age-related methylation drift correlates with lifespan and that caloric restriction in mice and rhesus monkeys results in attenuation of age-related methylation drift.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "4305576:6": {
+          "node_id": "scifact_v1_2dad77882e:S:4305576:6",
+          "doc_id": 4305576,
+          "sentence_id": 6,
+          "text": "Our analyses reveal how chromatin is organized on a global scale and advance our understanding of how transcription is regulated.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:0": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:0",
+          "doc_id": 175735,
+          "sentence_id": 0,
+          "text": "MOTIVATION The nucleosome is the basic repeating unit of chromatin.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:1": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:1",
+          "doc_id": 175735,
+          "sentence_id": 1,
+          "text": "It contains two copies each of the four core histones H2A, H2B, H3 and H4 and about 147 bp of DNA.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:2": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:2",
+          "doc_id": 175735,
+          "sentence_id": 2,
+          "text": "The residues of the histone proteins are subject to numerous post-translational modifications, such as methylation or acetylation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:11": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:11",
+          "doc_id": 18895793,
+          "sentence_id": 11,
+          "text": "These results show how an activator's recruiting function can control chromatin structure both during gene activation and repression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:12": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:12",
+          "doc_id": 18895793,
+          "sentence_id": 12,
+          "text": "Thus, both under activating and repressing conditions, the activator can recruit an enzymatic machine that removes promoter nucleosomes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:13": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:13",
+          "doc_id": 18895793,
+          "sentence_id": 13,
+          "text": "Our results show that whereas promoter nucleosome removal invariably accompanies activation, reformation of nucleosomes is not required for repression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "175735:3": {
+          "node_id": "scifact_v1_2dad77882e:S:175735:3",
+          "doc_id": 175735,
+          "sentence_id": 3,
+          "text": "Chromatin immunoprecipitiation followed by sequencing (ChIP-seq) is a technique that provides genome-wide occupancy data of these modified histone proteins, and it requires appropriate computational methods.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:5": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:5",
+          "doc_id": 18895793,
+          "sentence_id": 5,
+          "text": "This allows us to follow the time courses of nucleosome removal and reformation, in wild-type and mutant cells, upon activation (by galactose) and repression (by glucose) of the GAL genes of yeast.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:6": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:6",
+          "doc_id": 18895793,
+          "sentence_id": 6,
+          "text": "We show that upon being freed of its inhibitor Gal80 by the action of galactose, Gal4 quickly recruits SWI/SNF to the genes, and that nucleosome \"remodeler\" rapidly removes promoter nucleosomes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:7": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:7",
+          "doc_id": 18895793,
+          "sentence_id": 7,
+          "text": "In the absence of SWI/SNF, Gal4's action also results in nucleosome removal and the activation of transcription, but both processes are significantly delayed.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:8": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:8",
+          "doc_id": 18895793,
+          "sentence_id": 8,
+          "text": "Addition of glucose to cells growing in galactose represses transcription.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21380232:4": {
+          "node_id": "scifact_v1_2dad77882e:S:21380232:4",
+          "doc_id": 21380232,
+          "sentence_id": 4,
+          "text": "In cloned one-cell embryos there was a reduction in methylation consistent with active demethylation, but no further demethylation occurred subsequently.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21380232:5": {
+          "node_id": "scifact_v1_2dad77882e:S:21380232:5",
+          "doc_id": 21380232,
+          "sentence_id": 5,
+          "text": "Instead, de novo methylation and nuclear reorganization of methylation patterns resembling those of differentiated cells occurred precociously in many cloned embryos.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29788648:0": {
+          "node_id": "scifact_v1_2dad77882e:S:29788648:0",
+          "doc_id": 29788648,
+          "sentence_id": 0,
+          "text": "NuA4, the major H4 lysine acetyltransferase (KAT) complex in Saccharomyces cerevisiae, is recruited to promoters and stimulates transcription initiation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29788648:1": {
+          "node_id": "scifact_v1_2dad77882e:S:29788648:1",
+          "doc_id": 29788648,
+          "sentence_id": 1,
+          "text": "NuA4 subunits contain domains that bind methylated histones, suggesting that histone methylation should target NuA4 to coding sequences during transcription elongation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23208167:7": {
+          "node_id": "scifact_v1_2dad77882e:S:23208167:7",
+          "doc_id": 23208167,
+          "sentence_id": 7,
+          "text": "The conditional pioneer activity observed with Sox2 at a subset of binding sites may be a key feature of other pioneer TFs operating at intractable genomic loci.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21380232:6": {
+          "node_id": "scifact_v1_2dad77882e:S:21380232:6",
+          "doc_id": 21380232,
+          "sentence_id": 6,
+          "text": "Cloned, but not normal, morulae had highly methylated nuclei in all blastomeres that resembled those of the fibroblast donor cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21380232:7": {
+          "node_id": "scifact_v1_2dad77882e:S:21380232:7",
+          "doc_id": 21380232,
+          "sentence_id": 7,
+          "text": "Our study shows that epigenetic reprogramming occurs aberrantly in most cloned embryos; incomplete reprogramming may contribute to the low efficiency of cloning.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18694784:1": {
+          "node_id": "scifact_v1_2dad77882e:S:18694784:1",
+          "doc_id": 18694784,
+          "sentence_id": 1,
+          "text": "Our genome-wide localization analysis revealed that Htz1 is widely, but nonrandomly, distributed throughout the genome in an SWR1-dependent manner.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18694784:2": {
+          "node_id": "scifact_v1_2dad77882e:S:18694784:2",
+          "doc_id": 18694784,
+          "sentence_id": 2,
+          "text": "We found that Htz1 is enriched in intergenic regions compared with coding regions.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18694784:3": {
+          "node_id": "scifact_v1_2dad77882e:S:18694784:3",
+          "doc_id": 18694784,
+          "sentence_id": 3,
+          "text": "Its occupancy is inversely proportional to transcription rates and the enrichment of the RNA polymerase II under different growth conditions.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23208167:0": {
+          "node_id": "scifact_v1_2dad77882e:S:23208167:0",
+          "doc_id": 23208167,
+          "sentence_id": 0,
+          "text": "Pioneer transcription factors (TFs) function as genomic first responders, binding to inaccessible regions of chromatin to promote enhancer formation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23208167:1": {
+          "node_id": "scifact_v1_2dad77882e:S:23208167:1",
+          "doc_id": 23208167,
+          "sentence_id": 1,
+          "text": "The mechanism by which pioneer TFs gain access to chromatin remains an important unanswered question.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5116145:0": {
+          "node_id": "scifact_v1_2dad77882e:S:5116145:0",
+          "doc_id": 5116145,
+          "sentence_id": 0,
+          "text": "The sequence specificity of DNA-binding proteins is the primary mechanism by which the cell recognizes genomic features.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5116145:1": {
+          "node_id": "scifact_v1_2dad77882e:S:5116145:1",
+          "doc_id": 5116145,
+          "sentence_id": 1,
+          "text": "Here, we describe systematic determination of yeast transcription factor DNA-binding specificities.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5116145:2": {
+          "node_id": "scifact_v1_2dad77882e:S:5116145:2",
+          "doc_id": 5116145,
+          "sentence_id": 2,
+          "text": "We obtained binding specificities for 112 DNA-binding proteins representing 19 distinct structural classes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5116145:3": {
+          "node_id": "scifact_v1_2dad77882e:S:5116145:3",
+          "doc_id": 5116145,
+          "sentence_id": 3,
+          "text": "One-third of the binding specificities have not been previously reported.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:9": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:9",
+          "doc_id": 18895793,
+          "sentence_id": 9,
+          "text": "But if galactose remains present, Gal4 continues to work, recruiting SWI/SNF and maintaining the promoter nucleosome-free despite it being repressed.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18895793:10": {
+          "node_id": "scifact_v1_2dad77882e:S:18895793:10",
+          "doc_id": 18895793,
+          "sentence_id": 10,
+          "text": "This requirement for galactose is obviated in a mutant in which Gal4 works constitutively.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18694784:0": {
+          "node_id": "scifact_v1_2dad77882e:S:18694784:0",
+          "doc_id": 18694784,
+          "sentence_id": 0,
+          "text": "The yeast histone variant H2AZ (Htz1) is implicated in transcription activation, prevention of the ectopic spread of heterochromatin, and genome integrity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "4305576/f4": {
+          "doc_id": 4305576,
+          "statement": "In Saccharomyces cerevisiae, directional nucleosome repositioning by Isw2 increases nucleosome occupancy of the intergenic region.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "Nucleosome repositioning by Isw2",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "nucleosome occupancy of the intergenic region",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_19fe0bce03492ffcd5ea9b27",
+            "entity_647591a4ced141f41f21c307",
+            "entity_4c073e6750e31964aae3c839",
+            "entity_c3b357a355bc348fed5240b5"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "4305576:3",
+            "4305576:1"
+          ]
+        },
+        "175735/f8": {
+          "doc_id": 175735,
+          "statement": "Nucleosomal states inferred from NucHunter annotations have distinct correlations to underlying genomic features and chromatin-related processes, such as transcriptional start sites, enhancers, elongation by RNA polymerase II and chromatin-mediated repression.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "COMPUTATIONAL",
+          "subject": {
+            "text": "Nucleosomal states inferred from NucHunter annotations",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "inferred from nucleosome annotations"
+              }
+            ]
+          },
+          "object": {
+            "text": "underlying genomic features and chromatin-related processes",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B5",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_ab2a83149e350419edda4203",
+            "entity_3fc609ef071640a1a7728e3f",
+            "entity_cc8383897c6836efb68ececf",
+            "entity_66ae7da3a8f792fa98d40965"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "175735:6",
+            "175735:5",
+            "175735:4"
+          ]
+        },
+        "5116145/f8": {
+          "doc_id": 5116145,
+          "statement": "Mutation of RSC3 results in a dramatic increase in nucleosome occupancy in hundreds of proximal promoters containing a Rsc3 binding element.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "mutation of RSC3",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "MUTATION",
+                "aspect": null,
+                "state_text": "Mutation of RSC3"
+              }
+            ]
+          },
+          "object": {
+            "text": "nucleosome occupancy in proximal promoters containing a Rsc3 binding element",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "in hundreds of proximal promoters containing a Rsc3 binding element"
+              }
+            ]
+          },
+          "condition_ref": "B9",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_c3b357a355bc348fed5240b5",
+            "entity_f7781d3c5254484bf53c1373"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "5116145:6"
+          ]
+        },
+        "17587795/f11": {
+          "doc_id": 17587795,
+          "statement": "In the described genome architecture, dense methylation influences nucleosome positions, likely facilitating nuclear processes under extreme spatial constraints.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "dense methylation influencing nucleosome positions",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "nuclear processes",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B14",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_7b2d8a34b5618991134540ce",
+            "entity_28b016e6e54773bf63820cf9",
+            "entity_57452eb0f819fe1a556a7a54",
+            "entity_b4d9852c20c5c3055fe905cc"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "17587795:7",
+            "17587795:6"
+          ]
+        },
+        "29788648/f11": {
+          "doc_id": 29788648,
+          "statement": "The NuA4 KAT Esa1 mediates enhanced RSC occupancy in coding sequences.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "the NuA4 KAT Esa1",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "RSC occupancy in coding sequences",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B18",
+          "comparison_ref": "C5",
+          "entity_ids": [
+            "entity_fb7ac4917024af4a00a6a039",
+            "entity_fc4ff42cd5555949e90712ea",
+            "entity_89d7b52f2ec88881f451cc9e",
+            "entity_85aa3789b0debdced60ec85d"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "29788648:4"
+          ]
+        },
+        "18895793/f1": {
+          "doc_id": 18895793,
+          "statement": "The new quantitative nucleosome occupancy assay describes, for any given location, the fraction of DNA molecules in the population bearing a nucleosome at any given instant.",
+          "relation_category": "MEASUREMENT",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "the new quantitative nucleosome occupancy assay",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "the fraction of DNA molecules bearing a nucleosome at a given location and instant",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B22",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_f06c9a54da079927c4eeedc1",
+            "entity_3aa645cc380dadeb51f4893c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "18895793:4",
+            "18895793:16"
+          ]
+        },
+        "23208167/f4": {
+          "doc_id": 23208167,
+          "statement": "PARP-1-dependent Sox2-binding sites reside in euchromatic regions of the genome with relatively high nucleosome occupancy and low co-occupancy by other transcription factors.",
+          "relation_category": "LOCATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "PARP-1-dependent Sox2-binding sites",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "PARP-1-dependent"
+              }
+            ]
+          },
+          "object": {
+            "text": "euchromatic regions with relatively high nucleosome occupancy and low co-occupancy by other transcription factors",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "with relatively high nucleosome occupancy and low co-occupancy by other transcription factors"
+              }
+            ]
+          },
+          "condition_ref": "B27",
+          "comparison_ref": "C8",
+          "entity_ids": [
+            "entity_e84df0f0a88e7d88344c1940",
+            "entity_a741a0d670ea9902ce3da1bc"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "23208167:4"
+          ]
+        },
+        "22038539/f3": {
+          "doc_id": 22038539,
+          "statement": "Epigenetic drift is conserved across species in comparisons of mice, rhesus monkeys, and humans.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "epigenetic drift",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "mice, rhesus monkeys, and humans",
+            "combination": "ALL_OF",
+            "states": []
+          },
+          "condition_ref": "B31",
+          "comparison_ref": "C9",
+          "entity_ids": [
+            "entity_c123fb3bcb3af7f696a7c1eb",
+            "entity_b561ff7e80cdf59501b8f5b6",
+            "entity_d7597b1bd455ba6a35a75ff3",
+            "entity_15175b52aeef86654313b58c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "22038539:2"
+          ]
+        },
+        "21380232/f2": {
+          "doc_id": 21380232,
+          "statement": "Genome-wide methylation reprogramming is conserved in several mammalian species.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "genome-wide methylation reprogramming",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "several mammalian species",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B36",
+          "comparison_ref": "C11",
+          "entity_ids": [
+            "entity_6dcb5e6e4eda50ccda88327d",
+            "entity_7b8d19dde965f60c2bc6bc8e"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "21380232:0",
+            "21380232:1"
+          ]
+        }
+      },
+      "entities": {
+        "entity_19fe0bce03492ffcd5ea9b27": {
+          "name": "intergenic region",
+          "type": "MATERIAL",
+          "taxon": null
+        },
+        "entity_647591a4ced141f41f21c307": {
+          "name": "Saccharomyces cerevisiae",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_4c073e6750e31964aae3c839": {
+          "name": "Isw2",
+          "type": "PROTEIN",
+          "taxon": "saccharomyces cerevisiae"
+        },
+        "entity_c3b357a355bc348fed5240b5": {
+          "name": "nucleosome occupancy",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_ab2a83149e350419edda4203": {
+          "name": "nucleosomal states",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_3fc609ef071640a1a7728e3f": {
+          "name": "nucleosome annotations",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_cc8383897c6836efb68ececf": {
+          "name": "underlying genomic features and chromatin-related processes",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_66ae7da3a8f792fa98d40965": {
+          "name": "NucHunter",
+          "type": "METHOD_OR_TOOL",
+          "taxon": null
+        },
+        "entity_f7781d3c5254484bf53c1373": {
+          "name": "RSC3",
+          "type": "GENE",
+          "taxon": "yeast"
+        },
+        "entity_7b2d8a34b5618991134540ce": {
+          "name": "nuclear processes",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_28b016e6e54773bf63820cf9": {
+          "name": "nucleus",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_57452eb0f819fe1a556a7a54": {
+          "name": "dense methylation",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_b4d9852c20c5c3055fe905cc": {
+          "name": "Species with linker methylation",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_fb7ac4917024af4a00a6a039": {
+          "name": "Esa1",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_fc4ff42cd5555949e90712ea": {
+          "name": "coding sequences",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_89d7b52f2ec88881f451cc9e": {
+          "name": "NuA4",
+          "type": "PROTEIN",
+          "taxon": "saccharomyces cerevisiae"
+        },
+        "entity_85aa3789b0debdced60ec85d": {
+          "name": "RSC",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_f06c9a54da079927c4eeedc1": {
+          "name": "new quantitative assay",
+          "type": "METHOD_OR_TOOL",
+          "taxon": null
+        },
+        "entity_3aa645cc380dadeb51f4893c": {
+          "name": "the fraction of DNA molecules in the population that bears a nucleosome at any given instant",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_e84df0f0a88e7d88344c1940": {
+          "name": "euchromatic regions of the genome",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_a741a0d670ea9902ce3da1bc": {
+          "name": "PARP-1-dependent Sox2-binding sites",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_c123fb3bcb3af7f696a7c1eb": {
+          "name": "humans",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_b561ff7e80cdf59501b8f5b6": {
+          "name": "rhesus monkeys",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_d7597b1bd455ba6a35a75ff3": {
+          "name": "epigenetic drift",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_15175b52aeef86654313b58c": {
+          "name": "mice",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_6dcb5e6e4eda50ccda88327d": {
+          "name": "epigenetic reprogramming",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_7b8d19dde965f60c2bc6bc8e": {
+          "name": "several mammalian species",
+          "type": "ORGANISM",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 4305576,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "Saccharomyces cerevisiae"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "Saccharomyces cerevisiae"
+              }
+            ],
+            "other": [
+              {
+                "entity_names": [
+                  "intergenic region"
+                ],
+                "text": "intergenic region"
+              }
+            ]
+          }
+        },
+        "B5": {
+          "doc_id": 175735,
+          "value": {
+            "methods": [
+              {
+                "entity_names": [
+                  "nucleosome annotations",
+                  "NucHunter"
+                ],
+                "text": "these annotations can be used to infer nucleosomal states"
+              }
+            ],
+            "setting": "IN_SILICO"
+          }
+        },
+        "B9": {
+          "doc_id": 5116145,
+          "value": {
+            "anatomical_sites": [
+              {
+                "text": "hundreds of proximal promoters containing a Rsc3 binding element"
+              }
+            ],
+            "biological_systems": [
+              {
+                "role": "STUDIED_ORGANISM",
+                "species_text": "yeast",
+                "strain_or_genotype_text": "Mutation of RSC3"
+              }
+            ]
+          }
+        },
+        "B14": {
+          "doc_id": 17587795,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "nuclei"
+                ],
+                "text": "small, transcriptionally active nuclei"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "Species with linker methylation"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "Species with linker methylation"
+              }
+            ],
+            "other": [
+              {
+                "text": "under extreme spatial constraints"
+              }
+            ]
+          }
+        },
+        "B18": {
+          "doc_id": 29788648,
+          "value": {
+            "other": [
+              {
+                "entity_names": [
+                  "coding sequences"
+                ],
+                "text": "in coding sequences"
+              }
+            ]
+          }
+        },
+        "B22": {
+          "doc_id": 18895793,
+          "value": {
+            "other": [
+              {
+                "text": "for any given location"
+              }
+            ],
+            "timing": [
+              {
+                "kind": "OTHER",
+                "text": "at any given instant"
+              }
+            ]
+          }
+        },
+        "B27": {
+          "doc_id": 23208167,
+          "value": {}
+        },
+        "B31": {
+          "doc_id": 22038539,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mice",
+                  "rhesus monkeys",
+                  "humans"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "mice, rhesus monkeys, and humans"
+              }
+            ]
+          }
+        },
+        "B36": {
+          "doc_id": 21380232,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "several mammalian species"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "several mammalian species"
+              }
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 4305576,
+          "value": {}
+        },
+        "C2": {
+          "doc_id": 175735,
+          "value": {}
+        },
+        "C3": {
+          "doc_id": 5116145,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 17587795,
+          "value": {}
+        },
+        "C5": {
+          "doc_id": 29788648,
+          "value": {}
+        },
+        "C6": {
+          "doc_id": 18895793,
+          "value": {}
+        },
+        "C8": {
+          "doc_id": 23208167,
+          "value": {}
+        },
+        "C9": {
+          "doc_id": 22038539,
+          "value": {}
+        },
+        "C11": {
+          "doc_id": 21380232,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47904,
+      "candidate_sentences": 88,
+      "final_sentences": 88,
+      "findings_in_context": 9,
+      "candidate_blocks": 56,
+      "accepted_seeds": 32,
+      "budget_rejected_blocks": 0,
+      "dropped_blocks": [],
+      "metadata_dropped": [
+        "18694784/f12",
+        "4305576/f3",
+        "175735/f4",
+        "5116145/f9",
+        "17587795/f7",
+        "29788648/f14",
+        "18895793/f3",
+        "23208167/f5",
+        "22038539/f4",
+        "21380232/f6",
+        "18694784/f13"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

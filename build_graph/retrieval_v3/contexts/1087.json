@@ -1,0 +1,1829 @@
+{
+  "claim": "Sildenafil worsens erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+  "papers": [
+    {
+      "doc_id": 39281140,
+      "title": "Treatment of antidepressant-associated sexual dysfunction with sildenafil: a randomized controlled trial.",
+      "rank": 1
+    },
+    {
+      "doc_id": 3981244,
+      "title": "Psychobiological Protective Factors Modifying the Association Between Age and Sexual Health in Men: Findings From the Men’s Health 40+ Study",
+      "rank": 2
+    },
+    {
+      "doc_id": 6112053,
+      "title": "Withdrawal Symptoms after Selective Serotonin Reuptake Inhibitor Discontinuation: A Systematic Review",
+      "rank": 3
+    },
+    {
+      "doc_id": 27466734,
+      "title": "Development and validation of QRISK3 risk prediction algorithms to estimate future risk of cardiovascular disease: prospective cohort study",
+      "rank": 4
+    },
+    {
+      "doc_id": 6083952,
+      "title": "Antidepressant fluoxetine enhances glucocorticoid receptor function in vitro by modulating membrane steroid transporters.",
+      "rank": 5
+    },
+    {
+      "doc_id": 5850219,
+      "title": "Prevalence, risk factors, and uptake of interventions for sexually transmitted infections in Britain: findings from the National Surveys of Sexual Attitudes and Lifestyles (Natsal)",
+      "rank": 6
+    },
+    {
+      "doc_id": 34198460,
+      "title": "'Zero is not good for me': implications of infertility in Ghana.",
+      "rank": 7
+    },
+    {
+      "doc_id": 5835149,
+      "title": "Hepatitis C virus infection in a large cohort of homosexually active men: independent associations with HIV-1 infection and injecting drug use but not sexual behaviour.",
+      "rank": 8
+    },
+    {
+      "doc_id": 13823200,
+      "title": "Nitrite protects against morbidity and mortality associated with TNF- or LPS-induced shock in a soluble guanylate cyclase–dependent manner",
+      "rank": 9
+    },
+    {
+      "doc_id": 2496002,
+      "title": "Familial amyloidotic polyneuropathy: current and emerging treatment options for transthyretin-mediated amyloidosis",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "39281140:7": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:7",
+      "doc_id": 39281140,
+      "sentence_id": 7,
+      "text": "Erectile function, arousal, ejaculation, orgasm, and overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:8": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:8",
+      "doc_id": 39281140,
+      "sentence_id": 8,
+      "text": "Mean depression scores remained consistent with remission (HAM-D score < or =10) in both groups for the study duration.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:9": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:9",
+      "doc_id": 39281140,
+      "sentence_id": 9,
+      "text": "CONCLUSION In our study, sildenafil effectively improved erectile function and other aspects of sexual function in men with sexual dysfunction associated with the use of SRI antidepressants.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "39281140/f11": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:10": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:10",
+      "doc_id": 39281140,
+      "sentence_id": 10,
+      "text": "These improvements may allow patients to maintain adherence with effective antidepressant treatment.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "39281140/f11": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:0": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:0",
+      "doc_id": 3981244,
+      "sentence_id": 0,
+      "text": "Sexual health severely decreases with age.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:1": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:1",
+      "doc_id": 3981244,
+      "sentence_id": 1,
+      "text": "For males older than 40 years, erectile dysfunction (ED) is the most common sexual disorder.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:2": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:2",
+      "doc_id": 3981244,
+      "sentence_id": 2,
+      "text": "Although physical and psychological risk factors for ED have been identified, protective factors are yet to be determined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:3": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:3",
+      "doc_id": 3981244,
+      "sentence_id": 3,
+      "text": "To date, no study has examined endocrine and psychosocial factors in parallel with regard to their modifying effect on the age-related increase in ED.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:9": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:9",
+      "doc_id": 6112053,
+      "sentence_id": 9,
+      "text": "However, many variations are possible, including late onset and/or longer persistence of disturbances.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:10": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:10",
+      "doc_id": 6112053,
+      "sentence_id": 10,
+      "text": "Symptoms may be easily misidentified as signs of impending relapse.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:11": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:11",
+      "doc_id": 6112053,
+      "sentence_id": 11,
+      "text": "Conclusions: Clinicians need to add SSRI to the list of drugs potentially inducing withdrawal symptoms upon discontinuation, together with benzodiazepines, barbiturates, and other psychotropic drugs.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:12": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:12",
+      "doc_id": 6112053,
+      "sentence_id": 12,
+      "text": "The term ‘discontinuation syndrome' that is currently used minimizes the potential vulnerabilities induced by SSRI and should be replaced by ‘withdrawal syndrome'.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6112053/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:6": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:6",
+      "doc_id": 27466734,
+      "sentence_id": 6,
+      "text": "Methods Cox proportional hazards models in the derivation cohort to derive separate risk equations in men and women for evaluation at 10 years.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:7": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:7",
+      "doc_id": 27466734,
+      "sentence_id": 7,
+      "text": "Risk factors considered included those already in QRISK2 (age, ethnicity, deprivation, systolic blood pressure, body mass index, total cholesterol: high density lipoprotein cholesterol ratio, smoking, family history of coronary heart disease in a first degree relative aged less than 60 years, type 1 diabetes, type 2 diabetes, treated hypertension, rheumatoid arthritis, atrial fibrillation, chronic kidney disease (stage 4 or 5)) and new risk factors (chronic kidney disease (stage 3, 4, or 5), a measure of systolic blood pressure variability (standard deviation of repeated measures), migraine, corticosteroids, systemic lupus erythematosus (SLE), atypical antipsychotics, severe mental illness, and HIV/AIDs).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:8": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:8",
+      "doc_id": 27466734,
+      "sentence_id": 8,
+      "text": "We also considered erectile dysfunction diagnosis or treatment in men.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:9": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:9",
+      "doc_id": 27466734,
+      "sentence_id": 9,
+      "text": "Measures of calibration and discrimination were determined in the validation cohort for men and women separately and for individual subgroups by age group, ethnicity, and baseline disease status.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:10": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:10",
+      "doc_id": 27466734,
+      "sentence_id": 10,
+      "text": "Main outcome measures Incident cardiovascular disease recorded on any of the following three linked data sources: general practice, mortality, or hospital admission records.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:1": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:1",
+      "doc_id": 6083952,
+      "sentence_id": 1,
+      "text": "Incubation of LMCAT fibroblast cells with antidepressants potentiates glucocorticoid receptor (GR)-mediated gene transcription in the presence of dexamethasone and cortisol, but not of corticosterone.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6083952/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:2": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:2",
+      "doc_id": 6083952,
+      "sentence_id": 2,
+      "text": "We have shown that antidepressants do so by inhibiting the LMCAT cell membrane steroid transporter (which is virtually identical to the multidrug resistance P-glycoprotein) and thus by increasing dexamethasone or cortisol intracellular concentrations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:3": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:3",
+      "doc_id": 6083952,
+      "sentence_id": 3,
+      "text": "However, previous experiments with the antidepressant fluoxetine in the presence of dexamethasone have produced negative results (Pariante et al. (2001).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6083952/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:4": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:4",
+      "doc_id": 6083952,
+      "sentence_id": 4,
+      "text": "Br.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6083952/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:5": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:5",
+      "doc_id": 6083952,
+      "sentence_id": 5,
+      "text": "J. Pharmacol., 134, 1335-1343).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6083952/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:16": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:16",
+      "doc_id": 5850219,
+      "sentence_id": 16,
+      "text": "Prevalence of HPV types 16 and 18 in women aged 18-20 years was lower in Natsal-3 than Natsal-2 (5·8% [3·9-8·6] vs 11·3% [6·8-18·2]; age-adjusted odds ratio 0·44 [0·21-0·94]).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:17": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:17",
+      "doc_id": 5850219,
+      "sentence_id": 17,
+      "text": "Gonorrhoea (<0·1% prevalence in women and men) and HIV (0·1% prevalence in women and 0·2% in men) were uncommon and restricted to participants with recognised high-risk factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:18": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:18",
+      "doc_id": 5850219,
+      "sentence_id": 18,
+      "text": "Since Natsal-2, substantial increases were noted in attendance at sexual health clinics (from 6·7% to 21·4% in women and from 7·7% to 19·6% in men) and HIV testing (from 8·7% to 27·6% in women and from 9·2% to 16·9% in men) in the past 5 years.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5850219/f15": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:19": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:19",
+      "doc_id": 5850219,
+      "sentence_id": 19,
+      "text": "INTERPRETATION STIs were distributed heterogeneously, requiring general and infection-specific interventions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:20": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:20",
+      "doc_id": 5850219,
+      "sentence_id": 20,
+      "text": "Increases in testing and attendance at sexual health clinics, especially in people at highest risk, are encouraging.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34198460:0": {
+      "node_id": "scifact_v1_2dad77882e:S:34198460:0",
+      "doc_id": 34198460,
+      "sentence_id": 0,
+      "text": "BACKGROUND Given the high value placed on children in sub-Saharan Africa, previous research suggests that infertility increases the risk of psychological distress and marital conflict, encourages risky sexual behavior and deprives infertile individuals and couples of an important source of economic and social capital.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "34198460/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34198460:1": {
+      "node_id": "scifact_v1_2dad77882e:S:34198460:1",
+      "doc_id": 34198460,
+      "sentence_id": 1,
+      "text": "This paper explores the implications of infertility for women in Ghana, West Africa.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34198460:2": {
+      "node_id": "scifact_v1_2dad77882e:S:34198460:2",
+      "doc_id": 34198460,
+      "sentence_id": 2,
+      "text": "METHODS Semi-structured interview data collected from 107 women (aged 21-48 years, mean 33 years) seeking treatment in gynecological and obstetric clinics in Accra, Ghana, are analyzed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:8": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:8",
+      "doc_id": 5835149,
+      "sentence_id": 8,
+      "text": "In multiple logistic regression analyses, only HIV-1 infection (OR = 3.18, p < 0.0001) and IDU in the previous six months (OR = 7.24, p < 0.0001) remained significantly associated with the presence of HCV antibody.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:9",
+      "doc_id": 5835149,
+      "sentence_id": 9,
+      "text": "CONCLUSIONS IDU was the major behavioural risk factor for HCV infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:10": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:10",
+      "doc_id": 5835149,
+      "sentence_id": 10,
+      "text": "If sexual or another from of transmission did occur, it may have been facilitated by concurrent HIV-1 infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13823200:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13823200:0",
+      "doc_id": 13823200,
+      "sentence_id": 0,
+      "text": "Nitrite (NO(2)(-)), previously viewed as a physiologically inert metabolite and biomarker of the endogenous vasodilator NO, was recently identified as an important biological NO reservoir in vasculature and tissues, where it contributes to hypoxic signaling, vasodilation, and cytoprotection after ischemia-reperfusion injury.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13823200:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13823200:1",
+      "doc_id": 13823200,
+      "sentence_id": 1,
+      "text": "Reduction of nitrite to NO may occur enzymatically at low pH and oxygen tension by deoxyhemoglobin, deoxymyoglobin, xanthine oxidase, mitochondrial complexes, or NO synthase (NOS).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13823200:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13823200:2",
+      "doc_id": 13823200,
+      "sentence_id": 2,
+      "text": "We show that nitrite treatment, in sharp contrast with the worsening effect of NOS inhibition, significantly attenuates hypothermia, mitochondrial damage, oxidative stress and dysfunction, tissue infarction, and mortality in a mouse shock model induced by a lethal tumor necrosis factor challenge.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "13823200:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13823200:3",
+      "doc_id": 13823200,
+      "sentence_id": 3,
+      "text": "Mechanistically, nitrite-dependent protection was not associated with inhibition of mitochondrial complex I activity, as previously demonstrated for ischemia-reperfusion, but was largely abolished in mice deficient for the soluble guanylate cyclase (sGC) alpha1 subunit, one of the principal intracellular NO receptors and signal transducers in the cardiovasculature.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13823200:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13823200:4",
+      "doc_id": 13823200,
+      "sentence_id": 4,
+      "text": "Nitrite could also provide protection against toxicity induced by Gram-negative lipopolysaccharide, although higher doses were required.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2496002:5": {
+      "node_id": "scifact_v1_2dad77882e:S:2496002:5",
+      "doc_id": 2496002,
+      "sentence_id": 5,
+      "text": "In the beginning, this polyneuropathy predominantly involves small unmyelinated nerve fibers with the result of dissociated sensory loss disproportionately affecting sensation of pain and temperature.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2496002:6": {
+      "node_id": "scifact_v1_2dad77882e:S:2496002:6",
+      "doc_id": 2496002,
+      "sentence_id": 6,
+      "text": "Autonomic neuropathy typically accompanies sensory deficits early in the disease course.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2496002:7": {
+      "node_id": "scifact_v1_2dad77882e:S:2496002:7",
+      "doc_id": 2496002,
+      "sentence_id": 7,
+      "text": "The symptoms include orthostatic hypotension, constipation alternating with diarrhea, erectile dysfunction, anhydrosis, and urinary retention or incontinence.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2496002:8": {
+      "node_id": "scifact_v1_2dad77882e:S:2496002:8",
+      "doc_id": 2496002,
+      "sentence_id": 8,
+      "text": "Later, involvement of motor fibers causes rapidly progressive weakness and gait disturbances.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2496002:9": {
+      "node_id": "scifact_v1_2dad77882e:S:2496002:9",
+      "doc_id": 2496002,
+      "sentence_id": 9,
+      "text": "In addition to the peripheral nervous system, the heart and the gut are frequently affected.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:0": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:0",
+      "doc_id": 39281140,
+      "sentence_id": 0,
+      "text": "CONTEXT Sexual dysfunction is a common adverse effect of antidepressants that frequently results in treatment noncompliance.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:1": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:1",
+      "doc_id": 39281140,
+      "sentence_id": 1,
+      "text": "OBJECTIVE To assess the efficacy of sildenafil citrate in men with sexual dysfunction associated with the use of selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:2": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:2",
+      "doc_id": 39281140,
+      "sentence_id": 2,
+      "text": "DESIGN, SETTING, AND PATIENTS Prospective, parallel-group, randomized, double-blind, placebo-controlled trial conducted between November 1, 2000, and January 1, 2001, at 3 US university medical centers among 90 male outpatients (mean [SD] age, 45 [8] years) with major depression in remission and sexual dysfunction associated with SRI antidepressant treatment.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:3": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:3",
+      "doc_id": 39281140,
+      "sentence_id": 3,
+      "text": "INTERVENTION Patients were randomly assigned to take sildenafil (n = 45) or placebo (n = 45) at a flexible dose starting at 50 mg and adjustable to 100 mg before sexual activity for 6 weeks.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:5": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:5",
+      "doc_id": 39281140,
+      "sentence_id": 5,
+      "text": "RESULTS Among the 90 randomized patients, 93% (83/89) of patients treated per protocol took at least 1 dose of study drug and 85% (76/89) completed week 6 end-point assessments with last observation carried forward analyses.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:6": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:6",
+      "doc_id": 39281140,
+      "sentence_id": 6,
+      "text": "At a CGI-SF score of 2 or lower, 54.5% (24/44) of sildenafil compared with 4.4% (2/45) of placebo patients were much or very much improved (P<.001).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:4": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:4",
+      "doc_id": 39281140,
+      "sentence_id": 4,
+      "text": "MAIN OUTCOME MEASURES The primary outcome measure was score on the Clinical Global Impression-Sexual Function (CGI-SF); secondary measures were scores on the International Index of Erectile Function, Arizona Sexual Experience Scale, Massachusetts General Hospital-Sexual Functioning Questionnaire, and Hamilton Rating Scale for Depression (HAM-D).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:12": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:12",
+      "doc_id": 6083952,
+      "sentence_id": 12,
+      "text": "Moreover, fluoxetine (10 micro M) induces approximately 30% inhibition of PGP activity in Caco-2 cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:13": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:13",
+      "doc_id": 6083952,
+      "sentence_id": 13,
+      "text": "4.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:14": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:14",
+      "doc_id": 6083952,
+      "sentence_id": 14,
+      "text": "Our results show that fluoxetine, like other antidepressants, inhibits membrane steroid transporters.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:0": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:0",
+      "doc_id": 6112053,
+      "sentence_id": 0,
+      "text": "Background: Selective serotonin reuptake inhibitors (SSRI) are widely used in medical practice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:1": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:1",
+      "doc_id": 6112053,
+      "sentence_id": 1,
+      "text": "They have been associated with a broad range of symptoms, whose clinical meaning has not been fully appreciated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:2": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:2",
+      "doc_id": 6112053,
+      "sentence_id": 2,
+      "text": "Methods: The PRISMA guidelines were followed to conduct a systematic review of the literature.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:3": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:3",
+      "doc_id": 6112053,
+      "sentence_id": 3,
+      "text": "Titles, abstracts, and topics were searched using the following terms: ‘withdrawal symptoms' OR ‘withdrawal syndrome' OR ‘discontinuation syndrome' OR ‘discontinuation symptoms', AND ‘SSRI' OR ‘serotonin' OR ‘antidepressant' OR ‘paroxetine' OR ‘fluoxetine' OR ‘sertraline' OR ‘fluvoxamine' OR ‘citalopram' OR ‘escitalopram'.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:4": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:4",
+      "doc_id": 6112053,
+      "sentence_id": 4,
+      "text": "The electronic research literature databases included CINAHL, the Cochrane Library, PubMed and Web-of-Science from inception of each database to July 2014.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6112053:5": {
+      "node_id": "scifact_v1_2dad77882e:S:6112053:5",
+      "doc_id": 6112053,
+      "sentence_id": 5,
+      "text": "Results:",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:16": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:16",
+      "doc_id": 27466734,
+      "sentence_id": 16,
+      "text": "Overall performance of the updated QRISK3 algorithms was similar to the QRISK2 algorithms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:17": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:17",
+      "doc_id": 27466734,
+      "sentence_id": 17,
+      "text": "Conclusion Updated QRISK3 risk prediction models were developed and validated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:18": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:18",
+      "doc_id": 27466734,
+      "sentence_id": 18,
+      "text": "The inclusion of additional clinical variables in QRISK3 (chronic kidney disease, a measure of systolic blood pressure variability (standard deviation of repeated measures), migraine, corticosteroids, SLE, atypical antipsychotics, severe mental illness, and erectile dysfunction) can help enable doctors to identify those at most risk of heart disease and stroke.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:11": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:11",
+      "doc_id": 5850219,
+      "sentence_id": 11,
+      "text": "Area-level deprivation and higher numbers of partners, especially without use of condoms, were risk factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:12": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:12",
+      "doc_id": 5850219,
+      "sentence_id": 12,
+      "text": "However, 60·4% (45·5-73·7) of chlamydia in women and 43·3% (25·9-62·5) in men was in individuals who had had one partner in the past year.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:13": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:13",
+      "doc_id": 5850219,
+      "sentence_id": 13,
+      "text": "Among sexually active 16-24-year-olds, 54·2% (51·4-56·9) of women and 34·6% (31·8-37·4) of men reported testing for chlamydia in the past year, with testing higher in those with more partners.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:14": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:14",
+      "doc_id": 5850219,
+      "sentence_id": 14,
+      "text": "High-risk HPV was detected in 15·9% (14·4-17·5) of women, similar to in Natsal-2.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5850219:15": {
+      "node_id": "scifact_v1_2dad77882e:S:5850219:15",
+      "doc_id": 5850219,
+      "sentence_id": 15,
+      "text": "Coverage of HPV catch-up vaccination was 61·5% (58·2-64·7).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:4": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:4",
+      "doc_id": 3981244,
+      "sentence_id": 4,
+      "text": "Two hundred and seventy-one self-reporting healthy men aged between 40 and 75 years provided both psychometric data on sexual function and a set of potential psychosocial protective factors, and saliva samples for the analysis of steroid hormones and proinflammatory cytokines.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3981244/f1": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:5": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:5",
+      "doc_id": 3981244,
+      "sentence_id": 5,
+      "text": "Around 35% of the participants reported at least a mild form of ED.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3981244/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:6": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:6",
+      "doc_id": 3981244,
+      "sentence_id": 6,
+      "text": "Direct associations with ED were identified for perceived general health, emotional support, relationship quality, intimacy motivation but not for steroid hormones or proinflammatory markers.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:0": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:0",
+      "doc_id": 6083952,
+      "sentence_id": 0,
+      "text": "1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:13": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:13",
+      "doc_id": 27466734,
+      "sentence_id": 13,
+      "text": "The models had good calibration and high levels of explained variation and discrimination.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:14": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:14",
+      "doc_id": 27466734,
+      "sentence_id": 14,
+      "text": "In women, the algorithm explained 59.6% of the variation in time to diagnosis of cardiovascular disease (R2, with higher values indicating more variation), and the D statistic was 2.48 and Harrell's C statistic was 0.88 (both measures of discrimination, with higher values indicating better discrimination).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:15": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:15",
+      "doc_id": 27466734,
+      "sentence_id": 15,
+      "text": "The corresponding values for men were 54.8%, 2.26, and 0.86.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:7": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:7",
+      "doc_id": 3981244,
+      "sentence_id": 7,
+      "text": "Moderation analyses for the association between age and ED revealed positive effects for testosterone (T), dehydroepiandrosterone (DHEA), perceived general health, emotional support, intimacy motivation, and a negative effect for interleukin-6 (all p < .05; f2 > .17).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:8": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:8",
+      "doc_id": 3981244,
+      "sentence_id": 8,
+      "text": "Group differences between older men with and without ED emerged for T, DHEA, and psychometric measures such as perceived general health, emotional support, satisfaction with life, and intimacy motivation (all p < .05; d > .3).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:9": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:9",
+      "doc_id": 3981244,
+      "sentence_id": 9,
+      "text": "Both psychosocial and endocrine parameters moderated the association between age and sexual health.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "3981244:10": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:10",
+      "doc_id": 3981244,
+      "sentence_id": 10,
+      "text": "Perceived general health, emotional support, intimacy motivation, and relationship quality emerged as psychosocial protective factors against ED.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3981244:11": {
+      "node_id": "scifact_v1_2dad77882e:S:3981244:11",
+      "doc_id": 3981244,
+      "sentence_id": 11,
+      "text": "Higher T and DHEA and lower interleukin-6 levels also buffered against an age-related increase in ED.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:0",
+      "doc_id": 5835149,
+      "sentence_id": 0,
+      "text": "OBJECTIVE To determine the prevalence and risk factors for hepatitis C virus (HCV) infection in a cohort of homosexually active men, with particular reference to assessing sexual transmission.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:1",
+      "doc_id": 5835149,
+      "sentence_id": 1,
+      "text": "DESIGN Prevalence based on cross-sectional testing for HCV (c100 protein) antibody in a cohort using sera stored between 1984 and 1989, and assessment of risk factors using a case-control analysis based on questionnaire data from HCV positive and negative subjects.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:2",
+      "doc_id": 5835149,
+      "sentence_id": 2,
+      "text": "SUBJECTS/SETTING 1038 homosexually active men who were participating in a prospective study established to identify risk factors for AIDS.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:3",
+      "doc_id": 5835149,
+      "sentence_id": 3,
+      "text": "They had been recruited through private and public primary care and sexually transmissible disease (STD) services in central Sydney.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:4",
+      "doc_id": 5835149,
+      "sentence_id": 4,
+      "text": "MAIN OUTCOME MEASURES Prevalence of HCV antibody and its association with human immunodeficiency virus type 1 (HIV-1) infection and other STDs, number of sexual partners, sexual practices and recreational drug use.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:5",
+      "doc_id": 5835149,
+      "sentence_id": 5,
+      "text": "RESULTS Overall, 7.6% of subjects tested were seropositive for HCV antibody.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5835149:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5835149:6",
+      "doc_id": 5835149,
+      "sentence_id": 6,
+      "text": "In univariate analysis, HCV infection was significantly associated with injecting drug use (IDU) (OR = 8.18, p < 0.0001) and HIV infection (OR = 3.14, p < 0.0001) and with self reported history of syphilis (OR = 1.88, p = 0.016), anogenital herpes (OR = 1.93, p = 0.017), gonorrhoea (OR = 2.43, p = 0.009) and hepatitis B (OR = 1.92, p = 0.010).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "39281140/f11": {
+      "doc_id": 39281140,
+      "statement": "Improvements in erectile function and other aspects of sexual function with sildenafil may allow patients to maintain adherence with effective antidepressant treatment.",
+      "relation_category": "CAPABILITY",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "improvements in erectile function and other aspects of sexual function with sildenafil",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "improvement",
+            "state_text": "improved erectile function and other aspects of sexual function with sildenafil"
+          }
+        ]
+      },
+      "object": {
+        "text": "maintenance of adherence with effective antidepressant treatment",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_bcb274882945a206ab0d05d0",
+        "entity_f297fee7daff69cf0fcc6546",
+        "entity_3cedfb5fb2f1995e302b9f21"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "39281140:10",
+        "39281140:9"
+      ]
+    },
+    "3981244/f1": {
+      "doc_id": 3981244,
+      "statement": "Around 35% of the participants reported at least a mild form of ED.",
+      "relation_category": "MEASUREMENT",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "study participants",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "at least a mild form of ED",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "self-reported occurrence",
+            "state_text": "at least a mild form"
+          }
+        ]
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_3e946d0e57e8790ae069a3fd",
+        "entity_a9503f51a9c34a7f05233f3f"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "3981244:5",
+        "3981244:4"
+      ]
+    },
+    "6112053/f6": {
+      "doc_id": 6112053,
+      "statement": "The authors argue that the currently used term 'discontinuation syndrome' minimizes the potential vulnerabilities induced by SSRI and should be replaced by 'withdrawal syndrome'.",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "The term 'discontinuation syndrome'",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "terminology",
+            "state_text": "discontinuation syndrome"
+          }
+        ]
+      },
+      "object": {
+        "text": "The potential vulnerabilities induced by SSRI",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "perceived importance",
+            "state_text": "induced by SSRI"
+          }
+        ]
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_8b0de81a504f3504e7158ee3",
+        "entity_41071d0a6381ba75bcd0761e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "6112053:12"
+      ]
+    },
+    "27466734/f2": {
+      "doc_id": 27466734,
+      "statement": "All new risk factors considered other than HIV/AIDS met the model inclusion criteria: chronic kidney disease (stage 3, 4, or 5), systolic blood pressure variability measured by the standard deviation of repeated measures, migraine, corticosteroids, systemic lupus erythematosus, atypical antipsychotics, severe mental illness, and erectile dysfunction diagnosis or treatment, with the erectile dysfunction variable considered in men.",
+      "relation_category": "CLASSIFICATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "All new risk factors considered except HIV/AIDS",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "candidate risk factor",
+            "state_text": "in men"
+          }
+        ]
+      },
+      "object": {
+        "text": "model inclusion criteria",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B10",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_234c2dde73deef1e1b9b1ff1",
+        "entity_0add6cf6990b39a0030acfe9",
+        "entity_05db4223842d30d91564580f",
+        "entity_2fba44e2cd246f0473cbb8eb",
+        "entity_4e849a77a87c31520a9da9a0",
+        "entity_6d88e0f14599887605f707c1",
+        "entity_a368baa4ce836f3487c7932e",
+        "entity_c3f661cc98133a4c81e6773e",
+        "entity_83e66b481ec9efc12b3461a9",
+        "entity_deb7c8571e259855e461fe11",
+        "entity_f513c5e825d494606100c3f2",
+        "entity_8ac55f596391afddd8ab94c7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "27466734:8",
+        "27466734:6",
+        "27466734:7"
+      ]
+    },
+    "6083952/f5": {
+      "doc_id": 6083952,
+      "statement": "Previous experiments with fluoxetine in the presence of dexamethasone produced negative results concerning enhancement of GR-mediated gene transcription.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "NEGATED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Fluoxetine",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "GR-mediated gene transcription",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B15",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_3cfd6f933b5bbaf4f9723e88",
+        "entity_388b9da2a6edf69dc8137431",
+        "entity_bf9e34569cd302f4b0f976d2"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "6083952:4",
+        "6083952:5",
+        "6083952:3",
+        "6083952:1"
+      ]
+    },
+    "5850219/f15": {
+      "doc_id": 5850219,
+      "statement": "Since Natsal-2, attendance at sexual health clinics in the past 5 years increased substantially, from 6·7% to 21·4% in women and from 7·7% to 19·6% in men.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "women and men in Natsal-3, reported separately",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "Natsal-3"
+          },
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "Natsal-3"
+          }
+        ]
+      },
+      "object": {
+        "text": "attendance at sexual health clinics in the past 5 years",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "uptake",
+            "state_text": "in the past 5 years"
+          }
+        ]
+      },
+      "condition_ref": "B20",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_ea349efd9011586ab3f4873b",
+        "entity_9f4377237c5f26ce1936c576",
+        "entity_8b4d6c9e3b74232a69d5895d",
+        "entity_555ff627f1737fdf61b4af09"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5850219:18"
+      ]
+    },
+    "34198460/f3": {
+      "doc_id": 34198460,
+      "statement": "Previous research suggests that infertility encourages risky sexual behavior in the context of the high value placed on children in sub-Saharan Africa.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "infertility",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "risky sexual behavior",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_4572a7c45155a290e3deed19",
+        "entity_d9767ca51fce08213ac4cd76"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "34198460:0"
+      ]
+    }
+  },
+  "entities": {
+    "entity_bcb274882945a206ab0d05d0": {
+      "name": "selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_f297fee7daff69cf0fcc6546": {
+      "name": "adherence with effective antidepressant treatment",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_3cedfb5fb2f1995e302b9f21": {
+      "name": "sexual dysfunction",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_3e946d0e57e8790ae069a3fd": {
+      "name": "self-reporting healthy men",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_a9503f51a9c34a7f05233f3f": {
+      "name": "erectile dysfunction",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_8b0de81a504f3504e7158ee3": {
+      "name": "potential vulnerabilities",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_41071d0a6381ba75bcd0761e": {
+      "name": "withdrawal syndrome",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_234c2dde73deef1e1b9b1ff1": {
+      "name": "model inclusion criteria",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_0add6cf6990b39a0030acfe9": {
+      "name": "derivation cohort",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_05db4223842d30d91564580f": {
+      "name": "erectile dysfunction diagnosis or treatment",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_2fba44e2cd246f0473cbb8eb": {
+      "name": "a measure of systolic blood pressure variability (standard deviation of repeated measures)",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_4e849a77a87c31520a9da9a0": {
+      "name": "corticosteroids",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_6d88e0f14599887605f707c1": {
+      "name": "chronic kidney disease (stage 3, 4, or 5)",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_a368baa4ce836f3487c7932e": {
+      "name": "atypical antipsychotics",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_c3f661cc98133a4c81e6773e": {
+      "name": "systemic lupus erythematosus",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_83e66b481ec9efc12b3461a9": {
+      "name": "HIV/AIDS",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_deb7c8571e259855e461fe11": {
+      "name": "cardiovascular disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_f513c5e825d494606100c3f2": {
+      "name": "severe mental illness",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_8ac55f596391afddd8ab94c7": {
+      "name": "migraine",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_3cfd6f933b5bbaf4f9723e88": {
+      "name": "dexamethasone",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_388b9da2a6edf69dc8137431": {
+      "name": "GR-mediated gene transcription",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_bf9e34569cd302f4b0f976d2": {
+      "name": "fluoxetine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_ea349efd9011586ab3f4873b": {
+      "name": "Natsal-2",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_9f4377237c5f26ce1936c576": {
+      "name": "men",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_8b4d6c9e3b74232a69d5895d": {
+      "name": "women",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_555ff627f1737fdf61b4af09": {
+      "name": "attendance at sexual health clinics",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_4572a7c45155a290e3deed19": {
+      "name": "infertility",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_d9767ca51fce08213ac4cd76": {
+      "name": "risky sexual behavior",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 39281140,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "sexual dysfunction",
+              "selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants"
+            ],
+            "text": "sexual dysfunction associated with the use of SRI antidepressants"
+          }
+        ],
+        "population": [
+          {
+            "kind": "SEX",
+            "text": "men"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B3": {
+      "doc_id": 3981244,
+      "value": {
+        "methods": [
+          {
+            "text": "psychometric data on sexual function"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "self-reporting healthy men"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "self-reporting healthy men"
+          },
+          {
+            "kind": "AGE",
+            "text": "aged between 40 and 75 years"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B5": {
+      "doc_id": 6112053,
+      "value": {}
+    },
+    "B10": {
+      "doc_id": 27466734,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "cardiovascular disease"
+            ],
+            "text": "free of cardiovascular disease"
+          },
+          {
+            "text": "not prescribed statins at baseline"
+          }
+        ],
+        "methods": [
+          {
+            "text": "Cox proportional hazards models"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "derivation cohort"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "derivation cohort"
+          },
+          {
+            "kind": "SEX",
+            "text": "men and women"
+          },
+          {
+            "kind": "AGE",
+            "text": "aged 25-84 years"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "OUTCOME_WINDOW",
+            "text": "for evaluation at 10 years"
+          }
+        ]
+      }
+    },
+    "B15": {
+      "doc_id": 6083952,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "dexamethasone"
+            ],
+            "text": "in the presence of dexamethasone"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B20": {
+      "doc_id": 5850219,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "women",
+              "men"
+            ],
+            "kind": "SEX",
+            "text": "women and from 7·7% to 19·6% in men"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "Britain"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "OUTCOME_WINDOW",
+            "text": "in the past 5 years"
+          }
+        ]
+      }
+    },
+    "B25": {
+      "doc_id": 34198460,
+      "value": {
+        "other": [
+          {
+            "text": "Given the high value placed on children in sub-Saharan Africa"
+          }
+        ],
+        "population": [
+          {
+            "kind": "GEOGRAPHY",
+            "text": "sub-Saharan Africa"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 39281140,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 3981244,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 6112053,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 27466734,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 6083952,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 5850219,
+      "value": {
+        "kind": "TIME_CONTRAST",
+        "reference_entity_names": [
+          "Natsal-2"
+        ],
+        "reference_text": "Natsal-2"
+      }
+    },
+    "C10": {
+      "doc_id": 34198460,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

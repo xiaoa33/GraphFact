@@ -1,0 +1,20 @@
+2026-12-23T20:33:34+08:00 STARTED 0/922891 0.0% {"phase": "build portable graph adjacency", "completed": 0, "total": 922891}
+2026-12-23T20:33:36+08:00 PROGRESS 50000/922891 5.4% {"phase": "build portable graph adjacency", "completed": 50000, "total": 922891}
+2026-12-23T20:33:37+08:00 PROGRESS 100000/922891 10.8% {"phase": "build portable graph adjacency", "completed": 100000, "total": 922891}
+2026-12-23T20:33:37+08:00 PROGRESS 150000/922891 16.3% {"phase": "build portable graph adjacency", "completed": 150000, "total": 922891}
+2026-12-23T20:33:38+08:00 PROGRESS 200000/922891 21.7% {"phase": "build portable graph adjacency", "completed": 200000, "total": 922891}
+2026-12-23T20:33:39+08:00 PROGRESS 250000/922891 27.1% {"phase": "build portable graph adjacency", "completed": 250000, "total": 922891}
+2026-12-23T20:33:39+08:00 PROGRESS 300000/922891 32.5% {"phase": "build portable graph adjacency", "completed": 300000, "total": 922891}
+2026-12-23T20:33:40+08:00 PROGRESS 350000/922891 37.9% {"phase": "build portable graph adjacency", "completed": 350000, "total": 922891}
+2026-12-23T20:33:40+08:00 PROGRESS 400000/922891 43.3% {"phase": "build portable graph adjacency", "completed": 400000, "total": 922891}
+2026-12-23T20:33:41+08:00 PROGRESS 450000/922891 48.8% {"phase": "build portable graph adjacency", "completed": 450000, "total": 922891}
+2026-12-23T20:33:42+08:00 PROGRESS 500000/922891 54.2% {"phase": "build portable graph adjacency", "completed": 500000, "total": 922891}
+2026-12-23T20:33:42+08:00 PROGRESS 550000/922891 59.6% {"phase": "build portable graph adjacency", "completed": 550000, "total": 922891}
+2026-12-23T20:33:43+08:00 PROGRESS 600000/922891 65.0% {"phase": "build portable graph adjacency", "completed": 600000, "total": 922891}
+2026-12-23T20:33:44+08:00 PROGRESS 650000/922891 70.4% {"phase": "build portable graph adjacency", "completed": 650000, "total": 922891}
+2026-12-23T20:33:45+08:00 PROGRESS 700000/922891 75.8% {"phase": "build portable graph adjacency", "completed": 700000, "total": 922891}
+2026-12-23T20:33:45+08:00 PROGRESS 750000/922891 81.3% {"phase": "build portable graph adjacency", "completed": 750000, "total": 922891}
+2026-12-23T20:33:46+08:00 PROGRESS 800000/922891 86.7% {"phase": "build portable graph adjacency", "completed": 800000, "total": 922891}
+2026-12-23T20:33:47+08:00 PROGRESS 850000/922891 92.1% {"phase": "build portable graph adjacency", "completed": 850000, "total": 922891}
+2026-12-23T20:33:47+08:00 PROGRESS 900000/922891 97.5% {"phase": "build portable graph adjacency", "completed": 900000, "total": 922891}
+2026-12-23T20:33:51+08:00 FINISHED 922891/922891 100.0% {"phase": "build portable graph adjacency", "completed": 922891, "total": 922891, "indexed_edges": 509668}

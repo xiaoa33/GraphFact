@@ -1,0 +1,32 @@
+{
+  "id": "cdfdab27-526b-49c3-a915-baf28d6ec272",
+  "object": "chat.completion",
+  "created": 1797995111,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"NOINFO\",\"explanation_zh\":\"证据仅说明HGPS突变激活LMNA前体mRNA的隐蔽剪接位点并导致截短lamin A，未涉及“progerinonly”等位基因的敲入模型，也无剪接相关基因组序列丰度的比较。\",\"citations\":[{\"finding_id\":\"22544171/f2\",\"doc_id\":22544171,\"sentence_ids\":[0,1],\"reason_zh\":\"HGPS突变激活LMNA隐蔽剪接位点，支持剪接机制但未涉及等位基因模型。\"},{\"finding_id\":\"34747208/f6\",\"doc_id\":34747208,\"sentence_ids\":[4],\"reason_zh\":\"组成性激活隐蔽剪接位点导致HGPS，无敲入等位基因序列丰度信息。\"}],\"limitations_zh\":[\"无progerinonly等位基因敲入模型的证据\",\"无基因组序列或等位基因丰度的定量比较\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10359,
+    "completion_tokens": 205,
+    "total_tokens": 10564,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 10231
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

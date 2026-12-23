@@ -1,0 +1,50 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1406,
+  "model_review": {
+    "claim_id": 1406,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句4的关键证据。f3明确记录Pleurotolysin成孔组分PlyB的MACPF结构域中，弯曲且扭曲的中央β折叠片发生约70°张开，并伴随两个α螺旋区域伸出、重折叠为跨膜β发夹TMH1和TMH2。结合f1对PlyB作为Pleurotolysin成孔组分的说明，这些发现保留了β折叠片张开发生于Pleurotolysin成孔过程中的主体、结构变化、方向和数值含义，而非仅将证据句列为背景。",
+    "finding_refs": [
+      {
+        "doc_id": 2617858,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 2617858,
+        "finding_id": "f1"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "PlyB是Pleurotolysin的成孔MACPF组分。",
+      "PlyB的主要构象变化包括MACPF结构域中弯曲且扭曲的中央β折叠片张开约70°。",
+      "该张开伴随两个α螺旋区域伸出并重折叠为跨膜β发夹TMH1和TMH2。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 2617858,
+      "gold_groups": [
+        [
+          4
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f3"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 6855,
+    "completion_tokens": 349,
+    "total_tokens": 7204
+  },
+  "api_seconds": 5.313,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

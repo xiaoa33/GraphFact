@@ -1,0 +1,32 @@
+{
+  "id": "cf33b58c-217c-4ce5-904d-314a9dfa1bbd",
+  "object": "chat.completion",
+  "created": 1797996617,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"NOINFO\",\"explanation_zh\":\"现有证据仅显示尼古丁经AMPKα2/MKP1通路激活p38并使IRS1磷酸化、脂解增加，方向与“脂解减少→p38磷酸化升高”相反且无该干预证据，故无法支持该主张。\",\"citations\":[{\"finding_id\":\"32408470/f12\",\"doc_id\":32408470,\"sentence_ids\":[3,4],\"reason_zh\":\"尼古丁下调MKP1引发p38/JNK激活和IRS1磷酸化，继而抑制脂解抑制、增加脂解，方向与主张相反。\"},{\"finding_id\":\"32408470/f13\",\"doc_id\":32408470,\"sentence_ids\":[5],\"reason_zh\":\"显示尼古丁增加脂解，未评估降低脂解对p38磷酸化的影响。\"}],\"limitations_zh\":[\"无直接实验比较脂解水平降低与脂肪组织p38磷酸化的关系\",\"相关证据仅在尼古丁处理的脂肪细胞中，且脂解变化方向相反\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 21227,
+    "completion_tokens": 220,
+    "total_tokens": 21447,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 21099
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

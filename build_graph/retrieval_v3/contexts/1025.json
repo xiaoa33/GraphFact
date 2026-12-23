@@ -1,0 +1,1873 @@
+{
+  "claim": "Reduced levels of lipolysis leads to higher P38 phosphorylation in adipose tissue.",
+  "papers": [
+    {
+      "doc_id": 32408470,
+      "title": "Activation of AMPKα2 in adipocytes is essential for nicotine-induced insulin resistance in vivo",
+      "rank": 1
+    },
+    {
+      "doc_id": 17933691,
+      "title": "Characterization of adipocytes derived from fibro/adipogenic progenitors resident in human skeletal muscle",
+      "rank": 2
+    },
+    {
+      "doc_id": 970012,
+      "title": "Cold Exposure Promotes Atherosclerotic Plaque Growth and Instability via UCP1-Dependent Lipolysis",
+      "rank": 3
+    },
+    {
+      "doc_id": 4319174,
+      "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis",
+      "rank": 4
+    },
+    {
+      "doc_id": 2481032,
+      "title": "Neuronal Sirt1 deficiency increases insulin sensitivity in both brain and peripheral tissues.",
+      "rank": 5
+    },
+    {
+      "doc_id": 3621011,
+      "title": "Tenomodulin promotes human adipocyte differentiation and beneficial visceral adipose tissue expansion.",
+      "rank": 6
+    },
+    {
+      "doc_id": 36838958,
+      "title": "Sestrin2 inhibits uncoupling protein 1 expression through suppressing reactive oxygen species.",
+      "rank": 7
+    },
+    {
+      "doc_id": 13944805,
+      "title": "Maternal obesity epigenetically alters visceral fat progenitor cell properties in male offspring mice.",
+      "rank": 8
+    },
+    {
+      "doc_id": 5106691,
+      "title": "Adipocyte inflammation is essential for healthy adipose tissue expansion and remodeling.",
+      "rank": 9
+    },
+    {
+      "doc_id": 5798227,
+      "title": "SOCS1/JAB is a negative regulator of LPS-induced macrophage activation.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "32408470:2": {
+      "node_id": "scifact_v1_2dad77882e:S:32408470:2",
+      "doc_id": 32408470,
+      "sentence_id": 2,
+      "text": "Here we show that nicotine, a major constituent of cigarette smoke, selectively activates AMP-activated protein kinase α2 (AMPKα2) in adipocytes, which in turn phosphorylates MAP kinase phosphatase-1 (MKP1) at serine 334, initiating its proteasome-dependent degradation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32408470/f17": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32408470:3": {
+      "node_id": "scifact_v1_2dad77882e:S:32408470:3",
+      "doc_id": 32408470,
+      "sentence_id": 3,
+      "text": "The nicotine-dependent reduction of MKP1 induces the aberrant activation of both p38 mitogen-activated protein kinase and c-Jun N-terminal kinase, leading to increased phosphorylation of insulin receptor substrate 1 (IRS1) at serine 307.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32408470/f17": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32408470:4": {
+      "node_id": "scifact_v1_2dad77882e:S:32408470:4",
+      "doc_id": 32408470,
+      "sentence_id": 4,
+      "text": "Phosphorylation of IRS1 leads to its degradation, protein kinase B inhibition, and the loss of insulin-mediated inhibition of lipolysis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32408470/f17": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32408470:5": {
+      "node_id": "scifact_v1_2dad77882e:S:32408470:5",
+      "doc_id": 32408470,
+      "sentence_id": 5,
+      "text": "Consequently, nicotine increases lipolysis, which results in body weight reduction, but this increase also elevates the levels of circulating free fatty acids and thus causes IR in insulin-sensitive tissues.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32408470/f17": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32408470:6": {
+      "node_id": "scifact_v1_2dad77882e:S:32408470:6",
+      "doc_id": 32408470,
+      "sentence_id": 6,
+      "text": "These results establish AMPKα2 as an essential mediator of nicotine-induced whole-body IR in spite of reductions in adiposity.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32408470/f17": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:5": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:5",
+      "doc_id": 17933691,
+      "sentence_id": 5,
+      "text": "This allowed investigations of their differentiation into adipocytes and the cellular functions of terminally differentiated adipocytes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17933691/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:6": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:6",
+      "doc_id": 17933691,
+      "sentence_id": 6,
+      "text": "Adipogenic differentiation was found to be regulated by the same effectors as those regulating differentiation of progenitors derived from white subcutaneous adipose tissue.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:7": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:7",
+      "doc_id": 17933691,
+      "sentence_id": 7,
+      "text": "Similarly, basic adipocyte functions, such as triglyceride synthesis and lipolysis occurred at levels similar to those observed with subcutaneous adipose tissue progenitor-derived adipocytes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17933691/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:8": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:8",
+      "doc_id": 17933691,
+      "sentence_id": 8,
+      "text": "However, muscle progenitor-derived adipocytes were found to be insensitive to insulin-induced glucose uptake, in association with the impairment of phosphorylation of key insulin-signaling effectors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:9": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:9",
+      "doc_id": 17933691,
+      "sentence_id": 9,
+      "text": "Our findings indicate that muscle adipogenic progenitors give rise to bona fide white adipocytes that have the unexpected feature of being insulin-resistant.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:2": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:2",
+      "doc_id": 970012,
+      "sentence_id": 2,
+      "text": "In two genetic mouse knockout models (apolipoprotein E(-/-) [ApoE(-/-)] and LDL receptor(-/-) [Ldlr(-/-)] mice), persistent cold exposure stimulated atherosclerotic plaque growth by increasing lipid deposition.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:3": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:3",
+      "doc_id": 970012,
+      "sentence_id": 3,
+      "text": "Furthermore, marked increase of inflammatory cells and plaque-associated microvessels were detected in the cold-acclimated ApoE(-/-) and Ldlr(-/-) mice, leading to plaque instability.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:4": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:4",
+      "doc_id": 970012,
+      "sentence_id": 4,
+      "text": "Deletion of uncoupling protein 1 (UCP1), a key mitochondrial protein involved in thermogenesis in brown adipose tissue (BAT), in the ApoE(-/-) strain completely protected mice from the cold-induced atherosclerotic lesions.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "970012/f11": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:5": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:5",
+      "doc_id": 970012,
+      "sentence_id": 5,
+      "text": "Cold acclimation markedly reduced plasma levels of adiponectin, and systemic delivery of adiponectin protected ApoE(-/-) mice from plaque development.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:6": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:6",
+      "doc_id": 970012,
+      "sentence_id": 6,
+      "text": "These findings provide mechanistic insights on low-temperature-associated cardiovascular risks.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:3",
+      "doc_id": 4319174,
+      "sentence_id": 3,
+      "text": "However, the precise nature of all the cell types involved in this efferent loop is not well established.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:4",
+      "doc_id": 4319174,
+      "sentence_id": 4,
+      "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4319174/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:5",
+      "doc_id": 4319174,
+      "sentence_id": 5,
+      "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4319174/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:6",
+      "doc_id": 4319174,
+      "sentence_id": 6,
+      "text": "Absence of alternatively activated macrophages impaired metabolic adaptations to cold, whereas administration of IL-4 increased thermogenic gene expression, fatty acid mobilization and energy expenditure, all in a macrophage-dependent manner.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:7": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:7",
+      "doc_id": 4319174,
+      "sentence_id": 7,
+      "text": "Thus, we have discovered a role for alternatively activated macrophages in the orchestration of an important mammalian stress response, the response to cold.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:7": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:7",
+      "doc_id": 2481032,
+      "sentence_id": 7,
+      "text": "In line with the in vivo results, insulin-induced AKT and FoxO1 phosphorylation were potentiated by inhibition of Sirt1 in a cultured hypothalamic cell line.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:8": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:8",
+      "doc_id": 2481032,
+      "sentence_id": 8,
+      "text": "Mechanistically, this effect was traced to a reduced effect of Sirt1 to directly deacetylate and repress IRS-1 function.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:9": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:9",
+      "doc_id": 2481032,
+      "sentence_id": 9,
+      "text": "The enhanced central insulin signaling in SINKO mice was accompanied by increased insulin receptor signal transduction in liver, muscle, and adipose tissue.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2481032/f13": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:10": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:10",
+      "doc_id": 2481032,
+      "sentence_id": 10,
+      "text": "In summary, we conclude that neuronal Sirt1 negatively regulates hypothalamic insulin signaling, leading to systemic insulin resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:11": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:11",
+      "doc_id": 2481032,
+      "sentence_id": 11,
+      "text": "Interventions that reduce neuronal Sirt1 activity have the potential to improve systemic insulin action and limit weight gain on an obesigenic diet.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3621011:4": {
+      "node_id": "scifact_v1_2dad77882e:S:3621011:4",
+      "doc_id": 3621011,
+      "sentence_id": 4,
+      "text": "In Tnmd transgenic mice, lipogenic genes are upregulated in eWAT, as is Ucp1 in brown fat, while liver triglyceride accumulation is attenuated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3621011:5": {
+      "node_id": "scifact_v1_2dad77882e:S:3621011:5",
+      "doc_id": 3621011,
+      "sentence_id": 5,
+      "text": "Despite expanded eWAT, transgenic animals display improved systemic insulin sensitivity, decreased collagen deposition and inflammation in eWAT, and increased insulin stimulation of Akt phosphorylation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3621011/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3621011:6": {
+      "node_id": "scifact_v1_2dad77882e:S:3621011:6",
+      "doc_id": 3621011,
+      "sentence_id": 6,
+      "text": "Our data suggest that TNMD acts as a protective factor in visceral adipose tissue to alleviate insulin resistance in obesity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:0": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:0",
+      "doc_id": 36838958,
+      "sentence_id": 0,
+      "text": "Uncoupling protein 1 (Ucp1), which is localized in the mitochondrial inner membrane of mammalian brown adipose tissue (BAT), generates heat by uncoupling oxidative phosphorylation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "36838958:1": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:1",
+      "doc_id": 36838958,
+      "sentence_id": 1,
+      "text": "Upon cold exposure or nutritional abundance, sympathetic neurons stimulate BAT to express Ucp1 to induce energy dissipation and thermogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:2": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:2",
+      "doc_id": 36838958,
+      "sentence_id": 2,
+      "text": "Accordingly, increased Ucp1 expression reduces obesity in mice and is correlated with leanness in humans.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:0",
+      "doc_id": 13944805,
+      "sentence_id": 0,
+      "text": "KEY POINTS Maternal obesity reduces adipogenic progenitor density in offspring adipose tissue.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:1",
+      "doc_id": 13944805,
+      "sentence_id": 1,
+      "text": "The ability of adipose tissue expansion in the offspring of obese mothers is limited and is associated with metabolic dysfunction of adipose tissue when challenged with a high-fat diet.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:2",
+      "doc_id": 13944805,
+      "sentence_id": 2,
+      "text": "Maternal obesity induces DNA demethylation in the promoter of zinc finger protein 423, which renders progenitor cells with a high adipogenic capacity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5106691:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5106691:0",
+      "doc_id": 5106691,
+      "sentence_id": 0,
+      "text": "Chronic inflammation constitutes an important link between obesity and its pathophysiological sequelae.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5106691:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5106691:1",
+      "doc_id": 5106691,
+      "sentence_id": 1,
+      "text": "In contrast to the belief that inflammatory signals exert a fundamentally negative impact on metabolism, we show that proinflammatory signaling in the adipocyte is in fact required for proper adipose tissue remodeling and expansion.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5106691:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5106691:2",
+      "doc_id": 5106691,
+      "sentence_id": 2,
+      "text": "Three mouse models with an adipose tissue-specific reduction in proinflammatory potential were generated that display a reduced capacity for adipogenesis in vivo, while the differentiation potential is unaltered in vitro.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5106691:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5106691:3",
+      "doc_id": 5106691,
+      "sentence_id": 3,
+      "text": "Upon high-fat-diet exposure, the expansion of visceral adipose tissue is prominently affected.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5106691:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5106691:4",
+      "doc_id": 5106691,
+      "sentence_id": 4,
+      "text": "This is associated with decreased intestinal barrier function, increased hepatic steatosis, and metabolic dysfunction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5798227:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5798227:3",
+      "doc_id": 5798227,
+      "sentence_id": 3,
+      "text": "LPS-induced NO(2)(-) synthesis and TNFalpha production were augmented in SOCS1(-/-) macrophages.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5798227:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5798227:4",
+      "doc_id": 5798227,
+      "sentence_id": 4,
+      "text": "Furthermore, LPS tolerance, a protection mechanism against endotoxin shock, was also strikingly reduced in SOCS1(-/-) cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5798227:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5798227:5",
+      "doc_id": 5798227,
+      "sentence_id": 5,
+      "text": "LPS-induced I-kappaB and p38 phosphorylation was upregulated in SOCS1(-/-) macrophages, and forced expression of SOCS1 suppressed LPS-induced NF-kappaB activation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5798227:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5798227:6",
+      "doc_id": 5798227,
+      "sentence_id": 6,
+      "text": "Thus, SOCS1 directly suppresses TLR4 signaling and modulates innate immunity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:1": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:1",
+      "doc_id": 17933691,
+      "sentence_id": 1,
+      "text": "The aim of this study was to determine the extent to which these progenitors differentiate into fully functional adipocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:2": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:2",
+      "doc_id": 17933691,
+      "sentence_id": 2,
+      "text": "The characterization of muscle progenitor-derived adipocytes is a central issue in understanding muscle homeostasis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:3": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:3",
+      "doc_id": 17933691,
+      "sentence_id": 3,
+      "text": "They are considered as being the cellular origin of intermuscular adipose tissue that develops in several pathophysiological situations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:4": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:4",
+      "doc_id": 17933691,
+      "sentence_id": 4,
+      "text": "Here fibro/adipogenic progenitors were isolated from a panel of 15 human muscle biopsies on the basis of the specific cell-surface immunophenotype CD15+/PDGFRα+CD56-.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17933691/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5106691:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5106691:5",
+      "doc_id": 5106691,
+      "sentence_id": 5,
+      "text": "An impaired local proinflammatory response in the adipocyte leads to increased ectopic lipid accumulation, glucose intolerance, and systemic inflammation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:10": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:10",
+      "doc_id": 13944805,
+      "sentence_id": 10,
+      "text": "At 3 months of age, progenitor density was 30.9 ± 9.7% lower in OB/Obe compared to Con/Obe mice, accompanied by a limited expansion of the adipocyte number when challenged with a high-energy diet.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:11": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:11",
+      "doc_id": 13944805,
+      "sentence_id": 11,
+      "text": "This difference was associated with lower DNA methylation in the zfp423 promoter in the epididymal fat of OB/Obe offspring, which was correlated with greater macrophage chemotactic protein-1 and hypoxia-inducible factor 1α expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:12": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:12",
+      "doc_id": 13944805,
+      "sentence_id": 12,
+      "text": "In summary, MO epigenetically limits the expansion capacity of offspring adipose tissue, providing an explanation for the adipose metabolic dysfunction of male offspring in the setting of MO.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32408470:1": {
+      "node_id": "scifact_v1_2dad77882e:S:32408470:1",
+      "doc_id": 32408470,
+      "sentence_id": 1,
+      "text": "However, the mechanisms behind these effects are unclear.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:0",
+      "doc_id": 4319174,
+      "sentence_id": 0,
+      "text": "All homeotherms use thermogenesis to maintain their core body temperature, ensuring that cellular functions and physiological processes can continue in cold environments.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:1",
+      "doc_id": 4319174,
+      "sentence_id": 1,
+      "text": "In the prevailing model of thermogenesis, when the hypothalamus senses cold temperatures it triggers sympathetic discharge, resulting in the release of noradrenaline in brown adipose tissue and white adipose tissue.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:2",
+      "doc_id": 4319174,
+      "sentence_id": 2,
+      "text": "Acting via the β(3)-adrenergic receptors, noradrenaline induces lipolysis in white adipocytes, whereas it stimulates the expression of thermogenic genes, such as PPAR-γ coactivator 1a (Ppargc1a), uncoupling protein 1 (Ucp1) and acyl-CoA synthetase long-chain family member 1 (Acsl1), in brown adipocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:3",
+      "doc_id": 13944805,
+      "sentence_id": 3,
+      "text": "Maternal obesity demonstrates long-term effects on the adipogenic capacity of progenitor cells in offspring adipose tissue, demonstrating a developmental programming effect.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:3": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:3",
+      "doc_id": 36838958,
+      "sentence_id": 3,
+      "text": "Despite this significance, there is currently a limited understanding of how Ucp1 expression is physiologically regulated at the molecular level.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:4": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:4",
+      "doc_id": 36838958,
+      "sentence_id": 4,
+      "text": "Here, we describe the involvement of Sestrin2 and reactive oxygen species (ROS) in regulation of Ucp1 expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:5": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:5",
+      "doc_id": 36838958,
+      "sentence_id": 5,
+      "text": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited both basal and cold-induced Ucp1 expression in interscapular BAT, culminating in decreased thermogenesis and increased fat accumulation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:6": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:6",
+      "doc_id": 36838958,
+      "sentence_id": 6,
+      "text": "Endogenous Sestrin2 is also important for suppressing Ucp1 expression because BAT from Sestrin2(-/-) mice exhibited a highly elevated level of Ucp1 expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:7": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:7",
+      "doc_id": 36838958,
+      "sentence_id": 7,
+      "text": "The redox-inactive mutant of Sestrin2 was incapable of regulating Ucp1 expression, suggesting that Sestrin2 inhibits Ucp1 expression primarily through reducing ROS accumulation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "36838958/f14": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:4",
+      "doc_id": 13944805,
+      "sentence_id": 4,
+      "text": "ABSTRACT Maternal obesity (MO) programs offspring obesity and metabolic disorders, although the underlying mechanisms remain poorly defined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:5",
+      "doc_id": 13944805,
+      "sentence_id": 5,
+      "text": "Progenitor cells are the source of new adipocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:6": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:6",
+      "doc_id": 13944805,
+      "sentence_id": 6,
+      "text": "The present study aimed to test whether MO epigenetically predisposes adipocyte progenitors in the fat of offspring to adipogenic differentiation and subsequent depletion, which leads to a failure of adipose tissue plasticity under positive energy balance, contributing to adipose tissue metabolic dysfunction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:7": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:7",
+      "doc_id": 13944805,
+      "sentence_id": 7,
+      "text": "C57BL/6 female mice were fed either a control diet (10% energy from fat) or a high-fat diet (45% energy from fat) for 8 weeks before mating.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:8": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:8",
+      "doc_id": 13944805,
+      "sentence_id": 8,
+      "text": "Male offspring of control (Con) and obese (OB) dams were weaned onto a regular (Reg) or obesogenic (Obe) diet until 3 months of age.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:0": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:0",
+      "doc_id": 970012,
+      "sentence_id": 0,
+      "text": "Molecular mechanisms underlying the cold-associated high cardiovascular risk remain unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:1": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:1",
+      "doc_id": 970012,
+      "sentence_id": 1,
+      "text": "Here, we show that the cold-triggered food-intake-independent lipolysis significantly increased plasma levels of small low-density lipoprotein (LDL) remnants, leading to accelerated development of atherosclerotic lesions in mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "3621011:0": {
+      "node_id": "scifact_v1_2dad77882e:S:3621011:0",
+      "doc_id": 3621011,
+      "sentence_id": 0,
+      "text": "Proper regulation of energy storage in adipose tissue is crucial for maintaining insulin sensitivity and molecules contributing to this process have not been fully revealed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3621011:1": {
+      "node_id": "scifact_v1_2dad77882e:S:3621011:1",
+      "doc_id": 3621011,
+      "sentence_id": 1,
+      "text": "Here we show that type II transmembrane protein tenomodulin (TNMD) is upregulated in adipose tissue of insulin-resistant versus insulin-sensitive individuals, who were matched for body mass index (BMI).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3621011:2": {
+      "node_id": "scifact_v1_2dad77882e:S:3621011:2",
+      "doc_id": 3621011,
+      "sentence_id": 2,
+      "text": "TNMD expression increases in human preadipocytes during differentiation, whereas silencing TNMD blocks adipogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:8": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:8",
+      "doc_id": 36838958,
+      "sentence_id": 8,
+      "text": "Consistently, ROS-suppressing antioxidant chemicals, such as butylated hydroxyanisole and N-acetylcysteine, inhibited cold- or cAMP-induced Ucp1 expression as well.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "36838958/f14": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:9": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:9",
+      "doc_id": 36838958,
+      "sentence_id": 9,
+      "text": "p38 MAPK, a signaling mediator required for cAMP-induced Ucp1 expression, was inhibited by either Sestrin2 overexpression or antioxidant treatments.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "36838958/f14": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:10": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:10",
+      "doc_id": 36838958,
+      "sentence_id": 10,
+      "text": "Taken together, these results suggest that Sestrin2 and antioxidants inhibit Ucp1 expression through suppressing ROS-mediated p38 MAPK activation, implying a critical role of ROS in proper BAT metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "36838958/f14": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5106691:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5106691:6",
+      "doc_id": 5106691,
+      "sentence_id": 6,
+      "text": "Adipose tissue inflammation is therefore an adaptive response that enables safe storage of excess nutrients and contributes to a visceral depot barrier that effectively filters gut-derived endotoxin.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3621011:3": {
+      "node_id": "scifact_v1_2dad77882e:S:3621011:3",
+      "doc_id": 3621011,
+      "sentence_id": 3,
+      "text": "Upon high-fat diet feeding, transgenic mice overexpressing Tnmd develop increased epididymal white adipose tissue (eWAT) mass, and preadipocytes derived from Tnmd transgenic mice display greater proliferation, consistent with elevated adipogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3621011/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:5": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:5",
+      "doc_id": 2481032,
+      "sentence_id": 5,
+      "text": "Hypothalamic insulin sensitivity of SINKO mice was also increased over controls, as assessed by hypothalamic activation of PI3K, phosphorylation of Akt and FoxO1 following systemic insulin injection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:6": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:6",
+      "doc_id": 2481032,
+      "sentence_id": 6,
+      "text": "Intracerebroventricular injection of insulin led to a greater systemic effect to improve glucose tolerance and insulin sensitivity in SINKO mice compared with controls.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32408470:0": {
+      "node_id": "scifact_v1_2dad77882e:S:32408470:0",
+      "doc_id": 32408470,
+      "sentence_id": 0,
+      "text": "Cigarette smoking promotes body weight reduction in humans while paradoxically also promoting insulin resistance (IR) and hyperinsulinemia.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13944805:9": {
+      "node_id": "scifact_v1_2dad77882e:S:13944805:9",
+      "doc_id": 13944805,
+      "sentence_id": 9,
+      "text": "At weaning, male OB offspring had a higher expression of Zinc finger protein 423 (zfp423), a key transcription factor in adipogenesis, as well as lower DNA methylation of its promoter in progenitors of epididymal fat compared to Con offspring, which was correlated with enhanced adipogenic differentiation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:3": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:3",
+      "doc_id": 2481032,
+      "sentence_id": 3,
+      "text": "On both standard chow and HFD, SINKO mice were more insulin sensitive than Sirt1(f/f) mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:4": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:4",
+      "doc_id": 2481032,
+      "sentence_id": 4,
+      "text": "Thus, SINKO mice had lower fasting insulin levels, improved glucose tolerance and insulin tolerance, and enhanced systemic insulin sensitivity during hyperinsulinemic euglycemic clamp studies.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5798227:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5798227:2",
+      "doc_id": 5798227,
+      "sentence_id": 2,
+      "text": "SOCS1(+/-) mice or SOCS1(-/-) mice with interferon-gamma (IFNgamma)-deficient background were more sensitive to LPS-induced lethal effects than were wild-type littermates.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17933691:0": {
+      "node_id": "scifact_v1_2dad77882e:S:17933691:0",
+      "doc_id": 17933691,
+      "sentence_id": 0,
+      "text": "A population of fibro/adipogenic but non-myogenic progenitors located between skeletal muscle fibers was recently discovered.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:0": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:0",
+      "doc_id": 2481032,
+      "sentence_id": 0,
+      "text": "Sirt1 is a NAD(+)-dependent class III deacetylase that functions as a cellular energy sensor.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:1": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:1",
+      "doc_id": 2481032,
+      "sentence_id": 1,
+      "text": "In addition to its well-characterized effects in peripheral tissues, emerging evidence suggests that neuronal Sirt1 activity plays a role in the central regulation of energy balance and glucose metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2481032:2": {
+      "node_id": "scifact_v1_2dad77882e:S:2481032:2",
+      "doc_id": 2481032,
+      "sentence_id": 2,
+      "text": "To assess this idea, we generated Sirt1 neuron-specific knockout (SINKO) mice.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2481032/f13": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE"
+      ]
+    }
+  },
+  "findings": {
+    "32408470/f17": {
+      "doc_id": 32408470,
+      "statement": "AMPKα2 is an essential mediator of nicotine-induced whole-body insulin resistance despite reductions in adiposity.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "AMPKα2",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "nicotine-induced whole-body insulin resistance",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "whole-body insulin resistance",
+            "state_text": "nicotine-induced"
+          }
+        ]
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_49f1e3a277e6612440552484",
+        "entity_aa8261bbc32e8a1738309804",
+        "entity_1966cfa9ed52e1e7a699d0d7",
+        "entity_3c6cc875e8a30098a2308c07"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "32408470:2",
+        "32408470:3",
+        "32408470:5",
+        "32408470:6",
+        "32408470:4"
+      ]
+    },
+    "17933691/f5": {
+      "doc_id": 17933691,
+      "statement": "Muscle progenitor-derived adipocytes performed lipolysis at levels similar to subcutaneous adipose tissue progenitor-derived adipocytes.",
+      "relation_category": "CAPABILITY",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "muscle progenitor-derived adipocytes",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "terminally differentiated"
+          }
+        ]
+      },
+      "object": {
+        "text": "lipolysis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_f93b90210e1210f4b459d236",
+        "entity_b621d8a53aa7b0ba790a7b27",
+        "entity_8e106fe67aa562c2769d4a64",
+        "entity_5fb6c23eb796a702f33b341b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "17933691:4",
+        "17933691:7",
+        "17933691:5"
+      ]
+    },
+    "970012/f11": {
+      "doc_id": 970012,
+      "statement": "Uncoupling protein 1 (UCP1) is a key mitochondrial protein involved in thermogenesis in brown adipose tissue (BAT).",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "uncoupling protein 1 (UCP1)",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "thermogenesis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_6491bc4bbed4232fae988fa5",
+        "entity_2e8265437286b9289cdfd760",
+        "entity_1176b2a50ba7ad902d5e1d94"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "970012:4"
+      ]
+    },
+    "4319174/f5": {
+      "doc_id": 4319174,
+      "statement": "Catecholamines secreted by alternatively activated adipose tissue macrophages induce lipolysis in white adipose tissue in the reported mouse response to cold.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "macrophage-secreted catecholamines",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "secreted by alternatively activated adipose tissue macrophages"
+          }
+        ]
+      },
+      "object": {
+        "text": "lipolysis in white adipose tissue",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B14",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_3717a073cbecbd4cefd41622",
+        "entity_5fb6c23eb796a702f33b341b",
+        "entity_b0f0ad814c65ad089a02faef",
+        "entity_1caaf7439aa0780460462d04",
+        "entity_c109aca248705b94a41216dd",
+        "entity_15175b52aeef86654313b58c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4319174:5",
+        "4319174:4"
+      ]
+    },
+    "2481032/f13": {
+      "doc_id": 2481032,
+      "statement": "Enhanced central insulin signaling in SINKO mice was accompanied by increased insulin receptor signal transduction in liver, muscle, and adipose tissue.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "enhanced central insulin signaling in SINKO mice",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "signaling",
+            "state_text": "enhanced in SINKO mice"
+          }
+        ]
+      },
+      "object": {
+        "text": "increased insulin receptor signal transduction in liver, muscle, and adipose tissue",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "signal transduction",
+            "state_text": "increased in liver, muscle, and adipose tissue"
+          }
+        ]
+      },
+      "condition_ref": "B19",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_7348186b46a6bbfd9bff310b",
+        "entity_b2f9c9206be464d3adee89c8",
+        "entity_248caf0b0d1d4800fa4cf0b4",
+        "entity_2fce8afaf37a6d1fdb5361cc",
+        "entity_725cef781ed79f60cd536a0a",
+        "entity_582fbe57d66f0086d3c6c5e5"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "2481032:9",
+        "2481032:2"
+      ]
+    },
+    "3621011/f12": {
+      "doc_id": 3621011,
+      "statement": "Despite expanded eWAT, Tnmd transgenic animals display increased insulin stimulation of Akt phosphorylation.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Tnmd overexpression in transgenic mice",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OVEREXPRESSION",
+            "aspect": null,
+            "state_text": "transgenic mice overexpressing Tnmd"
+          }
+        ]
+      },
+      "object": {
+        "text": "insulin stimulation of Akt phosphorylation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B21",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_bf6d65bd71e3691bcca008fc",
+        "entity_ee47afe9fd15e4b274f2a7d3",
+        "entity_a4b0e5a045b7a0c14b0bc7a2",
+        "entity_b4df6c8b859364d7969e374f",
+        "entity_763702e986e2cfe8019b2e09"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "3621011:5",
+        "3621011:3"
+      ]
+    },
+    "36838958/f14": {
+      "doc_id": 36838958,
+      "statement": "The results imply a critical role of ROS in proper BAT metabolism.",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ROS",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "proper BAT metabolism",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "metabolism",
+            "state_text": "proper"
+          }
+        ]
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_4d0b3722513d5d1ca09cb1d8",
+        "entity_1176b2a50ba7ad902d5e1d94"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "36838958:9",
+        "36838958:10",
+        "36838958:7",
+        "36838958:8"
+      ]
+    }
+  },
+  "entities": {
+    "entity_49f1e3a277e6612440552484": {
+      "name": "adiposity",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_aa8261bbc32e8a1738309804": {
+      "name": "AMP-activated protein kinase α2",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_1966cfa9ed52e1e7a699d0d7": {
+      "name": "insulin resistance",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_3c6cc875e8a30098a2308c07": {
+      "name": "nicotine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_f93b90210e1210f4b459d236": {
+      "name": "fibro/adipogenic progenitors",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_b621d8a53aa7b0ba790a7b27": {
+      "name": "muscle progenitor-derived adipocytes",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_8e106fe67aa562c2769d4a64": {
+      "name": "subcutaneous adipose tissue progenitor-derived adipocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_5fb6c23eb796a702f33b341b": {
+      "name": "lipolysis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_6491bc4bbed4232fae988fa5": {
+      "name": "uncoupling protein 1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_2e8265437286b9289cdfd760": {
+      "name": "thermogenesis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_1176b2a50ba7ad902d5e1d94": {
+      "name": "brown adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_3717a073cbecbd4cefd41622": {
+      "name": "cold temperature",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_b0f0ad814c65ad089a02faef": {
+      "name": "adipose tissue macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_1caaf7439aa0780460462d04": {
+      "name": "white adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_c109aca248705b94a41216dd": {
+      "name": "catecholamines",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_15175b52aeef86654313b58c": {
+      "name": "mice",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_7348186b46a6bbfd9bff310b": {
+      "name": "muscle",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_b2f9c9206be464d3adee89c8": {
+      "name": "insulin receptor signal transduction",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_248caf0b0d1d4800fa4cf0b4": {
+      "name": "Sirt1 neuron-specific knockout (SINKO) mice",
+      "type": "POPULATION",
+      "taxon": "Mus musculus"
+    },
+    "entity_2fce8afaf37a6d1fdb5361cc": {
+      "name": "adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_725cef781ed79f60cd536a0a": {
+      "name": "hypothalamic insulin signaling",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_582fbe57d66f0086d3c6c5e5": {
+      "name": "liver",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_bf6d65bd71e3691bcca008fc": {
+      "name": "insulin stimulation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_ee47afe9fd15e4b274f2a7d3": {
+      "name": "Akt",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_a4b0e5a045b7a0c14b0bc7a2": {
+      "name": "epididymal white adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_b4df6c8b859364d7969e374f": {
+      "name": "transgenic mice",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_763702e986e2cfe8019b2e09": {
+      "name": "tenomodulin",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_4d0b3722513d5d1ca09cb1d8": {
+      "name": "reactive oxygen species",
+      "type": "CHEMICAL",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 32408470,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "nicotine"
+            ],
+            "text": "nicotine-induced whole-body IR"
+          }
+        ]
+      }
+    },
+    "B5": {
+      "doc_id": 17933691,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "fibro/adipogenic progenitors"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "muscle progenitor-derived adipocytes"
+            ],
+            "text": "terminally differentiated adipocytes"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "fibro/adipogenic progenitors"
+            ],
+            "text": "isolated from a panel of 15 human muscle biopsies on the basis of the specific cell-surface immunophenotype CD15+/PDGFRα+CD56-"
+          }
+        ]
+      }
+    },
+    "B9": {
+      "doc_id": 970012,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "brown adipose tissue"
+            ],
+            "text": "brown adipose tissue (BAT)"
+          }
+        ]
+      }
+    },
+    "B14": {
+      "doc_id": 4319174,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "white adipose tissue"
+            ],
+            "text": "white adipose tissue"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "adipose tissue macrophages"
+            ],
+            "text": "adipose tissue macrophages"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "cold temperature"
+            ],
+            "text": "Exposure to cold temperature"
+          }
+        ]
+      }
+    },
+    "B19": {
+      "doc_id": 2481032,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "liver",
+              "muscle",
+              "adipose tissue"
+            ],
+            "text": "liver, muscle, and adipose tissue"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "Sirt1 neuron-specific knockout (SINKO) mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": "Sirt1 neuron-specific knockout (SINKO)"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B21": {
+      "doc_id": 3621011,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "epididymal white adipose tissue"
+            ],
+            "text": "expanded eWAT"
+          },
+          {
+            "entity_names": [
+              "insulin stimulation"
+            ],
+            "text": "insulin stimulation"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "transgenic mice"
+            ],
+            "role": "HOST",
+            "species_text": "mice",
+            "strain_or_genotype_text": "transgenic mice overexpressing Tnmd"
+          }
+        ]
+      }
+    },
+    "B25": {
+      "doc_id": 36838958,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "brown adipose tissue"
+            ],
+            "text": "BAT"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 32408470,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 17933691,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "subcutaneous adipose tissue progenitor-derived adipocytes"
+        ],
+        "reference_text": "subcutaneous adipose tissue progenitor-derived adipocytes"
+      }
+    },
+    "C5": {
+      "doc_id": 970012,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 4319174,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 2481032,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 3621011,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 36838958,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

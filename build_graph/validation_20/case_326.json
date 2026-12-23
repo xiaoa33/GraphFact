@@ -1,0 +1,1113 @@
+{
+  "id": 326,
+  "claim": "Deletion of ATM and Rad3 related protein leads to acute tissue loss.",
+  "gold_label": "NOINFO",
+  "gold_evidence": {},
+  "paper_hit_at_1": null,
+  "paper_hit_at_5": null,
+  "paper_hit_at_10": null,
+  "finding_evidence_hit": null,
+  "finding_evidence_complete": null,
+  "gold_sentence_count": 0,
+  "finding_gold_sentences_hit": 0,
+  "direct_sentence_gold_hits": 0,
+  "retrieval": {
+    "query_text": "Deletion of ATM and Rad3 related protein leads to acute tissue loss.",
+    "lucene_query": "\"Deletion\" OR \"ATM\" OR \"Rad3\" OR \"related\" OR \"protein\" OR \"leads\" OR \"acute\" OR \"tissue\" OR \"loss\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 40349336,
+        "score": 1.8284531601602834,
+        "title": "Deletion of the developmentally essential gene ATR in adult mice leads to age-related phenotypes and stem cell loss."
+      },
+      {
+        "rank": 2,
+        "doc_id": 25827024,
+        "score": 1.641364084489271,
+        "title": "Neuron-specific expression of CuZnSOD prevents the loss of muscle mass and function that occurs in homozygous CuZnSOD-knockout mice."
+      },
+      {
+        "rank": 3,
+        "doc_id": 19912367,
+        "score": 1.5880983654963305,
+        "title": "Loss of fibronectin from the aged stem cell niche affects the regenerative capacity of skeletal muscle in mice"
+      },
+      {
+        "rank": 4,
+        "doc_id": 41087952,
+        "score": 1.5535335918685358,
+        "title": "Ria1p (Ynl163c), a protein similar to elongation factors 2, is involved in the biogenesis of the 60S subunit of the ribosome in Saccharomyces cerevisiae"
+      },
+      {
+        "rank": 5,
+        "doc_id": 24349992,
+        "score": 1.5363431455028076,
+        "title": "Oxidative stress in cancer associated fibroblasts drives tumor-stroma co-evolution: A new paradigm for understanding tumor metabolism, the field effect and genomic instability in cancer cells."
+      },
+      {
+        "rank": 6,
+        "doc_id": 24917562,
+        "score": 1.433112493266381,
+        "title": "Increased resting energy expenditure and weight loss are related to a systemic inflammatory response in lung cancer patients."
+      },
+      {
+        "rank": 7,
+        "doc_id": 3113630,
+        "score": 1.4227474967875842,
+        "title": "Nuclear accumulation of HDAC4 in ATM deficiency promotes neurodegeneration in ataxia-telangiectasia"
+      },
+      {
+        "rank": 8,
+        "doc_id": 4323449,
+        "score": 1.3197712334057081,
+        "title": "KAP1 controls endogenous retroviruses in embryonic stem cells"
+      },
+      {
+        "rank": 9,
+        "doc_id": 8925851,
+        "score": 1.3045405828998822,
+        "title": "Review article"
+      },
+      {
+        "rank": 10,
+        "doc_id": 8771704,
+        "score": 1.2766364944653388,
+        "title": "Pharmacological blockage of fibro/adipogenic progenitor expansion and suppression of regenerative fibrogenesis is associated with impaired skeletal muscle regeneration."
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:40349336:f8",
+        "doc_id": 40349336,
+        "finding_id": "f8",
+        "statement": "Histological and genetic analyses indicate that ATR deletion in adult mice causes acute cellular loss in tissues in which continuous cell proliferation is required for maintenance.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 40349336,
+            "sentence_id": 3,
+            "text": "Histological and genetic analyses indicate that ATR deletion causes acute cellular loss in tissues in which continuous cell proliferation is required for maintenance.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40349336,
+            "sentence_id": 2,
+            "text": "Here we show that eliminating ATR in adult mice leads to defects in tissue homeostasis and the rapid appearance of age-related phenotypes, such as hair graying, alopecia, kyphosis, osteoporosis, thymic involution, fibrosis, and other abnormalities.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tissues",
+            "taxon": null,
+            "entity_id": "entity_7d5fca0e104118a921f7c833",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "ATR",
+            "taxon": null,
+            "entity_id": "entity_999574931d01140c67d85637",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "cellular loss",
+            "taxon": null,
+            "entity_id": "entity_40e775b230674e345b8d1306",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24349992:f6",
+        "doc_id": 24349992,
+        "finding_id": "f6",
+        "statement": "An acute loss of Cav-1 expression leads to oxidative stress in cancer associated fibroblasts.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 24349992,
+            "sentence_id": 5,
+            "text": "More specifically, we show that an acute loss of Cav-1 expression leads to mitochondrial dysfunction, oxidative stress and aerobic glycolysis in cancer associated fibroblasts.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "caveolin-1",
+            "taxon": null,
+            "entity_id": "entity_5120ece1e5c83a7e35ff1cd7",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_332776d42584dda98a3d0a41",
+            "type": "CELL"
+          },
+          {
+            "name": "oxidative stress",
+            "taxon": null,
+            "entity_id": "entity_bb76764c3ed1bfe6cdbcef97",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24349992:f5",
+        "doc_id": 24349992,
+        "finding_id": "f5",
+        "statement": "An acute loss of Cav-1 expression leads to mitochondrial dysfunction in cancer associated fibroblasts.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 24349992,
+            "sentence_id": 5,
+            "text": "More specifically, we show that an acute loss of Cav-1 expression leads to mitochondrial dysfunction, oxidative stress and aerobic glycolysis in cancer associated fibroblasts.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "caveolin-1",
+            "taxon": null,
+            "entity_id": "entity_5120ece1e5c83a7e35ff1cd7",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "mitochondrial dysfunction",
+            "taxon": null,
+            "entity_id": "entity_fe139f6dfa6e2fd668c23043",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_332776d42584dda98a3d0a41",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24349992:f7",
+        "doc_id": 24349992,
+        "finding_id": "f7",
+        "statement": "An acute loss of Cav-1 expression leads to aerobic glycolysis in cancer associated fibroblasts.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 24349992,
+            "sentence_id": 5,
+            "text": "More specifically, we show that an acute loss of Cav-1 expression leads to mitochondrial dysfunction, oxidative stress and aerobic glycolysis in cancer associated fibroblasts.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "aerobic glycolysis",
+            "taxon": null,
+            "entity_id": "entity_7e0b62befcd4839b6ae268d5",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "caveolin-1",
+            "taxon": null,
+            "entity_id": "entity_5120ece1e5c83a7e35ff1cd7",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_332776d42584dda98a3d0a41",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25827024:f1",
+        "doc_id": 25827024,
+        "finding_id": "f1",
+        "statement": "Deletion of CuZnSOD in Sod1(-/-) mice leads to accelerated loss of muscle mass and force during aging.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25827024,
+            "sentence_id": 0,
+            "text": "Deletion of copper-zinc superoxide dismutase (CuZnSOD) in Sod1(-/-) mice leads to accelerated loss of muscle mass and force during aging, but the losses do not occur with muscle-specific deletion of CuZnSOD.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Sod1(-/-) mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_7768d5d04a0182f0ff40e090",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "muscle mass",
+            "taxon": null,
+            "entity_id": "entity_380d2ffa978ea70603686e79",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "skeletal muscle",
+            "taxon": null,
+            "entity_id": "entity_5f79ab7dd2753d243a12d93f",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "copper-zinc superoxide dismutase",
+            "taxon": null,
+            "entity_id": "entity_8af5fd59af13b178b8575295",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "force",
+            "taxon": null,
+            "entity_id": "entity_5b8ad3400bad4da75a6843b8",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19912367:f4",
+        "doc_id": 19912367,
+        "finding_id": "f4",
+        "statement": "Deletion of the gene encoding FN from young regenerating muscles leads to a loss of MuSC numbers.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 19912367,
+            "sentence_id": 2,
+            "text": "Deletion of the gene encoding FN from young regenerating muscles replicates the aging phenotype and leads to a loss of MuSC numbers.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "muscle stem cells",
+            "taxon": null,
+            "entity_id": "entity_faaf17c5744fa3e7b5134814",
+            "type": "CELL"
+          },
+          {
+            "name": "gene encoding FN",
+            "taxon": null,
+            "entity_id": "entity_868391a1856df78e1d53c349",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8771704:f3",
+        "doc_id": 8771704,
+        "finding_id": "f3",
+        "statement": "Perpetuation of the fibrogenic phase following acute skeletal muscle injury can lead to permanent tissue scarring.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 8771704,
+            "sentence_id": 0,
+            "text": "Acute skeletal muscle injury triggers an expansion of fibro/adipogenic progenitors (FAPs) and a transient stage of fibrogenesis characterized by extracellular matrix deposition.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 8771704,
+            "sentence_id": 1,
+            "text": "While the perpetuation of such phase can lead to permanent tissue scarring, the consequences of its suppression remain to be studied.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "permanent tissue scarring",
+            "taxon": null,
+            "entity_id": "entity_ed120afae1a58360c2c2b907",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Acute skeletal muscle injury",
+            "taxon": null,
+            "entity_id": "entity_3402f6a468150ad317c118ba",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "fibrogenesis",
+            "taxon": null,
+            "entity_id": "entity_6960c1f0e8420c4517fd4c45",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4323449:f7",
+        "doc_id": 4323449,
+        "finding_id": "f7",
+        "statement": "KAP1 deletion leads to loss of histone 3 lysine 9 trimethylation at the 5′ untranslated region of IAP genomes.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4323449,
+            "sentence_id": 7,
+            "text": "We further demonstrate that KAP1 acts synergistically with DNA methylation to silence IAP elements, and that it is enriched at the 5′ untranslated region (5′UTR) of IAP genomes, where KAP1 deletion leads to the loss of histone 3 lysine 9 trimethylation (H3K9me3), a hallmark of KAP1-mediated repression.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "5′ untranslated region (5′UTR) of IAP genomes",
+            "taxon": null,
+            "entity_id": "entity_2bf8b6a03766064c58db5860",
+            "type": "OTHER"
+          },
+          {
+            "name": "KAP1",
+            "taxon": null,
+            "entity_id": "entity_24fbe9d405172bafcf552494",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "histone 3 lysine 9 trimethylation",
+            "taxon": null,
+            "entity_id": "entity_0acd67b653cdb1bf31d22b33",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:41087952:f2",
+        "doc_id": 41087952,
+        "finding_id": "f2",
+        "statement": "Small C-terminal deletions in the RIA1-encoded protein lead to a severe growth defect.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 41087952,
+            "sentence_id": 1,
+            "text": "Small C-terminal deletions in the protein lead to a severe growth defect.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 41087952,
+            "sentence_id": 0,
+            "text": "RIA1 (YNL163c) is a quasi-essential gene that encodes a protein with strong similarities to elongation factors 2.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "severe growth defect",
+            "taxon": null,
+            "entity_id": "entity_90f7705f88b0e85588d29dc0",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Ria1p",
+            "taxon": null,
+            "entity_id": "entity_7d647721fe989d098076c65f",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3113630:f15",
+        "doc_id": 3113630,
+        "finding_id": "f15",
+        "statement": "In ATM deficiency, enhanced PP2A activity leads to HDAC4 dephosphorylation.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3113630,
+            "sentence_id": 7,
+            "text": "In ATM deficiency, enhanced PP2A activity leads to HDAC4 dephosphorylation and the nuclear accumulation of HDAC4.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "protein phosphatase 2A",
+            "taxon": null,
+            "entity_id": "entity_745d24b362a21e4827f60402",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "histone deacetylase 4",
+            "taxon": null,
+            "entity_id": "entity_c7d73dd7c75c664c61ca031e",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "ataxia telangiectasia mutated",
+            "taxon": null,
+            "entity_id": "entity_6b75713930b4c5faa7f1403b",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8925851:f7",
+        "doc_id": 8925851,
+        "finding_id": "f7",
+        "statement": "The somatically acquired deletion of chromosome 5q in 5q- syndrome leads to haploinsufficiency of the ribosomal protein RPS14.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 8925851,
+            "sentence_id": 3,
+            "text": "In addition, the 5q- syndrome, a subtype of myelodysplastic syndrome, is caused by a somatically acquired deletion of chromosome 5q, which leads to haploinsufficiency of the ribosomal protein RPS14 and an erythroid phenotype highly similar to Diamond-Blackfan anemia.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "5q- syndrome",
+            "taxon": null,
+            "entity_id": "entity_d03c26e4817adb4d2e9c0235",
+            "type": "DISEASE"
+          },
+          {
+            "name": "RPS14",
+            "taxon": null,
+            "entity_id": "entity_145eedfc7625cdff400418ad",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "somatically acquired deletion of chromosome 5q",
+            "taxon": null,
+            "entity_id": "entity_59b57ec2144079bc57e956f0",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3113630:f16",
+        "doc_id": 3113630,
+        "finding_id": "f16",
+        "statement": "In ATM deficiency, enhanced PP2A activity leads to nuclear accumulation of HDAC4.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3113630,
+            "sentence_id": 7,
+            "text": "In ATM deficiency, enhanced PP2A activity leads to HDAC4 dephosphorylation and the nuclear accumulation of HDAC4.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "histone deacetylase 4",
+            "taxon": null,
+            "entity_id": "entity_c7d73dd7c75c664c61ca031e",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "protein phosphatase 2A",
+            "taxon": null,
+            "entity_id": "entity_745d24b362a21e4827f60402",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "ataxia telangiectasia mutated",
+            "taxon": null,
+            "entity_id": "entity_6b75713930b4c5faa7f1403b",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24917562:f13",
+        "doc_id": 24917562,
+        "finding_id": "f13",
+        "statement": "The authors concluded that weight loss is related to the presence of a systemic inflammatory response, reflected by enhanced levels of inflammatory mediators and acute phase proteins, in patients with primary non-small-cell lung cancer.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 24917562,
+            "sentence_id": 9,
+            "text": "Weight loss was related with increased levels of the sTNF-Rs, sICAM-1, IL-6, LBP, and CRP.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24917562,
+            "sentence_id": 3,
+            "text": "A cross-sectional study was performed to compare inflammatory mediators between hypermetabolic (REE/Harris Benedict [HB] equation > or = 110%) versus normometabolic (REE/HB < 110%) patients and between patients who lost weight (more than 10% loss of preillness weight) versus those whose weight remained stable.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24917562,
+            "sentence_id": 10,
+            "text": "CONCLUSION Hypermetabolism and weight loss are related to the presence of a systemic inflammatory response as reflected by enhanced levels of inflammatory mediators and acute phase proteins in patients with primary non-small-cell lung cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "primary non-small-cell lung cancer",
+            "taxon": null,
+            "entity_id": "entity_0afcb2132197aba4b36a6451",
+            "type": "DISEASE"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "systemic inflammatory response",
+            "taxon": null,
+            "entity_id": "entity_4b041a95b22f565734dd9204",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "patients with primary non-small-cell lung cancer",
+            "taxon": null,
+            "entity_id": "entity_e15532cdac8ecb8997913eb8",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3113630:f14",
+        "doc_id": 3113630,
+        "finding_id": "f14",
+        "statement": "ATM-mediated phosphorylation downregulates the activity of protein phosphatase 2A (PP2A), an HDAC4 phosphatase.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3113630,
+            "sentence_id": 6,
+            "text": "The activity of the HDAC4 phosphatase, protein phosphatase 2A (PP2A), is downregulated by ATM-mediated phosphorylation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "histone deacetylase 4",
+            "taxon": null,
+            "entity_id": "entity_c7d73dd7c75c664c61ca031e",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "protein phosphatase 2A",
+            "taxon": null,
+            "entity_id": "entity_745d24b362a21e4827f60402",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "ataxia telangiectasia mutated",
+            "taxon": null,
+            "entity_id": "entity_6b75713930b4c5faa7f1403b",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40349336:f6",
+        "doc_id": 40349336,
+        "finding_id": "f6",
+        "statement": "Eliminating ATR in adult mice leads to defects in tissue homeostasis.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 40349336,
+            "sentence_id": 2,
+            "text": "Here we show that eliminating ATR in adult mice leads to defects in tissue homeostasis and the rapid appearance of age-related phenotypes, such as hair graying, alopecia, kyphosis, osteoporosis, thymic involution, fibrosis, and other abnormalities.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "ATR",
+            "taxon": null,
+            "entity_id": "entity_999574931d01140c67d85637",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "tissue homeostasis",
+            "taxon": null,
+            "entity_id": "entity_70a5cade7aef25bc25635bde",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4323449:f4",
+        "doc_id": 4323449,
+        "finding_id": "f4",
+        "statement": "KAP1 deletion leads to marked upregulation of a range of ERVs, particularly IAP elements, in early embryos.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4323449,
+            "sentence_id": 6,
+            "text": "Consistent with this hypothesis, here we show that KAP1 deletion leads to a marked upregulation of a range of ERVs, in particular IAP elements, in mouse embryonic stem (ES) cells and in early embryos.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "intracisternal A-type particles",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_002926f4dc5ce07bfcc8c0d0",
+            "type": "OTHER"
+          },
+          {
+            "name": "endogenous retroviruses",
+            "taxon": null,
+            "entity_id": "entity_5997c14a809475c8169f1cc3",
+            "type": "OTHER"
+          },
+          {
+            "name": "early embryos",
+            "taxon": null,
+            "entity_id": "entity_7531a6c5d1c4960b4d783ef3",
+            "type": "OTHER"
+          },
+          {
+            "name": "KAP1",
+            "taxon": null,
+            "entity_id": "entity_24fbe9d405172bafcf552494",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25827024:f2",
+        "doc_id": 25827024,
+        "finding_id": "f2",
+        "statement": "The losses of muscle mass and force during aging do not occur with muscle-specific deletion of CuZnSOD.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25827024,
+            "sentence_id": 0,
+            "text": "Deletion of copper-zinc superoxide dismutase (CuZnSOD) in Sod1(-/-) mice leads to accelerated loss of muscle mass and force during aging, but the losses do not occur with muscle-specific deletion of CuZnSOD.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "skeletal muscle",
+            "taxon": null,
+            "entity_id": "entity_5f79ab7dd2753d243a12d93f",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "copper-zinc superoxide dismutase",
+            "taxon": null,
+            "entity_id": "entity_8af5fd59af13b178b8575295",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "force",
+            "taxon": null,
+            "entity_id": "entity_5b8ad3400bad4da75a6843b8",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "muscle mass",
+            "taxon": null,
+            "entity_id": "entity_380d2ffa978ea70603686e79",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24917562:f12",
+        "doc_id": 24917562,
+        "finding_id": "f12",
+        "statement": "The authors concluded that hypermetabolism is related to the presence of a systemic inflammatory response, reflected by enhanced levels of inflammatory mediators and acute phase proteins, in patients with primary non-small-cell lung cancer.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 24917562,
+            "sentence_id": 10,
+            "text": "CONCLUSION Hypermetabolism and weight loss are related to the presence of a systemic inflammatory response as reflected by enhanced levels of inflammatory mediators and acute phase proteins in patients with primary non-small-cell lung cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24917562,
+            "sentence_id": 8,
+            "text": "Hypermetabolic patients were found to have significantly increased levels of sTNF-R55, sE-selectin, LBP, and CRP compared with normometabolic patients.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24917562,
+            "sentence_id": 3,
+            "text": "A cross-sectional study was performed to compare inflammatory mediators between hypermetabolic (REE/Harris Benedict [HB] equation > or = 110%) versus normometabolic (REE/HB < 110%) patients and between patients who lost weight (more than 10% loss of preillness weight) versus those whose weight remained stable.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24917562,
+            "sentence_id": 9,
+            "text": "Weight loss was related with increased levels of the sTNF-Rs, sICAM-1, IL-6, LBP, and CRP.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "patients with primary non-small-cell lung cancer",
+            "taxon": null,
+            "entity_id": "entity_e15532cdac8ecb8997913eb8",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Hypermetabolism",
+            "taxon": null,
+            "entity_id": "entity_66eed57943e88a872d84b146",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "primary non-small-cell lung cancer",
+            "taxon": null,
+            "entity_id": "entity_0afcb2132197aba4b36a6451",
+            "type": "DISEASE"
+          },
+          {
+            "name": "systemic inflammatory response",
+            "taxon": null,
+            "entity_id": "entity_4b041a95b22f565734dd9204",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4323449:f3",
+        "doc_id": 4323449,
+        "finding_id": "f3",
+        "statement": "KAP1 deletion leads to marked upregulation of a range of ERVs, particularly IAP elements, in mouse embryonic stem cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4323449,
+            "sentence_id": 6,
+            "text": "Consistent with this hypothesis, here we show that KAP1 deletion leads to a marked upregulation of a range of ERVs, in particular IAP elements, in mouse embryonic stem (ES) cells and in early embryos.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "KAP1",
+            "taxon": null,
+            "entity_id": "entity_24fbe9d405172bafcf552494",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "intracisternal A-type particles",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_002926f4dc5ce07bfcc8c0d0",
+            "type": "OTHER"
+          },
+          {
+            "name": "endogenous retroviruses",
+            "taxon": null,
+            "entity_id": "entity_5997c14a809475c8169f1cc3",
+            "type": "OTHER"
+          },
+          {
+            "name": "mouse embryonic stem (ES) cells",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_f18fe19384934a52e3d3540e",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3113630:f3",
+        "doc_id": 3113630,
+        "finding_id": "f3",
+        "statement": "ATM deficiency promotes neurodegeneration.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3113630,
+            "sentence_id": 1,
+            "text": "Here we report that ataxia telangiectasia mutated (ATM) deficiency causes nuclear accumulation of histone deacetylase 4 (HDAC4) in neurons and promotes neurodegeneration.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "neurodegeneration",
+            "taxon": null,
+            "entity_id": "entity_5ac33ee66838655a2e151bcf",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "ataxia telangiectasia mutated",
+            "taxon": null,
+            "entity_id": "entity_6b75713930b4c5faa7f1403b",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8925851:f8",
+        "doc_id": 8925851,
+        "finding_id": "f8",
+        "statement": "The somatically acquired deletion of chromosome 5q in 5q- syndrome leads to an erythroid phenotype highly similar to Diamond-Blackfan anemia.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 8925851,
+            "sentence_id": 3,
+            "text": "In addition, the 5q- syndrome, a subtype of myelodysplastic syndrome, is caused by a somatically acquired deletion of chromosome 5q, which leads to haploinsufficiency of the ribosomal protein RPS14 and an erythroid phenotype highly similar to Diamond-Blackfan anemia.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Diamond-Blackfan anemia",
+            "taxon": null,
+            "entity_id": "entity_1e34f955debfd6487f025755",
+            "type": "DISEASE"
+          },
+          {
+            "name": "5q- syndrome",
+            "taxon": null,
+            "entity_id": "entity_d03c26e4817adb4d2e9c0235",
+            "type": "DISEASE"
+          },
+          {
+            "name": "somatically acquired deletion of chromosome 5q",
+            "taxon": null,
+            "entity_id": "entity_59b57ec2144079bc57e956f0",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "erythroid phenotype",
+            "taxon": null,
+            "entity_id": "entity_5b21fd2eb8d17edef4432041",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:40349336:3",
+        "sentence_id": 3,
+        "text": "Histological and genetic analyses indicate that ATR deletion causes acute cellular loss in tissues in which continuous cell proliferation is required for maintenance.",
+        "doc_id": 40349336,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.276573181152344
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25827024:0",
+        "sentence_id": 0,
+        "text": "Deletion of copper-zinc superoxide dismutase (CuZnSOD) in Sod1(-/-) mice leads to accelerated loss of muscle mass and force during aging, but the losses do not occur with muscle-specific deletion of CuZnSOD.",
+        "doc_id": 25827024,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.213357925415039
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:41087952:1",
+        "sentence_id": 1,
+        "text": "Small C-terminal deletions in the protein lead to a severe growth defect.",
+        "doc_id": 41087952,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.967409133911133
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:19912367:2",
+        "sentence_id": 2,
+        "text": "Deletion of the gene encoding FN from young regenerating muscles replicates the aging phenotype and leads to a loss of MuSC numbers.",
+        "doc_id": 19912367,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.681212425231934
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24917562:10",
+        "sentence_id": 10,
+        "text": "CONCLUSION Hypermetabolism and weight loss are related to the presence of a systemic inflammatory response as reflected by enhanced levels of inflammatory mediators and acute phase proteins in patients with primary non-small-cell lung cancer.",
+        "doc_id": 24917562,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.216301441192627
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24349992:5",
+        "sentence_id": 5,
+        "text": "More specifically, we show that an acute loss of Cav-1 expression leads to mitochondrial dysfunction, oxidative stress and aerobic glycolysis in cancer associated fibroblasts.",
+        "doc_id": 24349992,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.871600151062012
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3113630:7",
+        "sentence_id": 7,
+        "text": "In ATM deficiency, enhanced PP2A activity leads to HDAC4 dephosphorylation and the nuclear accumulation of HDAC4.",
+        "doc_id": 3113630,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.825020790100098
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3113630:6",
+        "sentence_id": 6,
+        "text": "The activity of the HDAC4 phosphatase, protein phosphatase 2A (PP2A), is downregulated by ATM-mediated phosphorylation.",
+        "doc_id": 3113630,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.057184219360352
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:8925851:3",
+        "sentence_id": 3,
+        "text": "In addition, the 5q- syndrome, a subtype of myelodysplastic syndrome, is caused by a somatically acquired deletion of chromosome 5q, which leads to haploinsufficiency of the ribosomal protein RPS14 and an erythroid phenotype highly similar to Diamond-Blackfan anemia.",
+        "doc_id": 8925851,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.743901252746582
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4323449:7",
+        "sentence_id": 7,
+        "text": "We further demonstrate that KAP1 acts synergistically with DNA methylation to silence IAP elements, and that it is enriched at the 5′ untranslated region (5′UTR) of IAP genomes, where KAP1 deletion leads to the loss of histone 3 lysine 9 trimethylation (H3K9me3), a hallmark of KAP1-mediated repression.",
+        "doc_id": 4323449,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.534596920013428
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40349336:2",
+        "sentence_id": 2,
+        "text": "Here we show that eliminating ATR in adult mice leads to defects in tissue homeostasis and the rapid appearance of age-related phenotypes, such as hair graying, alopecia, kyphosis, osteoporosis, thymic involution, fibrosis, and other abnormalities.",
+        "doc_id": 40349336,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.493351936340332
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24917562:9",
+        "sentence_id": 9,
+        "text": "Weight loss was related with increased levels of the sTNF-Rs, sICAM-1, IL-6, LBP, and CRP.   \n",
+        "doc_id": 24917562,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.183529376983643
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:8771704:1",
+        "sentence_id": 1,
+        "text": "While the perpetuation of such phase can lead to permanent tissue scarring, the consequences of its suppression remain to be studied.",
+        "doc_id": 8771704,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.08354377746582
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

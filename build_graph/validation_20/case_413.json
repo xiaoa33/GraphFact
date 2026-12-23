@@ -1,0 +1,1768 @@
+{
+  "id": 413,
+  "claim": "Female carriers of the Apolipoprotein E4 (APOE4) allele have decreased risk for dementia.",
+  "gold_label": "CONTRADICT",
+  "gold_evidence": {
+    "6309659": [
+      {
+        "sentences": [
+          12
+        ],
+        "label": "CONTRADICT"
+      }
+    ]
+  },
+  "paper_hit_at_1": false,
+  "paper_hit_at_5": false,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 1,
+  "finding_gold_sentences_hit": 1,
+  "direct_sentence_gold_hits": 1,
+  "retrieval": {
+    "query_text": "Female carriers of the Apolipoprotein E4 (APOE4) allele have decreased risk for dementia.",
+    "lucene_query": "\"Female\" OR \"carriers\" OR \"Apolipoprotein\" OR \"E4\" OR \"APOE4\" OR \"allele\" OR \"decreased\" OR \"risk\" OR \"dementia\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 6947286,
+        "score": 1.794784689594865,
+        "title": "Association analysis between anterior-pharynx defective-1 genes polymorphisms and Alzheimer's disease."
+      },
+      {
+        "rank": 2,
+        "doc_id": 18852643,
+        "score": 1.7698763328569287,
+        "title": "Apolipoprotein E and atherosclerosis: beyond lipid effect."
+      },
+      {
+        "rank": 3,
+        "doc_id": 20937018,
+        "score": 1.705489956809279,
+        "title": "Apolipoprotein E: high-avidity binding to beta-amyloid and increased frequency of type 4 allele in late-onset familial Alzheimer disease."
+      },
+      {
+        "rank": 4,
+        "doc_id": 4709641,
+        "score": 1.692438232501446,
+        "title": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector"
+      },
+      {
+        "rank": 5,
+        "doc_id": 380526,
+        "score": 1.537535736867183,
+        "title": "Common variants in DGKK are strongly associated with risk of hypospadias"
+      },
+      {
+        "rank": 6,
+        "doc_id": 6309659,
+        "score": 1.4172970991154035,
+        "title": "Reproductive period and risk of dementia in postmenopausal women."
+      },
+      {
+        "rank": 7,
+        "doc_id": 11090688,
+        "score": 1.4135986528653492,
+        "title": "Genetic variability in GLP-1 receptor is associated with inter-individual differences in weight lowering potential of liraglutide in obese women with PCOS: a pilot study"
+      },
+      {
+        "rank": 8,
+        "doc_id": 18340282,
+        "score": 1.3243221793763944,
+        "title": "Gene–environment interactions in 7610 women with breast cancer: prospective evidence from the Million Women Study"
+      },
+      {
+        "rank": 9,
+        "doc_id": 4587978,
+        "score": 1.196122258243234,
+        "title": "Mutation of the Human Circadian Clock Gene CRY1 in Familial Delayed Sleep Phase Disorder"
+      },
+      {
+        "rank": 10,
+        "doc_id": 12443371,
+        "score": 1.178174006570348,
+        "title": "Apolipoprotein E genotype and concussion in college athletes."
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:18852643:f4",
+        "doc_id": 18852643,
+        "finding_id": "f4",
+        "statement": "The e4 allele, with phenotypes E4/4 and E4/3, is associated with higher LDL-C; these properties are subject to environmental and genetic influences.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18852643,
+            "sentence_id": 2,
+            "text": "It is, however, particularly notorious for its role in neurodegenerative disorders4 and atherosclerotic arterial disease.5,6 The e4 allele (phenotypes E4/4 and E4/3) that is associated with higher low density lipoprotein cholesterol (LDL-C) is considered proatherogenic, whereas the presence of the e2 allele (E3/2, E2/2), being associated with lower LDL-C levels, is deemed to have the opposite effect (although it may be associated with increased plasma triglycerides and lipoprotein remnants).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18852643,
+            "sentence_id": 0,
+            "text": "In humans, apolipoprotein E (apoE) is a polymorphic multifunctional protein.1 It is coded by three alleles (e2, e3, e4) of a modulator gene (level, variability, and susceptibility gene) at the apoE locus on chromosome 19, determining six apoE genotypes and plasma phenotypes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18852643,
+            "sentence_id": 3,
+            "text": "This simple equation, however, is an oversimplification because these properties are subject to many environmental and genetic influences.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "e4 allele",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_0261b3e4ad413bdaaf850774",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "humans",
+            "taxon": null,
+            "entity_id": "entity_c123fb3bcb3af7f696a7c1eb",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "low density lipoprotein cholesterol",
+            "taxon": null,
+            "entity_id": "entity_f008ef94e55fe4be964c9ff5",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18852643:f5",
+        "doc_id": 18852643,
+        "finding_id": "f5",
+        "statement": "The e4 allele (phenotypes E4/4 and E4/3) is considered proatherogenic, but this interpretation is an oversimplification because environmental and genetic influences affect these properties.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 18852643,
+            "sentence_id": 2,
+            "text": "It is, however, particularly notorious for its role in neurodegenerative disorders4 and atherosclerotic arterial disease.5,6 The e4 allele (phenotypes E4/4 and E4/3) that is associated with higher low density lipoprotein cholesterol (LDL-C) is considered proatherogenic, whereas the presence of the e2 allele (E3/2, E2/2), being associated with lower LDL-C levels, is deemed to have the opposite effect (although it may be associated with increased plasma triglycerides and lipoprotein remnants).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18852643,
+            "sentence_id": 3,
+            "text": "This simple equation, however, is an oversimplification because these properties are subject to many environmental and genetic influences.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18852643,
+            "sentence_id": 0,
+            "text": "In humans, apolipoprotein E (apoE) is a polymorphic multifunctional protein.1 It is coded by three alleles (e2, e3, e4) of a modulator gene (level, variability, and susceptibility gene) at the apoE locus on chromosome 19, determining six apoE genotypes and plasma phenotypes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "e4 allele",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_0261b3e4ad413bdaaf850774",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "low density lipoprotein cholesterol",
+            "taxon": null,
+            "entity_id": "entity_f008ef94e55fe4be964c9ff5",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "atherosclerotic arterial disease",
+            "taxon": null,
+            "entity_id": "entity_7a18dcaab459c4b04a369102",
+            "type": "DISEASE"
+          },
+          {
+            "name": "humans",
+            "taxon": null,
+            "entity_id": "entity_c123fb3bcb3af7f696a7c1eb",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6947286:f5",
+        "doc_id": 6947286,
+        "finding_id": "f5",
+        "statement": "Data stratification by apolipoprotein E epsilon4 carrier status showed a trend for coexistence of the transversion c+651T>G (F217L) with the epsilon4 allele.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 6947286,
+            "sentence_id": 1,
+            "text": "We scanned APH-1 genes for the presence of sequence variations by denaturing high performance liquid chromatography and analyzed their distribution in an Italian sample of 113 AD patients and 132 controls.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6947286,
+            "sentence_id": 3,
+            "text": "None of them is significantly associated with the disease; data stratification by the apolipoprotein E epsilon4 carrier status show a trend for coexistence of the transversion c+651T>G (F217L) with the epsilon4 allele.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Alzheimer's disease",
+            "taxon": null,
+            "entity_id": "entity_6f6c94ce00a43ad788d59f43",
+            "type": "DISEASE"
+          },
+          {
+            "name": "apolipoprotein E epsilon4",
+            "taxon": null,
+            "entity_id": "entity_8834f829fcccc9687cc929f1",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "c+651T>G (F217L)",
+            "taxon": null,
+            "entity_id": "entity_3bcc68775e4546aba033db41",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18852643:f11",
+        "doc_id": 18852643,
+        "finding_id": "f11",
+        "statement": "A recent meta-analysis supports the presence of the e4 allele as a significant risk factor for coronary artery disease, notwithstanding the context dependency.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18852643,
+            "sentence_id": 4,
+            "text": "ApoE has allele- and gender-dependent effects on reverse cholesterol transport, platelet aggregation, and oxidative processes that are likely to affect the overall atherogenic potential ascribed to modulation of lipoprotein metabolism.2,3,6 Notwithstanding the context dependency, a recent meta-analysis fully supports the presence of the e4 allele as a significant risk factor for coronary artery disease.7 Several mechanisms have been evoked to link apoE with atherosclerosis, but the relationship is not fully unraveled in humans.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "e4 allele",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_0261b3e4ad413bdaaf850774",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "coronary artery disease",
+            "taxon": null,
+            "entity_id": "entity_83cceecabfca13d18f2e820f",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:20937018:f7",
+        "doc_id": 20937018,
+        "finding_id": "f7",
+        "statement": "A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer disease is suggested.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 20937018,
+            "sentence_id": 8,
+            "text": "A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer disease is suggested.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "pathogenesis of late-onset familial Alzheimer disease",
+            "taxon": null,
+            "entity_id": "entity_903de5cdd4f8e127737d3f79",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "apolipoprotein E-E4 isoform",
+            "taxon": null,
+            "entity_id": "entity_dd06d6aa58c072eb7bd71be5",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "late-onset familial Alzheimer disease",
+            "taxon": null,
+            "entity_id": "entity_3222ee7ec8cbc5ce3a8d925e",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:380526:f10",
+        "doc_id": 380526,
+        "finding_id": "f10",
+        "statement": "DGKK expression in preputial tissue of cases and controls was lower in carriers of the risk allele of rs1934179 (P = 0.047); the comparison group was not explicitly specified.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 380526,
+            "sentence_id": 3,
+            "text": "Expression studies showed expression of DGKK in preputial tissue of cases and controls, which was lower in carriers of the risk allele of rs1934179 (P = 0.047).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "rs1934179",
+            "taxon": null,
+            "entity_id": "entity_772a26759e6957a8f4c7cbea",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "DGKK",
+            "taxon": null,
+            "entity_id": "entity_bbac76d1849a948cc6bb9e19",
+            "type": "GENE"
+          },
+          {
+            "name": "preputial tissue",
+            "taxon": null,
+            "entity_id": "entity_976d991aa36efbcd904bcd6d",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6309659:f9",
+        "doc_id": 6309659,
+        "finding_id": "f9",
+        "statement": "The association of a longer reproductive period with dementia risk was most pronounced in APOE epsilon4 carriers; the adjusted rate ratio comparing >39 with <34 reproductive years was 4.20 (95% CI, 1.97-8.92).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 6309659,
+            "sentence_id": 7,
+            "text": "RESULTS During 21 046 person-years of follow-up (median follow-up, 6.3 years), 199 women developed dementia, including 159 who developed AD.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 4,
+            "text": "PARTICIPANTS A total of 3601 women aged 55 years or older who did not have dementia at baseline (1990-1993) and had information on age at menarche, age at menopause, and type of menopause.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 12,
+            "text": "Risk of dementia associated with a longer reproductive period was most pronounced in APOE epsilon4 carriers (adjusted RR for >39 reproductive years compared with <34 reproductive years, 4.20 [95% CI, 1.97-8.92] for dementia and 3.42 [95% CI, 1.51-7.75] for AD), whereas in noncarriers, no clear association with dementia or AD was observed.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 9,
+            "text": "However, after adjusting for multiple covariates, women with natural menopause and more reproductive years had an increased risk of dementia (adjusted rate ratio [RR] for women with >39 reproductive years [highest quartile] compared with <34 reproductive years [lowest quartile], 1.78; 95% confidence interval [CI], 1.12-2.84).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 6,
+            "text": "MAIN OUTCOME MEASURES Incidence of dementia, based on Diagnostic and Statistical Manual of Mental Disorders, Revised Third Edition criteria, and AD, based on National Institute of Neurological Disorders and Stroke/Alzheimer's Disease and Related Disorders Association criteria, compared by quartiles of reproductive period among women with natural menopause.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 3,
+            "text": "DESIGN AND SETTING The Rotterdam Study, a population-based prospective cohort study conducted in the Netherlands.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "natural menopause",
+            "taxon": null,
+            "entity_id": "entity_9b62e1bd738114a62feb1d7b",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "reproductive period",
+            "taxon": null,
+            "entity_id": "entity_f90918e7fe5fa1ed4b2e5f1f",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "dementia",
+            "taxon": null,
+            "entity_id": "entity_369cf367d9d378932a06bd05",
+            "type": "DISEASE"
+          },
+          {
+            "name": "APOE epsilon4",
+            "taxon": null,
+            "entity_id": "entity_14dccfb27a64dd3877e05f41",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_f5220187a2354f0d3ac98509",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Diagnostic and Statistical Manual of Mental Disorders, Revised Third Edition criteria",
+            "taxon": null,
+            "entity_id": "entity_9a1c9101b51ae37674867ced",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f10",
+        "doc_id": 4709641,
+        "finding_id": "f10",
+        "statement": "The authors interpret the amelioration of detrimental effects in ApoE4-expressing neurons as showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 5,
+            "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "small-molecule structure corrector",
+            "taxon": null,
+            "entity_id": "entity_aad8f36ebd17c2fddc288694",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Alzheimer's disease",
+            "taxon": null,
+            "entity_id": "entity_6f6c94ce00a43ad788d59f43",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18852643:f2",
+        "doc_id": 18852643,
+        "finding_id": "f2",
+        "statement": "In humans, the apoE locus is on chromosome 19; apoE is coded by three alleles (e2, e3, e4), determining six apoE genotypes and plasma phenotypes.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 18852643,
+            "sentence_id": 0,
+            "text": "In humans, apolipoprotein E (apoE) is a polymorphic multifunctional protein.1 It is coded by three alleles (e2, e3, e4) of a modulator gene (level, variability, and susceptibility gene) at the apoE locus on chromosome 19, determining six apoE genotypes and plasma phenotypes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "apoE locus",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_81c9ed0c7d226ad10989b561",
+            "type": "GENE"
+          },
+          {
+            "name": "apolipoprotein E",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_a5c8ce92858591ba4c08081f",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "humans",
+            "taxon": null,
+            "entity_id": "entity_c123fb3bcb3af7f696a7c1eb",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "chromosome 19",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_7b629c104dd15225cd72a653",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18340282:f4",
+        "doc_id": 18340282,
+        "finding_id": "f4",
+        "statement": "Carriers of the high-risk C allele of MAP3K1-rs889312 were significantly shorter than non-carriers: mean height was 162.4 cm versus 163.1 cm, with p=0.01 after allowance for multiple testing. MAP3K1-rs889312 was the only one of the 12 polymorphisms reported to correlate with any of the ten other risk factors.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18340282,
+            "sentence_id": 2,
+            "text": "METHODS We tested gene-environment interactions in 7610 women who developed breast cancer and 10 196 controls without the disease, studying the effects of 12 polymorphisms (FGFR2-rs2981582, TNRC9-rs3803662, 2q35-rs13387042, MAP3K1-rs889312, 8q24-rs13281615, 2p-rs4666451, 5p12-rs981782, CASP8-rs1045485, LSP1-rs3817198, 5q-rs30099, TGFB1-rs1982073, and ATM-rs1800054) in relation to prospectively collected information about ten established environmental risk factors (age at menarche, parity, age at first birth, breastfeeding, menopausal status, age at menopause, use of hormone replacement therapy, body-mass index, height, and alcohol consumption).   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18340282,
+            "sentence_id": 1,
+            "text": "To test for evidence of gene-environment interactions, we compared genotypic relative risks for breast cancer across the other risk factors in a large UK prospective study.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18340282,
+            "sentence_id": 5,
+            "text": "Only one of the 12 polymorphisms was correlated with any of the ten other risk factors: carriers of the high-risk C allele of MAP3K1-rs889312 were significantly shorter than non-carriers (mean height 162.4 cm [95% CI 162.1-162.7] vs 163.1 cm [162.9-163.2]; p=0.01 after allowance for multiple testing).   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "height",
+            "taxon": null,
+            "entity_id": "entity_de5d589a9d855864deab98b6",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "controls without the disease",
+            "taxon": null,
+            "entity_id": "entity_0fa27febf7225659fc7eb6b8",
+            "type": "POPULATION"
+          },
+          {
+            "name": "MAP3K1-rs889312",
+            "taxon": null,
+            "entity_id": "entity_977a9dfa0713e51dcf26191b",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "low-penetrance genetic susceptibility polymorphisms",
+            "taxon": null,
+            "entity_id": "entity_29b6555d49ea0e310bd3e98c",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "ten established environmental risk factors",
+            "taxon": null,
+            "entity_id": "entity_b99dc52a3ea797f5c4bb3ff5",
+            "type": "OTHER"
+          },
+          {
+            "name": "women who developed breast cancer",
+            "taxon": null,
+            "entity_id": "entity_e2e365af9e0128942a3d973a",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4587978:f8",
+        "doc_id": 4587978,
+        "finding_id": "f8",
+        "statement": "Reverse phenotyping of unrelated families corroborates late and/or fragmented sleep patterns in carriers of the CRY1 variant allele.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4587978,
+            "sentence_id": 3,
+            "text": "This gain-of-function CRY1 variant causes reduced expression of key transcriptional targets and lengthens the period of circadian molecular rhythms, providing a mechanistic link to DSPD symptoms.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4587978,
+            "sentence_id": 2,
+            "text": "Here, we report a hereditary form of DSPD associated with a dominant coding variation in the core circadian clock gene CRY1, which creates a transcriptional inhibitor with enhanced affinity for circadian activator proteins Clock and Bmal1.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4587978,
+            "sentence_id": 4,
+            "text": "The allele has a frequency of up to 0.6%, and reverse phenotyping of unrelated families corroborates late and/or fragmented sleep patterns in carriers, suggesting that it affects sleep behavior in a sizeable portion of the human population.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "late and/or fragmented sleep patterns",
+            "taxon": null,
+            "entity_id": "entity_c56034ebea5d0a16220e2ccf",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "carriers",
+            "taxon": null,
+            "entity_id": "entity_b41574d0c17af65510089d5a",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:11090688:f2",
+        "doc_id": 11090688,
+        "finding_id": "f2",
+        "statement": "Among obese women with PCOS treated with liraglutide for 12 weeks, carriers of at least one polymorphic rs10305420 allele had poorer treatment response than carriers of two wild type alleles (OR = 0.27, 95 % CI = 0.09–0.85, P = 0.025).",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 11090688,
+            "sentence_id": 3,
+            "text": "for 12 weeks and classified as strong responders regarding weight loss if they lost 5 % or more of their initial body weight.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 11090688,
+            "sentence_id": 4,
+            "text": "They were genotyped for common GLP-1R single nucleotide polymorphisms (SNPs) rs6923761 and rs10305420.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 11090688,
+            "sentence_id": 7,
+            "text": "Carriers of at least one polymorphic rs10305420 allele had poor treatment response compared to carriers of two wild type alleles (OR = 0.27, 95 % CI = 0.09–0.85, P = 0.025).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 11090688,
+            "sentence_id": 2,
+            "text": "Fifty-seven obese women with PCOS (aged 30.7 ± 7.0, BMI 38.6 ± 5.3 kg/m2) were assigned to liraglutide 1.2 mg QD s.c.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "strong responders",
+            "taxon": null,
+            "entity_id": "entity_d21c8494d158a8385486e5f6",
+            "type": "POPULATION"
+          },
+          {
+            "name": "obese women with PCOS",
+            "taxon": null,
+            "entity_id": "entity_0b0b1ff7d10177de01820991",
+            "type": "POPULATION"
+          },
+          {
+            "name": "rs10305420",
+            "taxon": null,
+            "entity_id": "entity_01f8b33ecfad2eecee277fad",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "rs6923761",
+            "taxon": null,
+            "entity_id": "entity_23afae3610cfc356c0251440",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "GLP-1R",
+            "taxon": null,
+            "entity_id": "entity_95e09159c839585a33d66306",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "liraglutide",
+            "taxon": null,
+            "entity_id": "entity_4bdcc83cb18c38543945c70a",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "treatment response",
+            "taxon": null,
+            "entity_id": "entity_687e45fde8308e4f0e44fb83",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:11090688:f3",
+        "doc_id": 11090688,
+        "finding_id": "f3",
+        "statement": "Among obese women with PCOS treated with liraglutide for 12 weeks, carriers of at least one polymorphic rs6923761 allele tended to have stronger treatment response than carriers of two wild type alleles (OR = 3.06, 95 % CI = 0.96–9.74, P = 0.058).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 11090688,
+            "sentence_id": 4,
+            "text": "They were genotyped for common GLP-1R single nucleotide polymorphisms (SNPs) rs6923761 and rs10305420.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 11090688,
+            "sentence_id": 8,
+            "text": "Carriers of at least one polymorphic rs6923761 allele tended to have stronger treatment response compared to carriers of two wild type alleles (OR = 3.06, 95 % CI = 0.96–9.74, P = 0.058).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 11090688,
+            "sentence_id": 3,
+            "text": "for 12 weeks and classified as strong responders regarding weight loss if they lost 5 % or more of their initial body weight.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 11090688,
+            "sentence_id": 2,
+            "text": "Fifty-seven obese women with PCOS (aged 30.7 ± 7.0, BMI 38.6 ± 5.3 kg/m2) were assigned to liraglutide 1.2 mg QD s.c.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "obese women with PCOS",
+            "taxon": null,
+            "entity_id": "entity_0b0b1ff7d10177de01820991",
+            "type": "POPULATION"
+          },
+          {
+            "name": "strong responders",
+            "taxon": null,
+            "entity_id": "entity_d21c8494d158a8385486e5f6",
+            "type": "POPULATION"
+          },
+          {
+            "name": "rs10305420",
+            "taxon": null,
+            "entity_id": "entity_01f8b33ecfad2eecee277fad",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "GLP-1R",
+            "taxon": null,
+            "entity_id": "entity_95e09159c839585a33d66306",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "treatment response",
+            "taxon": null,
+            "entity_id": "entity_687e45fde8308e4f0e44fb83",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "rs6923761",
+            "taxon": null,
+            "entity_id": "entity_23afae3610cfc356c0251440",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "liraglutide",
+            "taxon": null,
+            "entity_id": "entity_4bdcc83cb18c38543945c70a",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6309659:f1",
+        "doc_id": 6309659,
+        "finding_id": "f1",
+        "statement": "Exogenous estrogen use may lower risk of dementia in postmenopausal women.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6309659,
+            "sentence_id": 0,
+            "text": "CONTEXT Exogenous estrogen use may lower risk of dementia in postmenopausal women.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_f5220187a2354f0d3ac98509",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Exogenous estrogen",
+            "taxon": null,
+            "entity_id": "entity_d826fc888d67a2ee93a0fb61",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "dementia",
+            "taxon": null,
+            "entity_id": "entity_369cf367d9d378932a06bd05",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f3",
+        "doc_id": 4709641,
+        "finding_id": "f3",
+        "statement": "ApoE4 increased Aβ production in human neurons.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 2,
+            "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "amyloid-β",
+            "taxon": null,
+            "entity_id": "entity_4fe43293941ccd2d0359c690",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f4",
+        "doc_id": 4709641,
+        "finding_id": "f4",
+        "statement": "ApoE4 did not increase Aβ production in mouse neurons.",
+        "direction": "INCREASE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 2,
+            "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "amyloid-β",
+            "taxon": null,
+            "entity_id": "entity_4fe43293941ccd2d0359c690",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f8",
+        "doc_id": 4709641,
+        "finding_id": "f8",
+        "statement": "The similar behavior of APOE-lacking and ApoE3-expressing neurons, together with recapitulation of pathological phenotypes after introduction of ApoE4 expression, suggests a gain of toxic effects from ApoE4.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 4,
+            "text": "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "APOE",
+            "taxon": null,
+            "entity_id": "entity_85f28c67c2860e76b396c45b",
+            "type": "GENE"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "detrimental effects",
+            "taxon": null,
+            "entity_id": "entity_0c254422551b0246d79054c3",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "ApoE3",
+            "taxon": null,
+            "entity_id": "entity_0118b375f4ea1df2a0f63c89",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f5",
+        "doc_id": 4709641,
+        "finding_id": "f5",
+        "statement": "Converting ApoE4 to ApoE3 by gene editing rescued the ApoE4-associated phenotypes of elevated tau phosphorylation, increased Aβ production, and GABAergic neuron degeneration in human iPSC-derived neurons.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 2,
+            "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 3,
+            "text": "Converting ApoE4 to ApoE3 by gene editing rescued these phenotypes, indicating the specific effects of ApoE4.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "GABAergic neuron degeneration",
+            "taxon": null,
+            "entity_id": "entity_4670cf593b6bebdaf342db30",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "amyloid-β",
+            "taxon": null,
+            "entity_id": "entity_4fe43293941ccd2d0359c690",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "tau",
+            "taxon": null,
+            "entity_id": "entity_4804f735ab2164b8c012ddc1",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "gene editing",
+            "taxon": null,
+            "entity_id": "entity_a714abb46fd2dda837eff836",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18852643:f7",
+        "doc_id": 18852643,
+        "finding_id": "f7",
+        "statement": "The presence of the e2 allele (E3/2, E2/2) is deemed to have an effect opposite to the proatherogenic effect ascribed to e4, although it may be associated with increased plasma triglycerides and lipoprotein remnants; this interpretation is subject to environmental and genetic influences.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 18852643,
+            "sentence_id": 3,
+            "text": "This simple equation, however, is an oversimplification because these properties are subject to many environmental and genetic influences.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18852643,
+            "sentence_id": 2,
+            "text": "It is, however, particularly notorious for its role in neurodegenerative disorders4 and atherosclerotic arterial disease.5,6 The e4 allele (phenotypes E4/4 and E4/3) that is associated with higher low density lipoprotein cholesterol (LDL-C) is considered proatherogenic, whereas the presence of the e2 allele (E3/2, E2/2), being associated with lower LDL-C levels, is deemed to have the opposite effect (although it may be associated with increased plasma triglycerides and lipoprotein remnants).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18852643,
+            "sentence_id": 0,
+            "text": "In humans, apolipoprotein E (apoE) is a polymorphic multifunctional protein.1 It is coded by three alleles (e2, e3, e4) of a modulator gene (level, variability, and susceptibility gene) at the apoE locus on chromosome 19, determining six apoE genotypes and plasma phenotypes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "plasma triglycerides",
+            "taxon": null,
+            "entity_id": "entity_c7b42d1a0a5c73e442f304ae",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "humans",
+            "taxon": null,
+            "entity_id": "entity_c123fb3bcb3af7f696a7c1eb",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "e2 allele",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d0d3797568c95b755de1a359",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "low density lipoprotein cholesterol",
+            "taxon": null,
+            "entity_id": "entity_f008ef94e55fe4be964c9ff5",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "lipoprotein remnants",
+            "taxon": null,
+            "entity_id": "entity_959eedb0c0a6a67a4286a606",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "atherosclerotic arterial disease",
+            "taxon": null,
+            "entity_id": "entity_7a18dcaab459c4b04a369102",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f2",
+        "doc_id": 4709641,
+        "finding_id": "f2",
+        "statement": "Human iPSC-derived neurons expressing ApoE4 displayed GABAergic neuron degeneration.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "GABAergic neuron degeneration",
+            "taxon": null,
+            "entity_id": "entity_4670cf593b6bebdaf342db30",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6309659:f13",
+        "doc_id": 6309659,
+        "finding_id": "f13",
+        "statement": "The authors concluded that their findings do not support the hypothesis that a longer reproductive period reduces risk of dementia in women who have natural menopause.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "NEGATED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 6309659,
+            "sentence_id": 8,
+            "text": "After adjusting for age, dementia was not clearly associated with length of reproductive period.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 10,
+            "text": "The adjusted RR per year of increase was 1.04 (95% CI, 1.01-1.08).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 9,
+            "text": "However, after adjusting for multiple covariates, women with natural menopause and more reproductive years had an increased risk of dementia (adjusted rate ratio [RR] for women with >39 reproductive years [highest quartile] compared with <34 reproductive years [lowest quartile], 1.78; 95% confidence interval [CI], 1.12-2.84).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 13,
+            "text": "CONCLUSION Our findings do not support the hypothesis that a longer reproductive period reduces risk of dementia in women who have natural menopause.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6309659,
+            "sentence_id": 12,
+            "text": "Risk of dementia associated with a longer reproductive period was most pronounced in APOE epsilon4 carriers (adjusted RR for >39 reproductive years compared with <34 reproductive years, 4.20 [95% CI, 1.97-8.92] for dementia and 3.42 [95% CI, 1.51-7.75] for AD), whereas in noncarriers, no clear association with dementia or AD was observed.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "dementia",
+            "taxon": null,
+            "entity_id": "entity_369cf367d9d378932a06bd05",
+            "type": "DISEASE"
+          },
+          {
+            "name": "reproductive period",
+            "taxon": null,
+            "entity_id": "entity_f90918e7fe5fa1ed4b2e5f1f",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_f5220187a2354f0d3ac98509",
+            "type": "POPULATION"
+          },
+          {
+            "name": "natural menopause",
+            "taxon": null,
+            "entity_id": "entity_9b62e1bd738114a62feb1d7b",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18852643:f1",
+        "doc_id": 18852643,
+        "finding_id": "f1",
+        "statement": "In humans, apolipoprotein E is a polymorphic multifunctional protein.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 18852643,
+            "sentence_id": 0,
+            "text": "In humans, apolipoprotein E (apoE) is a polymorphic multifunctional protein.1 It is coded by three alleles (e2, e3, e4) of a modulator gene (level, variability, and susceptibility gene) at the apoE locus on chromosome 19, determining six apoE genotypes and plasma phenotypes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "humans",
+            "taxon": null,
+            "entity_id": "entity_c123fb3bcb3af7f696a7c1eb",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "polymorphic multifunctional protein",
+            "taxon": null,
+            "entity_id": "entity_f4f5fcb27822ed78b7f5cc12",
+            "type": "OTHER"
+          },
+          {
+            "name": "apolipoprotein E",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_a5c8ce92858591ba4c08081f",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f9",
+        "doc_id": 4709641,
+        "finding_id": "f9",
+        "statement": "Treatment of ApoE4-expressing human iPSC-derived neurons with a small-molecule structure corrector ameliorated the detrimental effects.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 5,
+            "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "small-molecule structure corrector",
+            "taxon": null,
+            "entity_id": "entity_aad8f36ebd17c2fddc288694",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "detrimental effects",
+            "taxon": null,
+            "entity_id": "entity_0c254422551b0246d79054c3",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:20937018:f6",
+        "doc_id": 20937018,
+        "finding_id": "f6",
+        "statement": "The apolipoprotein E type 4 allele (APOE-epsilon 4) was highly significantly associated with late-onset familial Alzheimer disease; its allele frequency was 0.50 +/- 0.06 in 30 random affected patients, each from a different Alzheimer disease family, and 0.16 +/- 0.03 in 91 age-matched unrelated controls (Z = 2.44, P = 0.014).",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 20937018,
+            "sentence_id": 5,
+            "text": "The allele frequency of the APOE-epsilon 4 in 30 random affected patients, each from a different Alzheimer disease family, was 0.50 +/-",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 20937018,
+            "sentence_id": 6,
+            "text": "0.06; the allele frequency of APOE-epsilon 4 in 91 age-matched unrelated controls was 0.16 +/-",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 20937018,
+            "sentence_id": 7,
+            "text": "0.03 (Z = 2.44, P = 0.014).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 20937018,
+            "sentence_id": 4,
+            "text": "Analysis of apolipoprotein E alleles in Alzheimer disease and controls demonstrated that there was a highly significant association of apolipoprotein E type 4 allele (APOE-epsilon 4) and late-onset familial Alzheimer disease.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "91 age-matched unrelated controls",
+            "taxon": null,
+            "entity_id": "entity_4066c265618b888461e47cce",
+            "type": "POPULATION"
+          },
+          {
+            "name": "late-onset familial Alzheimer disease",
+            "taxon": null,
+            "entity_id": "entity_3222ee7ec8cbc5ce3a8d925e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "30 random affected patients, each from a different Alzheimer disease family",
+            "taxon": null,
+            "entity_id": "entity_2eec4ae8c3bb990ec8b20b24",
+            "type": "POPULATION"
+          },
+          {
+            "name": "apolipoprotein E type 4 allele",
+            "taxon": null,
+            "entity_id": "entity_edbe3fee1d43c5e8492a25be",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:12443371:f4",
+        "doc_id": 12443371,
+        "finding_id": "f4",
+        "statement": "The authors suggest that college athletes carrying the APOE promoter minor allele may be at greater risk of multiple concussions than noncarriers.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 12443371,
+            "sentence_id": 0,
+            "text": "OBJECTIVE To evaluate the association between apolipoprotein E (APOE) polymorphisms (E2, C/T Arg158Cys; E4, T/C Cys112Arg; and promoter, g-219t) and the history of concussion in college athletes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 12443371,
+            "sentence_id": 5,
+            "text": "INTERVENTIONS Written concussion history questionnaire and saliva samples for genotyping.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 12443371,
+            "sentence_id": 2,
+            "text": "DESIGN Multicenter cross-sectional study.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 12443371,
+            "sentence_id": 4,
+            "text": "PARTICIPANTS One hundred ninety-six male football (n = 163) and female soccer (n = 33) college athletes volunteered.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 12443371,
+            "sentence_id": 8,
+            "text": "There was also a significant association (Wald χ² = 3.96, P = 0.04, odds ratio = 8.4) between carrying the APOE promoter minor allele and experiencing 2 or more concussions.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 12443371,
+            "sentence_id": 10,
+            "text": "Promoter minor allele carriers were 8.4 times more likely to report multiple concussions and may be at a greater risk of multiple concussions versus noncarriers.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "2 or more concussions",
+            "taxon": null,
+            "entity_id": "entity_e248be74c83c0551a3136cca",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "promoter, g-219t",
+            "taxon": null,
+            "entity_id": "entity_dfd5a0489f6986e2f097a32c",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:1",
+        "sentence_id": 1,
+        "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.163643836975098
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6947286:3",
+        "sentence_id": 3,
+        "text": "None of them is significantly associated with the disease; data stratification by the apolipoprotein E epsilon4 carrier status show a trend for coexistence of the transversion c+651T>G (F217L) with the epsilon4 allele.",
+        "doc_id": 6947286,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.636717796325684
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:20937018:8",
+        "sentence_id": 8,
+        "text": "A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer disease is suggested.",
+        "doc_id": 20937018,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.509023666381836
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18852643:0",
+        "sentence_id": 0,
+        "text": "In humans, apolipoprotein E (apoE) is a polymorphic multifunctional protein.1 It is coded by three alleles (e2, e3, e4) of a modulator gene (level, variability, and susceptibility gene) at the apoE locus on chromosome 19, determining six apoE genotypes and plasma phenotypes.",
+        "doc_id": 18852643,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.054872512817383
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:380526:3",
+        "sentence_id": 3,
+        "text": "Expression studies showed expression of DGKK in preputial tissue of cases and controls, which was lower in carriers of the risk allele of rs1934179 (P = 0.047).",
+        "doc_id": 380526,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.908724784851074
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:20937018:4",
+        "sentence_id": 4,
+        "text": "Analysis of apolipoprotein E alleles in Alzheimer disease and controls demonstrated that there was a highly significant association of apolipoprotein E type 4 allele (APOE-epsilon 4) and late-onset familial Alzheimer disease.",
+        "doc_id": 20937018,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.857348442077637
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:11090688:7",
+        "sentence_id": 7,
+        "text": "Carriers of at least one polymorphic rs10305420 allele had poor treatment response compared to carriers of two wild type alleles (OR = 0.27, 95 % CI = 0.09–0.85, P = 0.025).",
+        "doc_id": 11090688,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.752784252166748
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:11090688:8",
+        "sentence_id": 8,
+        "text": "Carriers of at least one polymorphic rs6923761 allele tended to have stronger treatment response compared to carriers of two wild type alleles (OR = 3.06, 95 % CI = 0.96–9.74, P = 0.058).",
+        "doc_id": 11090688,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.654163360595703
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:12443371:10",
+        "sentence_id": 10,
+        "text": "Promoter minor allele carriers were 8.4 times more likely to report multiple concussions and may be at a greater risk of multiple concussions versus noncarriers.",
+        "doc_id": 12443371,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.5956621170043945
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6309659:12",
+        "sentence_id": 12,
+        "text": "Risk of dementia associated with a longer reproductive period was most pronounced in APOE epsilon4 carriers (adjusted RR for >39 reproductive years compared with <34 reproductive years, 4.20 [95% CI, 1.97-8.92] for dementia and 3.42 [95% CI, 1.51-7.75] for AD), whereas in noncarriers, no clear association with dementia or AD was observed.   \n",
+        "doc_id": 6309659,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.431066513061523
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:3",
+        "sentence_id": 3,
+        "text": "Converting ApoE4 to ApoE3 by gene editing rescued these phenotypes, indicating the specific effects of ApoE4.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.1658172607421875
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18852643:2",
+        "sentence_id": 2,
+        "text": "It is, however, particularly notorious for its role in neurodegenerative disorders4 and atherosclerotic arterial disease.5,6 The e4 allele (phenotypes E4/4 and E4/3) that is associated with higher low density lipoprotein cholesterol (LDL-C) is considered proatherogenic, whereas the presence of the e2 allele (E3/2, E2/2), being associated with lower LDL-C levels, is deemed to have the opposite effect (although it may be associated with increased plasma triglycerides and lipoprotein remnants).",
+        "doc_id": 18852643,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.011146068572998
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:12443371:11",
+        "sentence_id": 11,
+        "text": "Research involving larger samples of individuals with multiple concussions and carriers of multiple APOE rare alleles is warranted.",
+        "doc_id": 12443371,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.973616123199463
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:12443371:0",
+        "sentence_id": 0,
+        "text": "OBJECTIVE To evaluate the association between apolipoprotein E (APOE) polymorphisms (E2, C/T Arg158Cys; E4, T/C Cys112Arg; and promoter, g-219t) and the history of concussion in college athletes.",
+        "doc_id": 12443371,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.949076175689697
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:5",
+        "sentence_id": 5,
+        "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.910139560699463
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18340282:5",
+        "sentence_id": 5,
+        "text": "Only one of the 12 polymorphisms was correlated with any of the ten other risk factors: carriers of the high-risk C allele of MAP3K1-rs889312 were significantly shorter than non-carriers (mean height 162.4 cm [95% CI 162.1-162.7] vs 163.1 cm [162.9-163.2]; p=0.01 after allowance for multiple testing).   \n",
+        "doc_id": 18340282,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.888113021850586
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:12443371:9",
+        "sentence_id": 9,
+        "text": "CONCLUSIONS Carriers of all 3 APOE rare (or minor) alleles assessed in this study were nearly 10 times more likely to report a previous concussion and may be at a greater risk of concussion versus noncarriers.",
+        "doc_id": 12443371,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.806334495544434
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:2",
+        "sentence_id": 2,
+        "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.321547508239746
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:4",
+        "sentence_id": 4,
+        "text": "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.305097579956055
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6309659:0",
+        "sentence_id": 0,
+        "text": "CONTEXT Exogenous estrogen use may lower risk of dementia in postmenopausal women.",
+        "doc_id": 6309659,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.207359313964844
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18852643:4",
+        "sentence_id": 4,
+        "text": "ApoE has allele- and gender-dependent effects on reverse cholesterol transport, platelet aggregation, and oxidative processes that are likely to affect the overall atherogenic potential ascribed to modulation of lipoprotein metabolism.2,3,6 Notwithstanding the context dependency, a recent meta-analysis fully supports the presence of the e4 allele as a significant risk factor for coronary artery disease.7 Several mechanisms have been evoked to link apoE with atherosclerosis, but the relationship is not fully unraveled in humans.",
+        "doc_id": 18852643,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.947103500366211
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4587978:4",
+        "sentence_id": 4,
+        "text": "The allele has a frequency of up to 0.6%, and reverse phenotyping of unrelated families corroborates late and/or fragmented sleep patterns in carriers, suggesting that it affects sleep behavior in a sizeable portion of the human population.",
+        "doc_id": 4587978,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.732639312744141
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6309659:13",
+        "sentence_id": 13,
+        "text": "CONCLUSION Our findings do not support the hypothesis that a longer reproductive period reduces risk of dementia in women who have natural menopause.",
+        "doc_id": 6309659,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.3422746658325195
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:12443371:6",
+        "sentence_id": 6,
+        "text": "MAIN OUTCOME MEASURES Self-reported history of a documented concussion and rare APOE genotype (E2, E4, promoter).   \n",
+        "doc_id": 12443371,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.9403700828552246
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6309659:2",
+        "sentence_id": 2,
+        "text": "OBJECTIVE To determine whether a longer reproductive period, as an indicator of longer exposure to endogenous estrogens, is associated with lower risk of dementia and Alzheimer disease (AD) in women who have natural menopause.   \n",
+        "doc_id": 6309659,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.8010284900665283
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

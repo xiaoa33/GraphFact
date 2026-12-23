@@ -1,0 +1,61 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 400,
+  "model_review": {
+    "claim_id": 400,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关的核心证据，尽管证据方向与主张相反。f2和f3明确记录：在护士健康研究的女性中，较高PM2.5暴露与高水平焦虑症状的优势显著增加相关，并准确保留了暴露时间窗、每增加10 µg/m³的比较单位、优势比及95%置信区间。f4还保留了近期暴露可能比远期暴露更相关的谨慎解释。研究的观察性性质、适用人群和焦虑症状定义均已保留，未将关联误写为因果。因此，不能因原始证据反驳“无关”这一主张而降低覆盖评级。",
+    "finding_refs": [
+      {
+        "doc_id": 791050,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 791050,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 791050,
+        "finding_id": "f4"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "较高PM2.5暴露与高水平焦虑症状的优势显著增加相关，而非无关联。",
+      "此前1个月平均PM2.5每增加10 µg/m³，焦虑症状的优势比为1.12，95%置信区间为1.06–1.19。",
+      "此前12个月平均PM2.5每增加10 µg/m³，焦虑症状的优势比为1.15，95%置信区间为1.06–1.26。",
+      "包含多个暴露时间窗的模型提示，短期或近期暴露可能比长期或远期暴露更相关。",
+      "证据来自护士健康研究女性的观察性队列；高水平焦虑症状定义为Crown-Crisp指数恐惧性焦虑分量表得分至少6分。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 791050,
+      "gold_groups": [
+        [
+          7
+        ],
+        [
+          11
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f2",
+        "f3",
+        "f4"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 6701,
+    "completion_tokens": 488,
+    "total_tokens": 7189
+  },
+  "api_seconds": 5.891,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

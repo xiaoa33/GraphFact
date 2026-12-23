@@ -1,0 +1,4055 @@
+{
+  "id": 845,
+  "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+    "ranked_papers": [
+      {
+        "doc_id": 17741440,
+        "score": 1.4,
+        "lexical_score": 65.1078893851863,
+        "entity_match_score": 28.33923086079163,
+        "title": "Netting neutrophils in autoimmune small-vessel vasculitis",
+        "rank": 1
+      },
+      {
+        "doc_id": 9878167,
+        "score": 1.2168034964104184,
+        "lexical_score": 53.18035169372293,
+        "entity_match_score": 28.33923086079163,
+        "title": "Viable neutrophils release mitochondrial DNA to form neutrophil extracellular traps",
+        "rank": 2
+      },
+      {
+        "doc_id": 29399239,
+        "score": 1.1523083616600718,
+        "lexical_score": 48.98120959451468,
+        "entity_match_score": 28.33923086079163,
+        "title": "Neutrophil extracellular traps: Is immunity the second function of chromatin?",
+        "rank": 3
+      },
+      {
+        "doc_id": 1049501,
+        "score": 1.1410776840895926,
+        "lexical_score": 48.250003881535235,
+        "entity_match_score": 28.33923086079163,
+        "title": "Neutrophil extracellular traps enriched in oxidized mitochondrial DNA are interferogenic and contribute to lupus-like disease",
+        "rank": 4
+      },
+      {
+        "doc_id": 46517055,
+        "score": 1.117294854215994,
+        "lexical_score": 46.70155402485826,
+        "entity_match_score": 28.33923086079163,
+        "title": "Influence of DNA on the activities and inhibition of neutrophil serine proteases in cystic fibrosis sputum.",
+        "rank": 5
+      },
+      {
+        "doc_id": 43054703,
+        "score": 1.114972772856841,
+        "lexical_score": 46.55036820858313,
+        "entity_match_score": 28.33923086079163,
+        "title": "A novel mechanism of rapid nuclear neutrophil extracellular trap formation in response to Staphylococcus aureus.",
+        "rank": 6
+      },
+      {
+        "doc_id": 17967608,
+        "score": 1.1059930524565798,
+        "lexical_score": 45.96571756605303,
+        "entity_match_score": 28.33923086079163,
+        "title": "PAD4 is essential for antibacterial innate immunity mediated by neutrophil extracellular traps",
+        "rank": 7
+      },
+      {
+        "doc_id": 2236768,
+        "score": 1.1036045513795378,
+        "lexical_score": 45.81020730213257,
+        "entity_match_score": 28.33923086079163,
+        "title": "Infection-induced NETosis is a dynamic process involving neutrophil multitasking in vivo",
+        "rank": 8
+      },
+      {
+        "doc_id": 36089763,
+        "score": 1.0616803090390843,
+        "lexical_score": 43.08060836927258,
+        "entity_match_score": 28.33923086079163,
+        "title": "Neutrophil extracellular traps capture and kill Candida albicans yeast and hyphal forms.",
+        "rank": 9
+      },
+      {
+        "doc_id": 30041340,
+        "score": 1.0608200368753904,
+        "lexical_score": 43.024597864397656,
+        "entity_match_score": 28.33923086079163,
+        "title": "Antibodies from patients with rheumatoid arthritis target citrullinated histone 4 contained in neutrophils extracellular traps.",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "1049501:0": {
+        "node_id": "scifact_v1_2dad77882e:S:1049501:0",
+        "doc_id": 1049501,
+        "sentence_id": 0,
+        "text": "Neutrophil extracellular traps (NETs) are implicated in autoimmunity, but how they are generated and their roles in sterile inflammation remain unclear.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1049501/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1049501:1",
+          "1049501:2"
+        ],
+        "score": 0.7870529820479899,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1049501:1": {
+        "node_id": "scifact_v1_2dad77882e:S:1049501:1",
+        "doc_id": 1049501,
+        "sentence_id": 1,
+        "text": "Ribonucleoprotein immune complexes (RNP ICs), inducers of NETosis, require mitochondrial reactive oxygen species (ROS) for maximal NET stimulation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1049501/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1049501:0",
+          "1049501:2",
+          "1049501:3"
+        ],
+        "score": 0.3864554339112526,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1049501:2": {
+        "node_id": "scifact_v1_2dad77882e:S:1049501:2",
+        "doc_id": 1049501,
+        "sentence_id": 2,
+        "text": "After RNP IC stimulation of neutrophils, mitochondria become hypopolarized and translocate to the cell surface.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1049501/f3": [
+            "result_sentence_ids"
+          ],
+          "1049501/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1049501:0",
+          "1049501:1",
+          "1049501:3"
+        ],
+        "score": 0.5280743876302834,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1049501:3": {
+        "node_id": "scifact_v1_2dad77882e:S:1049501:3",
+        "doc_id": 1049501,
+        "sentence_id": 3,
+        "text": "Extracellular release of oxidized mitochondrial DNA is proinflammatory in vitro, and when this DNA is injected into mice, it stimulates type I interferon (IFN) signaling through a pathway dependent on the DNA sensor STING.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1049501:1",
+          "1049501:2"
+        ],
+        "score": 0.30894581287972045,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1049501:4": {
+        "node_id": "scifact_v1_2dad77882e:S:1049501:4",
+        "doc_id": 1049501,
+        "sentence_id": 4,
+        "text": "Mitochondrial ROS are also necessary for spontaneous NETosis of low-density granulocytes from individuals with systemic lupus erythematosus.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1049501:2",
+          "1049501:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1049501:5": {
+        "node_id": "scifact_v1_2dad77882e:S:1049501:5",
+        "doc_id": 1049501,
+        "sentence_id": 5,
+        "text": "This was also observed in individuals with chronic granulomatous disease, who lack NADPH oxidase activity but still develop autoimmunity and type I IFN signatures.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1049501:3",
+          "1049501:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1049501:6": {
+        "node_id": "scifact_v1_2dad77882e:S:1049501:6",
+        "doc_id": 1049501,
+        "sentence_id": 6,
+        "text": "Mitochondrial ROS inhibition in vivo reduces disease severity and type I IFN responses in a mouse model of lupus.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1049501:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1049501:7": {
+        "node_id": "scifact_v1_2dad77882e:S:1049501:7",
+        "doc_id": 1049501,
+        "sentence_id": 7,
+        "text": "Together, these findings highlight a role for mitochondria in the generation not only of NETs but also of pro-inflammatory oxidized mitochondrial DNA in autoimmune diseases.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1049501/f14": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.2590031971468906,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2236768:0": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:0",
+        "doc_id": 2236768,
+        "sentence_id": 0,
+        "text": "Neutrophil extracellular traps (NETs) are released as neutrophils die in vitro in a process requiring hours, leaving a temporal gap that invasive microbes may exploit.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2236768/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:1",
+          "2236768:2"
+        ],
+        "score": 0.9147267125913642,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2236768:1": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:1",
+        "doc_id": 2236768,
+        "sentence_id": 1,
+        "text": "Neutrophils capable of migration and phagocytosis while undergoing NETosis have not been documented.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:0",
+          "2236768:2",
+          "2236768:3"
+        ],
+        "score": 0.3053809879508889,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2236768:2": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:2",
+        "doc_id": 2236768,
+        "sentence_id": 2,
+        "text": "During Gram-positive skin infections, we directly visualized live polymorphonuclear cells (PMNs) in vivo rapidly releasing NETs, which prevented systemic bacterial dissemination.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2236768/f2": [
+            "result_sentence_ids"
+          ],
+          "2236768/f3": [
+            "result_sentence_ids"
+          ],
+          "2236768/f8": [
+            "context_sentence_ids"
+          ],
+          "2236768/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:0",
+          "2236768:1",
+          "2236768:3",
+          "2236768:4"
+        ],
+        "score": 0.3567275733347558,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2236768:3": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:3",
+        "doc_id": 2236768,
+        "sentence_id": 3,
+        "text": "NETosis occurred during crawling, thereby casting large areas of NETs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2236768/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:1",
+          "2236768:2",
+          "2236768:4"
+        ],
+        "score": 0.2839713578396279,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2236768:4": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:4",
+        "doc_id": 2236768,
+        "sentence_id": 4,
+        "text": "NET-releasing PMNs developed diffuse decondensed nuclei, ultimately becoming devoid of DNA.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:2",
+          "2236768:3",
+          "2236768:6"
+        ],
+        "score": 0.30794099166286365,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2236768:5": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:5",
+        "doc_id": 2236768,
+        "sentence_id": 5,
+        "text": "Cells with abnormal nuclei showed unusual crawling behavior highlighted by erratic pseudopods and hyperpolarization consistent with the nucleus being a fulcrum for crawling.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:3",
+          "2236768:4",
+          "2236768:6",
+          "2236768:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2236768:6": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:6",
+        "doc_id": 2236768,
+        "sentence_id": 6,
+        "text": "A requirement for both Toll-like receptor 2 and complement-mediated opsonization tightly regulated NET release.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2236768/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:4",
+          "2236768:7"
+        ],
+        "score": 0.3850201672002348,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2236768:7": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:7",
+        "doc_id": 2236768,
+        "sentence_id": 7,
+        "text": "Additionally, live human PMNs injected into mouse skin developed decondensed nuclei and formed NETS in vivo, and intact anuclear neutrophils were abundant in Gram-positive human abscesses.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:6"
+        ],
+        "score": 0.3596239950799718,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2236768:8": {
+        "node_id": "scifact_v1_2dad77882e:S:2236768:8",
+        "doc_id": 2236768,
+        "sentence_id": 8,
+        "text": "Therefore early in infection NETosis involves neutrophils that do not undergo lysis and retain the ability to multitask.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2236768:6",
+          "2236768:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "9878167:0": {
+        "node_id": "scifact_v1_2dad77882e:S:9878167:0",
+        "doc_id": 9878167,
+        "sentence_id": 0,
+        "text": "Neutrophil extracellular traps (NETs) represent extracellular structures able to bind and kill microorganisms.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "9878167:2"
+        ],
+        "score": 0.8744758503921944,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "9878167:1": {
+        "node_id": "scifact_v1_2dad77882e:S:9878167:1",
+        "doc_id": 9878167,
+        "sentence_id": 1,
+        "text": "It is believed that they are generated by neutrophils undergoing cell death, allowing these dying or dead cells to kill microbes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "9878167:0",
+          "9878167:2",
+          "9878167:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "9878167:2": {
+        "node_id": "scifact_v1_2dad77882e:S:9878167:2",
+        "doc_id": 9878167,
+        "sentence_id": 2,
+        "text": "We show that, following priming with granulocyte/macrophage colony-stimulating factor (GM-CSF) and subsequent short-term toll-like receptor 4 (TLR4) or complement factor 5a (C5a) receptor stimulation, viable neutrophils are able to generate NETs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "9878167/f4": [
+            "context_sentence_ids"
+          ],
+          "9878167/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "9878167:0",
+          "9878167:3"
+        ],
+        "score": 0.4901981667526932,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "9878167:3": {
+        "node_id": "scifact_v1_2dad77882e:S:9878167:3",
+        "doc_id": 9878167,
+        "sentence_id": 3,
+        "text": "Strikingly, NETs formed by living cells contain mitochondrial, but no nuclear, DNA.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "9878167/f4": [
+            "result_sentence_ids"
+          ],
+          "9878167/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "9878167:2",
+          "9878167:5"
+        ],
+        "score": 0.33311014109999315,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "9878167:4": {
+        "node_id": "scifact_v1_2dad77882e:S:9878167:4",
+        "doc_id": 9878167,
+        "sentence_id": 4,
+        "text": "Pharmacological or genetic approaches to block reactive oxygen species (ROS) production suggested that NET formation is ROS dependent.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "9878167:2",
+          "9878167:3",
+          "9878167:5",
+          "9878167:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "9878167:5": {
+        "node_id": "scifact_v1_2dad77882e:S:9878167:5",
+        "doc_id": 9878167,
+        "sentence_id": 5,
+        "text": "Moreover, neutrophil populations stimulated with GM-CSF and C5a showed increased survival compared with resting neutrophils, which did not generate NETs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "9878167/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "9878167:3",
+          "9878167:6"
+        ],
+        "score": 0.7424128644799538,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "9878167:6": {
+        "node_id": "scifact_v1_2dad77882e:S:9878167:6",
+        "doc_id": 9878167,
+        "sentence_id": 6,
+        "text": "In conclusion, mitochondrial DNA release by neutrophils and NET formation do not require neutrophil death and do also not limit the lifespan of these cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "9878167/f11": [
+            "result_sentence_ids"
+          ],
+          "9878167/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "9878167:5"
+        ],
+        "score": 0.7174529356618068,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17741440:0": {
+        "node_id": "scifact_v1_2dad77882e:S:17741440:0",
+        "doc_id": 17741440,
+        "sentence_id": 0,
+        "text": "Small-vessel vasculitis (SVV) is a chronic autoinflammatory condition linked to antineutrophil cytoplasm autoantibodies (ANCAs).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17741440/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17741440:1",
+          "17741440:2"
+        ],
+        "score": 0.4530550727814453,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17741440:1": {
+        "node_id": "scifact_v1_2dad77882e:S:17741440:1",
+        "doc_id": 17741440,
+        "sentence_id": 1,
+        "text": "Here we show that chromatin fibers, so-called neutrophil extracellular traps (NETs), are released by ANCA-stimulated neutrophils and contain the targeted autoantigens proteinase-3 (PR3) and myeloperoxidase (MPO).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17741440/f2": [
+            "result_sentence_ids"
+          ],
+          "17741440/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17741440:0",
+          "17741440:2"
+        ],
+        "score": 1.25,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17741440:2": {
+        "node_id": "scifact_v1_2dad77882e:S:17741440:2",
+        "doc_id": 17741440,
+        "sentence_id": 2,
+        "text": "Deposition of NETs in inflamed kidneys and circulating MPO-DNA complexes suggest that NET formation triggers vasculitis and promotes the autoimmune response against neutrophil components in individuals with SVV.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17741440/f4": [
+            "result_sentence_ids"
+          ],
+          "17741440/f6": [
+            "result_sentence_ids"
+          ],
+          "17741440/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17741440:0",
+          "17741440:1"
+        ],
+        "score": 0.6276733132921036,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17967608:0": {
+        "node_id": "scifact_v1_2dad77882e:S:17967608:0",
+        "doc_id": 17967608,
+        "sentence_id": 0,
+        "text": "Neutrophils trap and kill bacteria by forming highly decondensed chromatin structures, termed neutrophil extracellular traps (NETs).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17967608/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17967608:1",
+          "17967608:2"
+        ],
+        "score": 0.9703816895341723,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17967608:1": {
+        "node_id": "scifact_v1_2dad77882e:S:17967608:1",
+        "doc_id": 17967608,
+        "sentence_id": 1,
+        "text": "We previously reported that histone hypercitrullination catalyzed by peptidylarginine deiminase 4 (PAD4) correlates with chromatin decondensation during NET formation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17967608/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17967608:0",
+          "17967608:2",
+          "17967608:3"
+        ],
+        "score": 0.25883895224547626,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17967608:2": {
+        "node_id": "scifact_v1_2dad77882e:S:17967608:2",
+        "doc_id": 17967608,
+        "sentence_id": 2,
+        "text": "However, the role of PAD4 in NET-mediated bacterial trapping and killing has not been tested.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17967608:0",
+          "17967608:1",
+          "17967608:3",
+          "17967608:4"
+        ],
+        "score": 0.3314160716987514,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17967608:3": {
+        "node_id": "scifact_v1_2dad77882e:S:17967608:3",
+        "doc_id": 17967608,
+        "sentence_id": 3,
+        "text": "Here, we use PAD4 knockout mice to show that PAD4 is essential for NET-mediated antibacterial function.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17967608/f3": [
+            "context_sentence_ids"
+          ],
+          "17967608/f4": [
+            "context_sentence_ids"
+          ],
+          "17967608/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17967608:1",
+          "17967608:2",
+          "17967608:4",
+          "17967608:5"
+        ],
+        "score": 0.2641786145718386,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17967608:4": {
+        "node_id": "scifact_v1_2dad77882e:S:17967608:4",
+        "doc_id": 17967608,
+        "sentence_id": 4,
+        "text": "Unlike PAD4(+/+) neutrophils, PAD4(-/-) neutrophils cannot form NETs after stimulation with chemokines or incubation with bacteria, and are deficient in bacterial killing by NETs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17967608/f3": [
+            "result_sentence_ids"
+          ],
+          "17967608/f4": [
+            "result_sentence_ids"
+          ],
+          "17967608/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17967608:2",
+          "17967608:3",
+          "17967608:5"
+        ],
+        "score": 0.7122904126717678,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17967608:5": {
+        "node_id": "scifact_v1_2dad77882e:S:17967608:5",
+        "doc_id": 17967608,
+        "sentence_id": 5,
+        "text": "In a mouse infectious disease model of necrotizing fasciitis, PAD4(-/-) mice are more susceptible to bacterial infection than PAD4(+/+) mice due to a lack of NET formation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17967608/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17967608:3",
+          "17967608:4"
+        ],
+        "score": 0.14095507241556607,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17967608:6": {
+        "node_id": "scifact_v1_2dad77882e:S:17967608:6",
+        "doc_id": 17967608,
+        "sentence_id": 6,
+        "text": "Moreover, we found that citrullination decreased the bacterial killing activity of histones and nucleosomes, which suggests that PAD4 mainly plays a role in chromatin decondensation to form NETs instead of increasing histone-mediated bacterial killing.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17967608:4",
+          "17967608:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "17967608:7": {
+        "node_id": "scifact_v1_2dad77882e:S:17967608:7",
+        "doc_id": 17967608,
+        "sentence_id": 7,
+        "text": "Our results define a role for histone hypercitrullination in innate immunity during bacterial infection.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17967608:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "29399239:0": {
+        "node_id": "scifact_v1_2dad77882e:S:29399239:0",
+        "doc_id": 29399239,
+        "sentence_id": 0,
+        "text": "Neutrophil extracellular traps (NETs) are made of processed chromatin bound to granular and selected cytoplasmic proteins.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29399239/f2": [
+            "context_sentence_ids"
+          ],
+          "29399239/f3": [
+            "context_sentence_ids"
+          ],
+          "29399239/f1": [
+            "result_sentence_ids"
+          ],
+          "29399239/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29399239:1",
+          "29399239:2"
+        ],
+        "score": 0.8639061703816352,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29399239:1": {
+        "node_id": "scifact_v1_2dad77882e:S:29399239:1",
+        "doc_id": 29399239,
+        "sentence_id": 1,
+        "text": "NETs are released by white blood cells called neutrophils, maybe as a last resort, to control microbial infections.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29399239/f2": [
+            "result_sentence_ids"
+          ],
+          "29399239/f3": [
+            "result_sentence_ids"
+          ],
+          "29399239/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29399239:0",
+          "29399239:2",
+          "29399239:3"
+        ],
+        "score": 0.6654363738942046,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29399239:2": {
+        "node_id": "scifact_v1_2dad77882e:S:29399239:2",
+        "doc_id": 29399239,
+        "sentence_id": 2,
+        "text": "This release of chromatin is the result of a unique form of cell death, dubbed \"NETosis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29399239/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29399239:0",
+          "29399239:1",
+          "29399239:3",
+          "29399239:4"
+        ],
+        "score": 0.2706915879206017,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29399239:3": {
+        "node_id": "scifact_v1_2dad77882e:S:29399239:3",
+        "doc_id": 29399239,
+        "sentence_id": 3,
+        "text": "\"",
+        "paper_path_verified": true,
+        "finding_links": {
+          "29399239/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29399239:1",
+          "29399239:2",
+          "29399239:4"
+        ],
+        "score": 0.049999999999999996,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "29399239:4": {
+        "node_id": "scifact_v1_2dad77882e:S:29399239:4",
+        "doc_id": 29399239,
+        "sentence_id": 4,
+        "text": "Here we review our understanding of how NETs are made, their function in infections and as danger signals, and their emerging importance in autoimmunity and coagulation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "29399239:2",
+          "29399239:3"
+        ],
+        "score": 0.17150319714689052,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30041340:0": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:0",
+        "doc_id": 30041340,
+        "sentence_id": 0,
+        "text": "BACKGROUND Histone deimination regulates gene function and contributes to antimicrobial response, allowing the formation of neutrophil extracellular traps (NETs).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30041340/f2": [
+            "result_sentence_ids"
+          ],
+          "30041340/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.7888499525486364,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30041340:1": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:1",
+        "doc_id": 30041340,
+        "sentence_id": 1,
+        "text": "Deiminated proteins are target of anti-citrullinated peptides antibodies (ACPA) in rheumatoid arthritis (RA).   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:0",
+          "30041340:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30041340:2": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:2",
+        "doc_id": 30041340,
+        "sentence_id": 2,
+        "text": "OBJECTIVE The objective of this paper is to test the hypothesis that RA sera react with deiminated histones contained in NETs.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:0",
+          "30041340:3",
+          "30041340:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30041340:3": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:3",
+        "doc_id": 30041340,
+        "sentence_id": 3,
+        "text": "METHODS Neutrophils from peripheral blood were stimulated with A23187 and acid treated; NETosis was induced by phorbol myristate acetate, and NET proteins were isolated.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30041340/f5": [
+            "context_sentence_ids"
+          ],
+          "30041340/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:4",
+          "30041340:5"
+        ],
+        "score": 0.47111238406740785,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30041340:4": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:4",
+        "doc_id": 30041340,
+        "sentence_id": 4,
+        "text": "Sera were tested by immunoblot on acid extracted proteins from neutrophils and from NETs, and by ELISA on deiminated histone H4 or H4-derived peptides.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30041340/f5": [
+            "context_sentence_ids"
+          ],
+          "30041340/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:3",
+          "30041340:5",
+          "30041340:6"
+        ],
+        "score": 0.3673381454130845,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30041340:5": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:5",
+        "doc_id": 30041340,
+        "sentence_id": 5,
+        "text": "Bands reactive with RA sera were excised from gels, digested with trypsin and subjected to matrix-assisted laser desorption/ionisation time of flight (MALDI-TOF) analysis, before and after derivatisation to detect citrullinated peptides.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30041340/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:3",
+          "30041340:4",
+          "30041340:6",
+          "30041340:7"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30041340:6": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:6",
+        "doc_id": 30041340,
+        "sentence_id": 6,
+        "text": "RESULTS RA sera reacted with a deiminated antigen of 11 KDa from activated neutrophils, recognised also by anti-H4 and antideiminated H4 antibodies.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30041340/f6": [
+            "context_sentence_ids"
+          ],
+          "30041340/f5": [
+            "context_sentence_ids"
+          ],
+          "30041340/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:4",
+          "30041340:5",
+          "30041340:7",
+          "30041340:8"
+        ],
+        "score": 0.38175420393244597,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "30041340:7": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:7",
+        "doc_id": 30041340,
+        "sentence_id": 7,
+        "text": "A similar reactivity was observed with NET proteins.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30041340/f6": [
+            "context_sentence_ids"
+          ],
+          "30041340/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:5",
+          "30041340:6",
+          "30041340:8"
+        ],
+        "score": 0.28800237277461116,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30041340:8": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:8",
+        "doc_id": 30041340,
+        "sentence_id": 8,
+        "text": "The antigen from neutrophils or NETs was identified as citrullinated H4 by MALDI-TOF analysis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30041340/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:6",
+          "30041340:7"
+        ],
+        "score": 0.538563877456685,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30041340:9": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:9",
+        "doc_id": 30041340,
+        "sentence_id": 9,
+        "text": "By ELISA, RA sera bound in vitro citrullinated H4.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:11",
+          "30041340:7",
+          "30041340:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30041340:10": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:10",
+        "doc_id": 30041340,
+        "sentence_id": 10,
+        "text": "Citrullinated H4 14-34 and 31-50 peptides detected antibodies in 67% and 63% of RA sera and in less than 5% of controls; antibody titre was correlated with anti-CCP2.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:11",
+          "30041340:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30041340:11": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:11",
+        "doc_id": 30041340,
+        "sentence_id": 11,
+        "text": "CONCLUSIONS Citrullinated H4 from activated neutrophils and NETs is a target of antibodies in RA, and synthetic citrullinated H4-derived peptides are a new substrate for ACPA detection.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30041340/f5": [
+            "result_sentence_ids"
+          ],
+          "30041340/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.5304172012729923,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "30041340:12": {
+        "node_id": "scifact_v1_2dad77882e:S:30041340:12",
+        "doc_id": 30041340,
+        "sentence_id": 12,
+        "text": "As NETosis can generate antigens for ACPA, these data suggest a novel connection between innate and adaptive immunity in RA.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30041340:11"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "36089763:0": {
+        "node_id": "scifact_v1_2dad77882e:S:36089763:0",
+        "doc_id": 36089763,
+        "sentence_id": 0,
+        "text": "Neutrophils phagocytose and kill microbes upon phagolysosomal fusion.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "36089763:1",
+          "36089763:2"
+        ],
+        "score": 0.3370445022896295,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "36089763:1": {
+        "node_id": "scifact_v1_2dad77882e:S:36089763:1",
+        "doc_id": 36089763,
+        "sentence_id": 1,
+        "text": "Recently we found that activated neutrophils form extracellular fibres that consist of granule proteins and chromatin.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "36089763/f2": [
+            "result_sentence_ids"
+          ],
+          "36089763/f4": [
+            "context_sentence_ids"
+          ],
+          "36089763/f5": [
+            "context_sentence_ids"
+          ],
+          "36089763/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "36089763:0",
+          "36089763:2",
+          "36089763:3"
+        ],
+        "score": 0.5205853367781219,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "36089763:2": {
+        "node_id": "scifact_v1_2dad77882e:S:36089763:2",
+        "doc_id": 36089763,
+        "sentence_id": 2,
+        "text": "These neutrophil extracellular traps (NETs) degrade virulence factors and kill Gram positive and negative bacteria.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "36089763/f2": [
+            "context_sentence_ids"
+          ],
+          "36089763/f4": [
+            "result_sentence_ids"
+          ],
+          "36089763/f5": [
+            "result_sentence_ids"
+          ],
+          "36089763/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "36089763:0",
+          "36089763:1",
+          "36089763:3"
+        ],
+        "score": 0.8450045669809948,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "36089763:3": {
+        "node_id": "scifact_v1_2dad77882e:S:36089763:3",
+        "doc_id": 36089763,
+        "sentence_id": 3,
+        "text": "Here we show for the first time that Candida albicans, a eukaryotic pathogen, induces NET-formation and is susceptible to NET-mediated killing.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "36089763/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "36089763:1",
+          "36089763:2"
+        ],
+        "score": 0.19163451418186,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "36089763:4": {
+        "node_id": "scifact_v1_2dad77882e:S:36089763:4",
+        "doc_id": 36089763,
+        "sentence_id": 4,
+        "text": "C. albicans is the predominant aetiologic agent of fungal infections in humans, particularly in immunocompromised hosts.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "36089763:2",
+          "36089763:3",
+          "36089763:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "36089763:5": {
+        "node_id": "scifact_v1_2dad77882e:S:36089763:5",
+        "doc_id": 36089763,
+        "sentence_id": 5,
+        "text": "One major virulence trait of C. albicans is its ability to reversibly switch from singular budding cells to filamentous hyphae.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "36089763:3",
+          "36089763:6",
+          "36089763:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "36089763:6": {
+        "node_id": "scifact_v1_2dad77882e:S:36089763:6",
+        "doc_id": 36089763,
+        "sentence_id": 6,
+        "text": "We demonstrate that NETs kill both yeast-form and hyphal cells, and that granule components mediate fungal killing.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "36089763/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "36089763:7"
+        ],
+        "score": 0.15669599352644095,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "36089763:7": {
+        "node_id": "scifact_v1_2dad77882e:S:36089763:7",
+        "doc_id": 36089763,
+        "sentence_id": 7,
+        "text": "Taken together our data indicate that neutrophils trap and kill ascomycetous yeasts by forming NETs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "36089763/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "36089763:6"
+        ],
+        "score": 0.7079630183267706,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:0": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:0",
+        "doc_id": 43054703,
+        "sentence_id": 0,
+        "text": "Neutrophil extracellular traps (NETs) are webs of DNA covered with antimicrobial molecules that constitute a newly described killing mechanism in innate immune defense.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:1",
+          "43054703:2"
+        ],
+        "score": 0.7519471821477403,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:1": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:1",
+        "doc_id": 43054703,
+        "sentence_id": 1,
+        "text": "Previous publications reported that NETs take up to 3-4 h to form via an oxidant-dependent event that requires lytic death of neutrophils.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:0",
+          "43054703:2"
+        ],
+        "score": 0.48336433495712794,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:2": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:2",
+        "doc_id": 43054703,
+        "sentence_id": 2,
+        "text": "In this study, we describe neutrophils responding uniquely to Staphylococcus aureus via a novel process of NET formation that did not require neutrophil lysis or even breach of the plasma membrane.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f10": [
+            "context_sentence_ids"
+          ],
+          "43054703/f8": [
+            "context_sentence_ids"
+          ],
+          "43054703/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:0",
+          "43054703:1",
+          "43054703:4"
+        ],
+        "score": 0.4330601159450999,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:3": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:3",
+        "doc_id": 43054703,
+        "sentence_id": 3,
+        "text": "The multilobular nucleus rapidly became rounded and condensed.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:1",
+          "43054703:2",
+          "43054703:4",
+          "43054703:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "43054703:4": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:4",
+        "doc_id": 43054703,
+        "sentence_id": 4,
+        "text": "During this process, we observed the separation of the inner and outer nuclear membranes and budding of vesicles, and the separated membranes and vesicles were filled with nuclear DNA.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:2",
+          "43054703:5",
+          "43054703:6"
+        ],
+        "score": 0.024999999999999998,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:5": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:5",
+        "doc_id": 43054703,
+        "sentence_id": 5,
+        "text": "The vesicles were extruded intact into the extracellular space where they ruptured, and the chromatin was released.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:4",
+          "43054703:6",
+          "43054703:7"
+        ],
+        "score": 0.2750628153749745,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:6": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:6",
+        "doc_id": 43054703,
+        "sentence_id": 6,
+        "text": "This entire process occurred via a unique, very rapid (5-60 min), oxidant-independent mechanism.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:4",
+          "43054703:5",
+          "43054703:7",
+          "43054703:8"
+        ],
+        "score": 0.024999999999999998,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:7": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:7",
+        "doc_id": 43054703,
+        "sentence_id": 7,
+        "text": "Mitochondrial DNA constituted very little if any of these NETs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f10": [
+            "context_sentence_ids"
+          ],
+          "43054703/f8": [
+            "result_sentence_ids"
+          ],
+          "43054703/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:5",
+          "43054703:6",
+          "43054703:8"
+        ],
+        "score": 0.29022135783962794,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:8": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:8",
+        "doc_id": 43054703,
+        "sentence_id": 8,
+        "text": "They did have a limited amount of proteolytic activity and were able to kill S. aureus.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f10": [
+            "result_sentence_ids"
+          ],
+          "43054703/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:6",
+          "43054703:7"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43054703:9": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:9",
+        "doc_id": 43054703,
+        "sentence_id": 9,
+        "text": "With time, the nuclear envelope ruptured, and DNA filled the cytoplasm presumably for later lytic NET production, but this was distinct from the vesicular release mechanism.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:11",
+          "43054703:7",
+          "43054703:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "43054703:10": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:10",
+        "doc_id": 43054703,
+        "sentence_id": 10,
+        "text": "Panton-Valentine leukocidin, autolysin, and a lipase were identified in supernatants with NET-inducing activity, but Panton-Valentine leukocidin was the dominant NET inducer.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43054703:11",
+          "43054703:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "43054703:11": {
+        "node_id": "scifact_v1_2dad77882e:S:43054703:11",
+        "doc_id": 43054703,
+        "sentence_id": 11,
+        "text": "We describe a new mechanism of NET release that is very rapid and contributes to trapping and killing of S. aureus.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43054703/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.5168566579841791,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "46517055:0": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:0",
+        "doc_id": 46517055,
+        "sentence_id": 0,
+        "text": "Uncontrolled proteolysis by neutrophil serine proteases (NSPs) in lung secretions is a hallmark of cystic fibrosis (CF).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:1",
+          "46517055:2"
+        ],
+        "score": 0.29435446591768455,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "46517055:1": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:1",
+        "doc_id": 46517055,
+        "sentence_id": 1,
+        "text": "We have shown that the active neutrophil elastase, protease 3, and cathepsin G in CF sputum resist inhibition in part by exogenous protease inhibitors.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "46517055/f2": [
+            "context_sentence_ids"
+          ],
+          "46517055/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:0",
+          "46517055:2"
+        ],
+        "score": 0.26270489582652595,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "46517055:2": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:2",
+        "doc_id": 46517055,
+        "sentence_id": 2,
+        "text": "This resistance may be due to their binding to neutrophil extracellular traps (NETs) secreted by the activated neutrophils in CF sputum and to genomic DNA released from senescent and dead neutrophils.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "46517055/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:0",
+          "46517055:1"
+        ],
+        "score": 0.9100142690970746,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "46517055:3": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:3",
+        "doc_id": 46517055,
+        "sentence_id": 3,
+        "text": "Treating CF sputum with DNase dramatically increases its elastase activity, which can then be stoichiometrically inhibited by exogenous elastase inhibitors.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:1",
+          "46517055:2",
+          "46517055:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "46517055:4": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:4",
+        "doc_id": 46517055,
+        "sentence_id": 4,
+        "text": "However, DNase treatment does not increase the activities of protease 3 and cathepsin G, indicating their different distribution and/or binding in CF sputum.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:2",
+          "46517055:5",
+          "46517055:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "46517055:5": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:5",
+        "doc_id": 46517055,
+        "sentence_id": 5,
+        "text": "Purified blood neutrophils secrete NETs when stimulated by the opportunistic CF bacteria Pseudomonas aeruginosa and Staphylococcus aureus.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "46517055/f7": [
+            "result_sentence_ids"
+          ],
+          "46517055/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:6",
+          "46517055:7"
+        ],
+        "score": 0.6481470087267374,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "46517055:6": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:6",
+        "doc_id": 46517055,
+        "sentence_id": 6,
+        "text": "The activities of the three proteases were unchanged in these conditions, but subsequent DNase treatment produced a dramatic increase in all three proteolytic activities.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "46517055/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:5",
+          "46517055:7"
+        ],
+        "score": 0.13,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "46517055:7": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:7",
+        "doc_id": 46517055,
+        "sentence_id": 7,
+        "text": "Neutrophils activated with a calcium ionophore did not secrete NETs but released huge amounts of active proteases whose activities were not modified by DNase.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "46517055/f12": [
+            "result_sentence_ids"
+          ],
+          "46517055/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:5",
+          "46517055:6"
+        ],
+        "score": 0.5925420053323348,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "46517055:8": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:8",
+        "doc_id": 46517055,
+        "sentence_id": 8,
+        "text": "We conclude that NETs are reservoirs of active proteases that protect them from inhibition and maintain them in a rapidly mobilizable status.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:6",
+          "46517055:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "46517055:9": {
+        "node_id": "scifact_v1_2dad77882e:S:46517055:9",
+        "doc_id": 46517055,
+        "sentence_id": 9,
+        "text": "Combining the effects of protease inhibitors with that of DNA-degrading agents could counter the deleterious proteolytic effects of NSPs in CF lung secretions.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "46517055:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      }
+    },
+    "context": {
+      "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+      "papers": [
+        {
+          "doc_id": 17741440,
+          "title": "Netting neutrophils in autoimmune small-vessel vasculitis",
+          "rank": 1
+        },
+        {
+          "doc_id": 9878167,
+          "title": "Viable neutrophils release mitochondrial DNA to form neutrophil extracellular traps",
+          "rank": 2
+        },
+        {
+          "doc_id": 29399239,
+          "title": "Neutrophil extracellular traps: Is immunity the second function of chromatin?",
+          "rank": 3
+        },
+        {
+          "doc_id": 1049501,
+          "title": "Neutrophil extracellular traps enriched in oxidized mitochondrial DNA are interferogenic and contribute to lupus-like disease",
+          "rank": 4
+        },
+        {
+          "doc_id": 46517055,
+          "title": "Influence of DNA on the activities and inhibition of neutrophil serine proteases in cystic fibrosis sputum.",
+          "rank": 5
+        },
+        {
+          "doc_id": 43054703,
+          "title": "A novel mechanism of rapid nuclear neutrophil extracellular trap formation in response to Staphylococcus aureus.",
+          "rank": 6
+        },
+        {
+          "doc_id": 17967608,
+          "title": "PAD4 is essential for antibacterial innate immunity mediated by neutrophil extracellular traps",
+          "rank": 7
+        },
+        {
+          "doc_id": 2236768,
+          "title": "Infection-induced NETosis is a dynamic process involving neutrophil multitasking in vivo",
+          "rank": 8
+        },
+        {
+          "doc_id": 36089763,
+          "title": "Neutrophil extracellular traps capture and kill Candida albicans yeast and hyphal forms.",
+          "rank": 9
+        },
+        {
+          "doc_id": 30041340,
+          "title": "Antibodies from patients with rheumatoid arthritis target citrullinated histone 4 contained in neutrophils extracellular traps.",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "17741440:0": {
+          "node_id": "scifact_v1_2dad77882e:S:17741440:0",
+          "doc_id": 17741440,
+          "sentence_id": 0,
+          "text": "Small-vessel vasculitis (SVV) is a chronic autoinflammatory condition linked to antineutrophil cytoplasm autoantibodies (ANCAs).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17741440:1": {
+          "node_id": "scifact_v1_2dad77882e:S:17741440:1",
+          "doc_id": 17741440,
+          "sentence_id": 1,
+          "text": "Here we show that chromatin fibers, so-called neutrophil extracellular traps (NETs), are released by ANCA-stimulated neutrophils and contain the targeted autoantigens proteinase-3 (PR3) and myeloperoxidase (MPO).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17741440/f2": [
+              "result_sentence_ids"
+            ],
+            "17741440/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17741440:2": {
+          "node_id": "scifact_v1_2dad77882e:S:17741440:2",
+          "doc_id": 17741440,
+          "sentence_id": 2,
+          "text": "Deposition of NETs in inflamed kidneys and circulating MPO-DNA complexes suggest that NET formation triggers vasculitis and promotes the autoimmune response against neutrophil components in individuals with SVV.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "9878167:0": {
+          "node_id": "scifact_v1_2dad77882e:S:9878167:0",
+          "doc_id": 9878167,
+          "sentence_id": 0,
+          "text": "Neutrophil extracellular traps (NETs) represent extracellular structures able to bind and kill microorganisms.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "9878167:1": {
+          "node_id": "scifact_v1_2dad77882e:S:9878167:1",
+          "doc_id": 9878167,
+          "sentence_id": 1,
+          "text": "It is believed that they are generated by neutrophils undergoing cell death, allowing these dying or dead cells to kill microbes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "9878167:2": {
+          "node_id": "scifact_v1_2dad77882e:S:9878167:2",
+          "doc_id": 9878167,
+          "sentence_id": 2,
+          "text": "We show that, following priming with granulocyte/macrophage colony-stimulating factor (GM-CSF) and subsequent short-term toll-like receptor 4 (TLR4) or complement factor 5a (C5a) receptor stimulation, viable neutrophils are able to generate NETs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29399239:0": {
+          "node_id": "scifact_v1_2dad77882e:S:29399239:0",
+          "doc_id": 29399239,
+          "sentence_id": 0,
+          "text": "Neutrophil extracellular traps (NETs) are made of processed chromatin bound to granular and selected cytoplasmic proteins.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "29399239/f2": [
+              "context_sentence_ids"
+            ],
+            "29399239/f3": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29399239:1": {
+          "node_id": "scifact_v1_2dad77882e:S:29399239:1",
+          "doc_id": 29399239,
+          "sentence_id": 1,
+          "text": "NETs are released by white blood cells called neutrophils, maybe as a last resort, to control microbial infections.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "29399239/f2": [
+              "result_sentence_ids"
+            ],
+            "29399239/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29399239:2": {
+          "node_id": "scifact_v1_2dad77882e:S:29399239:2",
+          "doc_id": 29399239,
+          "sentence_id": 2,
+          "text": "This release of chromatin is the result of a unique form of cell death, dubbed \"NETosis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1049501:0": {
+          "node_id": "scifact_v1_2dad77882e:S:1049501:0",
+          "doc_id": 1049501,
+          "sentence_id": 0,
+          "text": "Neutrophil extracellular traps (NETs) are implicated in autoimmunity, but how they are generated and their roles in sterile inflammation remain unclear.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1049501/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1049501:1": {
+          "node_id": "scifact_v1_2dad77882e:S:1049501:1",
+          "doc_id": 1049501,
+          "sentence_id": 1,
+          "text": "Ribonucleoprotein immune complexes (RNP ICs), inducers of NETosis, require mitochondrial reactive oxygen species (ROS) for maximal NET stimulation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1049501:2": {
+          "node_id": "scifact_v1_2dad77882e:S:1049501:2",
+          "doc_id": 1049501,
+          "sentence_id": 2,
+          "text": "After RNP IC stimulation of neutrophils, mitochondria become hypopolarized and translocate to the cell surface.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:0": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:0",
+          "doc_id": 46517055,
+          "sentence_id": 0,
+          "text": "Uncontrolled proteolysis by neutrophil serine proteases (NSPs) in lung secretions is a hallmark of cystic fibrosis (CF).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:1": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:1",
+          "doc_id": 46517055,
+          "sentence_id": 1,
+          "text": "We have shown that the active neutrophil elastase, protease 3, and cathepsin G in CF sputum resist inhibition in part by exogenous protease inhibitors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:2": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:2",
+          "doc_id": 46517055,
+          "sentence_id": 2,
+          "text": "This resistance may be due to their binding to neutrophil extracellular traps (NETs) secreted by the activated neutrophils in CF sputum and to genomic DNA released from senescent and dead neutrophils.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:3": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:3",
+          "doc_id": 46517055,
+          "sentence_id": 3,
+          "text": "Treating CF sputum with DNase dramatically increases its elastase activity, which can then be stoichiometrically inhibited by exogenous elastase inhibitors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:4": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:4",
+          "doc_id": 46517055,
+          "sentence_id": 4,
+          "text": "However, DNase treatment does not increase the activities of protease 3 and cathepsin G, indicating their different distribution and/or binding in CF sputum.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:0": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:0",
+          "doc_id": 43054703,
+          "sentence_id": 0,
+          "text": "Neutrophil extracellular traps (NETs) are webs of DNA covered with antimicrobial molecules that constitute a newly described killing mechanism in innate immune defense.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "43054703/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:1": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:1",
+          "doc_id": 43054703,
+          "sentence_id": 1,
+          "text": "Previous publications reported that NETs take up to 3-4 h to form via an oxidant-dependent event that requires lytic death of neutrophils.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:2": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:2",
+          "doc_id": 43054703,
+          "sentence_id": 2,
+          "text": "In this study, we describe neutrophils responding uniquely to Staphylococcus aureus via a novel process of NET formation that did not require neutrophil lysis or even breach of the plasma membrane.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17967608:0": {
+          "node_id": "scifact_v1_2dad77882e:S:17967608:0",
+          "doc_id": 17967608,
+          "sentence_id": 0,
+          "text": "Neutrophils trap and kill bacteria by forming highly decondensed chromatin structures, termed neutrophil extracellular traps (NETs).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17967608:1": {
+          "node_id": "scifact_v1_2dad77882e:S:17967608:1",
+          "doc_id": 17967608,
+          "sentence_id": 1,
+          "text": "We previously reported that histone hypercitrullination catalyzed by peptidylarginine deiminase 4 (PAD4) correlates with chromatin decondensation during NET formation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17967608:2": {
+          "node_id": "scifact_v1_2dad77882e:S:17967608:2",
+          "doc_id": 17967608,
+          "sentence_id": 2,
+          "text": "However, the role of PAD4 in NET-mediated bacterial trapping and killing has not been tested.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:0": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:0",
+          "doc_id": 2236768,
+          "sentence_id": 0,
+          "text": "Neutrophil extracellular traps (NETs) are released as neutrophils die in vitro in a process requiring hours, leaving a temporal gap that invasive microbes may exploit.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2236768/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:1": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:1",
+          "doc_id": 2236768,
+          "sentence_id": 1,
+          "text": "Neutrophils capable of migration and phagocytosis while undergoing NETosis have not been documented.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:2": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:2",
+          "doc_id": 2236768,
+          "sentence_id": 2,
+          "text": "During Gram-positive skin infections, we directly visualized live polymorphonuclear cells (PMNs) in vivo rapidly releasing NETs, which prevented systemic bacterial dissemination.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "36089763:0": {
+          "node_id": "scifact_v1_2dad77882e:S:36089763:0",
+          "doc_id": 36089763,
+          "sentence_id": 0,
+          "text": "Neutrophils phagocytose and kill microbes upon phagolysosomal fusion.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "36089763:1": {
+          "node_id": "scifact_v1_2dad77882e:S:36089763:1",
+          "doc_id": 36089763,
+          "sentence_id": 1,
+          "text": "Recently we found that activated neutrophils form extracellular fibres that consist of granule proteins and chromatin.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "36089763/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "36089763:2": {
+          "node_id": "scifact_v1_2dad77882e:S:36089763:2",
+          "doc_id": 36089763,
+          "sentence_id": 2,
+          "text": "These neutrophil extracellular traps (NETs) degrade virulence factors and kill Gram positive and negative bacteria.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "36089763/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "36089763:3": {
+          "node_id": "scifact_v1_2dad77882e:S:36089763:3",
+          "doc_id": 36089763,
+          "sentence_id": 3,
+          "text": "Here we show for the first time that Candida albicans, a eukaryotic pathogen, induces NET-formation and is susceptible to NET-mediated killing.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "36089763:4": {
+          "node_id": "scifact_v1_2dad77882e:S:36089763:4",
+          "doc_id": 36089763,
+          "sentence_id": 4,
+          "text": "C. albicans is the predominant aetiologic agent of fungal infections in humans, particularly in immunocompromised hosts.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:0": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:0",
+          "doc_id": 30041340,
+          "sentence_id": 0,
+          "text": "BACKGROUND Histone deimination regulates gene function and contributes to antimicrobial response, allowing the formation of neutrophil extracellular traps (NETs).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "30041340/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "30041340:1": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:1",
+          "doc_id": 30041340,
+          "sentence_id": 1,
+          "text": "Deiminated proteins are target of anti-citrullinated peptides antibodies (ACPA) in rheumatoid arthritis (RA).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:2": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:2",
+          "doc_id": 30041340,
+          "sentence_id": 2,
+          "text": "OBJECTIVE The objective of this paper is to test the hypothesis that RA sera react with deiminated histones contained in NETs.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "9878167:3": {
+          "node_id": "scifact_v1_2dad77882e:S:9878167:3",
+          "doc_id": 9878167,
+          "sentence_id": 3,
+          "text": "Strikingly, NETs formed by living cells contain mitochondrial, but no nuclear, DNA.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "9878167:4": {
+          "node_id": "scifact_v1_2dad77882e:S:9878167:4",
+          "doc_id": 9878167,
+          "sentence_id": 4,
+          "text": "Pharmacological or genetic approaches to block reactive oxygen species (ROS) production suggested that NET formation is ROS dependent.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "9878167:5": {
+          "node_id": "scifact_v1_2dad77882e:S:9878167:5",
+          "doc_id": 9878167,
+          "sentence_id": 5,
+          "text": "Moreover, neutrophil populations stimulated with GM-CSF and C5a showed increased survival compared with resting neutrophils, which did not generate NETs.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "9878167/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "9878167:6": {
+          "node_id": "scifact_v1_2dad77882e:S:9878167:6",
+          "doc_id": 9878167,
+          "sentence_id": 6,
+          "text": "In conclusion, mitochondrial DNA release by neutrophils and NET formation do not require neutrophil death and do also not limit the lifespan of these cells.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "9878167/f11": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17967608:3": {
+          "node_id": "scifact_v1_2dad77882e:S:17967608:3",
+          "doc_id": 17967608,
+          "sentence_id": 3,
+          "text": "Here, we use PAD4 knockout mice to show that PAD4 is essential for NET-mediated antibacterial function.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17967608/f3": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17967608:4": {
+          "node_id": "scifact_v1_2dad77882e:S:17967608:4",
+          "doc_id": 17967608,
+          "sentence_id": 4,
+          "text": "Unlike PAD4(+/+) neutrophils, PAD4(-/-) neutrophils cannot form NETs after stimulation with chemokines or incubation with bacteria, and are deficient in bacterial killing by NETs.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17967608/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17967608:5": {
+          "node_id": "scifact_v1_2dad77882e:S:17967608:5",
+          "doc_id": 17967608,
+          "sentence_id": 5,
+          "text": "In a mouse infectious disease model of necrotizing fasciitis, PAD4(-/-) mice are more susceptible to bacterial infection than PAD4(+/+) mice due to a lack of NET formation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17967608:6": {
+          "node_id": "scifact_v1_2dad77882e:S:17967608:6",
+          "doc_id": 17967608,
+          "sentence_id": 6,
+          "text": "Moreover, we found that citrullination decreased the bacterial killing activity of histones and nucleosomes, which suggests that PAD4 mainly plays a role in chromatin decondensation to form NETs instead of increasing histone-mediated bacterial killing.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "36089763:5": {
+          "node_id": "scifact_v1_2dad77882e:S:36089763:5",
+          "doc_id": 36089763,
+          "sentence_id": 5,
+          "text": "One major virulence trait of C. albicans is its ability to reversibly switch from singular budding cells to filamentous hyphae.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "36089763:6": {
+          "node_id": "scifact_v1_2dad77882e:S:36089763:6",
+          "doc_id": 36089763,
+          "sentence_id": 6,
+          "text": "We demonstrate that NETs kill both yeast-form and hyphal cells, and that granule components mediate fungal killing.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "36089763:7": {
+          "node_id": "scifact_v1_2dad77882e:S:36089763:7",
+          "doc_id": 36089763,
+          "sentence_id": 7,
+          "text": "Taken together our data indicate that neutrophils trap and kill ascomycetous yeasts by forming NETs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29399239:3": {
+          "node_id": "scifact_v1_2dad77882e:S:29399239:3",
+          "doc_id": 29399239,
+          "sentence_id": 3,
+          "text": "\"",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:5": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:5",
+          "doc_id": 46517055,
+          "sentence_id": 5,
+          "text": "Purified blood neutrophils secrete NETs when stimulated by the opportunistic CF bacteria Pseudomonas aeruginosa and Staphylococcus aureus.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "46517055/f7": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:6": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:6",
+          "doc_id": 46517055,
+          "sentence_id": 6,
+          "text": "The activities of the three proteases were unchanged in these conditions, but subsequent DNase treatment produced a dramatic increase in all three proteolytic activities.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:7": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:7",
+          "doc_id": 46517055,
+          "sentence_id": 7,
+          "text": "Neutrophils activated with a calcium ionophore did not secrete NETs but released huge amounts of active proteases whose activities were not modified by DNase.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:8": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:8",
+          "doc_id": 46517055,
+          "sentence_id": 8,
+          "text": "We conclude that NETs are reservoirs of active proteases that protect them from inhibition and maintain them in a rapidly mobilizable status.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "46517055:9": {
+          "node_id": "scifact_v1_2dad77882e:S:46517055:9",
+          "doc_id": 46517055,
+          "sentence_id": 9,
+          "text": "Combining the effects of protease inhibitors with that of DNA-degrading agents could counter the deleterious proteolytic effects of NSPs in CF lung secretions.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:6": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:6",
+          "doc_id": 30041340,
+          "sentence_id": 6,
+          "text": "RESULTS RA sera reacted with a deiminated antigen of 11 KDa from activated neutrophils, recognised also by anti-H4 and antideiminated H4 antibodies.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:7": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:7",
+          "doc_id": 30041340,
+          "sentence_id": 7,
+          "text": "A similar reactivity was observed with NET proteins.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:8": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:8",
+          "doc_id": 30041340,
+          "sentence_id": 8,
+          "text": "The antigen from neutrophils or NETs was identified as citrullinated H4 by MALDI-TOF analysis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:9": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:9",
+          "doc_id": 30041340,
+          "sentence_id": 9,
+          "text": "By ELISA, RA sera bound in vitro citrullinated H4.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:10": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:10",
+          "doc_id": 30041340,
+          "sentence_id": 10,
+          "text": "Citrullinated H4 14-34 and 31-50 peptides detected antibodies in 67% and 63% of RA sera and in less than 5% of controls; antibody titre was correlated with anti-CCP2.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:11": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:11",
+          "doc_id": 30041340,
+          "sentence_id": 11,
+          "text": "CONCLUSIONS Citrullinated H4 from activated neutrophils and NETs is a target of antibodies in RA, and synthetic citrullinated H4-derived peptides are a new substrate for ACPA detection.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "30041340:12": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:12",
+          "doc_id": 30041340,
+          "sentence_id": 12,
+          "text": "As NETosis can generate antigens for ACPA, these data suggest a novel connection between innate and adaptive immunity in RA.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1049501:3": {
+          "node_id": "scifact_v1_2dad77882e:S:1049501:3",
+          "doc_id": 1049501,
+          "sentence_id": 3,
+          "text": "Extracellular release of oxidized mitochondrial DNA is proinflammatory in vitro, and when this DNA is injected into mice, it stimulates type I interferon (IFN) signaling through a pathway dependent on the DNA sensor STING.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1049501:4": {
+          "node_id": "scifact_v1_2dad77882e:S:1049501:4",
+          "doc_id": 1049501,
+          "sentence_id": 4,
+          "text": "Mitochondrial ROS are also necessary for spontaneous NETosis of low-density granulocytes from individuals with systemic lupus erythematosus.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:9": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:9",
+          "doc_id": 43054703,
+          "sentence_id": 9,
+          "text": "With time, the nuclear envelope ruptured, and DNA filled the cytoplasm presumably for later lytic NET production, but this was distinct from the vesicular release mechanism.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:10": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:10",
+          "doc_id": 43054703,
+          "sentence_id": 10,
+          "text": "Panton-Valentine leukocidin, autolysin, and a lipase were identified in supernatants with NET-inducing activity, but Panton-Valentine leukocidin was the dominant NET inducer.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:11": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:11",
+          "doc_id": 43054703,
+          "sentence_id": 11,
+          "text": "We describe a new mechanism of NET release that is very rapid and contributes to trapping and killing of S. aureus.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "43054703:3": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:3",
+          "doc_id": 43054703,
+          "sentence_id": 3,
+          "text": "The multilobular nucleus rapidly became rounded and condensed.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:3": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:3",
+          "doc_id": 30041340,
+          "sentence_id": 3,
+          "text": "METHODS Neutrophils from peripheral blood were stimulated with A23187 and acid treated; NETosis was induced by phorbol myristate acetate, and NET proteins were isolated.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:4": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:4",
+          "doc_id": 30041340,
+          "sentence_id": 4,
+          "text": "Sera were tested by immunoblot on acid extracted proteins from neutrophils and from NETs, and by ELISA on deiminated histone H4 or H4-derived peptides.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30041340:5": {
+          "node_id": "scifact_v1_2dad77882e:S:30041340:5",
+          "doc_id": 30041340,
+          "sentence_id": 5,
+          "text": "Bands reactive with RA sera were excised from gels, digested with trypsin and subjected to matrix-assisted laser desorption/ionisation time of flight (MALDI-TOF) analysis, before and after derivatisation to detect citrullinated peptides.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:4": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:4",
+          "doc_id": 43054703,
+          "sentence_id": 4,
+          "text": "During this process, we observed the separation of the inner and outer nuclear membranes and budding of vesicles, and the separated membranes and vesicles were filled with nuclear DNA.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:4": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:4",
+          "doc_id": 2236768,
+          "sentence_id": 4,
+          "text": "NET-releasing PMNs developed diffuse decondensed nuclei, ultimately becoming devoid of DNA.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:5": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:5",
+          "doc_id": 2236768,
+          "sentence_id": 5,
+          "text": "Cells with abnormal nuclei showed unusual crawling behavior highlighted by erratic pseudopods and hyperpolarization consistent with the nucleus being a fulcrum for crawling.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:6": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:6",
+          "doc_id": 2236768,
+          "sentence_id": 6,
+          "text": "A requirement for both Toll-like receptor 2 and complement-mediated opsonization tightly regulated NET release.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:7": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:7",
+          "doc_id": 2236768,
+          "sentence_id": 7,
+          "text": "Additionally, live human PMNs injected into mouse skin developed decondensed nuclei and formed NETS in vivo, and intact anuclear neutrophils were abundant in Gram-positive human abscesses.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:8": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:8",
+          "doc_id": 2236768,
+          "sentence_id": 8,
+          "text": "Therefore early in infection NETosis involves neutrophils that do not undergo lysis and retain the ability to multitask.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2236768:3": {
+          "node_id": "scifact_v1_2dad77882e:S:2236768:3",
+          "doc_id": 2236768,
+          "sentence_id": 3,
+          "text": "NETosis occurred during crawling, thereby casting large areas of NETs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1049501:5": {
+          "node_id": "scifact_v1_2dad77882e:S:1049501:5",
+          "doc_id": 1049501,
+          "sentence_id": 5,
+          "text": "This was also observed in individuals with chronic granulomatous disease, who lack NADPH oxidase activity but still develop autoimmunity and type I IFN signatures.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:5": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:5",
+          "doc_id": 43054703,
+          "sentence_id": 5,
+          "text": "The vesicles were extruded intact into the extracellular space where they ruptured, and the chromatin was released.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:6": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:6",
+          "doc_id": 43054703,
+          "sentence_id": 6,
+          "text": "This entire process occurred via a unique, very rapid (5-60 min), oxidant-independent mechanism.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:7": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:7",
+          "doc_id": 43054703,
+          "sentence_id": 7,
+          "text": "Mitochondrial DNA constituted very little if any of these NETs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43054703:8": {
+          "node_id": "scifact_v1_2dad77882e:S:43054703:8",
+          "doc_id": 43054703,
+          "sentence_id": 8,
+          "text": "They did have a limited amount of proteolytic activity and were able to kill S. aureus.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "29399239:4": {
+          "node_id": "scifact_v1_2dad77882e:S:29399239:4",
+          "doc_id": 29399239,
+          "sentence_id": 4,
+          "text": "Here we review our understanding of how NETs are made, their function in infections and as danger signals, and their emerging importance in autoimmunity and coagulation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1049501:6": {
+          "node_id": "scifact_v1_2dad77882e:S:1049501:6",
+          "doc_id": 1049501,
+          "sentence_id": 6,
+          "text": "Mitochondrial ROS inhibition in vivo reduces disease severity and type I IFN responses in a mouse model of lupus.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1049501:7": {
+          "node_id": "scifact_v1_2dad77882e:S:1049501:7",
+          "doc_id": 1049501,
+          "sentence_id": 7,
+          "text": "Together, these findings highlight a role for mitochondria in the generation not only of NETs but also of pro-inflammatory oxidized mitochondrial DNA in autoimmune diseases.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "17967608:7": {
+          "node_id": "scifact_v1_2dad77882e:S:17967608:7",
+          "doc_id": 17967608,
+          "sentence_id": 7,
+          "text": "Our results define a role for histone hypercitrullination in innate immunity during bacterial infection.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "17741440/f2": {
+          "doc_id": 17741440,
+          "statement": "ANCA-stimulated neutrophils release chromatin fibers, so-called neutrophil extracellular traps.",
+          "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "ANCA-stimulated neutrophils",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ACTIVATION",
+                "aspect": null,
+                "state_text": "ANCA-stimulated"
+              }
+            ]
+          },
+          "object": {
+            "text": "chromatin fibers, so-called neutrophil extracellular traps",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_97426896985907da7877c30b",
+            "entity_19ae4f665b3cae5ec03506aa"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "17741440:1"
+          ]
+        },
+        "9878167/f11": {
+          "doc_id": 9878167,
+          "statement": "Mitochondrial DNA release by neutrophils and NET formation do not limit the lifespan of these cells.",
+          "relation_category": "EFFECT",
+          "direction": "DECREASE",
+          "polarity": "NEGATED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "mitochondrial DNA release by neutrophils and NET formation",
+            "combination": "ALL_OF",
+            "states": []
+          },
+          "object": {
+            "text": "neutrophil lifespan",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B4",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_9e7e504393b54bacc80179b3",
+            "entity_3122e91cd348519daaa012e8",
+            "entity_94ddd9da6976dc419ef5719d",
+            "entity_cc5ff3327ee323fa3b25574d"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "9878167:6"
+          ]
+        },
+        "29399239/f2": {
+          "doc_id": 29399239,
+          "statement": "White blood cells called neutrophils release NETs.",
+          "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "white blood cells called neutrophils",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "NETs",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B7",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_19ae4f665b3cae5ec03506aa",
+            "entity_cfc78c3f001275c042f0e60d"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "29399239:0",
+            "29399239:1"
+          ]
+        },
+        "1049501/f1": {
+          "doc_id": 1049501,
+          "statement": "Neutrophil extracellular traps are implicated in autoimmunity.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "Neutrophil extracellular traps",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "autoimmunity",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B9",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_ed242d9cb0ce7e03730e38c2",
+            "entity_d38556ecd265fc95d18a0023"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "1049501:0"
+          ]
+        },
+        "46517055/f7": {
+          "doc_id": 46517055,
+          "statement": "Purified blood neutrophils secrete NETs when stimulated by the opportunistic CF bacteria Pseudomonas aeruginosa and Staphylococcus aureus.",
+          "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "bacterially stimulated purified blood neutrophils",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "purified blood neutrophils stimulated by Pseudomonas aeruginosa and Staphylococcus aureus"
+              }
+            ]
+          },
+          "object": {
+            "text": "NETs",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B14",
+          "comparison_ref": "C5",
+          "entity_ids": [
+            "entity_fca4a7e3e4126fe4e9d7c2a8",
+            "entity_ff7c3a7af1029b2b289972c8",
+            "entity_19ae4f665b3cae5ec03506aa",
+            "entity_85c01c0def3e0ccf5d5f0a67"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "46517055:5"
+          ]
+        },
+        "43054703/f1": {
+          "doc_id": 43054703,
+          "statement": "Neutrophil extracellular traps are webs of DNA covered with antimicrobial molecules and constitute a killing mechanism in innate immune defense.",
+          "relation_category": "COMPOSITION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "Neutrophil extracellular traps",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "webs of DNA covered with antimicrobial molecules",
+            "combination": "ALL_OF",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "webs of DNA"
+              },
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "covering the DNA webs"
+              }
+            ]
+          },
+          "condition_ref": "B19",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_178a9bc754cd798ad85ed72c",
+            "entity_b836bc4004dfafde8593d7a8",
+            "entity_27e80de5e6721f9b66705c94"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "43054703:0"
+          ]
+        },
+        "17967608/f3": {
+          "doc_id": 17967608,
+          "statement": "Unlike PAD4(+/+) neutrophils, PAD4(-/-) neutrophils cannot form NETs after stimulation with chemokines.",
+          "relation_category": "CAPABILITY",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "NEGATED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "PAD4(-/-) neutrophils",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "KNOCKOUT",
+                "aspect": null,
+                "state_text": "PAD4(-/-) neutrophils"
+              }
+            ]
+          },
+          "object": {
+            "text": "NET formation after stimulation with chemokines",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B22",
+          "comparison_ref": "C7",
+          "entity_ids": [
+            "entity_ed7f6a08260c2f31a75e474a",
+            "entity_8e093185e46ebf6fd7fbd778",
+            "entity_43b1539552d6a15d3629cb75",
+            "entity_15175b52aeef86654313b58c",
+            "entity_7da9c624eb43d6f10d189976"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "17967608:3",
+            "17967608:4"
+          ]
+        },
+        "2236768/f1": {
+          "doc_id": 2236768,
+          "statement": "Neutrophils release neutrophil extracellular traps as they die in vitro, in a process requiring hours.",
+          "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "Dying neutrophils",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "dying"
+              }
+            ]
+          },
+          "object": {
+            "text": "Neutrophil extracellular trap release",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B26",
+          "comparison_ref": "C9",
+          "entity_ids": [
+            "entity_19ae4f665b3cae5ec03506aa",
+            "entity_0e8c5785b0614b0cdbfa66ff"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "2236768:0"
+          ]
+        },
+        "36089763/f2": {
+          "doc_id": 36089763,
+          "statement": "Activated neutrophils form extracellular fibres termed neutrophil extracellular traps.",
+          "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "activated neutrophils",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "activated neutrophils"
+              }
+            ]
+          },
+          "object": {
+            "text": "extracellular fibres (neutrophil extracellular traps)",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "formation",
+                "state_text": "extracellular fibres"
+              }
+            ]
+          },
+          "condition_ref": "B30",
+          "comparison_ref": "C10",
+          "entity_ids": [
+            "entity_30f484d690e631c382fd42a0",
+            "entity_a6eb1cb3228b9a215a88baae"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "36089763:1",
+            "36089763:2"
+          ]
+        },
+        "30041340/f2": {
+          "doc_id": 30041340,
+          "statement": "Histone deimination contributes to antimicrobial response, allowing the formation of neutrophil extracellular traps.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "Histone deimination",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "antimicrobial response",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B31",
+          "comparison_ref": "C11",
+          "entity_ids": [
+            "entity_19ae4f665b3cae5ec03506aa",
+            "entity_bf86bca28c3229a1ae05bd0b",
+            "entity_b1da6774b0e410a1e8a2c1da"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "30041340:0"
+          ]
+        },
+        "17741440/f3": {
+          "doc_id": 17741440,
+          "statement": "Neutrophil extracellular traps released by ANCA-stimulated neutrophils contain the targeted autoantigens proteinase-3 and myeloperoxidase.",
+          "relation_category": "COMPOSITION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "neutrophil extracellular traps released by ANCA-stimulated neutrophils",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "composition",
+                "state_text": "released by ANCA-stimulated neutrophils"
+              }
+            ]
+          },
+          "object": {
+            "text": "the targeted autoantigens proteinase-3 and myeloperoxidase",
+            "combination": "ALL_OF",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "targeted autoantigen"
+              },
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "targeted autoantigen"
+              }
+            ]
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_19ae4f665b3cae5ec03506aa",
+            "entity_044032a20b5ca02c22bf4d34",
+            "entity_d53321282c99b2c889c7a35c",
+            "entity_97426896985907da7877c30b"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "17741440:1"
+          ]
+        },
+        "9878167/f8": {
+          "doc_id": 9878167,
+          "statement": "Resting neutrophils did not generate NETs.",
+          "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "NEGATED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "resting neutrophils",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "resting"
+              }
+            ]
+          },
+          "object": {
+            "text": "NET generation",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B5",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_94ddd9da6976dc419ef5719d",
+            "entity_9e7e504393b54bacc80179b3"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "9878167:5"
+          ]
+        },
+        "29399239/f3": {
+          "doc_id": 29399239,
+          "statement": "NETs are released by neutrophils to control microbial infections, maybe as a last resort.",
+          "relation_category": "CAPABILITY",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "NETs released by neutrophils",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "microbial infections",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B8",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_ba08c91ad0af76814411edce",
+            "entity_19ae4f665b3cae5ec03506aa",
+            "entity_cfc78c3f001275c042f0e60d"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "29399239:0",
+            "29399239:1"
+          ]
+        }
+      },
+      "entities": {
+        "entity_97426896985907da7877c30b": {
+          "name": "neutrophils",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_19ae4f665b3cae5ec03506aa": {
+          "name": "neutrophil extracellular traps",
+          "type": "MATERIAL",
+          "taxon": null
+        },
+        "entity_9e7e504393b54bacc80179b3": {
+          "name": "neutrophils",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_3122e91cd348519daaa012e8": {
+          "name": "mitochondrial DNA",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_94ddd9da6976dc419ef5719d": {
+          "name": "Neutrophil extracellular traps",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_cc5ff3327ee323fa3b25574d": {
+          "name": "lifespan",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_cfc78c3f001275c042f0e60d": {
+          "name": "neutrophils",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_ed242d9cb0ce7e03730e38c2": {
+          "name": "Neutrophil extracellular traps",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_d38556ecd265fc95d18a0023": {
+          "name": "autoimmunity",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_fca4a7e3e4126fe4e9d7c2a8": {
+          "name": "Pseudomonas aeruginosa",
+          "type": "ORGANISM",
+          "taxon": "pseudomonas aeruginosa"
+        },
+        "entity_ff7c3a7af1029b2b289972c8": {
+          "name": "neutrophils",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_85c01c0def3e0ccf5d5f0a67": {
+          "name": "Staphylococcus aureus",
+          "type": "ORGANISM",
+          "taxon": "staphylococcus aureus"
+        },
+        "entity_178a9bc754cd798ad85ed72c": {
+          "name": "Neutrophil extracellular traps",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_b836bc4004dfafde8593d7a8": {
+          "name": "DNA",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_27e80de5e6721f9b66705c94": {
+          "name": "antimicrobial molecules",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_ed7f6a08260c2f31a75e474a": {
+          "name": "chemokines",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_8e093185e46ebf6fd7fbd778": {
+          "name": "peptidylarginine deiminase 4",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_43b1539552d6a15d3629cb75": {
+          "name": "neutrophil extracellular traps",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_15175b52aeef86654313b58c": {
+          "name": "mice",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_7da9c624eb43d6f10d189976": {
+          "name": "Neutrophils",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_0e8c5785b0614b0cdbfa66ff": {
+          "name": "neutrophils",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_30f484d690e631c382fd42a0": {
+          "name": "Neutrophils",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_a6eb1cb3228b9a215a88baae": {
+          "name": "neutrophil extracellular traps",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_bf86bca28c3229a1ae05bd0b": {
+          "name": "antimicrobial response",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_b1da6774b0e410a1e8a2c1da": {
+          "name": "Histone deimination",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_044032a20b5ca02c22bf4d34": {
+          "name": "proteinase-3",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_d53321282c99b2c889c7a35c": {
+          "name": "myeloperoxidase",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_ba08c91ad0af76814411edce": {
+          "name": "microbial infections",
+          "type": "DISEASE",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 17741440,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "neutrophils"
+                ],
+                "text": "ANCA-stimulated neutrophils"
+              }
+            ]
+          }
+        },
+        "B4": {
+          "doc_id": 9878167,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "neutrophils"
+                ],
+                "text": "neutrophils"
+              }
+            ]
+          }
+        },
+        "B7": {
+          "doc_id": 29399239,
+          "value": {}
+        },
+        "B9": {
+          "doc_id": 1049501,
+          "value": {}
+        },
+        "B14": {
+          "doc_id": 46517055,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "Pseudomonas aeruginosa"
+                ],
+                "role": "PATHOGEN",
+                "species_text": "Pseudomonas aeruginosa"
+              },
+              {
+                "entity_names": [
+                  "Staphylococcus aureus"
+                ],
+                "role": "PATHOGEN",
+                "species_text": "Staphylococcus aureus"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "neutrophils"
+                ],
+                "text": "Purified blood neutrophils"
+              }
+            ],
+            "other": [
+              {
+                "entity_names": [
+                  "Pseudomonas aeruginosa",
+                  "Staphylococcus aureus"
+                ],
+                "text": "stimulated by the opportunistic CF bacteria Pseudomonas aeruginosa and Staphylococcus aureus"
+              }
+            ],
+            "setting": "IN_VITRO"
+          }
+        },
+        "B19": {
+          "doc_id": 43054703,
+          "value": {}
+        },
+        "B22": {
+          "doc_id": 17967608,
+          "value": {
+            "administration": [
+              {
+                "entity_name": "chemokines"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mice"
+                ],
+                "role": "CELL_OR_TISSUE_SOURCE",
+                "species_text": "mice",
+                "strain_or_genotype_text": "PAD4(-/-)"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "Neutrophils"
+                ],
+                "text": "PAD4(-/-) neutrophils"
+              }
+            ],
+            "environment": [
+              {
+                "entity_names": [
+                  "chemokines"
+                ],
+                "text": "stimulation with chemokines"
+              }
+            ]
+          }
+        },
+        "B26": {
+          "doc_id": 2236768,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "neutrophils"
+                ],
+                "text": "neutrophils"
+              }
+            ],
+            "setting": "IN_VITRO",
+            "timing": [
+              {
+                "kind": "OTHER",
+                "text": "a process requiring hours"
+              }
+            ]
+          }
+        },
+        "B30": {
+          "doc_id": 36089763,
+          "value": {}
+        },
+        "B31": {
+          "doc_id": 30041340,
+          "value": {}
+        },
+        "B5": {
+          "doc_id": 9878167,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "neutrophils"
+                ],
+                "text": "resting neutrophils"
+              }
+            ]
+          }
+        },
+        "B8": {
+          "doc_id": 29399239,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "neutrophils"
+                ],
+                "text": "white blood cells called neutrophils"
+              }
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 17741440,
+          "value": {}
+        },
+        "C2": {
+          "doc_id": 9878167,
+          "value": {}
+        },
+        "C3": {
+          "doc_id": 29399239,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 1049501,
+          "value": {}
+        },
+        "C5": {
+          "doc_id": 46517055,
+          "value": {}
+        },
+        "C6": {
+          "doc_id": 43054703,
+          "value": {}
+        },
+        "C7": {
+          "doc_id": 17967608,
+          "value": {
+            "kind": "BETWEEN_GROUPS",
+            "reference_entity_names": [
+              "peptidylarginine deiminase 4",
+              "Neutrophils"
+            ],
+            "reference_text": "PAD4(+/+) neutrophils"
+          }
+        },
+        "C9": {
+          "doc_id": 2236768,
+          "value": {}
+        },
+        "C10": {
+          "doc_id": 36089763,
+          "value": {}
+        },
+        "C11": {
+          "doc_id": 30041340,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47921,
+      "candidate_sentences": 83,
+      "final_sentences": 83,
+      "findings_in_context": 13,
+      "candidate_blocks": 60,
+      "accepted_seeds": 30,
+      "budget_rejected_blocks": 0,
+      "dropped_blocks": [],
+      "metadata_dropped": [
+        "1049501/f2",
+        "46517055/f12",
+        "43054703/f10",
+        "17967608/f1",
+        "2236768/f2",
+        "36089763/f4",
+        "30041340/f6"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 726,
+  "model_review": {
+    "claim_id": 726,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关的两组替代证据。f10明确记录在单核细胞增生李斯特菌急性感染或硕大利什曼原虫慢性感染引发的炎症条件下，小鼠未成熟Ly-6C(high)单核细胞显著增加；f11明确记录急性腹膜炎症优先募集Ly-6C(med-high)单核细胞，保留了募集偏向及具体亚群。f12还保留了各亚群在成熟阶段和炎症部位募集能力方面不同的总结。原文并未直接测定Ly6C hi与Ly6C lo的整体炎症效能，标注也未将这些募集和数量变化证据夸大为直接功能比较，因此不影响证据覆盖完整性的判断。",
+    "finding_refs": [
+      {
+        "doc_id": 36444198,
+        "finding_id": "f10"
+      },
+      {
+        "doc_id": 36444198,
+        "finding_id": "f11"
+      },
+      {
+        "doc_id": 36444198,
+        "finding_id": "f12"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "在李斯特菌急性感染或硕大利什曼原虫慢性感染引起的炎症条件下，小鼠未成熟Ly-6C(high)单核细胞显著增加。",
+      "上述增加类似于粒细胞的炎症性左移。",
+      "急性腹膜炎症优先募集Ly-6C(med-high)单核细胞。",
+      "小鼠血液单核细胞亚群在成熟阶段及被募集至炎症部位的能力方面存在差异。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 36444198,
+      "gold_groups": [
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f10",
+        "f11",
+        "f12"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 8529,
+    "completion_tokens": 431,
+    "total_tokens": 8960
+  },
+  "api_seconds": 6.141,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,1 @@
+{"total_claims": 20, "evidence_claims": 16, "noinfo_claims": 4, "paper_hit_at_1": 8, "paper_hit_at_5": 13, "paper_hit_at_10": 14, "finding_evidence_claim_hits": 14, "finding_evidence_complete_claims": 12, "gold_sentence_count": 31, "finding_gold_sentences_hit": 23, "api_calls": 0}

@@ -1,0 +1,1865 @@
+{
+  "claim": "Walking in traffic areas in London improves lung function in elderly adults.",
+  "papers": [
+    {
+      "doc_id": 21003930,
+      "title": "Respiratory and cardiovascular responses to walking down a traffic-polluted road compared with walking in a traffic-free area in participants aged 60 years and older with chronic lung or heart disease and age-matched healthy controls: a randomised, crossover study",
+      "rank": 1
+    },
+    {
+      "doc_id": 53779698,
+      "title": "Exercise as a therapeutic approach to improve blood pressure in patients with peripheral arterial disease: current literature and future directions.",
+      "rank": 2
+    },
+    {
+      "doc_id": 8529693,
+      "title": "Maternal and child undernutrition: consequences for adult health and human capital",
+      "rank": 3
+    },
+    {
+      "doc_id": 1800734,
+      "title": "CXCR2 mediates NADPH oxidase–independent neutrophil extracellular trap formation in cystic fibrosis airway inflammation",
+      "rank": 4
+    },
+    {
+      "doc_id": 42387637,
+      "title": "Rapid DNA methylation changes after exposure to traffic particles.",
+      "rank": 5
+    },
+    {
+      "doc_id": 12145359,
+      "title": "Relationship between reduced forced expiratory volume in one second and the risk of lung cancer: a systematic review and meta-analysis.",
+      "rank": 6
+    },
+    {
+      "doc_id": 2248870,
+      "title": "Lung dendritic cells imprint T cell lung homing and promote lung immunity through the chemokine receptor CCR4",
+      "rank": 7
+    },
+    {
+      "doc_id": 2266471,
+      "title": "MicroRNA-21 is Induced by Rapamycin in a Model of Tuberous Sclerosis (TSC) and Lymphangioleiomyomatosis (LAM)",
+      "rank": 8
+    },
+    {
+      "doc_id": 13791788,
+      "title": "The genetics of Mexico recapitulates Native American substructure and affects biomedical traits",
+      "rank": 9
+    },
+    {
+      "doc_id": 12205576,
+      "title": "Physical activity at 36 years: patterns and childhood predictors in a longitudinal study.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "21003930:0": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:0",
+      "doc_id": 21003930,
+      "sentence_id": 0,
+      "text": "BACKGROUND Long-term exposure to pollution can lead to an increase in the rate of decline of lung function, especially in older individuals and in those with chronic obstructive pulmonary disease (COPD), whereas shorter-term exposure at higher pollution levels has been implicated in causing excess deaths from ischaemic heart disease and exacerbations of COPD.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:1": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:1",
+      "doc_id": 21003930,
+      "sentence_id": 1,
+      "text": "We aimed to assess the effects on respiratory and cardiovascular responses of walking down a busy street with high levels of pollution compared with walking in a traffic-free area with lower pollution levels in older adults.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:2": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:2",
+      "doc_id": 21003930,
+      "sentence_id": 2,
+      "text": "METHODS In this randomised, crossover study, we recruited men and women aged 60 years and older with angiographically proven stable ischaemic heart disease or stage 2 Global initiative for Obstructive Lung Disease (GOLD) COPD who had been clinically stable for 6 months, and age-matched healthy volunteers.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:3": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:3",
+      "doc_id": 21003930,
+      "sentence_id": 3,
+      "text": "Individuals with ischaemic heart disease or COPD were recruited from existing databases or outpatient respiratory and cardiology clinics at the Royal Brompton & Harefield NHS Foundation Trust and age-matched healthy volunteers using advertising and existing databases.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "53779698:0": {
+      "node_id": "scifact_v1_2dad77882e:S:53779698:0",
+      "doc_id": 53779698,
+      "sentence_id": 0,
+      "text": "INTRODUCTION Patients with symptomatic peripheral artery disease (PAD) exhibit reduced functional capacity and increased mortality due to cardiovascular disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "53779698:1": {
+      "node_id": "scifact_v1_2dad77882e:S:53779698:1",
+      "doc_id": 53779698,
+      "sentence_id": 1,
+      "text": "Although exercise has been a cornerstone for clinical treatment to improve walking capacity in patients with symptomatic PAD, its effects on cardiovascular parameters have been poorly explored.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "53779698:2": {
+      "node_id": "scifact_v1_2dad77882e:S:53779698:2",
+      "doc_id": 53779698,
+      "sentence_id": 2,
+      "text": "Areas covered: This review examines the role of exercise in improving blood pressure in patients with symptomatic PAD and summarizes the current evidence on the acute (single bout of exercise) and chronic effects of walking and resistance exercise on blood pressure and its determinants.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "53779698/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "53779698:3": {
+      "node_id": "scifact_v1_2dad77882e:S:53779698:3",
+      "doc_id": 53779698,
+      "sentence_id": 3,
+      "text": "Expert commentary: In patients with symptomatic PAD, exercise promotes acute and chronic reductions in blood pressure.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "53779698/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:6": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:6",
+      "doc_id": 8529693,
+      "sentence_id": 6,
+      "text": "In our new analyses and in published work, lower birthweight and undernutrition in childhood were risk factors for high glucose concentrations, blood pressure, and harmful lipid profiles once adult body-mass index and height were adjusted for, suggesting that rapid postnatal weight gain--especially after infancy--is linked to these conditions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:7": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:7",
+      "doc_id": 8529693,
+      "sentence_id": 7,
+      "text": "The review of published works indicates that there is insufficient information about long-term changes in immune function, blood lipids, or osteoporosis indicators.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:8": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:8",
+      "doc_id": 8529693,
+      "sentence_id": 8,
+      "text": "Birthweight is positively associated with lung function and with the incidence of some cancers, and undernutrition could be associated with mental illness.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "8529693/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "8529693:9": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:9",
+      "doc_id": 8529693,
+      "sentence_id": 9,
+      "text": "We noted that height-for-age at 2 years was the best predictor of human capital and that undernutrition is associated with lower human capital.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:10": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:10",
+      "doc_id": 8529693,
+      "sentence_id": 10,
+      "text": "We conclude that damage suffered in early life leads to permanent impairment, and might also affect future generations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1800734:5": {
+      "node_id": "scifact_v1_2dad77882e:S:1800734:5",
+      "doc_id": 1800734,
+      "sentence_id": 5,
+      "text": "We show the pathophysiological relevance of this mechanism in cystic fibrosis lung disease, characterized by chronic neutrophilic inflammation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1800734/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1800734:6": {
+      "node_id": "scifact_v1_2dad77882e:S:1800734:6",
+      "doc_id": 1800734,
+      "sentence_id": 6,
+      "text": "We found abundant NETs in airway fluids of individuals with cystic fibrosis and mouse cystic fibrosis lung disease, and NET amounts correlated with impaired obstructive lung function.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1800734:7": {
+      "node_id": "scifact_v1_2dad77882e:S:1800734:7",
+      "doc_id": 1800734,
+      "sentence_id": 7,
+      "text": "Pulmonary blockade of CXCR2 by intra-airway delivery of small-molecule antagonists inhibited NET formation and improved lung function in vivo without affecting neutrophil recruitment, proteolytic activity or antibacterial host defense.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1800734/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1800734:8": {
+      "node_id": "scifact_v1_2dad77882e:S:1800734:8",
+      "doc_id": 1800734,
+      "sentence_id": 8,
+      "text": "These studies establish CXCR2 as a receptor mediating NADPH oxidase–independent NET formation and provide evidence that this GPCR pathway is operative and druggable in cystic fibrosis lung disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:9": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:9",
+      "doc_id": 42387637,
+      "sentence_id": 9,
+      "text": "In two-pollutant models, only black carbon, a tracer of traffic particles, was significantly associated with LINE-1 methylation (beta = -0.09; 95% CI, -0.17 to -0.01; P = 0.03).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "42387637/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:10": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:10",
+      "doc_id": 42387637,
+      "sentence_id": 10,
+      "text": "No association was found with Alu methylation (P > 0.12).   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "42387637/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:11": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:11",
+      "doc_id": 42387637,
+      "sentence_id": 11,
+      "text": "CONCLUSIONS We found decreased repeated-element methylation after exposure to traffic particles.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "42387637/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:12": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:12",
+      "doc_id": 42387637,
+      "sentence_id": 12,
+      "text": "Whether decreased methylation mediates exposure-related health effects remains to be determined.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "42387637/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:0": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:0",
+      "doc_id": 12145359,
+      "sentence_id": 0,
+      "text": "BACKGROUND Individuals with severely impaired lung function have an increased risk of lung cancer.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12145359/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "12145359:1": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:1",
+      "doc_id": 12145359,
+      "sentence_id": 1,
+      "text": "Whether milder reductions in forced expiratory volume in 1 second (FEV(1)) also increase the risk of lung cancer is controversial.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:2": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:2",
+      "doc_id": 12145359,
+      "sentence_id": 2,
+      "text": "Moreover, there is little consensus on whether men and women have similar risks for lung cancer for similar decreases in FEV(1).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2248870:2": {
+      "node_id": "scifact_v1_2dad77882e:S:2248870:2",
+      "doc_id": 2248870,
+      "sentence_id": 2,
+      "text": "Consequently, lung DC-imprinted T cells protect against influenza more effectively than do gut and skin DC-imprinted T cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2248870:3": {
+      "node_id": "scifact_v1_2dad77882e:S:2248870:3",
+      "doc_id": 2248870,
+      "sentence_id": 3,
+      "text": "Lung DCs imprint the expression of CCR4 on T cells, and CCR4 contributes to T cell lung imprinting.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2248870:4": {
+      "node_id": "scifact_v1_2dad77882e:S:2248870:4",
+      "doc_id": 2248870,
+      "sentence_id": 4,
+      "text": "Lung DC-activated, CCR4-deficient T cells fail to traffic into the lung as efficiently and to protect against influenza as effectively as lung DC-activated, CCR4-sufficient T cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2248870/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2248870:5": {
+      "node_id": "scifact_v1_2dad77882e:S:2248870:5",
+      "doc_id": 2248870,
+      "sentence_id": 5,
+      "text": "Thus, lung DCs imprint T cell lung homing and promote lung immunity in part through CCR4.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2266471:1": {
+      "node_id": "scifact_v1_2dad77882e:S:2266471:1",
+      "doc_id": 2266471,
+      "sentence_id": 1,
+      "text": "Women with LAM can also develop renal angiomyolipomas.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2266471:2": {
+      "node_id": "scifact_v1_2dad77882e:S:2266471:2",
+      "doc_id": 2266471,
+      "sentence_id": 2,
+      "text": "LAM is caused by mutations in the tuberous sclerosis complex genes (TSC1 or TSC2), resulting in hyperactive mammalian Target of Rapamycin (mTOR) signaling.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2266471:3": {
+      "node_id": "scifact_v1_2dad77882e:S:2266471:3",
+      "doc_id": 2266471,
+      "sentence_id": 3,
+      "text": "The mTOR inhibitor, Rapamycin, stabilizes lung function in LAM and decreases the volume of renal angiomyolipomas, but lung function declines and angiomyolipomas regrow when treatment is discontinued, suggesting that factors induced by mTORC1 inhibition may promote the survival of TSC2-deficient cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2266471/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "2266471:4": {
+      "node_id": "scifact_v1_2dad77882e:S:2266471:4",
+      "doc_id": 2266471,
+      "sentence_id": 4,
+      "text": "Whether microRNA (miRNA, miR) signaling is involved in the response of LAM to mTORC1 inhibition is unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2266471:5": {
+      "node_id": "scifact_v1_2dad77882e:S:2266471:5",
+      "doc_id": 2266471,
+      "sentence_id": 5,
+      "text": "We identified Rapamycin-dependent miRNA in LAM patient angiomyolipoma-derived cells using two separate screens.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791788:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13791788:3",
+      "doc_id": 13791788,
+      "sentence_id": 3,
+      "text": "Some groups were as differentiated as Europeans are from East Asians.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791788:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13791788:4",
+      "doc_id": 13791788,
+      "sentence_id": 4,
+      "text": "Pre-Columbian genetic substructure is recapitulated in the indigenous ancestry of admixed mestizo individuals across the country.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791788:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13791788:5",
+      "doc_id": 13791788,
+      "sentence_id": 5,
+      "text": "Furthermore, two independently phenotyped cohorts of Mexicans and Mexican Americans showed a significant association between subcontinental ancestry and lung function.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791788:6": {
+      "node_id": "scifact_v1_2dad77882e:S:13791788:6",
+      "doc_id": 13791788,
+      "sentence_id": 6,
+      "text": "Thus, accounting for fine-scale ancestry patterns is critical for medical and population genetic studies within Mexico, in Mexican-descent populations, and likely in many other populations worldwide.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12205576:4": {
+      "node_id": "scifact_v1_2dad77882e:S:12205576:4",
+      "doc_id": 12205576,
+      "sentence_id": 4,
+      "text": "SUBJECTS A stratified sample of about 3500 men and women was studied regularly from birth until 43 years.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12205576:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12205576:5",
+      "doc_id": 12205576,
+      "sentence_id": 5,
+      "text": "MEASUREMENTS AND MAIN RESULTS More men than women reported high rates of sports and recreational activities, gardening, and do-it-yourself.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12205576:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12205576:6",
+      "doc_id": 12205576,
+      "sentence_id": 6,
+      "text": "In contrast women reported higher rates of bicycling and walking.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12205576:7": {
+      "node_id": "scifact_v1_2dad77882e:S:12205576:7",
+      "doc_id": 12205576,
+      "sentence_id": 7,
+      "text": "Higher levels of education were associated with frequent participation in sports.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12205576:8": {
+      "node_id": "scifact_v1_2dad77882e:S:12205576:8",
+      "doc_id": 12205576,
+      "sentence_id": 8,
+      "text": "Individuals often engaged in one type of activity without necessarily engaging in other types.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:13": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:13",
+      "doc_id": 21003930,
+      "sentence_id": 13,
+      "text": "In participants with COPD, a reduction in FEV1 and FVC, and an increase in R5-20 were associated with an increase in during-walk exposure to NO2, ultrafine particles and PM2.5, and an increase in PWV and augmentation index with NO2 and ultrafine particles.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:14": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:14",
+      "doc_id": 21003930,
+      "sentence_id": 14,
+      "text": "In healthy volunteers, PWV and augmentation index were associated both with black carbon and ultrafine particles.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:15": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:15",
+      "doc_id": 21003930,
+      "sentence_id": 15,
+      "text": "INTERPRETATION Short-term exposure to traffic pollution prevents the beneficial cardiopulmonary effects of walking in people with COPD, ischaemic heart disease, and those free from chronic cardiopulmonary diseases.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "21003930/f18": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "21003930:16": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:16",
+      "doc_id": 21003930,
+      "sentence_id": 16,
+      "text": "Medication use might reduce the adverse effects of air pollution in individuals with ischaemic heart disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:17": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:17",
+      "doc_id": 21003930,
+      "sentence_id": 17,
+      "text": "Policies should aim to control ambient levels of air pollution along busy streets in view of these negative health effects.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:9": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:9",
+      "doc_id": 21003930,
+      "sentence_id": 9,
+      "text": "Concentrations of black carbon, NO2, PM10, PM2.5, and ultrafine particles were higher on Oxford Street than in Hyde Park.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:10": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:10",
+      "doc_id": 21003930,
+      "sentence_id": 10,
+      "text": "Participants with COPD reported more cough (odds ratio [OR] 1·95, 95% CI 0·96-3·95; p<0·1), sputum (3·15, 1·39-7·13; p<0·05), shortness of breath (1·86, 0·97-3·57; p<0·1), and wheeze (4·00, 1·52-10·50; p<0·05) after walking down Oxford Street compared with Hyde Park.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:11": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:11",
+      "doc_id": 21003930,
+      "sentence_id": 11,
+      "text": "In all participants, irrespective of their disease status, walking in Hyde Park led to an increase in lung function (forced expiratory volume in the first second [FEV1] and forced vital capacity [FVC]) and a decrease in pulse wave velocity (PWV) and augmentation index up to 26 h after the walk.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "21003930:12": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:12",
+      "doc_id": 21003930,
+      "sentence_id": 12,
+      "text": "By contrast, these beneficial responses were attenuated after walking on Oxford Street.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:4": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:4",
+      "doc_id": 21003930,
+      "sentence_id": 4,
+      "text": "All participants had abstained from smoking for at least 12 months and medications were taken as recommended by participants' doctors during the study.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:5": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:5",
+      "doc_id": 21003930,
+      "sentence_id": 5,
+      "text": "Participants were randomly assigned by drawing numbered disks at random from a bag to do a 2 h walk either along a commercial street in London (Oxford Street) or in an urban park (Hyde Park).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:6": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:6",
+      "doc_id": 21003930,
+      "sentence_id": 6,
+      "text": "Baseline measurements of participants were taken before the walk in the hospital laboratory.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:7": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:7",
+      "doc_id": 21003930,
+      "sentence_id": 7,
+      "text": "During each walk session, black carbon, particulate matter (PM) concentrations, ultrafine particles, and nitrogen dioxide (NO2) concentrations were measured.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2248870:0": {
+      "node_id": "scifact_v1_2dad77882e:S:2248870:0",
+      "doc_id": 2248870,
+      "sentence_id": 0,
+      "text": "T cell trafficking into the lung is critical for lung immunity, but the mechanisms that mediate T cell lung homing are not well understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2248870:1": {
+      "node_id": "scifact_v1_2dad77882e:S:2248870:1",
+      "doc_id": 2248870,
+      "sentence_id": 1,
+      "text": "Here, we show that lung dendritic cells (DCs) imprint T cell lung homing, as lung DC-activated T cells traffic more efficiently into the lung in response to inhaled antigen and at homeostasis compared with T cells activated by DCs from other tissues.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "53779698:4": {
+      "node_id": "scifact_v1_2dad77882e:S:53779698:4",
+      "doc_id": 53779698,
+      "sentence_id": 4,
+      "text": "These effects were observed particularly after walking and resistance exercise.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "53779698/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "53779698:5": {
+      "node_id": "scifact_v1_2dad77882e:S:53779698:5",
+      "doc_id": 53779698,
+      "sentence_id": 5,
+      "text": "Future studies are necessary to investigate the effects of other exercise modalities, especially non-painful exercises, on cardiovascular function in patients with symptomatic PAD.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21003930:8": {
+      "node_id": "scifact_v1_2dad77882e:S:21003930:8",
+      "doc_id": 21003930,
+      "sentence_id": 8,
+      "text": "FINDINGS Between October, 2012, and June, 2014, we screened 135 participants, of whom 40 healthy volunteers, 40 individuals with COPD, and 39 with ischaemic heart disease were recruited.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:8": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:8",
+      "doc_id": 12145359,
+      "sentence_id": 8,
+      "text": "Compared with the highest quintile of FEV1 (> 100% of predicted), the lowest quintile of FEV1 (< approximately 70% of predicted) was associated with a 2.23 fold (95% confidence interval (CI) 1.73 to 2.86) increase in the risk for lung cancer in men and a 3.97 fold increase in women (95% CI 1.93 to 8.25).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:9": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:9",
+      "doc_id": 12145359,
+      "sentence_id": 9,
+      "text": "Even relatively small decrements in FEV1 ( approximately 90% of predicted) increased the risk for lung cancer by 30% in men (95% CI 1.05 to 1.62) and 2.64 fold in women (95% CI 1.30 to 5.31).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:10": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:10",
+      "doc_id": 12145359,
+      "sentence_id": 10,
+      "text": "CONCLUSION Reduced FEV1 is strongly associated with lung cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:11": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:11",
+      "doc_id": 12145359,
+      "sentence_id": 11,
+      "text": "Even a relatively modest reduction in FEV1 is a significant predictor of lung cancer, especially among women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1800734:4": {
+      "node_id": "scifact_v1_2dad77882e:S:1800734:4",
+      "doc_id": 1800734,
+      "sentence_id": 4,
+      "text": "Downstream analyses showed that CXCR2-mediated NET formation was independent of NADPH oxidase and involved Src family kinases.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:7": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:7",
+      "doc_id": 42387637,
+      "sentence_id": 7,
+      "text": "MEASUREMENTS AND MAIN RESULTS Repetitive element DNA methylation varied in association with time-related variables, such as day of the week and season.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:8": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:8",
+      "doc_id": 42387637,
+      "sentence_id": 8,
+      "text": "LINE-1 methylation decreased after recent exposure to higher black carbon (beta = -0.11; 95% confidence interval [CI], -0.18 to -0.04; P = 0.002) and PM2.5 (beta = -0.13; 95% CI, -0.19 to -0.06; P < 0.001 for the 7-d moving average).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "42387637/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:1": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:1",
+      "doc_id": 42387637,
+      "sentence_id": 1,
+      "text": "Lower blood DNA methylation content is found in processes related to cardiovascular outcomes, such as oxidative stress, aging, and atherosclerosis.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:2": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:2",
+      "doc_id": 42387637,
+      "sentence_id": 2,
+      "text": "OBJECTIVES We evaluated whether particulate pollution modifies DNA methylation in heavily methylated sequences with high representation throughout the human genome.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:3": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:3",
+      "doc_id": 42387637,
+      "sentence_id": 3,
+      "text": "METHODS We measured DNA methylation of long interspersed nucleotide element (LINE)-1 and Alu repetitive elements by quantitative polymerase chain reaction-pyrosequencing of 1,097 blood samples from 718 elderly participants in the Boston area Normative Aging Study.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "42387637/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:4": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:4",
+      "doc_id": 42387637,
+      "sentence_id": 4,
+      "text": "We used covariate-adjusted mixed models to account for within-subject correlation in repeated measures.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:5": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:5",
+      "doc_id": 42387637,
+      "sentence_id": 5,
+      "text": "We estimated the effects on DNA methylation of ambient particulate pollutants (black carbon, particulate matter with aerodynamic diameter < or = 2.5 microm [PM2.5], or sulfate) in multiple time windows (4 h to 7 d) before the examination.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:5",
+      "doc_id": 12145359,
+      "sentence_id": 5,
+      "text": "RESULTS Twenty eight abstracts were identified, six of which did not report FEV1 and eight did not adjust for smoking.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:6",
+      "doc_id": 12145359,
+      "sentence_id": 6,
+      "text": "Included in this report are four studies that reported FEV1 in quintiles.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12145359:7": {
+      "node_id": "scifact_v1_2dad77882e:S:12145359:7",
+      "doc_id": 12145359,
+      "sentence_id": 7,
+      "text": "The risk of lung cancer increased with decreasing FEV1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:0": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:0",
+      "doc_id": 8529693,
+      "sentence_id": 0,
+      "text": "In this paper we review the associations between maternal and child undernutrition with human capital and risk of adult diseases in low-income and middle-income countries.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:1": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:1",
+      "doc_id": 8529693,
+      "sentence_id": 1,
+      "text": "We analysed data from five long-standing prospective cohort studies from Brazil, Guatemala, India, the Philippines, and South Africa and noted that indices of maternal and child undernutrition (maternal height, birthweight, intrauterine growth restriction, and weight, height, and body-mass index at 2 years according to the new WHO growth standards) were related to adult outcomes (height, schooling, income or assets, offspring birthweight, body-mass index, glucose concentrations, blood pressure).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:2": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:2",
+      "doc_id": 8529693,
+      "sentence_id": 2,
+      "text": "We undertook systematic reviews of studies from low-income and middle-income countries for these outcomes and for indicators related to blood lipids, cardiovascular disease, lung and immune function, cancers, osteoporosis, and mental illness.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "8529693/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:3": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:3",
+      "doc_id": 8529693,
+      "sentence_id": 3,
+      "text": "Undernutrition was strongly associated, both in the review of published work and in new analyses, with shorter adult height, less schooling, reduced economic productivity, and--for women--lower offspring birthweight.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:4": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:4",
+      "doc_id": 8529693,
+      "sentence_id": 4,
+      "text": "Associations with adult disease indicators were not so clear-cut.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8529693:5": {
+      "node_id": "scifact_v1_2dad77882e:S:8529693:5",
+      "doc_id": 8529693,
+      "sentence_id": 5,
+      "text": "Increased size at birth and in childhood were positively associated with adult body-mass index and to a lesser extent with blood pressure values, but not with blood glucose concentrations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2266471:0": {
+      "node_id": "scifact_v1_2dad77882e:S:2266471:0",
+      "doc_id": 2266471,
+      "sentence_id": 0,
+      "text": "Lymphangioleiomyomatosis (LAM), a multisystem disease of women, is manifest by the proliferation of smooth muscle-like cells in the lung resulting in cystic lung destruction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "1800734:3": {
+      "node_id": "scifact_v1_2dad77882e:S:1800734:3",
+      "doc_id": 1800734,
+      "sentence_id": 3,
+      "text": "Here we show that the G protein–coupled receptor (GPCR) CXCR2 mediates NET formation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:6": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:6",
+      "doc_id": 42387637,
+      "sentence_id": 6,
+      "text": "We estimated standardized regression coefficients (beta) expressing the fraction of a standard deviation change in DNA methylation associated with a standard deviation increase in exposure.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791788:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13791788:1",
+      "doc_id": 13791788,
+      "sentence_id": 1,
+      "text": "We studied genomic variation within Mexico from over 1000 individuals representing 20 indigenous and 11 mestizo populations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13791788:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13791788:2",
+      "doc_id": 13791788,
+      "sentence_id": 2,
+      "text": "We found striking genetic stratification among indigenous populations within Mexico at varying degrees of geographic isolation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "21003930/f18": {
+      "doc_id": 21003930,
+      "statement": "The authors interpret short-term exposure to traffic pollution as preventing the beneficial cardiopulmonary effects of walking in people with COPD, ischaemic heart disease, and those free from chronic cardiopulmonary diseases.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Short-term exposure to traffic pollution",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "Short-term exposure"
+          }
+        ]
+      },
+      "object": {
+        "text": "beneficial cardiopulmonary effects of walking",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_41d1dfc16c086654cd1b1427",
+        "entity_facef9a765421b941c83b936",
+        "entity_ba0929b75f79533beb5d0a9c",
+        "entity_911c89fc0c6d3eb3c46629da",
+        "entity_45ae5d391f6d7d7b51e51b0e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "21003930:15"
+      ]
+    },
+    "53779698/f4": {
+      "doc_id": 53779698,
+      "statement": "In patients with symptomatic PAD, exercise promotes acute reductions in blood pressure, observed particularly after walking and resistance exercise.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "exercise",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "blood pressure",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_746b758e2b5d669abccc4f44",
+        "entity_26e2f2d41796c1b7d5ecfcc1",
+        "entity_fda5ff7f132f8f05431fa3ef",
+        "entity_1de9d0b948fa1cba9963cafc",
+        "entity_a2fc8888e088536494bb7cec"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "53779698:2",
+        "53779698:3",
+        "53779698:4"
+      ]
+    },
+    "8529693/f12": {
+      "doc_id": 8529693,
+      "statement": "Birthweight is positively associated with lung function.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "Birthweight",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "lung function",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B7",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_47daa062f2b3e7f550fcb423",
+        "entity_e5f2bd28fa536112838f9e33"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "8529693:2",
+        "8529693:8"
+      ]
+    },
+    "1800734/f8": {
+      "doc_id": 1800734,
+      "statement": "Pulmonary blockade of CXCR2 by intra-airway delivery of small-molecule antagonists improved lung function in vivo in the cystic fibrosis lung disease context.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "pulmonary blockade of CXCR2",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "INHIBITION",
+            "aspect": null,
+            "state_text": "Pulmonary blockade by intra-airway delivery of small-molecule antagonists"
+          }
+        ]
+      },
+      "object": {
+        "text": "lung function",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B8",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_f7d4dff1730bcfcb08731207",
+        "entity_be764389d34852d61d13b05c",
+        "entity_fb859c0f0a02a32ae5b8c013",
+        "entity_e5f2bd28fa536112838f9e33"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "1800734:7",
+        "1800734:5"
+      ]
+    },
+    "42387637/f8": {
+      "doc_id": 42387637,
+      "statement": "The authors concluded that repeated-element methylation decreased after exposure to traffic particles; whether decreased methylation mediates exposure-related health effects remains to be determined.",
+      "relation_category": "ASSOCIATION",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "Exposure to traffic particles",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "repeated-element methylation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_8b0c58b7234dc78035120c1b",
+        "entity_69eaf48ba9844e2422ae5cfd",
+        "entity_70efd966397a330f84ba13fa"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "42387637:10",
+        "42387637:8",
+        "42387637:9",
+        "42387637:11",
+        "42387637:12",
+        "42387637:3"
+      ]
+    },
+    "12145359/f1": {
+      "doc_id": 12145359,
+      "statement": "Individuals with severely impaired lung function have an increased risk of lung cancer.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "severely impaired lung function",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "function",
+            "state_text": "severely impaired"
+          }
+        ]
+      },
+      "object": {
+        "text": "risk of lung cancer",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B12",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_e5f2bd28fa536112838f9e33",
+        "entity_ca4c5860b0fd0d46d439c854"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12145359:0"
+      ]
+    },
+    "2248870/f7": {
+      "doc_id": 2248870,
+      "statement": "Lung DC-activated, CCR4-deficient T cells traffic into the lung less efficiently than lung DC-activated, CCR4-sufficient T cells.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Lung DC-activated, CCR4-deficient T cells",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": "ACTIVATION",
+            "aspect": null,
+            "state_text": "Lung DC-activated"
+          },
+          {
+            "operation": "DEFICIENCY",
+            "aspect": null,
+            "state_text": "CCR4-deficient"
+          }
+        ]
+      },
+      "object": {
+        "text": "T cell trafficking into the lung",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_eddcf8a924ce75a7ed09b263",
+        "entity_edf76a01adb3be0b676f6faa",
+        "entity_817109b5f2d2f15b62ae6323",
+        "entity_a1961678dce43f8a082252b7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "2248870:4"
+      ]
+    },
+    "2266471/f7": {
+      "doc_id": 2266471,
+      "statement": "Lung function declines when Rapamycin treatment is discontinued.",
+      "relation_category": "ASSOCIATION",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "discontinuation of Rapamycin treatment",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": "treatment discontinuation",
+            "state_text": "treatment is discontinued"
+          }
+        ]
+      },
+      "object": {
+        "text": "lung function",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B21",
+      "comparison_ref": "C13",
+      "entity_ids": [
+        "entity_d5bb809549aa5213cab19e6e",
+        "entity_e5f2bd28fa536112838f9e33",
+        "entity_d869abbd32f36217322623a8"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "2266471:3"
+      ]
+    }
+  },
+  "entities": {
+    "entity_41d1dfc16c086654cd1b1427": {
+      "name": "traffic pollution",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_facef9a765421b941c83b936": {
+      "name": "healthy volunteers",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_ba0929b75f79533beb5d0a9c": {
+      "name": "chronic obstructive pulmonary disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_911c89fc0c6d3eb3c46629da": {
+      "name": "ischaemic heart disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_45ae5d391f6d7d7b51e51b0e": {
+      "name": "beneficial cardiopulmonary effects of walking",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_746b758e2b5d669abccc4f44": {
+      "name": "resistance exercise",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_26e2f2d41796c1b7d5ecfcc1": {
+      "name": "exercise",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_fda5ff7f132f8f05431fa3ef": {
+      "name": "peripheral artery disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_1de9d0b948fa1cba9963cafc": {
+      "name": "walking",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_a2fc8888e088536494bb7cec": {
+      "name": "blood pressure",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_47daa062f2b3e7f550fcb423": {
+      "name": "birthweight",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_e5f2bd28fa536112838f9e33": {
+      "name": "lung function",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_f7d4dff1730bcfcb08731207": {
+      "name": "small-molecule antagonists",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_be764389d34852d61d13b05c": {
+      "name": "CXCR2",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_fb859c0f0a02a32ae5b8c013": {
+      "name": "cystic fibrosis lung disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_8b0c58b7234dc78035120c1b": {
+      "name": "elderly participants in the Boston area Normative Aging Study",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_69eaf48ba9844e2422ae5cfd": {
+      "name": "traffic particles",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_70efd966397a330f84ba13fa": {
+      "name": "DNA methylation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_ca4c5860b0fd0d46d439c854": {
+      "name": "lung cancer",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_eddcf8a924ce75a7ed09b263": {
+      "name": "T cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_edf76a01adb3be0b676f6faa": {
+      "name": "T cell lung homing",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_817109b5f2d2f15b62ae6323": {
+      "name": "CCR4",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_a1961678dce43f8a082252b7": {
+      "name": "lung",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_d5bb809549aa5213cab19e6e": {
+      "name": "Rapamycin",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_d869abbd32f36217322623a8": {
+      "name": "Lymphangioleiomyomatosis",
+      "type": "DISEASE",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 21003930,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "chronic obstructive pulmonary disease",
+              "ischaemic heart disease",
+              "healthy volunteers"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "people with COPD, ischaemic heart disease, and those free from chronic cardiopulmonary diseases"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "EXPOSURE_DURATION",
+            "text": "Short-term exposure"
+          }
+        ]
+      }
+    },
+    "B3": {
+      "doc_id": 53779698,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "peripheral artery disease"
+            ],
+            "text": "symptomatic PAD"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "peripheral artery disease"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "patients with symptomatic PAD"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "single bout of exercise",
+            "kind": "OUTCOME_WINDOW",
+            "text": "acute"
+          }
+        ]
+      }
+    },
+    "B7": {
+      "doc_id": 8529693,
+      "value": {
+        "population": [
+          {
+            "kind": "GEOGRAPHY",
+            "text": "low-income and middle-income countries"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B8": {
+      "doc_id": 1800734,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "small-molecule antagonists",
+            "route_text": "intra-airway delivery"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "cystic fibrosis lung disease"
+            ],
+            "text": "cystic fibrosis lung disease"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B9": {
+      "doc_id": 42387637,
+      "value": {
+        "anatomical_sites": [
+          {
+            "text": "blood"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "elderly participants in the Boston area Normative Aging Study"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "participants in the Boston area Normative Aging Study"
+          },
+          {
+            "kind": "AGE",
+            "text": "elderly"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "Boston area"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B12": {
+      "doc_id": 12145359,
+      "value": {
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B16": {
+      "doc_id": 2248870,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "lung"
+            ],
+            "text": "lung"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "T cells"
+            ],
+            "text": "Lung DC-activated, CCR4-deficient T cells"
+          }
+        ]
+      }
+    },
+    "B21": {
+      "doc_id": 2266471,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Lymphangioleiomyomatosis"
+            ],
+            "text": "LAM"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "when treatment is discontinued",
+            "kind": "OUTCOME_WINDOW",
+            "text": "when treatment is discontinued"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 21003930,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 53779698,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 8529693,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 1800734,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 42387637,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 12145359,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 2248870,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "T cells",
+          "CCR4"
+        ],
+        "reference_text": "lung DC-activated, CCR4-sufficient T cells"
+      }
+    },
+    "C13": {
+      "doc_id": 2266471,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

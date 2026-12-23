@@ -1,0 +1,52 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 455,
+  "model_review": {
+    "claim_id": 455,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句3的核心证据：f5明确记录mRNA加工因子在预防DNA损伤中的广泛作用，保留了主体、保护性作用及其方向；f6进一步保留了部分情况下DNA损伤由异常RNA–DNA结构引起的机制及限定条件。原文仅使用较宽泛的“mRNA加工因子”，并未具体限定为前体mRNA剪接基因，也未报告统计显著性；标注忠实保留原文范围，没有将训练主张中的更强表述附加到证据上。",
+    "finding_refs": [
+      {
+        "doc_id": 12643937,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 12643937,
+        "finding_id": "f6"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "mRNA加工因子在预防DNA损伤中具有广泛作用。",
+      "与mRNA加工因子保护作用相关的DNA损伤，在部分情况下由异常RNA–DNA结构引起。",
+      "异常RNA–DNA结构致损伤的机制仅适用于部分情况，而非所有情况。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 12643937,
+      "gold_groups": [
+        [
+          3
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f5",
+        "f6",
+        "f9"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 5111,
+    "completion_tokens": 310,
+    "total_tokens": 5421
+  },
+  "api_seconds": 5.593,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

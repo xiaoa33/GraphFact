@@ -1,0 +1,5 @@
+# Preserve frozen artifact bytes and provenance hashes across platforms.
+* -text
+build_graph/annotation/runs/20261219_204942_gpt61sol_v1/annotations.jsonl filter=lfs diff=lfs merge=lfs -text
+build_graph/kg_ready/bundle/graph.sqlite filter=lfs diff=lfs merge=lfs -text
+build_graph/retrieval_v2/search.sqlite filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,1931 @@
+{
+  "claim": "Pyridostatin deregulates G2/M progression.",
+  "papers": [
+    {
+      "doc_id": 16472469,
+      "title": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+      "rank": 1
+    },
+    {
+      "doc_id": 38131471,
+      "title": "Molecular mechanisms of mammalian DNA repair and the DNA damage checkpoints.",
+      "rank": 2
+    },
+    {
+      "doc_id": 6812319,
+      "title": "ERCC1 and MUS81–EME1 promote sister chromatid separation by processing late replication intermediates at common fragile sites during mitosis",
+      "rank": 3
+    },
+    {
+      "doc_id": 5273056,
+      "title": "A vertebrate gene, ticrr, is an essential checkpoint and replication regulator.",
+      "rank": 4
+    },
+    {
+      "doc_id": 9038803,
+      "title": "Centrosome aberrations: cause or consequence of cancer progression?",
+      "rank": 5
+    },
+    {
+      "doc_id": 23356816,
+      "title": "Cyclin A1 is required for meiosis in the male mouse",
+      "rank": 6
+    },
+    {
+      "doc_id": 27247460,
+      "title": "OVEREXPRESSION OF BOTH CLOCK AND BMAL1 INHIBITS ENTRY TO S PHASE IN HUMAN COLON CANCER CELLS.",
+      "rank": 7
+    },
+    {
+      "doc_id": 12909503,
+      "title": "Distinct roles for DNA-PK, ATM and ATR in RPA phosphorylation and checkpoint activation in response to replication stress",
+      "rank": 8
+    },
+    {
+      "doc_id": 32852283,
+      "title": "Zoledronic acid is unable to induce apoptosis, but slows tumor growth and prolongs survival for non-small-cell lung cancers.",
+      "rank": 9
+    },
+    {
+      "doc_id": 7736860,
+      "title": "Calcium store sensor stromal-interaction molecule 1-dependent signaling plays an important role in cervical cancer growth, migration, and angiogenesis.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "16472469:3": {
+      "node_id": "scifact_v1_2dad77882e:S:16472469:3",
+      "doc_id": 16472469,
+      "sentence_id": 3,
+      "text": "Here, we demonstrate that the replication efficiency of guanine-rich (G-rich) telomeric repeats is decreased significantly in cells lacking HR.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16472469:4": {
+      "node_id": "scifact_v1_2dad77882e:S:16472469:4",
+      "doc_id": 16472469,
+      "sentence_id": 4,
+      "text": "Treatment with the G4-stabilizing compound pyridostatin (PDS) increases telomere fragility in BRCA2-deficient cells, suggesting that G4 formation drives telomere instability.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16472469:5": {
+      "node_id": "scifact_v1_2dad77882e:S:16472469:5",
+      "doc_id": 16472469,
+      "sentence_id": 5,
+      "text": "Remarkably, PDS reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression and by enhancing the replication defect intrinsic to HR deficiency.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "16472469/f11": [
+          "result_sentence_ids"
+        ],
+        "16472469/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16472469:6": {
+      "node_id": "scifact_v1_2dad77882e:S:16472469:6",
+      "doc_id": 16472469,
+      "sentence_id": 6,
+      "text": "PDS toxicity extends to HR-defective cells that have acquired olaparib resistance through loss of 53BP1 or REV7.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16472469:7": {
+      "node_id": "scifact_v1_2dad77882e:S:16472469:7",
+      "doc_id": 16472469,
+      "sentence_id": 7,
+      "text": "Altogether, these results highlight the therapeutic potential of G4-stabilizing drugs to selectively eliminate HR-compromised cells and tumors, including those resistant to PARP inhibition.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38131471:3": {
+      "node_id": "scifact_v1_2dad77882e:S:38131471:3",
+      "doc_id": 38131471,
+      "sentence_id": 3,
+      "text": "DNA repair mechanisms include direct repair, base excision repair, nucleotide excision repair, double-strand break repair, and cross-link repair.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38131471:4": {
+      "node_id": "scifact_v1_2dad77882e:S:38131471:4",
+      "doc_id": 38131471,
+      "sentence_id": 4,
+      "text": "The DNA damage checkpoints employ damage sensor proteins, such as ATM, ATR, the Rad17-RFC complex, and the 9-1-1 complex, to detect DNA damage and to initiate signal transduction cascades that employ Chk1 and Chk2 Ser/Thr kinases and Cdc25 phosphatases.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "38131471/f11": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38131471:5": {
+      "node_id": "scifact_v1_2dad77882e:S:38131471:5",
+      "doc_id": 38131471,
+      "sentence_id": 5,
+      "text": "The signal transducers activate p53 and inactivate cyclin-dependent kinases to inhibit cell cycle progression from G1 to S (the G1/S checkpoint), DNA replication (the intra-S checkpoint), or G2 to mitosis (the G2/M checkpoint).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "38131471/f11": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38131471:6": {
+      "node_id": "scifact_v1_2dad77882e:S:38131471:6",
+      "doc_id": 38131471,
+      "sentence_id": 6,
+      "text": "In this review the molecular mechanisms of DNA repair and the DNA damage checkpoints in mammalian cells are analyzed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6812319:2": {
+      "node_id": "scifact_v1_2dad77882e:S:6812319:2",
+      "doc_id": 6812319,
+      "sentence_id": 2,
+      "text": "Recent work has shown that the Fanconi anaemia (FANC) pathway plays a role in preventing defective chromosome segregation and CIN under conditions of replication stress.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6812319:3": {
+      "node_id": "scifact_v1_2dad77882e:S:6812319:3",
+      "doc_id": 6812319,
+      "sentence_id": 3,
+      "text": "Strikingly, FANCD2 is recruited to regions hosting CFSs on metaphase chromosomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6812319:4": {
+      "node_id": "scifact_v1_2dad77882e:S:6812319:4",
+      "doc_id": 6812319,
+      "sentence_id": 4,
+      "text": "To decipher the mechanisms protecting CFSs in G2/M, we searched for proteins that co-localize with FANCD2 on mitotic chromosomes, and identified XPF–ERCC1 and MUS81–EME1, two structure-specific endonucleases.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6812319/f6": [
+          "result_sentence_ids"
+        ],
+        "6812319/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "6812319:5": {
+      "node_id": "scifact_v1_2dad77882e:S:6812319:5",
+      "doc_id": 6812319,
+      "sentence_id": 5,
+      "text": "We show that depletion of either ERCC1 or MUS81–EME1 affects accurate processing of replication intermediates or under-replicated DNA that persist at CFSs until mitosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6812319:6": {
+      "node_id": "scifact_v1_2dad77882e:S:6812319:6",
+      "doc_id": 6812319,
+      "sentence_id": 6,
+      "text": "Depletion of these endonucleases also leads to an increase in the frequency of chromosome bridges during anaphase that, in turn, favours accumulation of DNA damage in the following G1 phase.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5273056:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5273056:0",
+      "doc_id": 5273056,
+      "sentence_id": 0,
+      "text": "Eukaryotes have numerous checkpoint pathways to protect genome fidelity during normal cell division and in response to DNA damage.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5273056:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5273056:1",
+      "doc_id": 5273056,
+      "sentence_id": 1,
+      "text": "Through a screen for G2/M checkpoint regulators in zebrafish, we identified ticrr (for TopBP1-interacting, checkpoint, and replication regulator), a previously uncharacterized gene that is required to prevent mitotic entry after treatment with ionizing radiation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5273056/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5273056:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5273056:2",
+      "doc_id": 5273056,
+      "sentence_id": 2,
+      "text": "Ticrr deficiency is embryonic-lethal in the absence of exogenous DNA damage because it is essential for normal cell cycle progression.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5273056/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5273056:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5273056:3",
+      "doc_id": 5273056,
+      "sentence_id": 3,
+      "text": "Specifically, the loss of ticrr impairs DNA replication and disrupts the S/M checkpoint, leading to premature mitotic entry and mitotic catastrophe.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9038803:0": {
+      "node_id": "scifact_v1_2dad77882e:S:9038803:0",
+      "doc_id": 9038803,
+      "sentence_id": 0,
+      "text": "Many human tumours show centrosome aberrations, indicating an underlying deregulation of centrosome structure, duplication or segregation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "9038803/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9038803:1": {
+      "node_id": "scifact_v1_2dad77882e:S:9038803:1",
+      "doc_id": 9038803,
+      "sentence_id": 1,
+      "text": "Centrosomes organize microtubule arrays throughout the cell cycle, thereby influencing both tissue architecture and the accuracy of chromosome segregation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9038803:2": {
+      "node_id": "scifact_v1_2dad77882e:S:9038803:2",
+      "doc_id": 9038803,
+      "sentence_id": 2,
+      "text": "But what are the origins of centrosomal abnormalities in tumours, and what impact do they have on the generation of invasive, genetically unbalanced cells during cancer progression?",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23356816:0": {
+      "node_id": "scifact_v1_2dad77882e:S:23356816:0",
+      "doc_id": 23356816,
+      "sentence_id": 0,
+      "text": "The mammalian A-type cyclin family consists of two members, cyclin A1 (encoded by Ccna1) and cyclin A2 (encoded by Ccna2).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23356816:1": {
+      "node_id": "scifact_v1_2dad77882e:S:23356816:1",
+      "doc_id": 23356816,
+      "sentence_id": 1,
+      "text": "Cyclin A2 promotes both G1/S and G2/M transitions, and targeted deletion of Ccna2 in mouse is embryonic lethal.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "23356816/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23356816:2": {
+      "node_id": "scifact_v1_2dad77882e:S:23356816:2",
+      "doc_id": 23356816,
+      "sentence_id": 2,
+      "text": "Cyclin A1 is expressed in mice exclusively in the germ cell lineage and is expressed in humans at highest levels in the testis and certain myeloid leukaemia cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23356816:3": {
+      "node_id": "scifact_v1_2dad77882e:S:23356816:3",
+      "doc_id": 23356816,
+      "sentence_id": 3,
+      "text": "To investigate the role of cyclin A1 and possible redundancy among the cyclins in vivo, we generated mice bearing a null mutation of Ccna1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:4": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:4",
+      "doc_id": 27247460,
+      "sentence_id": 4,
+      "text": "The present study revealed that simultaneous induction of Bmal1 and Clock had an influential effect on the cell cycle in SW480/T-REx/Clock/Bmal1 cells, in which both Clock and Bmal1 could be induced by tetracycline.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27247460/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:5": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:5",
+      "doc_id": 27247460,
+      "sentence_id": 5,
+      "text": "The observation that induction of both Clock and Bmal1 inhibited cell growth and the significant increase of the G1 phase proportion of in SW480/T-REx/Clock/Bmal1 cells indicated that entry from the G1 to S phase was inhibited by the induction of Clock and Bmal1.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27247460/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:6": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:6",
+      "doc_id": 27247460,
+      "sentence_id": 6,
+      "text": "Furthermore, overexpression of Clock and Bmal1 prevented the cells from entering into the G2/M phase induced by Paclitaxel, and made the cells more resistant to the agent.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27247460/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:7": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:7",
+      "doc_id": 27247460,
+      "sentence_id": 7,
+      "text": "In conclusion, we found that overexpression of both Clock and Bmal1 suppressed cell growth.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:8": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:8",
+      "doc_id": 27247460,
+      "sentence_id": 8,
+      "text": "In addition, the present study raised the possibility that Clock and Bmal1 may in part play a role in preventing the cells from entering G1 to S phase of cell cycle via suppression of CyclinD1 expression, and thus acquiring resistance to Paclitaxel.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:3": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:3",
+      "doc_id": 12909503,
+      "sentence_id": 3,
+      "text": "DNA damage and perturbation of replication machinery causes replication stress, characterized by accumulation of single-stranded DNA bound by replication protein A (RPA), which triggers activation of ataxia telangiectasia and Rad3 related (ATR) and phosphorylation of the RPA32, subunit of RPA, leading to Chk1 activation and arrest.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:4": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:4",
+      "doc_id": 12909503,
+      "sentence_id": 4,
+      "text": "DNA-dependent protein kinase catalytic subunit (DNA-PKcs) [a kinase related to ataxia telangiectasia mutated (ATM) and ATR] has well characterized roles in DNA double-strand break repair, but poorly understood roles in replication stress-induced RPA phosphorylation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:5",
+      "doc_id": 12909503,
+      "sentence_id": 5,
+      "text": "We show that DNA-PKcs mutant cells fail to arrest replication following stress, and mutations in RPA32 phosphorylation sites targeted by DNA-PKcs increase the proportion of cells in mitosis, impair ATR signaling to Chk1 and confer a G2/M arrest defect.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12909503/f10": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:6",
+      "doc_id": 12909503,
+      "sentence_id": 6,
+      "text": "Inhibition of ATR and DNA-PK (but not ATM), mimic the defects observed in cells expressing mutant RPA32.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12909503:7": {
+      "node_id": "scifact_v1_2dad77882e:S:12909503:7",
+      "doc_id": 12909503,
+      "sentence_id": 7,
+      "text": "Cells expressing mutant RPA32 or DNA-PKcs show sustained H2AX phosphorylation in response to replication stress that persists in cells entering mitosis, indicating inappropriate mitotic entry with unrepaired damage.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:11": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:11",
+      "doc_id": 32852283,
+      "sentence_id": 11,
+      "text": "Using line-1/lacZ cells, the in vivo cell-cycle distribution of line-1 tumor cells subsequent to ZOL exposure revealed S/G2/M-phase arrest that was identical to the in vitro culture.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32852283/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:12": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:12",
+      "doc_id": 32852283,
+      "sentence_id": 12,
+      "text": "CONCLUSIONS ZOL maintains the potential to reduce tumor burden and prolong survival for murine pulmonary adenocarcinoma.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:13": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:13",
+      "doc_id": 32852283,
+      "sentence_id": 13,
+      "text": "The flow cytometrical analysis of cell-cycle demonstrated that ZOL induces no apoptosis but is able to arrest line-1 tumor cells at the S/G2/M-phase.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:14": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:14",
+      "doc_id": 32852283,
+      "sentence_id": 14,
+      "text": "Although the clinical relevance of these results warrants verification for human lung cancer patients, ZOL combined with chemotherapy and/or radiotherapy appears to be a new therapeutic strategy for the effective treatment of NSCLC.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:6": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:6",
+      "doc_id": 7736860,
+      "sentence_id": 6,
+      "text": "EGF-stimulated cancer cell migration requires STIM1 expression and EGF increases the interaction between STIM1 and Orai1 in juxta-membrane areas, and thus induces Ca(2+) influx.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:7": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:7",
+      "doc_id": 7736860,
+      "sentence_id": 7,
+      "text": "STIM1 involves the activation of Ca(2+)-regulated protease calpain, as well as Ca(2+)-regulated cytoplasmic kinase Pyk2, which regulate the focal-adhesion dynamics of migratory cervical cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:8": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:8",
+      "doc_id": 7736860,
+      "sentence_id": 8,
+      "text": "Because of an increase of p21 protein levels and a decrease of Cdc25C protein levels, STIM1-silencing in cervical cancer cells significantly inhibits cell proliferation by arresting the cell cycle at the S and G2/M phases.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7736860/f13": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "7736860:9": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:9",
+      "doc_id": 7736860,
+      "sentence_id": 9,
+      "text": "STIM1 also regulates the production of VEGF in cervical cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:10": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:10",
+      "doc_id": 7736860,
+      "sentence_id": 10,
+      "text": "Interference with STIM1 expression or blockade of SOCE activity inhibits tumor angiogenesis and growth in animal models, confirming the crucial role of STIM1-mediated Ca(2+) influx in aggravating tumor development in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16472469:2": {
+      "node_id": "scifact_v1_2dad77882e:S:16472469:2",
+      "doc_id": 16472469,
+      "sentence_id": 2,
+      "text": "We have previously shown that HR facilitates telomere replication.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:9": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:9",
+      "doc_id": 32852283,
+      "sentence_id": 9,
+      "text": "In vivo studies demonstrated that ZOL significantly slowed the line-1 tumor growth.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:10": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:10",
+      "doc_id": 32852283,
+      "sentence_id": 10,
+      "text": "Indeed, mice lived significantly longer when they had been ZOL-treated than was the case for untreated mice (p<0.05).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32852283/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38131471:0": {
+      "node_id": "scifact_v1_2dad77882e:S:38131471:0",
+      "doc_id": 38131471,
+      "sentence_id": 0,
+      "text": "DNA damage is a relatively common event in the life of a cell and may lead to mutation, cancer, and cellular or organismic death.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38131471:1": {
+      "node_id": "scifact_v1_2dad77882e:S:38131471:1",
+      "doc_id": 38131471,
+      "sentence_id": 1,
+      "text": "Damage to DNA induces several cellular responses that enable the cell either to eliminate or cope with the damage or to activate a programmed cell death process, presumably to eliminate cells with potentially catastrophic mutations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38131471:2": {
+      "node_id": "scifact_v1_2dad77882e:S:38131471:2",
+      "doc_id": 38131471,
+      "sentence_id": 2,
+      "text": "These DNA damage response reactions include: (a) removal of DNA damage and restoration of the continuity of the DNA duplex; (b) activation of a DNA damage checkpoint, which arrests cell cycle progression so as to allow for repair and prevention of the transmission of damaged or incompletely replicated chromosomes; (c) transcriptional response, which causes changes in the transcription profile that may be beneficial to the cell; and (d) apoptosis, which eliminates heavily damaged or seriously deregulated cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:4": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:4",
+      "doc_id": 32852283,
+      "sentence_id": 4,
+      "text": "We also examined the in vivo cell-cycle pattern using lacZ-expressing line-1 cells (line-1/lacZ).   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32852283/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:5": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:5",
+      "doc_id": 32852283,
+      "sentence_id": 5,
+      "text": "RESULTS ZOL significantly slowed the line-1 tumor growth in a dose-dependent manner in vitro.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:6": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:6",
+      "doc_id": 32852283,
+      "sentence_id": 6,
+      "text": "The treated line-1 tumor cells typically arrested at the S/G2/M-phase of the cell-cycle following ZOL exposure, but no apoptotic cells could be detected by either annexin V/PI or DAPI staining.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32852283/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:7": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:7",
+      "doc_id": 32852283,
+      "sentence_id": 7,
+      "text": "When the ZOL was washed out, the drug-inhibited cells continued to proliferate again and the cell-cycle prolongation elicited earlier by the drug, then disappeared.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:8": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:8",
+      "doc_id": 32852283,
+      "sentence_id": 8,
+      "text": "Within 72-96 h following drug removal, the cell-cycle of the treated cells revealed a similar distribution to that of the untreated controls.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6812319:0": {
+      "node_id": "scifact_v1_2dad77882e:S:6812319:0",
+      "doc_id": 6812319,
+      "sentence_id": 0,
+      "text": "Chromosomal instability (CIN) is a hallmark of tumour initiation and progression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6812319:1": {
+      "node_id": "scifact_v1_2dad77882e:S:6812319:1",
+      "doc_id": 6812319,
+      "sentence_id": 1,
+      "text": "Some genomic regions are particularly unstable under replication stress, notably common fragile sites (CFSs) whose rearrangements in tumour cells contribute to cancer development.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5273056:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5273056:4",
+      "doc_id": 5273056,
+      "sentence_id": 4,
+      "text": "We show that the human TICRR ortholog associates with TopBP1, a known checkpoint protein and a core component of the DNA replication preinitiation complex (pre-IC), and that the TICRR-TopBP1 interaction is stable without chromatin and requires BRCT motifs essential for TopBP1's replication and checkpoint functions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:0": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:0",
+      "doc_id": 7736860,
+      "sentence_id": 0,
+      "text": "Store-operated Ca(2+) entry (SOCE) is the principal Ca(2+) entry mechanism in nonexcitable cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:1": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:1",
+      "doc_id": 7736860,
+      "sentence_id": 1,
+      "text": "Stromal-interaction molecule 1 (STIM1) is an endoplasmic reticulum Ca(2+) sensor that triggers SOCE activation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:2": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:2",
+      "doc_id": 7736860,
+      "sentence_id": 2,
+      "text": "However, the role of STIM1 in regulating cancer progression remains controversial and its clinical relevance is unclear.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:3": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:3",
+      "doc_id": 7736860,
+      "sentence_id": 3,
+      "text": "Here we show that STIM1-dependent signaling is important for cervical cancer cell proliferation, migration, and angiogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7736860:4": {
+      "node_id": "scifact_v1_2dad77882e:S:7736860:4",
+      "doc_id": 7736860,
+      "sentence_id": 4,
+      "text": "STIM1 overexpression in tumor tissue is noted in 71% cases of early-stage cervical cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5273056:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5273056:5",
+      "doc_id": 5273056,
+      "sentence_id": 5,
+      "text": "Most importantly, we find that ticrr deficiency disrupts chromatin binding of pre-IC, but not prereplication complex, components.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23356816:4": {
+      "node_id": "scifact_v1_2dad77882e:S:23356816:4",
+      "doc_id": 23356816,
+      "sentence_id": 4,
+      "text": "Ccna1-/- males were sterile due to a block of spermatogenesis before the first meiotic division, whereas females were normal.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:0": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:0",
+      "doc_id": 27247460,
+      "sentence_id": 0,
+      "text": "Many physiological, biochemical and behavioral processes operate under the circadian rhythm, which is generated by an internal time-keeping mechanism commonly referred to as the biological clock, in almost all organisms from bacteria to mammals.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:1": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:1",
+      "doc_id": 27247460,
+      "sentence_id": 1,
+      "text": "The core circadian oscillator is composed of an autoregulatory transcription-translation feedback loop, in which CLOCK and BMAL1 are positive regulators.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:2": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:2",
+      "doc_id": 27247460,
+      "sentence_id": 2,
+      "text": "A cell has two mechanisms, \"cell cycle\" and \"cell rhythm\", the relationship between which remains controversial.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27247460:3": {
+      "node_id": "scifact_v1_2dad77882e:S:27247460:3",
+      "doc_id": 27247460,
+      "sentence_id": 3,
+      "text": "Therefore, the aim of this study was to explore the effect of Clock and Bmal1 on cell cycle, especially on the G1 phase, using vectors with the tetracycline operator-repressor system.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:0": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:0",
+      "doc_id": 32852283,
+      "sentence_id": 0,
+      "text": "BACKGROUND Although zoledronic acid (ZOL), a third-generation nitrogen-containing bisphosphonate, has been identified as an attractive therapeutic agent against breast cancer, prostate cancer, multiple myeloma as well as small-cell lung cancer (SCLC), as best as we are aware, the anti-tumor effect of ZOL upon non-small-cell lung cancer (NSCLC) remains to be effectively investigated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:1": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:1",
+      "doc_id": 32852283,
+      "sentence_id": 1,
+      "text": "This study examined the effects of ZOL upon the line-1 tumor cell, using a murine lung adenocarcinoma cell line similar to the behavior of human lung adenocarcinoma.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:2": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:2",
+      "doc_id": 32852283,
+      "sentence_id": 2,
+      "text": "METHODS We investigated the anti-tumor effects of ZOL (3-100 microM) on line-1 tumor cells in vitro, including cellular proliferation, by means of an MTT assay, cell-cycle analysis by flow cytometry and by assessing the level of apoptosis by annexin V/propidium iodide (PI) and 4'-6-diamidino-2-phenylindole (DAPI) staining.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32852283:3": {
+      "node_id": "scifact_v1_2dad77882e:S:32852283:3",
+      "doc_id": 32852283,
+      "sentence_id": 3,
+      "text": "Further, we evaluated the growth and survival of line-1 tumor cells following ZOL treatment (1 microg/kg/week) using an animal model.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32852283/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "16472469/f11": {
+      "doc_id": 16472469,
+      "statement": "PDS induces deregulated G2/M progression in HR-defective cells.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "PDS treatment",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "G2/M progression",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_b2c075603602bca1ff525261",
+        "entity_6feeb732e243a62dae44c927",
+        "entity_dd1030d5933783450e3344b4"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "16472469:5"
+      ]
+    },
+    "38131471/f11": {
+      "doc_id": 38131471,
+      "statement": "DNA damage checkpoint signal transducers inactivate cyclin-dependent kinases to inhibit progression from G1 to S at the G1/S checkpoint, DNA replication at the intra-S checkpoint, or progression from G2 to mitosis at the G2/M checkpoint.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "DNA damage checkpoint signal transducers",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "cyclin-dependent kinases",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_b21717c6df3fe307ecb649d6",
+        "entity_d3b57d282eafa1acac54c1d2",
+        "entity_8c1a37f074bb0cc1363b8cfd",
+        "entity_b68c896b52a79b361a0476fa"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "38131471:5",
+        "38131471:4"
+      ]
+    },
+    "6812319/f6": {
+      "doc_id": 6812319,
+      "statement": "XPF–ERCC1 was identified among proteins that co-localize with FANCD2 on mitotic chromosomes.",
+      "relation_category": "LOCATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "XPF–ERCC1",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "FANCD2",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_4a074c6874354b653350c235",
+        "entity_ad7a82e2d4727019d0d15920",
+        "entity_162f06db3633416caf2c4b01"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "6812319:4"
+      ]
+    },
+    "5273056/f3": {
+      "doc_id": 5273056,
+      "statement": "Ticrr is essential for normal cell cycle progression.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Ticrr",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "normal cell cycle progression",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "normal"
+          }
+        ]
+      },
+      "condition_ref": "B7",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_2a5093b8ee9e7a026be42562",
+        "entity_0f97c36d93e7a56d7d465265",
+        "entity_9afdb01295f9cf64c2108a2b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5273056:1",
+        "5273056:2"
+      ]
+    },
+    "9038803/f2": {
+      "doc_id": 9038803,
+      "statement": "Centrosome aberrations in many human tumours indicate an underlying deregulation of centrosome structure, duplication or segregation.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "centrosome aberrations in many human tumours",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "underlying deregulation of centrosome structure, duplication or segregation",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "underlying deregulation of centrosome structure, duplication or segregation"
+          }
+        ]
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_810eefe9350b601090a6f602",
+        "entity_7df988044eda8dc674e5faad",
+        "entity_04a43f892c2c16b04fda190b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "9038803:0"
+      ]
+    },
+    "23356816/f2": {
+      "doc_id": 23356816,
+      "statement": "Cyclin A2 promotes both G1/S and G2/M transitions.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Cyclin A2",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "both G1/S and G2/M transitions",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B12",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_cb7a61b138eba630101db884",
+        "entity_ac1d999a11d9a0e55b922f42",
+        "entity_249afd7ce59303c888846fe9"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "23356816:1"
+      ]
+    },
+    "27247460/f5": {
+      "doc_id": 27247460,
+      "statement": "Overexpression of Clock and Bmal1 prevented SW480/T-REx/Clock/Bmal1 cells from entering into the G2/M phase induced by Paclitaxel.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "overexpression of Clock and Bmal1",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": "OVEREXPRESSION",
+            "aspect": "expression",
+            "state_text": null
+          },
+          {
+            "operation": "OVEREXPRESSION",
+            "aspect": "expression",
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "Paclitaxel-induced entry into the G2/M phase",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "induced by Paclitaxel"
+          }
+        ]
+      },
+      "condition_ref": "B17",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_2ed74dbf16d0e5ee428944f9",
+        "entity_efa9e41a80b7191d25779055",
+        "entity_22b4f817e33edaa2264e97c2",
+        "entity_484866fd7f18160a5bedc9fe",
+        "entity_d386f333b9ad688ef0b79400"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "27247460:6",
+        "27247460:5",
+        "27247460:4"
+      ]
+    },
+    "12909503/f10": {
+      "doc_id": 12909503,
+      "statement": "Mutations in RPA32 phosphorylation sites targeted by DNA-PKcs confer a G2/M arrest defect.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "mutations in RPA32 phosphorylation sites targeted by DNA-PKcs",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "MUTATION",
+            "aspect": "phosphorylation sites",
+            "state_text": "mutations in RPA32 phosphorylation sites targeted by DNA-PKcs"
+          }
+        ]
+      },
+      "object": {
+        "text": "a G2/M arrest defect",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B22",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_d93bec4e9d343154f41711bd",
+        "entity_9cc3c6bed6221c598d95c082",
+        "entity_7009ba931c17f8c32babafcf"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12909503:5"
+      ]
+    },
+    "32852283/f9": {
+      "doc_id": 32852283,
+      "statement": "Using line-1/lacZ cells, ZOL exposure in vivo resulted in S/G2/M-phase arrest, described as identical to that observed in the in vitro culture.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ZOL exposure",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "1 microg/kg/week"
+          }
+        ]
+      },
+      "object": {
+        "text": "S/G2/M-phase arrest of line-1/lacZ cells in vivo",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B24",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_15175b52aeef86654313b58c",
+        "entity_f8e8426cbc6d286cf5c12309",
+        "entity_93f619eb0345a9d1f970062e",
+        "entity_e1396efaae788ab42c72db81",
+        "entity_f075e9150e0420178fd0e264"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "32852283:10",
+        "32852283:6",
+        "32852283:3",
+        "32852283:4",
+        "32852283:11"
+      ]
+    },
+    "7736860/f13": {
+      "doc_id": 7736860,
+      "statement": "STIM1 silencing in cervical cancer cells significantly inhibits cell proliferation by arresting the cell cycle at the S and G2/M phases, because of increased p21 protein levels and decreased Cdc25C protein levels.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "STIM1 silencing",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKDOWN",
+            "aspect": "expression",
+            "state_text": "STIM1-silencing"
+          }
+        ]
+      },
+      "object": {
+        "text": "cell proliferation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B28",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_840dc34e4c3c9c42eff8af14",
+        "entity_a7793ad17a7f5013ec724f34",
+        "entity_961076419826678e8cd53c13",
+        "entity_a5f601d371f41a45f057836b",
+        "entity_c1c8ac16118b38cda046d0f3",
+        "entity_d64ab228c49010c637cb44ee"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "7736860:8"
+      ]
+    },
+    "16472469/f8": {
+      "doc_id": 16472469,
+      "statement": "PDS reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression and by enhancing the replication defect intrinsic to HR deficiency.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "PDS treatment",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "proliferation of HR-defective cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_b2c075603602bca1ff525261",
+        "entity_eb21e92a8a0d956c1330dc83",
+        "entity_41010ff450a3c918d0099830",
+        "entity_dd1030d5933783450e3344b4",
+        "entity_6feeb732e243a62dae44c927",
+        "entity_f244ff95691ba173c495a4e7",
+        "entity_2e4aaaa3d2c59b72ebe5eedf"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "16472469:5"
+      ]
+    },
+    "6812319/f7": {
+      "doc_id": 6812319,
+      "statement": "MUS81–EME1 was identified among proteins that co-localize with FANCD2 on mitotic chromosomes.",
+      "relation_category": "LOCATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "MUS81–EME1",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "FANCD2",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_162f06db3633416caf2c4b01",
+        "entity_ad7a82e2d4727019d0d15920",
+        "entity_02ee7585b7eea485fe676a0c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "6812319:4"
+      ]
+    }
+  },
+  "entities": {
+    "entity_b2c075603602bca1ff525261": {
+      "name": "pyridostatin",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_6feeb732e243a62dae44c927": {
+      "name": "homologous recombination",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_dd1030d5933783450e3344b4": {
+      "name": "G2/M progression",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b21717c6df3fe307ecb649d6": {
+      "name": "signal transduction cascades",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_d3b57d282eafa1acac54c1d2": {
+      "name": "cell cycle progression",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_8c1a37f074bb0cc1363b8cfd": {
+      "name": "DNA replication",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b68c896b52a79b361a0476fa": {
+      "name": "cyclin-dependent kinases",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_4a074c6874354b653350c235": {
+      "name": "XPF–ERCC1",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_ad7a82e2d4727019d0d15920": {
+      "name": "mitotic chromosomes",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_162f06db3633416caf2c4b01": {
+      "name": "FANCD2",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_2a5093b8ee9e7a026be42562": {
+      "name": "zebrafish",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_0f97c36d93e7a56d7d465265": {
+      "name": "ticrr",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_9afdb01295f9cf64c2108a2b": {
+      "name": "normal cell cycle progression",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_810eefe9350b601090a6f602": {
+      "name": "centrosome aberrations",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_7df988044eda8dc674e5faad": {
+      "name": "Human tumours",
+      "type": "DISEASE",
+      "taxon": "Homo sapiens"
+    },
+    "entity_04a43f892c2c16b04fda190b": {
+      "name": "deregulation of centrosome structure, duplication or segregation",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_cb7a61b138eba630101db884": {
+      "name": "G1/S transitions",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_ac1d999a11d9a0e55b922f42": {
+      "name": "G2/M transitions",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_249afd7ce59303c888846fe9": {
+      "name": "cyclin A2",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_2ed74dbf16d0e5ee428944f9": {
+      "name": "BMAL1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_efa9e41a80b7191d25779055": {
+      "name": "CLOCK",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_22b4f817e33edaa2264e97c2": {
+      "name": "entering into the G2/M phase",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_484866fd7f18160a5bedc9fe": {
+      "name": "Paclitaxel",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_d386f333b9ad688ef0b79400": {
+      "name": "SW480/T-REx/Clock/Bmal1 cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_d93bec4e9d343154f41711bd": {
+      "name": "DNA-dependent protein kinase catalytic subunit",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_9cc3c6bed6221c598d95c082": {
+      "name": "RPA32",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_7009ba931c17f8c32babafcf": {
+      "name": "G2/M arrest defect",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_15175b52aeef86654313b58c": {
+      "name": "mice",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_f8e8426cbc6d286cf5c12309": {
+      "name": "line-1 tumor cells",
+      "type": "CELL",
+      "taxon": "Mus musculus"
+    },
+    "entity_93f619eb0345a9d1f970062e": {
+      "name": "zoledronic acid",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_e1396efaae788ab42c72db81": {
+      "name": "cell-cycle",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_f075e9150e0420178fd0e264": {
+      "name": "lacZ-expressing line-1 cells",
+      "type": "CELL",
+      "taxon": "Mus musculus"
+    },
+    "entity_840dc34e4c3c9c42eff8af14": {
+      "name": "p21",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_a7793ad17a7f5013ec724f34": {
+      "name": "cell proliferation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_961076419826678e8cd53c13": {
+      "name": "cell cycle",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_a5f601d371f41a45f057836b": {
+      "name": "Stromal-interaction molecule 1",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_c1c8ac16118b38cda046d0f3": {
+      "name": "Cdc25C",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_d64ab228c49010c637cb44ee": {
+      "name": "cervical cancer cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_eb21e92a8a0d956c1330dc83": {
+      "name": "checkpoint activation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_41010ff450a3c918d0099830": {
+      "name": "proliferation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_f244ff95691ba173c495a4e7": {
+      "name": "DNA double-strand breaks",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_2e4aaaa3d2c59b72ebe5eedf": {
+      "name": "replication defect",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_02ee7585b7eea485fe676a0c": {
+      "name": "MUS81–EME1",
+      "type": "PROTEIN",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 16472469,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "pyridostatin"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "homologous recombination"
+            ],
+            "text": "HR-defective cells"
+          }
+        ]
+      }
+    },
+    "B2": {
+      "doc_id": 38131471,
+      "value": {}
+    },
+    "B3": {
+      "doc_id": 6812319,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "mitotic chromosomes"
+            ],
+            "text": "mitotic chromosomes"
+          }
+        ]
+      }
+    },
+    "B7": {
+      "doc_id": 5273056,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "zebrafish"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "zebrafish"
+          }
+        ]
+      }
+    },
+    "B9": {
+      "doc_id": 9038803,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "human tumours"
+            ],
+            "text": "Many human tumours"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "human tumours"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ]
+      }
+    },
+    "B12": {
+      "doc_id": 23356816,
+      "value": {}
+    },
+    "B17": {
+      "doc_id": 27247460,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "Paclitaxel"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Paclitaxel"
+            ],
+            "text": "induced by Paclitaxel"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "SW480/T-REx/Clock/Bmal1 cells"
+            ],
+            "text": "SW480/T-REx/Clock/Bmal1 cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B22": {
+      "doc_id": 12909503,
+      "value": {}
+    },
+    "B24": {
+      "doc_id": 32852283,
+      "value": {
+        "administration": [
+          {
+            "dose_text": "1 microg/kg/week",
+            "entity_name": "zoledronic acid"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "HOST",
+            "species_text": "mice"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "lacZ-expressing line-1 cells"
+            ],
+            "text": "lacZ-expressing line-1 cells (line-1/lacZ)"
+          }
+        ],
+        "other": [
+          {
+            "text": "using an animal model"
+          }
+        ],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "anchor_text": "ZOL exposure",
+            "kind": "OTHER",
+            "text": "subsequent to ZOL exposure"
+          }
+        ]
+      }
+    },
+    "B28": {
+      "doc_id": 7736860,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "cervical cancer cells"
+            ],
+            "text": "cervical cancer cells"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 16472469,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 38131471,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 6812319,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 5273056,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 9038803,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 23356816,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 27247460,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 12909503,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 32852283,
+      "value": {
+        "kind": "OTHER",
+        "reference_entity_names": [
+          "line-1 tumor cells"
+        ],
+        "reference_text": "S/G2/M-phase arrest in the in vitro culture"
+      }
+    },
+    "C12": {
+      "doc_id": 7736860,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

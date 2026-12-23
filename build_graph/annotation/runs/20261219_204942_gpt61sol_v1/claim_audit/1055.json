@@ -1,0 +1,78 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1055,
+  "model_review": {
+    "claim_id": 1055,
+    "coverage": "COMPLETE",
+    "finding_refs": [
+      {
+        "doc_id": 13906581,
+        "finding_id": "f1"
+      },
+      {
+        "doc_id": 13906581,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 13906581,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 13906581,
+        "finding_id": "f10"
+      }
+    ],
+    "preserved_facts": [
+      "f1保留了教学与非教学医疗机构经调整死亡率的合并相对风险0.96及95%置信区间0.93–1.00，并保留研究间存在较大异质性（I²=72%）。",
+      "f2保留了轻度教学机构相对于非教学机构的经调整死亡率合并相对风险1.04及95%置信区间0.99–1.10。",
+      "f3保留了14项充分调整业务量/经验、病情严重程度及合并症的研究未发现死亡率差异，相对风险为1.01。",
+      "f10保留了总体结论：现有非随机研究数据不提示教学属性本身会明显改善或恶化患者结局，同时保留特定疾病可能存在小幅差异的限定。"
+    ],
+    "missing_or_distorted_facts": [],
+    "explanation": "标注完整保留了金标准第6句的调整后死亡率比较、效应值和置信区间，以及第13句的总体结论和非随机设计限制。f1和f2中的降低或升高方向对应相对风险点估计，且完整保留置信区间，并未将其夸大为显著差异；f3进一步明确保留充分调整后未见死亡率差异的结果。因此，与该主张相关的核心证据得到完整覆盖。"
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 13906581,
+      "gold_groups": [
+        [
+          6
+        ],
+        [
+          13
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f10"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 7121,
+    "completion_tokens": 436,
+    "total_tokens": 7557,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0,
+      "cache_write_tokens": 7118
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "api_seconds": 9.859,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

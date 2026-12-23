@@ -1,0 +1,69 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 149,
+  "model_review": {
+    "claim_id": 149,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张直接相关的反向证据。原文第5句报告，肝脏自噬缺陷小鼠的胰岛素抵抗得到改善，而非更易发生胰岛素抵抗；f11准确保留了小鼠对象、肝脏部位、自噬缺陷及改善方向。f9和f10还保留了同一模型中Fgf21诱导和抵抗饮食诱导肥胖的伴随结果。虽然f13未保留第6句总结中的保护性结局，但第5句这一独立证据组已得到完整表达，不影响该主张相关证据的完整覆盖。",
+    "finding_refs": [
+      {
+        "doc_id": 6227220,
+        "finding_id": "f11"
+      },
+      {
+        "doc_id": 6227220,
+        "finding_id": "f9"
+      },
+      {
+        "doc_id": 6227220,
+        "finding_id": "f10"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "肝脏自噬缺陷小鼠表现为胰岛素抵抗改善，而非易感性增加。",
+      "肝脏自噬缺陷小鼠中观察到Fgf21诱导。",
+      "肝脏自噬缺陷小鼠抵抗饮食诱导的肥胖。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 6227220,
+      "gold_groups": [
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f9",
+        "f10",
+        "f11",
+        "f13"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 7434,
+    "completion_tokens": 360,
+    "total_tokens": 7794
+  },
+  "api_seconds": 6.094,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

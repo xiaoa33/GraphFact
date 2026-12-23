@@ -1,0 +1,2476 @@
+{
+  "claim": "An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.",
+  "papers": [
+    {
+      "doc_id": 4319174,
+      "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis",
+      "rank": 1
+    },
+    {
+      "doc_id": 29381091,
+      "title": "Brown and white adipose tissues: intrinsic differences in gene expression and response to cold exposure in mice",
+      "rank": 2
+    },
+    {
+      "doc_id": 43192375,
+      "title": "Obesity induces a phenotypic switch in adipose tissue macrophage polarization.",
+      "rank": 3
+    },
+    {
+      "doc_id": 970012,
+      "title": "Cold Exposure Promotes Atherosclerotic Plaque Growth and Instability via UCP1-Dependent Lipolysis",
+      "rank": 4
+    },
+    {
+      "doc_id": 20532591,
+      "title": "Tracking adipogenesis during white adipose tissue development, expansion and regeneration",
+      "rank": 5
+    },
+    {
+      "doc_id": 36838958,
+      "title": "Sestrin2 inhibits uncoupling protein 1 expression through suppressing reactive oxygen species.",
+      "rank": 6
+    },
+    {
+      "doc_id": 25687558,
+      "title": "Diminished sympathetic nervous system activity in genetically obese (ob/ob) mouse.",
+      "rank": 7
+    },
+    {
+      "doc_id": 11428884,
+      "title": "Lipoatrophy and severe metabolic disturbance in mice with fat-specific deletion of PPARγ.",
+      "rank": 8
+    },
+    {
+      "doc_id": 8477699,
+      "title": "Metabolic Reprograming in Macrophage Polarization",
+      "rank": 9
+    },
+    {
+      "doc_id": 14865329,
+      "title": "Brown Fat and Browning for the Treatment of Obesity and Related Metabolic Disorders",
+      "rank": 10
+    }
+  ],
+  "sentences": {},
+  "findings": {
+    "4319174/f4": {
+      "doc_id": 4319174,
+      "statement": "Catecholamines secreted by alternatively activated adipose tissue macrophages induce thermogenic gene expression in brown adipose tissue in the reported mouse response to cold.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "macrophage-secreted catecholamines",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "secreted by alternatively activated adipose tissue macrophages"
+          }
+        ]
+      },
+      "object": {
+        "text": "thermogenic gene expression in brown adipose tissue",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_c109aca248705b94a41216dd",
+        "entity_41de5b1a44eb9dc8e81cd53a",
+        "entity_3717a073cbecbd4cefd41622",
+        "entity_1176b2a50ba7ad902d5e1d94",
+        "entity_b0f0ad814c65ad089a02faef",
+        "entity_15175b52aeef86654313b58c"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "4319174/f2": {
+      "doc_id": 4319174,
+      "statement": "In mice, exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "exposure to cold temperature",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "alternative activation of adipose tissue macrophages",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "alternative activation of adipose tissue macrophages"
+          }
+        ]
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_3717a073cbecbd4cefd41622",
+        "entity_1ac47c5f20baafb4f853abe0",
+        "entity_b0f0ad814c65ad089a02faef",
+        "entity_15175b52aeef86654313b58c"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "4319174/f3": {
+      "doc_id": 4319174,
+      "statement": "Alternatively activated adipose tissue macrophages secrete catecholamines in the reported response to cold exposure in mice.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "alternatively activated adipose tissue macrophages",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "alternatively activated"
+          }
+        ]
+      },
+      "object": {
+        "text": "catecholamines",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_b0f0ad814c65ad089a02faef",
+        "entity_c109aca248705b94a41216dd",
+        "entity_3717a073cbecbd4cefd41622",
+        "entity_15175b52aeef86654313b58c"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "29381091/f4": {
+      "doc_id": 29381091,
+      "statement": "Neuregulin 4 was more highly expressed in brown adipose tissue than in white fat.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "brown adipose tissue",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "neuregulin 4 expression",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_cb550f1b16e0e738f1fa83c1",
+        "entity_fd7651157d594346b6486c81",
+        "entity_1caaf7439aa0780460462d04"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "29381091/f5": {
+      "doc_id": 29381091,
+      "statement": "Neuregulin 4 was upregulated in white fat upon cold exposure.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "cold exposure",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "neuregulin 4 expression in white fat",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B7",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_1caaf7439aa0780460462d04",
+        "entity_cb550f1b16e0e738f1fa83c1",
+        "entity_195c232dde4093a6040f85f4"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "29381091/f3": {
+      "doc_id": 29381091,
+      "statement": "A \"brite\" transcription signature was defined by comparing cold-induced genes in white fat with genes enriched in brown compared with white fat at thermoneutrality.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "\"brite\" transcription signature",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "comparison of cold-induced genes in white fat with genes enriched in brown compared with white fat at thermoneutrality",
+        "combination": "UNRESOLVED",
+        "states": []
+      },
+      "condition_ref": "B8",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_fd7651157d594346b6486c81",
+        "entity_1caaf7439aa0780460462d04",
+        "entity_f553b6ee27aee146f8f1d8dc"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "43192375/f11": {
+      "doc_id": 43192375,
+      "statement": "The M2-polarized state of ATMs in lean animals may protect adipocytes from inflammation.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "M2-polarized ATMs in lean animals",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "activation state",
+            "state_text": "M2-polarized state in lean animals"
+          }
+        ]
+      },
+      "object": {
+        "text": "adipocyte protection from inflammation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_915f2f44877faeb0b5dc4c19",
+        "entity_e8b2d7afd1702782087761be"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "43192375/f5": {
+      "doc_id": 43192375,
+      "statement": "Diet-induced obesity decreased expression of M2-characteristic genes, including Ym1, arginase 1, and Il10, in ATMs relative to ATMs from lean mice.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Diet-induced obesity",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "Diet-induced obesity"
+          }
+        ]
+      },
+      "object": {
+        "text": "expression of M2-characteristic genes including Ym1, arginase 1, and Il10 in ATMs",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B12",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_915f2f44877faeb0b5dc4c19",
+        "entity_0651eb18c7e350b6ffe9be14",
+        "entity_61d29922c2ba0eb300d344b5",
+        "entity_859c79818078aa5d21f72dc4",
+        "entity_fbc52de511cae430f8f425f8",
+        "entity_15175b52aeef86654313b58c"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "43192375/f4": {
+      "doc_id": 43192375,
+      "statement": "ATMs from lean mice expressed many genes characteristic of M2 or alternatively activated macrophages, including Ym1, arginase 1, and Il10.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "ATMs from lean mice",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "from lean mice"
+          }
+        ]
+      },
+      "object": {
+        "text": "M2-characteristic genes including Ym1, arginase 1, and Il10",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B13",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_859c79818078aa5d21f72dc4",
+        "entity_fbc52de511cae430f8f425f8",
+        "entity_0651eb18c7e350b6ffe9be14",
+        "entity_15175b52aeef86654313b58c",
+        "entity_915f2f44877faeb0b5dc4c19"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "970012/f8": {
+      "doc_id": 970012,
+      "statement": "Deletion of uncoupling protein 1 (UCP1) in the ApoE(-/-) strain completely protected mice from cold-induced atherosclerotic lesions.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "deletion of uncoupling protein 1 (UCP1)",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKOUT",
+            "aspect": null,
+            "state_text": "Deletion of uncoupling protein 1 (UCP1)"
+          }
+        ]
+      },
+      "object": {
+        "text": "cold-induced atherosclerotic lesions",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "cold-induced"
+          }
+        ]
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_51a292791590a8a85bfb7c97",
+        "entity_91438a0da8ed2c528910072e",
+        "entity_15175b52aeef86654313b58c",
+        "entity_eadbbf421c8a9813b4c995a2",
+        "entity_6491bc4bbed4232fae988fa5"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "970012/f11": {
+      "doc_id": 970012,
+      "statement": "Uncoupling protein 1 (UCP1) is a key mitochondrial protein involved in thermogenesis in brown adipose tissue (BAT).",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "uncoupling protein 1 (UCP1)",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "thermogenesis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B17",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_6491bc4bbed4232fae988fa5",
+        "entity_2e8265437286b9289cdfd760",
+        "entity_1176b2a50ba7ad902d5e1d94"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "970012/f4": {
+      "doc_id": 970012,
+      "statement": "Persistent cold exposure increased lipid deposition in ApoE(-/-) and Ldlr(-/-) mouse knockout models.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "persistent cold exposure",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "persistent"
+          }
+        ]
+      },
+      "object": {
+        "text": "lipid deposition",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B18",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_15175b52aeef86654313b58c",
+        "entity_529d38ae98bc2d74d3476d14",
+        "entity_eadbbf421c8a9813b4c995a2",
+        "entity_51a292791590a8a85bfb7c97",
+        "entity_a6be2e0338fb4219e50a7c62"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "20532591/f3": {
+      "doc_id": 20532591,
+      "statement": "During cold-induced 'browning' of subcutaneous fat, most 'beige' adipocytes stem from de novo–differentiated adipocytes.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "most 'beige' adipocytes",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "origin",
+            "state_text": "most 'beige' adipocytes"
+          }
+        ]
+      },
+      "object": {
+        "text": "de novo–differentiated adipocytes",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "de novo–differentiated"
+          }
+        ]
+      },
+      "condition_ref": "B20",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_aaf918ede4f2fc0c49717999",
+        "entity_0f58a7656aa40a7c6adfb67d",
+        "entity_167336d4d2d5e8edd31688b4",
+        "entity_c91b511d7d2ad3efd344d3e6",
+        "entity_dd55aa3bbbe4c04f3ccbdc94"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "20532591/f1": {
+      "doc_id": 20532591,
+      "statement": "White adipose tissue displays high plasticity.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "White adipose tissue",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "high plasticity",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "high plasticity"
+          }
+        ]
+      },
+      "condition_ref": "B21",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_1caaf7439aa0780460462d04",
+        "entity_7814008d21efaaa920486000"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "20532591/f6": {
+      "doc_id": 20532591,
+      "statement": "Gonadal fat develops postnatally.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Gonadal fat",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "postnatal development of gonadal fat",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "development",
+            "state_text": "postnatally"
+          }
+        ]
+      },
+      "condition_ref": "B22",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_bc291c6da07960ba65e4b7f4",
+        "entity_c91b511d7d2ad3efd344d3e6"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "36838958/f2": {
+      "doc_id": 36838958,
+      "statement": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited cold-induced Ucp1 expression in interscapular BAT.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "transgenic overexpression of Sestrin2 in adipose tissues",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OVEREXPRESSION",
+            "aspect": null,
+            "state_text": "Transgenic overexpression in adipose tissues"
+          }
+        ]
+      },
+      "object": {
+        "text": "cold-induced Ucp1 expression in interscapular BAT",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "cold-induced"
+          }
+        ]
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_43dd4fbab30aba67fefb28a2",
+        "entity_2a49af3228852c9258130f5d",
+        "entity_374c7c52f68ca3c8d4e34965",
+        "entity_bc21a4a9a1401a0ffed43ba3"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "36838958/f3": {
+      "doc_id": 36838958,
+      "statement": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited basal and cold-induced Ucp1 expression in interscapular BAT, culminating in decreased thermogenesis.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "transgenic overexpression of Sestrin2 in adipose tissues",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OVEREXPRESSION",
+            "aspect": null,
+            "state_text": "Transgenic overexpression in adipose tissues"
+          }
+        ]
+      },
+      "object": {
+        "text": "thermogenesis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B26",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_bc21a4a9a1401a0ffed43ba3",
+        "entity_43dd4fbab30aba67fefb28a2",
+        "entity_2e8265437286b9289cdfd760",
+        "entity_2a49af3228852c9258130f5d",
+        "entity_374c7c52f68ca3c8d4e34965"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "36838958/f4": {
+      "doc_id": 36838958,
+      "statement": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited basal and cold-induced Ucp1 expression in interscapular BAT, culminating in increased fat accumulation.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "transgenic overexpression of Sestrin2 in adipose tissues",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OVEREXPRESSION",
+            "aspect": null,
+            "state_text": "Transgenic overexpression in adipose tissues"
+          }
+        ]
+      },
+      "object": {
+        "text": "fat accumulation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B26",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_033d603ada3383f4cbc14236",
+        "entity_2a49af3228852c9258130f5d",
+        "entity_43dd4fbab30aba67fefb28a2",
+        "entity_374c7c52f68ca3c8d4e34965",
+        "entity_bc21a4a9a1401a0ffed43ba3"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "25687558/f5": {
+      "doc_id": 25687558,
+      "statement": "During cold exposure (4 degrees C), NE turnover in IBAT increased to a similar extent in ob/ob and lean mice.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "cold exposure (4 degrees C)",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "4 degrees C"
+          }
+        ]
+      },
+      "object": {
+        "text": "NE turnover in IBAT",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B29",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_4f66278358c3fe21db954208",
+        "entity_68d0ce491d2576a2d47ebae3",
+        "entity_9bf65b6d5690d51de07672cb",
+        "entity_a9244ef6cf3324df11ce1350",
+        "entity_d387b5f043ed0529c9c4617f"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "25687558/f7": {
+      "doc_id": 25687558,
+      "statement": "During cold exposure (4 degrees C), NE turnover rates probably remained lower in IBAT in ob/ob mice than in lean mice, despite the gradual development of hypothermia in the ob/ob mice.",
+      "relation_category": "ASSOCIATION",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ob/ob mice",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "ob/ob"
+          }
+        ]
+      },
+      "object": {
+        "text": "NE turnover rates in IBAT",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B29",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_d387b5f043ed0529c9c4617f",
+        "entity_a9244ef6cf3324df11ce1350",
+        "entity_4f66278358c3fe21db954208",
+        "entity_fb76a0b0f3891aa3585ecb63",
+        "entity_68d0ce491d2576a2d47ebae3",
+        "entity_9bf65b6d5690d51de07672cb"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "25687558/f1": {
+      "doc_id": 25687558,
+      "statement": "The genetically obese (ob/ob) mouse exhibits defective thermoregulatory responses to cold exposure.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "genetically obese (ob/ob) mouse",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "genetically obese (ob/ob)"
+          }
+        ]
+      },
+      "object": {
+        "text": "defective thermoregulatory responses to cold exposure",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "defective"
+          }
+        ]
+      },
+      "condition_ref": "B30",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_9bf65b6d5690d51de07672cb",
+        "entity_d1af7db979c542c952e01792",
+        "entity_d387b5f043ed0529c9c4617f"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "11428884/f5": {
+      "doc_id": 11428884,
+      "statement": "The fat-specific PPARγ knockout mouse model generated using Adipoq-Cre mice had almost no visible brown and white adipose tissue at age 3 mo.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "fat-specific PPARγ knockout",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKOUT",
+            "aspect": null,
+            "state_text": "fat-specific PPARγ knockout (PPARγ FKO)"
+          }
+        ]
+      },
+      "object": {
+        "text": "almost no visible brown and white adipose tissue",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "visible tissue",
+            "state_text": "almost no visible"
+          },
+          {
+            "operation": null,
+            "aspect": "visible tissue",
+            "state_text": "almost no visible"
+          }
+        ]
+      },
+      "condition_ref": "B33",
+      "comparison_ref": "C14",
+      "entity_ids": [
+        "entity_1176b2a50ba7ad902d5e1d94",
+        "entity_51460229b45418df9f4c7309",
+        "entity_791a922fdb4b6cbc3be79d15",
+        "entity_854b73ea54f3b7d3be753642",
+        "entity_1caaf7439aa0780460462d04"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "11428884/f14": {
+      "doc_id": 11428884,
+      "statement": "The authors conclude that fat PPARγ is necessary for adipose formation, whole-body metabolic homeostasis, and normal development of fat-containing tissues.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "fat PPARγ",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "fat PPARγ"
+          }
+        ]
+      },
+      "object": {
+        "text": "adipose formation, whole-body metabolic homeostasis, and normal development of fat-containing tissues",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B34",
+      "comparison_ref": "C14",
+      "entity_ids": [
+        "entity_151c5cace0c8f33198f6aa33",
+        "entity_2469dd4a082900c1282d430c",
+        "entity_51460229b45418df9f4c7309",
+        "entity_7ab3991945342e0d55045cc0",
+        "entity_2fce8afaf37a6d1fdb5361cc",
+        "entity_854b73ea54f3b7d3be753642"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "11428884/f13": {
+      "doc_id": 11428884,
+      "statement": "PPARγ FKO mice exhibited high bone mass with loss of bone marrow fat.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "fat-specific PPARγ knockout",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKOUT",
+            "aspect": null,
+            "state_text": "fat-specific PPARγ knockout (PPARγ FKO)"
+          }
+        ]
+      },
+      "object": {
+        "text": "high bone mass",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "high"
+          }
+        ]
+      },
+      "condition_ref": "B35",
+      "comparison_ref": "C14",
+      "entity_ids": [
+        "entity_b6050980ac9f226e15fcaef9",
+        "entity_854b73ea54f3b7d3be753642",
+        "entity_791a922fdb4b6cbc3be79d15",
+        "entity_51460229b45418df9f4c7309",
+        "entity_4abc2c75824dad00b1e3b839"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "8477699/f5": {
+      "doc_id": 8477699,
+      "statement": "Alternatively activated or M2 macrophages are involved in tissue repair.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "alternatively activated or M2 macrophages",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "Alternatively activated"
+          }
+        ]
+      },
+      "object": {
+        "text": "tissue repair",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B36",
+      "comparison_ref": "C15",
+      "entity_ids": [
+        "entity_932e33e79d3a4e79bfc4e6cb",
+        "entity_350870031c55fee65890f002"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "8477699/f11": {
+      "doc_id": 8477699,
+      "statement": "In M2 macrophages, the sedoheptulose kinase carbohydrate kinase-like protein is critical for regulating the pentose phosphate pathway.",
+      "relation_category": "DEPENDENCY",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "sedoheptulose kinase carbohydrate kinase-like protein",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "regulation of the pentose phosphate pathway",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B37",
+      "comparison_ref": "C15",
+      "entity_ids": [
+        "entity_05da3bf0db2a52429a1b6337",
+        "entity_932e33e79d3a4e79bfc4e6cb",
+        "entity_e82a6122bb2829d4544f2858"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "8477699/f6": {
+      "doc_id": 8477699,
+      "statement": "Alternatively activated or M2 macrophages are involved in wound healing.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "alternatively activated or M2 macrophages",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "Alternatively activated"
+          }
+        ]
+      },
+      "object": {
+        "text": "wound healing",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B36",
+      "comparison_ref": "C15",
+      "entity_ids": [
+        "entity_932e33e79d3a4e79bfc4e6cb",
+        "entity_1ad3e20c4c87d9fa35f99ea4"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "14865329/f11": {
+      "doc_id": 14865329,
+      "statement": "Prolonged cold exposure can induce browning of white adipose tissue.",
+      "relation_category": "CAPABILITY",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "Prolonged cold exposure",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "Prolonged cold exposure"
+          }
+        ]
+      },
+      "object": {
+        "text": "browning of white adipose tissue",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "of white adipose tissue"
+          }
+        ]
+      },
+      "condition_ref": "B39",
+      "comparison_ref": "C16",
+      "entity_ids": [
+        "entity_1caaf7439aa0780460462d04",
+        "entity_edaf3dce2922152ccd599905",
+        "entity_c8fea4fbed4bcd899e7f6959"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "14865329/f12": {
+      "doc_id": 14865329,
+      "statement": "Beta adrenergic agonists can induce browning of white adipose tissue.",
+      "relation_category": "CAPABILITY",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "beta adrenergic agonists",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "browning of white adipose tissue",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "of white adipose tissue"
+          }
+        ]
+      },
+      "condition_ref": "B40",
+      "comparison_ref": "C16",
+      "entity_ids": [
+        "entity_4b190041385ddad416cfa62e",
+        "entity_c8fea4fbed4bcd899e7f6959",
+        "entity_1caaf7439aa0780460462d04"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    },
+    "14865329/f13": {
+      "doc_id": 14865329,
+      "statement": "The inducible brown adipocyte, or beige adipocyte, evolves by thermogenic activation of white adipose tissue.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "thermogenic activation of white adipose tissue",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ACTIVATION",
+            "aspect": "thermogenic activation",
+            "state_text": "thermogenic activation"
+          }
+        ]
+      },
+      "object": {
+        "text": "beige adipocyte",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "inducible brown adipocyte"
+          }
+        ]
+      },
+      "condition_ref": "B41",
+      "comparison_ref": "C16",
+      "entity_ids": [
+        "entity_a361a3889c3d609a82b1a834",
+        "entity_1caaf7439aa0780460462d04"
+      ],
+      "transitions": [],
+      "evidence_keys": []
+    }
+  },
+  "entities": {
+    "entity_c109aca248705b94a41216dd": {
+      "entity_id": "entity_c109aca248705b94a41216dd",
+      "name": "catecholamines",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_41de5b1a44eb9dc8e81cd53a": {
+      "entity_id": "entity_41de5b1a44eb9dc8e81cd53a",
+      "name": "thermogenic gene expression",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_3717a073cbecbd4cefd41622": {
+      "entity_id": "entity_3717a073cbecbd4cefd41622",
+      "name": "cold temperature",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_1176b2a50ba7ad902d5e1d94": {
+      "entity_id": "entity_1176b2a50ba7ad902d5e1d94",
+      "name": "brown adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_b0f0ad814c65ad089a02faef": {
+      "entity_id": "entity_b0f0ad814c65ad089a02faef",
+      "name": "adipose tissue macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_15175b52aeef86654313b58c": {
+      "entity_id": "entity_15175b52aeef86654313b58c",
+      "name": "mice",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_1ac47c5f20baafb4f853abe0": {
+      "entity_id": "entity_1ac47c5f20baafb4f853abe0",
+      "name": "alternative macrophage activation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_1caaf7439aa0780460462d04": {
+      "entity_id": "entity_1caaf7439aa0780460462d04",
+      "name": "white adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_cb550f1b16e0e738f1fa83c1": {
+      "entity_id": "entity_cb550f1b16e0e738f1fa83c1",
+      "name": "neuregulin 4",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_fd7651157d594346b6486c81": {
+      "entity_id": "entity_fd7651157d594346b6486c81",
+      "name": "brown fat",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_195c232dde4093a6040f85f4": {
+      "entity_id": "entity_195c232dde4093a6040f85f4",
+      "name": "cold exposure",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_f553b6ee27aee146f8f1d8dc": {
+      "entity_id": "entity_f553b6ee27aee146f8f1d8dc",
+      "name": "\"brite\" transcription signature",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_915f2f44877faeb0b5dc4c19": {
+      "entity_id": "entity_915f2f44877faeb0b5dc4c19",
+      "name": "Adipose tissue macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_e8b2d7afd1702782087761be": {
+      "entity_id": "entity_e8b2d7afd1702782087761be",
+      "name": "adipocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_0651eb18c7e350b6ffe9be14": {
+      "entity_id": "entity_0651eb18c7e350b6ffe9be14",
+      "name": "arginase 1",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_61d29922c2ba0eb300d344b5": {
+      "entity_id": "entity_61d29922c2ba0eb300d344b5",
+      "name": "obesity",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_859c79818078aa5d21f72dc4": {
+      "entity_id": "entity_859c79818078aa5d21f72dc4",
+      "name": "Il10",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_fbc52de511cae430f8f425f8": {
+      "entity_id": "entity_fbc52de511cae430f8f425f8",
+      "name": "Ym1",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_51a292791590a8a85bfb7c97": {
+      "entity_id": "entity_51a292791590a8a85bfb7c97",
+      "name": "cold exposure",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_91438a0da8ed2c528910072e": {
+      "entity_id": "entity_91438a0da8ed2c528910072e",
+      "name": "atherosclerotic lesions",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_eadbbf421c8a9813b4c995a2": {
+      "entity_id": "entity_eadbbf421c8a9813b4c995a2",
+      "name": "apolipoprotein E(-/-)",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_6491bc4bbed4232fae988fa5": {
+      "entity_id": "entity_6491bc4bbed4232fae988fa5",
+      "name": "uncoupling protein 1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_2e8265437286b9289cdfd760": {
+      "entity_id": "entity_2e8265437286b9289cdfd760",
+      "name": "thermogenesis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_529d38ae98bc2d74d3476d14": {
+      "entity_id": "entity_529d38ae98bc2d74d3476d14",
+      "name": "LDL receptor(-/-)",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_a6be2e0338fb4219e50a7c62": {
+      "entity_id": "entity_a6be2e0338fb4219e50a7c62",
+      "name": "lipid deposition",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_aaf918ede4f2fc0c49717999": {
+      "entity_id": "entity_aaf918ede4f2fc0c49717999",
+      "name": "de novo–differentiated adipocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_0f58a7656aa40a7c6adfb67d": {
+      "entity_id": "entity_0f58a7656aa40a7c6adfb67d",
+      "name": "cold exposure",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_167336d4d2d5e8edd31688b4": {
+      "entity_id": "entity_167336d4d2d5e8edd31688b4",
+      "name": "'beige' adipocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_c91b511d7d2ad3efd344d3e6": {
+      "entity_id": "entity_c91b511d7d2ad3efd344d3e6",
+      "name": "AdipoChaser mouse",
+      "type": "METHOD_OR_TOOL",
+      "taxon": "Mus musculus"
+    },
+    "entity_dd55aa3bbbe4c04f3ccbdc94": {
+      "entity_id": "entity_dd55aa3bbbe4c04f3ccbdc94",
+      "name": "subcutaneous fat",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_7814008d21efaaa920486000": {
+      "entity_id": "entity_7814008d21efaaa920486000",
+      "name": "plasticity",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_bc291c6da07960ba65e4b7f4": {
+      "entity_id": "entity_bc291c6da07960ba65e4b7f4",
+      "name": "Gonadal fat",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_43dd4fbab30aba67fefb28a2": {
+      "entity_id": "entity_43dd4fbab30aba67fefb28a2",
+      "name": "Sestrin2",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_2a49af3228852c9258130f5d": {
+      "entity_id": "entity_2a49af3228852c9258130f5d",
+      "name": "adipose tissues",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_374c7c52f68ca3c8d4e34965": {
+      "entity_id": "entity_374c7c52f68ca3c8d4e34965",
+      "name": "Uncoupling protein 1",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_bc21a4a9a1401a0ffed43ba3": {
+      "entity_id": "entity_bc21a4a9a1401a0ffed43ba3",
+      "name": "interscapular BAT",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_033d603ada3383f4cbc14236": {
+      "entity_id": "entity_033d603ada3383f4cbc14236",
+      "name": "fat accumulation",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_4f66278358c3fe21db954208": {
+      "entity_id": "entity_4f66278358c3fe21db954208",
+      "name": "interscapular brown adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_68d0ce491d2576a2d47ebae3": {
+      "entity_id": "entity_68d0ce491d2576a2d47ebae3",
+      "name": "norepinephrine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_9bf65b6d5690d51de07672cb": {
+      "entity_id": "entity_9bf65b6d5690d51de07672cb",
+      "name": "cold exposure",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_a9244ef6cf3324df11ce1350": {
+      "entity_id": "entity_a9244ef6cf3324df11ce1350",
+      "name": "lean mice",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_d387b5f043ed0529c9c4617f": {
+      "entity_id": "entity_d387b5f043ed0529c9c4617f",
+      "name": "genetically obese (ob/ob) mouse",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_fb76a0b0f3891aa3585ecb63": {
+      "entity_id": "entity_fb76a0b0f3891aa3585ecb63",
+      "name": "hypothermia",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_d1af7db979c542c952e01792": {
+      "entity_id": "entity_d1af7db979c542c952e01792",
+      "name": "thermoregulatory responses",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_51460229b45418df9f4c7309": {
+      "entity_id": "entity_51460229b45418df9f4c7309",
+      "name": "fat-specific PPARγ knockout",
+      "type": "GENETIC_VARIANT",
+      "taxon": "Mus musculus"
+    },
+    "entity_791a922fdb4b6cbc3be79d15": {
+      "entity_id": "entity_791a922fdb4b6cbc3be79d15",
+      "name": "Adipoq-Cre mice",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_854b73ea54f3b7d3be753642": {
+      "entity_id": "entity_854b73ea54f3b7d3be753642",
+      "name": "peroxisome proliferator-activated receptor gamma",
+      "type": "GENE",
+      "taxon": "Mus musculus"
+    },
+    "entity_151c5cace0c8f33198f6aa33": {
+      "entity_id": "entity_151c5cace0c8f33198f6aa33",
+      "name": "whole-body metabolic homeostasis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_2469dd4a082900c1282d430c": {
+      "entity_id": "entity_2469dd4a082900c1282d430c",
+      "name": "normal development of fat-containing tissues",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_7ab3991945342e0d55045cc0": {
+      "entity_id": "entity_7ab3991945342e0d55045cc0",
+      "name": "adipose formation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_2fce8afaf37a6d1fdb5361cc": {
+      "entity_id": "entity_2fce8afaf37a6d1fdb5361cc",
+      "name": "adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_b6050980ac9f226e15fcaef9": {
+      "entity_id": "entity_b6050980ac9f226e15fcaef9",
+      "name": "bone marrow fat",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_4abc2c75824dad00b1e3b839": {
+      "entity_id": "entity_4abc2c75824dad00b1e3b839",
+      "name": "bone mass",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_932e33e79d3a4e79bfc4e6cb": {
+      "entity_id": "entity_932e33e79d3a4e79bfc4e6cb",
+      "name": "M2 macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_350870031c55fee65890f002": {
+      "entity_id": "entity_350870031c55fee65890f002",
+      "name": "tissue repair",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_05da3bf0db2a52429a1b6337": {
+      "entity_id": "entity_05da3bf0db2a52429a1b6337",
+      "name": "sedoheptulose kinase carbohydrate kinase-like protein",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_e82a6122bb2829d4544f2858": {
+      "entity_id": "entity_e82a6122bb2829d4544f2858",
+      "name": "pentose phosphate pathway",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_1ad3e20c4c87d9fa35f99ea4": {
+      "entity_id": "entity_1ad3e20c4c87d9fa35f99ea4",
+      "name": "wound healing",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_edaf3dce2922152ccd599905": {
+      "entity_id": "entity_edaf3dce2922152ccd599905",
+      "name": "Prolonged cold exposure",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_c8fea4fbed4bcd899e7f6959": {
+      "entity_id": "entity_c8fea4fbed4bcd899e7f6959",
+      "name": "browning",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_4b190041385ddad416cfa62e": {
+      "entity_id": "entity_4b190041385ddad416cfa62e",
+      "name": "beta adrenergic agonists",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_a361a3889c3d609a82b1a834": {
+      "entity_id": "entity_a361a3889c3d609a82b1a834",
+      "name": "beige adipocyte",
+      "type": "CELL",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 4319174,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "brown adipose tissue"
+            ],
+            "text": "brown adipose tissue"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": null
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "adipose tissue macrophages"
+            ],
+            "text": "adipose tissue macrophages"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "cold temperature"
+            ],
+            "text": "Exposure to cold temperature"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B2": {
+      "doc_id": 4319174,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": null
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "adipose tissue macrophages"
+            ],
+            "text": "adipose tissue macrophages"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "cold temperature"
+            ],
+            "text": "Exposure to cold temperature"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": []
+      }
+    },
+    "B3": {
+      "doc_id": 4319174,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": null
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "adipose tissue macrophages"
+            ],
+            "text": "adipose tissue macrophages"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "cold temperature"
+            ],
+            "text": "Exposure to cold temperature"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B6": {
+      "doc_id": 29381091,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "brown fat"
+            ],
+            "text": "brown adipose tissue"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B7": {
+      "doc_id": 29381091,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "white adipose tissue"
+            ],
+            "text": "white fat"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [
+          {
+            "entity_names": [
+              "cold exposure"
+            ],
+            "text": "cold exposure"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B8": {
+      "doc_id": 29381091,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "white adipose tissue",
+              "brown fat"
+            ],
+            "text": "white fat to those enriched in brown compared with white fat"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [
+          {
+            "entity_names": [],
+            "text": "at thermoneutrality"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B11": {
+      "doc_id": 43192375,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [
+          {
+            "entity_names": [],
+            "text": "lean animals"
+          }
+        ],
+        "biological_systems": [],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "adipocytes"
+            ],
+            "text": "adipocytes"
+          }
+        ],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B12": {
+      "doc_id": 43192375,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "obesity"
+            ],
+            "text": "Diet-induced obesity"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "mice",
+            "strain_or_genotype_text": null
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "Adipose tissue macrophages"
+            ],
+            "text": "ATMs"
+          }
+        ],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B13": {
+      "doc_id": 43192375,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [
+          {
+            "entity_names": [],
+            "text": "lean mice"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "mice",
+            "strain_or_genotype_text": null
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "Adipose tissue macrophages"
+            ],
+            "text": "ATMs from lean mice"
+          }
+        ],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B16": {
+      "doc_id": 970012,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice",
+              "apolipoprotein E(-/-)"
+            ],
+            "role": "HOST",
+            "species_text": "mice",
+            "strain_or_genotype_text": "ApoE(-/-)"
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [
+          {
+            "entity_names": [
+              "cold exposure"
+            ],
+            "text": "cold-induced"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": []
+      }
+    },
+    "B17": {
+      "doc_id": 970012,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "brown adipose tissue"
+            ],
+            "text": "brown adipose tissue (BAT)"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B18": {
+      "doc_id": 970012,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice",
+              "apolipoprotein E(-/-)"
+            ],
+            "role": "HOST",
+            "species_text": "mouse",
+            "strain_or_genotype_text": "apolipoprotein E(-/-) [ApoE(-/-)]"
+          },
+          {
+            "entity_names": [
+              "mice",
+              "LDL receptor(-/-)"
+            ],
+            "role": "HOST",
+            "species_text": "mouse",
+            "strain_or_genotype_text": "LDL receptor(-/-) [Ldlr(-/-)]"
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "anchor_text": null,
+            "kind": "EXPOSURE_DURATION",
+            "text": "persistent"
+          }
+        ]
+      }
+    },
+    "B20": {
+      "doc_id": 20532591,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "subcutaneous fat"
+            ],
+            "text": "subcutaneous fat"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "AdipoChaser mouse"
+            ],
+            "role": "HOST",
+            "species_text": "mouse",
+            "strain_or_genotype_text": null
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [
+          {
+            "entity_names": [
+              "cold exposure"
+            ],
+            "text": "cold exposure"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "AdipoChaser mouse"
+            ],
+            "text": "AdipoChaser mouse"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "subcutaneous fat"
+            ],
+            "text": "During cold-induced 'browning' of subcutaneous fat"
+          }
+        ],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": []
+      }
+    },
+    "B21": {
+      "doc_id": 20532591,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B22": {
+      "doc_id": 20532591,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "Gonadal fat"
+            ],
+            "text": "Gonadal fat"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "AdipoChaser mouse"
+            ],
+            "role": "HOST",
+            "species_text": "mouse",
+            "strain_or_genotype_text": null
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [
+          {
+            "entity_names": [
+              "AdipoChaser mouse"
+            ],
+            "text": "AdipoChaser mouse"
+          }
+        ],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "anchor_text": null,
+            "kind": "AGE_OR_STAGE",
+            "text": "postnatally"
+          }
+        ]
+      }
+    },
+    "B25": {
+      "doc_id": 36838958,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "adipose tissues"
+            ],
+            "text": "adipose tissues"
+          },
+          {
+            "entity_names": [
+              "interscapular BAT"
+            ],
+            "text": "interscapular BAT"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [
+          {
+            "entity_names": [],
+            "text": "cold-induced"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": []
+      }
+    },
+    "B26": {
+      "doc_id": 36838958,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "adipose tissues"
+            ],
+            "text": "adipose tissues"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": []
+      }
+    },
+    "B29": {
+      "doc_id": 25687558,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "interscapular brown adipose tissue"
+            ],
+            "text": "IBAT"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "genetically obese (ob/ob) mouse",
+              "lean mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": "ob/ob and lean"
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [
+          {
+            "entity_names": [
+              "cold exposure"
+            ],
+            "text": "cold exposure (4 degrees C)"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "anchor_text": null,
+            "kind": "OUTCOME_WINDOW",
+            "text": "During cold exposure"
+          }
+        ]
+      }
+    },
+    "B30": {
+      "doc_id": 25687558,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "genetically obese (ob/ob) mouse"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mouse",
+            "strain_or_genotype_text": "ob/ob"
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [
+          {
+            "entity_names": [
+              "cold exposure"
+            ],
+            "text": "cold exposure"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": []
+      }
+    },
+    "B33": {
+      "doc_id": 11428884,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "fat-specific PPARγ knockout",
+              "Adipoq-Cre mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": "fat-specific PPARγ knockout (PPARγ FKO)"
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [
+          {
+            "entity_names": [
+              "Adipoq-Cre mice"
+            ],
+            "text": "using Adipoq-Cre mice to drive adipose-specific recombination"
+          }
+        ],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "anchor_text": null,
+            "kind": "AGE_OR_STAGE",
+            "text": "at age 3 mo"
+          }
+        ]
+      }
+    },
+    "B34": {
+      "doc_id": 11428884,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "Adipose tissue"
+            ],
+            "text": "fat"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "fat-specific PPARγ knockout"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": "fat-specific PPARγ knockout (PPARγ FKO)"
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": []
+      }
+    },
+    "B35": {
+      "doc_id": 11428884,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "fat-specific PPARγ knockout"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": "PPARγ FKO"
+          }
+        ],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [
+          {
+            "entity_names": [
+              "Adipoq-Cre mice"
+            ],
+            "text": "using Adipoq-Cre mice to drive adipose-specific recombination"
+          }
+        ],
+        "other": [],
+        "population": [],
+        "setting": "IN_VIVO",
+        "timing": []
+      }
+    },
+    "B36": {
+      "doc_id": 8477699,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B37": {
+      "doc_id": 8477699,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "M2 macrophages"
+            ],
+            "text": "M2 macrophages"
+          }
+        ],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B39": {
+      "doc_id": 14865329,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "white adipose tissue"
+            ],
+            "text": "white adipose tissue"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [
+          {
+            "entity_names": [
+              "Prolonged cold exposure"
+            ],
+            "text": "Prolonged cold exposure"
+          }
+        ],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": [
+          {
+            "anchor_text": "cold exposure",
+            "kind": "EXPOSURE_DURATION",
+            "text": "Prolonged"
+          }
+        ]
+      }
+    },
+    "B40": {
+      "doc_id": 14865329,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "white adipose tissue"
+            ],
+            "text": "white adipose tissue"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    },
+    "B41": {
+      "doc_id": 14865329,
+      "value": {
+        "administration": [],
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "white adipose tissue"
+            ],
+            "text": "white adipose tissue"
+          }
+        ],
+        "background_conditions": [],
+        "biological_systems": [],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "beige adipocyte"
+            ],
+            "text": "beige adipocyte"
+          }
+        ],
+        "environment": [],
+        "methods": [],
+        "other": [],
+        "population": [],
+        "setting": null,
+        "timing": []
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 4319174,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 29381091,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "white adipose tissue"
+        ],
+        "reference_text": "white fat"
+      }
+    },
+    "C3": {
+      "doc_id": 29381091,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 43192375,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 43192375,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "mice"
+        ],
+        "reference_text": "ATMs from lean mice"
+      }
+    },
+    "C8": {
+      "doc_id": 970012,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 20532591,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 36838958,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 25687558,
+      "value": {}
+    },
+    "C12": {
+      "doc_id": 25687558,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "lean mice"
+        ],
+        "reference_text": "lean mice during cold exposure (4 degrees C)"
+      }
+    },
+    "C14": {
+      "doc_id": 11428884,
+      "value": {}
+    },
+    "C15": {
+      "doc_id": 8477699,
+      "value": {}
+    },
+    "C16": {
+      "doc_id": 14865329,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

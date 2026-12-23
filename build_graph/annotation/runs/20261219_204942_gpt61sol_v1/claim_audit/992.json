@@ -1,0 +1,56 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 992,
+  "model_review": {
+    "claim_id": 992,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关的证据。f11明确记录吡啶斯他汀（PDS）处理导致同源重组（HR）缺陷细胞的G2/M进程失调，保留了干预、结局及HR缺陷这一适用条件，且未将“失调”误写为进程加快或减慢。f8还保留了原文的整体机制背景：G2/M进程失调与DNA双链断裂积累、检查点激活及复制缺陷加重共同伴随PDS对细胞增殖的抑制。",
+    "finding_refs": [
+      {
+        "doc_id": 16472469,
+        "finding_id": "f11"
+      },
+      {
+        "doc_id": 16472469,
+        "finding_id": "f8"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "PDS即pyridostatin，相关干预为PDS处理。",
+      "PDS导致G2/M进程失调。",
+      "该证据的适用对象为HR缺陷细胞。",
+      "原文将G2/M进程失调列为PDS抑制HR缺陷细胞增殖的机制之一，并同时提及DNA双链断裂积累、检查点激活及固有复制缺陷加重。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 16472469,
+      "gold_groups": [
+        [
+          5
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f8",
+        "f9",
+        "f10",
+        "f11",
+        "f12",
+        "f14"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 7919,
+    "completion_tokens": 352,
+    "total_tokens": 8271
+  },
+  "api_seconds": 6.547,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "b9178d8d-47e6-4fec-905b-e050e7035eb2",
+  "object": "chat.completion",
+  "created": 1797996604,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"SUPPORT\",\"explanation_zh\":\"证据显示BRCA1突变位置决定乳腺癌与卵巢癌的相对风险：BCCR1（c.179–c.505）携带者乳腺癌风险相对升高（RHR=1.46），即风险取决于突变所在区域。\",\"citations\":[{\"finding_id\":\"9394119/f3\",\"doc_id\":9394119,\"sentence_ids\":[11,6],\"reason_zh\":\"BRCA1 c.179-c.505为乳腺癌聚集区，RHR=1.46，提示位置特异的相对风险。\"},{\"finding_id\":\"9394119/f12\",\"doc_id\":9394119,\"sentence_ids\":[16],\"reason_zh\":\"无义介导降解突变与BRCA1/2携带者的乳腺癌或卵巢癌差异风险相关。\"}],\"limitations_zh\":[\"证据为观察性研究，未展示卵巢癌聚集区（OCCR）的具体数值，仅支持“位置相关”的方向性结论；未涉及其他BRCA1区域的具体效应。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 22004,
+    "completion_tokens": 220,
+    "total_tokens": 22224,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 21876
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

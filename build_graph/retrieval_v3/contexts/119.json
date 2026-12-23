@@ -1,0 +1,1900 @@
+{
+  "claim": "Antidepressants increase the severity of migraines.",
+  "papers": [
+    {
+      "doc_id": 14606752,
+      "title": "Tricyclic antidepressants and headaches: systematic review and meta-analysis",
+      "rank": 1
+    },
+    {
+      "doc_id": 6083952,
+      "title": "Antidepressant fluoxetine enhances glucocorticoid receptor function in vitro by modulating membrane steroid transporters.",
+      "rank": 2
+    },
+    {
+      "doc_id": 39281140,
+      "title": "Treatment of antidepressant-associated sexual dysfunction with sildenafil: a randomized controlled trial.",
+      "rank": 3
+    },
+    {
+      "doc_id": 57762078,
+      "title": "Influence of antidepressant therapy on sick leave in primary care: ADAS, a comparative observational study",
+      "rank": 4
+    },
+    {
+      "doc_id": 13883546,
+      "title": "Do Antidepressants Cure or Create Abnormal Brain States?",
+      "rank": 5
+    },
+    {
+      "doc_id": 27150276,
+      "title": "A systematic review of randomized controlled trials of acupuncture in the treatment of depression.",
+      "rank": 6
+    },
+    {
+      "doc_id": 17930286,
+      "title": "Headache, migraine, and structural brain lesions and function: population based Epidemiology of Vascular Ageing-MRI study",
+      "rank": 7
+    },
+    {
+      "doc_id": 5691302,
+      "title": "Antidepressant use and risk of adverse outcomes in older people: population based cohort study",
+      "rank": 8
+    },
+    {
+      "doc_id": 39390206,
+      "title": "A diffusion tensor magnetic resonance imaging study of brain tissue from patients with migraine.",
+      "rank": 9
+    },
+    {
+      "doc_id": 14566771,
+      "title": "Stroke and migraine--the spectrum of cause and effect.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "14606752:8": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:8",
+      "doc_id": 14606752,
+      "sentence_id": 8,
+      "text": "Tricyclics were also more likely to reduce the intensity of headaches by at least 50% than either placebo (tension-type: relative risk 1.41, 95% confidence interval 1.02 to 1.89; migraine: 1.80, 1.24 to 2.62) or selective serotonin reuptake inhibitors (1.73, 1.34 to 2.22 and 1.72, 1.15 to 2.55).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:9": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:9",
+      "doc_id": 14606752,
+      "sentence_id": 9,
+      "text": "Tricyclics were more likely to cause adverse effects than placebo (1.53, 95% confidence interval 1.11 to 2.12) and selective serotonin reuptake inhibitors (2.22, 1.52 to 3.32), including dry mouth (P<0.0005 for both), drowsiness (P<0.0005 for both), and weight gain (P<0.001 for both), but did not increase dropout rates (placebo: 1.22, 0.83 to 1.80, selective serotonin reuptake inhibitors: 1.16, 0.81 to 2.97).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:10": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:10",
+      "doc_id": 14606752,
+      "sentence_id": 10,
+      "text": "CONCLUSIONS Tricyclic antidepressants are effective in preventing migraine and tension-type headaches and are more effective than selective serotonin reuptake inhibitors, although with greater adverse effects.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:11": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:11",
+      "doc_id": 14606752,
+      "sentence_id": 11,
+      "text": "The effectiveness of tricyclics seems to increase over time.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:12": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:12",
+      "doc_id": 6083952,
+      "sentence_id": 12,
+      "text": "Moreover, fluoxetine (10 micro M) induces approximately 30% inhibition of PGP activity in Caco-2 cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:13": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:13",
+      "doc_id": 6083952,
+      "sentence_id": 13,
+      "text": "4.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:14": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:14",
+      "doc_id": 6083952,
+      "sentence_id": 14,
+      "text": "Our results show that fluoxetine, like other antidepressants, inhibits membrane steroid transporters.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:8": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:8",
+      "doc_id": 39281140,
+      "sentence_id": 8,
+      "text": "Mean depression scores remained consistent with remission (HAM-D score < or =10) in both groups for the study duration.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:9": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:9",
+      "doc_id": 39281140,
+      "sentence_id": 9,
+      "text": "CONCLUSION In our study, sildenafil effectively improved erectile function and other aspects of sexual function in men with sexual dysfunction associated with the use of SRI antidepressants.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:10": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:10",
+      "doc_id": 39281140,
+      "sentence_id": 10,
+      "text": "These improvements may allow patients to maintain adherence with effective antidepressant treatment.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:4": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:4",
+      "doc_id": 57762078,
+      "sentence_id": 4,
+      "text": "Method Prospective, observational study at 28 primary health care centers in the Region Västra Götaland, Sweden, including 192 patients on sick leave for CMD.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "57762078/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:5": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:5",
+      "doc_id": 57762078,
+      "sentence_id": 5,
+      "text": "Outcome measures were gross and net sick leave days.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:6": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:6",
+      "doc_id": 57762078,
+      "sentence_id": 6,
+      "text": "Interpretation There were no significant differences in sick leave days (gross or net) due to CMD when comparing the patients treated and not treated with antidepressants during the 12 month observation period.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "57762078/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:7": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:7",
+      "doc_id": 57762078,
+      "sentence_id": 7,
+      "text": "The groups differed at baseline only concerning frequency of exhaustion disorder, with a higher frequency of exhaustion disorder in the group without antidepressants.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "57762078/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:8": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:8",
+      "doc_id": 57762078,
+      "sentence_id": 8,
+      "text": "Analysis of other possible factors associated with shorter or longer sick leave only showed associations with the patient's own perception of possibility of returning to work in near and distant future.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13883546:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13883546:0",
+      "doc_id": 13883546,
+      "sentence_id": 0,
+      "text": "The term antidepressant refers to a drug that helps to rectify specific biological abnormalities that give rise to the symptoms of depression.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13883546/f1": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13883546:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13883546:1",
+      "doc_id": 13883546,
+      "sentence_id": 1,
+      "text": "This exemplifies what we have called the “disease-centred” model of psychotropic drug action [ 1].",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13883546/f1": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13883546:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13883546:2",
+      "doc_id": 13883546,
+      "sentence_id": 2,
+      "text": "Modelled on paradigmatic situations in general medicine—such as the use of insulin in diabetes, antibiotics in infectious disease, chemotherapy in cancer—the disease-centred model suggests that antidepressants help restore normal functioning by acting on the neuropathology of depression or of depressive symptoms.    ",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13883546/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27150276:4": {
+      "node_id": "scifact_v1_2dad77882e:S:27150276:4",
+      "doc_id": 27150276,
+      "sentence_id": 4,
+      "text": "RESULTS Among the 9 RCTs examined, five were deemed to be of low quality based upon Jadad criteria.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27150276:5": {
+      "node_id": "scifact_v1_2dad77882e:S:27150276:5",
+      "doc_id": 27150276,
+      "sentence_id": 5,
+      "text": "The odds ratios derived from comparing acupuncture with control conditions within the RCTs suggests some evidence for the utility of acupuncture in depression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27150276:6": {
+      "node_id": "scifact_v1_2dad77882e:S:27150276:6",
+      "doc_id": 27150276,
+      "sentence_id": 6,
+      "text": "General trends suggest that acupuncture modalities were as effective as antidepressants employed for treatment of depression in the limited studies available for comparison.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27150276/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27150276:7": {
+      "node_id": "scifact_v1_2dad77882e:S:27150276:7",
+      "doc_id": 27150276,
+      "sentence_id": 7,
+      "text": "However, placebo acupuncture treatment was often no different from intended verum acupuncture.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27150276:8": {
+      "node_id": "scifact_v1_2dad77882e:S:27150276:8",
+      "doc_id": 27150276,
+      "sentence_id": 8,
+      "text": "LIMITATIONS The RCTs extracted were limited by small sample sizes, imprecise enrollment criteria, problems with randomization, blinding, brief duration of study and lack of longitudinal follow-up.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:4": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:4",
+      "doc_id": 17930286,
+      "sentence_id": 4,
+      "text": "MAIN OUTCOME MEASURES Brain scans were evaluated for volume of white matter hyperintensities (by fully automated imaging processing) and for classification of infarcts (by visual reading with a standardised assessment grid).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:5": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:5",
+      "doc_id": 17930286,
+      "sentence_id": 5,
+      "text": "Cognitive function was assessed by a battery of tests including the mini-mental state examination.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:6": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:6",
+      "doc_id": 17930286,
+      "sentence_id": 6,
+      "text": "RESULTS 163 (20.9%) participants reported a history of severe headache and 116 had migraine, of whom 17 (14.7%) reported aura symptoms.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17930286/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:7": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:7",
+      "doc_id": 17930286,
+      "sentence_id": 7,
+      "text": "An association was found between any history of severe headache and increasing volume of white matter hyperintensities.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:8": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:8",
+      "doc_id": 17930286,
+      "sentence_id": 8,
+      "text": "The adjusted odds ratio of being in the highest third for total volume of white matter hyperintensities was 2.0 (95% confidence interval 1.3 to 3.1, P for trend 0.002) for participants with any history of severe headache when compared with participants without severe headache being in the lowest third.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:12": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:12",
+      "doc_id": 5691302,
+      "sentence_id": 12,
+      "text": "Significantly different associations also existed between the individual drugs for the same seven outcomes; trazodone (tricyclic antidepressant), mirtazapine, and venlafaxine (both in the group of other antidepressants) were associated with the highest rates for some of these outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:13": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:13",
+      "doc_id": 5691302,
+      "sentence_id": 13,
+      "text": "Absolute risks over 1 year for all cause mortality were 7.04% for patients while not taking antidepressants, 8.12% for those taking tricyclic antidepressants, 10.61% for selective serotonin reuptake inhibitors, and 11.43% for other antidepressants.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:14": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:14",
+      "doc_id": 5691302,
+      "sentence_id": 14,
+      "text": "CONCLUSIONS Selective serotonin reuptake inhibitors and drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f19": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:15": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:15",
+      "doc_id": 5691302,
+      "sentence_id": 15,
+      "text": "Among individual drugs, trazodone, mirtazapine, and venlafaxine were associated with the highest risks for some outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:16": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:16",
+      "doc_id": 5691302,
+      "sentence_id": 16,
+      "text": "As this is an observational study, it is susceptible to confounding by indication, channelling bias, and residual confounding, so differences in characteristics between patients prescribed different antidepressant drugs that could account for some of the associations between the drugs and the adverse outcomes may remain.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f19": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39390206:5": {
+      "node_id": "scifact_v1_2dad77882e:S:39390206:5",
+      "doc_id": 39390206,
+      "sentence_id": 5,
+      "text": "No differences were found in FA histogram derived metrics between migraine patients and healthy subjects.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39390206:6": {
+      "node_id": "scifact_v1_2dad77882e:S:39390206:6",
+      "doc_id": 39390206,
+      "sentence_id": 6,
+      "text": "No difference was found for any MD and FA histogram derived metrics between migraine patients with and without brain MRI lesions, and between patients with and without aura.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39390206:7": {
+      "node_id": "scifact_v1_2dad77882e:S:39390206:7",
+      "doc_id": 39390206,
+      "sentence_id": 7,
+      "text": "CONCLUSIONS This study shows that, although brain damage may extend beyond T2 weighted abnormalities in patients with migraine, the severity of these \"occult\" changes is mild compared with that found in other diseases associated with white matter abnormality.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14566771:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14566771:0",
+      "doc_id": 14566771,
+      "sentence_id": 0,
+      "text": "The relationship of migraine and stroke is complex.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14566771:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14566771:1",
+      "doc_id": 14566771,
+      "sentence_id": 1,
+      "text": "Stroke may be coincidental with migraine but migraine may confer an increased risk of stroke in women under 45 years of age and possibly in men who have migraine with aura.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14566771:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14566771:2",
+      "doc_id": 14566771,
+      "sentence_id": 2,
+      "text": "Stroke may mimic migraine but migraine syndromes may be symptomatic of underlying cerebrovascular disorders.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14566771:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14566771:3",
+      "doc_id": 14566771,
+      "sentence_id": 3,
+      "text": "True migraine-induced stroke is rare.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:0",
+      "doc_id": 14606752,
+      "sentence_id": 0,
+      "text": "OBJECTIVE To evaluate the efficacy and relative adverse effects of tricyclic antidepressants in the treatment of migraine, tension-type, and mixed headaches.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:1",
+      "doc_id": 14606752,
+      "sentence_id": 1,
+      "text": "DESIGN Meta-analysis.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14606752/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:2",
+      "doc_id": 14606752,
+      "sentence_id": 2,
+      "text": "DATA SOURCES Medline, Embase, the Cochrane Trials Registry, and PsycLIT.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:0",
+      "doc_id": 5691302,
+      "sentence_id": 0,
+      "text": "OBJECTIVES To investigate the association between antidepressant treatment and risk of several potential adverse outcomes in older people with depression and to examine risks by class of antidepressant, duration of use, and dose.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:1",
+      "doc_id": 5691302,
+      "sentence_id": 1,
+      "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f19": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:2",
+      "doc_id": 5691302,
+      "sentence_id": 2,
+      "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f19": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14566771:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14566771:4",
+      "doc_id": 14566771,
+      "sentence_id": 4,
+      "text": "The mechanisms of stroke induced during a migraine attack remain to be determined but probably involve an interaction between the dynamic shifts in cerebral blood flow and stroke risk factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:0": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:0",
+      "doc_id": 6083952,
+      "sentence_id": 0,
+      "text": "1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:1": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:1",
+      "doc_id": 6083952,
+      "sentence_id": 1,
+      "text": "Incubation of LMCAT fibroblast cells with antidepressants potentiates glucocorticoid receptor (GR)-mediated gene transcription in the presence of dexamethasone and cortisol, but not of corticosterone.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6083952/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:2": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:2",
+      "doc_id": 6083952,
+      "sentence_id": 2,
+      "text": "We have shown that antidepressants do so by inhibiting the LMCAT cell membrane steroid transporter (which is virtually identical to the multidrug resistance P-glycoprotein) and thus by increasing dexamethasone or cortisol intracellular concentrations.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "6083952/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:3": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:3",
+      "doc_id": 6083952,
+      "sentence_id": 3,
+      "text": "However, previous experiments with the antidepressant fluoxetine in the presence of dexamethasone have produced negative results (Pariante et al. (2001).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:4": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:4",
+      "doc_id": 6083952,
+      "sentence_id": 4,
+      "text": "Br.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:5",
+      "doc_id": 5691302,
+      "sentence_id": 5,
+      "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:6",
+      "doc_id": 5691302,
+      "sentence_id": 6,
+      "text": "RESULTS 54,038 (89.0%) patients received at least one prescription for an antidepressant during follow-up.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:7": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:7",
+      "doc_id": 5691302,
+      "sentence_id": 7,
+      "text": "A total of 1,398,359 antidepressant prescriptions were issued: 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for the group of other antidepressants.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:8": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:8",
+      "doc_id": 5691302,
+      "sentence_id": 8,
+      "text": "The associations with the adverse outcomes differed significantly between the antidepressant classes for seven outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:9",
+      "doc_id": 5691302,
+      "sentence_id": 9,
+      "text": "Selective serotonin reuptake inhibitors were associated with the highest adjusted hazard ratios for falls (1.66, 95% confidence interval 1.58 to 1.73) and hyponatraemia (1.52, 1.33 to 1.75) compared with when antidepressants were not being used.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:3",
+      "doc_id": 5691302,
+      "sentence_id": 3,
+      "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f19": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:4",
+      "doc_id": 5691302,
+      "sentence_id": 4,
+      "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:0": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:0",
+      "doc_id": 39281140,
+      "sentence_id": 0,
+      "text": "CONTEXT Sexual dysfunction is a common adverse effect of antidepressants that frequently results in treatment noncompliance.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "39281140/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:1": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:1",
+      "doc_id": 39281140,
+      "sentence_id": 1,
+      "text": "OBJECTIVE To assess the efficacy of sildenafil citrate in men with sexual dysfunction associated with the use of selective and nonselective serotonin reuptake inhibitor (SRI) antidepressants.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:2": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:2",
+      "doc_id": 39281140,
+      "sentence_id": 2,
+      "text": "DESIGN, SETTING, AND PATIENTS Prospective, parallel-group, randomized, double-blind, placebo-controlled trial conducted between November 1, 2000, and January 1, 2001, at 3 US university medical centers among 90 male outpatients (mean [SD] age, 45 [8] years) with major depression in remission and sexual dysfunction associated with SRI antidepressant treatment.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:10": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:10",
+      "doc_id": 5691302,
+      "sentence_id": 10,
+      "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:11": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:11",
+      "doc_id": 5691302,
+      "sentence_id": 11,
+      "text": "Tricyclic antidepressants did not have the highest hazard ratio for any of the outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:7": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:7",
+      "doc_id": 39281140,
+      "sentence_id": 7,
+      "text": "Erectile function, arousal, ejaculation, orgasm, and overall satisfaction domain measures improved significantly in sildenafil compared with placebo patients.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:12": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:12",
+      "doc_id": 17930286,
+      "sentence_id": 12,
+      "text": "Evidence was lacking for cognitive impairment for any headache type with or without brain lesions.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:13": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:13",
+      "doc_id": 17930286,
+      "sentence_id": 13,
+      "text": "CONCLUSIONS In this population based study, any history of severe headache was associated with an increased volume of white matter hyperintensities.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:14": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:14",
+      "doc_id": 17930286,
+      "sentence_id": 14,
+      "text": "Migraine with aura was the only headache type associated with brain infarcts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:15": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:15",
+      "doc_id": 17930286,
+      "sentence_id": 15,
+      "text": "Evidence that headache of any type by itself or in combination with brain lesions was associated with cognitive impairment was lacking.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39390206:3": {
+      "node_id": "scifact_v1_2dad77882e:S:39390206:3",
+      "doc_id": 39390206,
+      "sentence_id": 3,
+      "text": "When present, average MD and FA values of T2 visible lesions were also measured.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39390206:4": {
+      "node_id": "scifact_v1_2dad77882e:S:39390206:4",
+      "doc_id": 39390206,
+      "sentence_id": 4,
+      "text": "RESULTS In comparison with healthy volunteers, patients with migraine had lower MD histogram peak height (p=0.02) of the NABT.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:9": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:9",
+      "doc_id": 57762078,
+      "sentence_id": 9,
+      "text": "An important factor associated with longer sick leave was the patient's own perception of possibility of return to present workplace.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:11": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:11",
+      "doc_id": 17930286,
+      "sentence_id": 11,
+      "text": "The location of infarcts was predominantly outside the cerebellum and brain stem.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6083952:5": {
+      "node_id": "scifact_v1_2dad77882e:S:6083952:5",
+      "doc_id": 6083952,
+      "sentence_id": 5,
+      "text": "J. Pharmacol., 134, 1335-1343).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:3",
+      "doc_id": 14606752,
+      "sentence_id": 3,
+      "text": "Studies reviewed Randomised trials of adults receiving tricyclics as only treatment for a minimum of four weeks.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14606752/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:4",
+      "doc_id": 14606752,
+      "sentence_id": 4,
+      "text": "DATA EXTRACTION Frequency of headaches (number of headache attacks for migraine and number of days with headache for tension-type headaches), intensity of headache, and headache index.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:5",
+      "doc_id": 14606752,
+      "sentence_id": 5,
+      "text": "RESULTS 37 studies met the inclusion criteria.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:6",
+      "doc_id": 14606752,
+      "sentence_id": 6,
+      "text": "Tricyclics significantly reduced the number of days with tension-type headache and number of headache attacks from migraine than placebo (average standardised mean difference -1.29, 95% confidence interval -2.18 to -0.39 and -0.70, -0.93 to -0.48) but not compared with selective serotonin reuptake inhibitors (-0.80, -2.63 to 0.02 and -0.20, -0.60 to 0.19).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14606752/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:9": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:9",
+      "doc_id": 17930286,
+      "sentence_id": 9,
+      "text": "The association pattern was similar for all headache types.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14606752:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14606752:7",
+      "doc_id": 14606752,
+      "sentence_id": 7,
+      "text": "The effect of tricyclics increased with longer duration of treatment (β=-0.11, 95% confidence interval -0.63 to -0.15; P<0.0005).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39390206:2": {
+      "node_id": "scifact_v1_2dad77882e:S:39390206:2",
+      "doc_id": 39390206,
+      "sentence_id": 2,
+      "text": "Mean diffusivity (MD) and fractional anisotropy (FA) histograms of the NABT were obtained from all subjects and the histograms' peak heights and average NABT MD and FA measured.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "39281140:3": {
+      "node_id": "scifact_v1_2dad77882e:S:39281140:3",
+      "doc_id": 39281140,
+      "sentence_id": 3,
+      "text": "INTERVENTION Patients were randomly assigned to take sildenafil (n = 45) or placebo (n = 45) at a flexible dose starting at 50 mg and adjustable to 100 mg before sexual activity for 6 weeks.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:0": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:0",
+      "doc_id": 57762078,
+      "sentence_id": 0,
+      "text": "Background Compared to other European countries, Sweden's yearly sick leave expenditures are moderate.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:1": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:1",
+      "doc_id": 57762078,
+      "sentence_id": 1,
+      "text": "Common mental disorders (CMD) are important causes of sick leave, affecting 10-15% of the adult population.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:2": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:2",
+      "doc_id": 57762078,
+      "sentence_id": 2,
+      "text": "A Swedish register based study indicates that antidepressant therapy for patients on long-term sick leave for CMD leads to longer sick leave and higher frequency of non-time-limited sickness compensation as compared to psychotherapy, work oriented rehabilitation, and other therapies.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "57762078:3": {
+      "node_id": "scifact_v1_2dad77882e:S:57762078:3",
+      "doc_id": 57762078,
+      "sentence_id": 3,
+      "text": "Aim To verify if patients on antidepressant therapy and on long-term sick leave for depression, anxiety and stress-related mental disorders have a longer sick leave than patients treated with other therapies.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17930286:10": {
+      "node_id": "scifact_v1_2dad77882e:S:17930286:10",
+      "doc_id": 17930286,
+      "sentence_id": 10,
+      "text": "Migraine with aura was the only headache type strongly associated with volume of deep white matter hyperintensities (highest third odds ratio 12.4, 1.6 to 99.4, P for trend 0.005) and with brain infarcts (3.4, 1.2 to 9.3).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE"
+      ]
+    }
+  },
+  "findings": {
+    "14606752/f2": {
+      "doc_id": 14606752,
+      "statement": "Tricyclics significantly reduced the number of headache attacks from migraine compared with placebo.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "Tricyclics as only treatment",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": "as only treatment"
+          }
+        ]
+      },
+      "object": {
+        "text": "number of headache attacks from migraine",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_64db5bdba8a1274810d2d0c0",
+        "entity_0066291ff4f035146d659cfb",
+        "entity_8ac55f596391afddd8ab94c7",
+        "entity_fcc600e776f97e50b38c5ef9"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14606752:3",
+        "14606752:1",
+        "14606752:6"
+      ]
+    },
+    "6083952/f4": {
+      "doc_id": 6083952,
+      "statement": "Antidepressants increase dexamethasone or cortisol intracellular concentrations by inhibiting the LMCAT cell membrane steroid transporter.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Antidepressants",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "Dexamethasone or cortisol intracellular concentrations",
+        "combination": "ANY_OF",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_33107a30029876b13972da3c",
+        "entity_1e2b76dc8144b075743448ff",
+        "entity_3cfd6f933b5bbaf4f9723e88",
+        "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+        "entity_f7decc029b18c8a8bcb1c525"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "6083952:1",
+        "6083952:2"
+      ]
+    },
+    "39281140/f1": {
+      "doc_id": 39281140,
+      "statement": "Sexual dysfunction is a common adverse effect of antidepressants.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "antidepressants",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "sexual dysfunction",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B7",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+        "entity_3cedfb5fb2f1995e302b9f21"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "39281140:0"
+      ]
+    },
+    "57762078/f7": {
+      "doc_id": 57762078,
+      "statement": "At baseline, exhaustion disorder was more frequent in the group without antidepressants than in the group treated with antidepressants; this was the only reported baseline difference between the groups.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "the group without antidepressants",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "treatment status",
+            "state_text": "without antidepressants"
+          }
+        ]
+      },
+      "object": {
+        "text": "frequency of exhaustion disorder",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "frequency",
+            "state_text": "higher frequency"
+          }
+        ]
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_1eb8993b2190c93032ac9f9d",
+        "entity_33b5aaaf34796c7f91c26d2e",
+        "entity_c62491ed792a2b827144e3b4"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "57762078:7",
+        "57762078:6",
+        "57762078:4"
+      ]
+    },
+    "13883546/f1": {
+      "doc_id": 13883546,
+      "statement": "The disease-centred model suggests that antidepressants help restore normal functioning by acting on the neuropathology of depression or of depressive symptoms.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "antidepressants",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "normal functioning",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B14",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+        "entity_2bcd2c748ae26d62d62ed798"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13883546:2",
+        "13883546:0",
+        "13883546:1"
+      ]
+    },
+    "27150276/f3": {
+      "doc_id": 27150276,
+      "statement": "General trends in the limited studies available for comparison suggest that acupuncture modalities were as effective as antidepressants for treating depression.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "acupuncture modalities",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": "acupuncture modalities"
+          }
+        ]
+      },
+      "object": {
+        "text": "effectiveness in treating depression",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B18",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+        "entity_1825bda1fb2cfbdb6799a298",
+        "entity_34ab1d458392c744ae4f579b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "27150276:6"
+      ]
+    },
+    "17930286/f2": {
+      "doc_id": 17930286,
+      "statement": "In the study sample, 116 participants had migraine.",
+      "relation_category": "COMPOSITION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "study participants",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "with detailed headache assessment"
+          }
+        ]
+      },
+      "object": {
+        "text": "migraine",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B22",
+      "comparison_ref": "C14",
+      "entity_ids": [
+        "entity_b2971defefa440b15d65feaf",
+        "entity_8ac55f596391afddd8ab94c7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "17930286:6"
+      ]
+    },
+    "5691302/f19": {
+      "doc_id": 5691302,
+      "statement": "The authors concluded that drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants, while noting susceptibility to confounding by indication, channelling bias, and residual confounding.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "use of drugs in the group of other antidepressants",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": "use",
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "risk of several adverse outcomes",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B26",
+      "comparison_ref": "C15",
+      "entity_ids": [
+        "entity_76848576a293f6603765f69a",
+        "entity_34ab1d458392c744ae4f579b",
+        "entity_69713ed6b015dda25b6486ce",
+        "entity_1ae1462bf191cd7f760ea080",
+        "entity_fcc600e776f97e50b38c5ef9"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5691302:2",
+        "5691302:1",
+        "5691302:3",
+        "5691302:16",
+        "5691302:14"
+      ]
+    }
+  },
+  "entities": {
+    "entity_64db5bdba8a1274810d2d0c0": {
+      "name": "placebo",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_0066291ff4f035146d659cfb": {
+      "name": "number of headache attacks from migraine",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_8ac55f596391afddd8ab94c7": {
+      "name": "migraine",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_fcc600e776f97e50b38c5ef9": {
+      "name": "tricyclic antidepressants",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_33107a30029876b13972da3c": {
+      "name": "LMCAT cell membrane steroid transporter",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_1e2b76dc8144b075743448ff": {
+      "name": "LMCAT fibroblast cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_3cfd6f933b5bbaf4f9723e88": {
+      "name": "dexamethasone",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_fd0bfb0b7d8cf7f8e0fd3b90": {
+      "name": "antidepressants",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_f7decc029b18c8a8bcb1c525": {
+      "name": "cortisol",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_3cedfb5fb2f1995e302b9f21": {
+      "name": "sexual dysfunction",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_1eb8993b2190c93032ac9f9d": {
+      "name": "antidepressant therapy",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_33b5aaaf34796c7f91c26d2e": {
+      "name": "exhaustion disorder",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_c62491ed792a2b827144e3b4": {
+      "name": "Common mental disorders",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_2bcd2c748ae26d62d62ed798": {
+      "name": "normal functioning",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_1825bda1fb2cfbdb6799a298": {
+      "name": "acupuncture",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_34ab1d458392c744ae4f579b": {
+      "name": "depression",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_b2971defefa440b15d65feaf": {
+      "name": "participants",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_76848576a293f6603765f69a": {
+      "name": "adverse outcomes",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_69713ed6b015dda25b6486ce": {
+      "name": "other antidepressants",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_1ae1462bf191cd7f760ea080": {
+      "name": "patients",
+      "type": "POPULATION",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 14606752,
+      "value": {
+        "administration": [
+          {
+            "duration_text": "a minimum of four weeks",
+            "entity_name": "tricyclic antidepressants"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "migraine"
+            ],
+            "text": "migraine"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "tricyclic antidepressants"
+            ],
+            "text": "tricyclics as only treatment"
+          }
+        ],
+        "population": [
+          {
+            "kind": "AGE",
+            "text": "adults"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B3": {
+      "doc_id": 6083952,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "LMCAT fibroblast cells"
+            ],
+            "text": "LMCAT fibroblast cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B7": {
+      "doc_id": 39281140,
+      "value": {}
+    },
+    "B11": {
+      "doc_id": 57762078,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Common mental disorders"
+            ],
+            "text": "CMD"
+          }
+        ],
+        "other": [
+          {
+            "text": "28 primary health care centers"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "Common mental disorders"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "192 patients on sick leave for CMD"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "Region Västra Götaland, Sweden"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "OTHER",
+            "text": "at baseline"
+          }
+        ]
+      }
+    },
+    "B14": {
+      "doc_id": 13883546,
+      "value": {
+        "other": [
+          {
+            "text": "the disease-centred model"
+          }
+        ]
+      }
+    },
+    "B18": {
+      "doc_id": 27150276,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "depression"
+            ],
+            "text": "depression"
+          }
+        ],
+        "other": [
+          {
+            "text": "the limited studies available for comparison"
+          }
+        ]
+      }
+    },
+    "B22": {
+      "doc_id": 17930286,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "participants"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "780 participants (mean age 69, 58.5% women) with detailed headache assessment"
+          },
+          {
+            "kind": "AGE",
+            "text": "mean age 69"
+          },
+          {
+            "kind": "SEX",
+            "text": "58.5% women"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "Nantes, France"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B26": {
+      "doc_id": 5691302,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "depression"
+            ],
+            "text": "a new episode of depression"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "patients"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "60,746 patients"
+          },
+          {
+            "kind": "AGE",
+            "text": "between the ages of 65 and 100 years"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "United Kingdom"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "FOLLOW_UP",
+            "text": "followed up until 31 December 2008"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 14606752,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "placebo"
+        ],
+        "reference_text": "placebo"
+      }
+    },
+    "C3": {
+      "doc_id": 6083952,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 39281140,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 57762078,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "antidepressant therapy"
+        ],
+        "reference_text": "patients treated with antidepressants"
+      }
+    },
+    "C9": {
+      "doc_id": 13883546,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 27150276,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "antidepressants"
+        ],
+        "reference_text": "antidepressants employed for treatment of depression"
+      }
+    },
+    "C14": {
+      "doc_id": 17930286,
+      "value": {}
+    },
+    "C15": {
+      "doc_id": 5691302,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "tricyclic antidepressants"
+        ],
+        "reference_text": "tricyclic antidepressants"
+      }
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

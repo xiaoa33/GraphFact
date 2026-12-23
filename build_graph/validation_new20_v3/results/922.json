@@ -1,0 +1,4118 @@
+{
+  "id": 922,
+  "claim": "Patients in stable partnerships have a faster progression from HIV to AIDS.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "Patients in stable partnerships have a faster progression from HIV to AIDS.",
+    "ranked_papers": [
+      {
+        "doc_id": 17077004,
+        "score": 1.4,
+        "lexical_score": 42.08484753199655,
+        "entity_match_score": 11.187770621791074,
+        "title": "Stable partnership and progression to AIDS or death in HIV infected patients receiving highly active antiretroviral therapy: Swiss HIV cohort study.",
+        "rank": 1
+      },
+      {
+        "doc_id": 1259359,
+        "score": 0.8289721034062887,
+        "lexical_score": 18.05322556733352,
+        "entity_match_score": 11.187770621791074,
+        "title": "HIV seropositivity and tuberculosis in a large general hospital in Malawi.",
+        "rank": 2
+      },
+      {
+        "doc_id": 37444589,
+        "score": 0.670884606278164,
+        "lexical_score": 19.103078806172803,
+        "entity_match_score": 6.068425588244111,
+        "title": "Apoptosis occurs predominantly in bystander cells and not in productively infected cells of HIV- and SIV-infected lymph nodes",
+        "rank": 3
+      },
+      {
+        "doc_id": 24596228,
+        "score": 0.6361503276609529,
+        "lexical_score": 17.641291986433586,
+        "entity_match_score": 6.068425588244111,
+        "title": "Hepatitis B and C in HIV-infected patients. Prevalence and prognostic value.",
+        "rank": 4
+      },
+      {
+        "doc_id": 23304931,
+        "score": 0.6182924166246078,
+        "lexical_score": 16.88974452322904,
+        "entity_match_score": 6.068425588244111,
+        "title": "Immunophenotypic analysis of AIDS-related diffuse large B-cell lymphoma and clinical implications in patients from AIDS malignancies consortium clinical trials 010 and 034",
+        "rank": 5
+      },
+      {
+        "doc_id": 22705234,
+        "score": 0.6011800017522797,
+        "lexical_score": 16.169571152422844,
+        "entity_match_score": 6.068425588244111,
+        "title": "The role of the immune response during SIVagm infection of the African green monkey natural host.",
+        "rank": 6
+      },
+      {
+        "doc_id": 11238951,
+        "score": 0.5981099827935097,
+        "lexical_score": 17.468425981038582,
+        "entity_match_score": 5.119345033546964,
+        "title": "Kaposi's sarcoma-associated herpesvirus/human herpesvirus type 8-positive solid lymphomas: a tissue-based variant of primary effusion lymphoma.",
+        "rank": 7
+      },
+      {
+        "doc_id": 21274496,
+        "score": 0.5613881651250605,
+        "lexical_score": 14.494937774948209,
+        "entity_match_score": 6.068425588244111,
+        "title": "The history of SIVS and AIDS: epidemiology, phylogeny and biology of isolates from naturally SIV infected non-human primates (NHP) in Africa.",
+        "rank": 8
+      },
+      {
+        "doc_id": 28821565,
+        "score": 0.5598208914592753,
+        "lexical_score": 15.857035410098636,
+        "entity_match_score": 5.119345033546964,
+        "title": "Concentrations of tenofovir and emtricitabine in saliva: implications for preexposure prophylaxis of oral HIV acquisition.",
+        "rank": 9
+      },
+      {
+        "doc_id": 374902,
+        "score": 0.525504092604655,
+        "lexical_score": 14.41281816251575,
+        "entity_match_score": 5.119345033546964,
+        "title": "Universal voluntary HIV testing with immediate antiretroviral therapy as a strategy for elimination of HIV transmission: a mathematical model.",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "374902:0": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:0",
+        "doc_id": 374902,
+        "sentence_id": 0,
+        "text": "BACKGROUND Roughly 3 million people worldwide were receiving antiretroviral therapy (ART) at the end of 2007, but an estimated 6.7 million were still in need of treatment and a further 2.7 million became infected with HIV in 2007.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:1",
+          "374902:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "374902:1": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:1",
+        "doc_id": 374902,
+        "sentence_id": 1,
+        "text": "Prevention efforts might reduce HIV incidence but are unlikely to eliminate this disease.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:2",
+          "374902:3"
+        ],
+        "score": 0.1916420134038293,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "374902:2": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:2",
+        "doc_id": 374902,
+        "sentence_id": 2,
+        "text": "We investigated a theoretical strategy of universal voluntary HIV testing and immediate treatment with ART, and examined the conditions under which the HIV epidemic could be driven towards elimination.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "374902/f8": [
+            "context_sentence_ids"
+          ],
+          "374902/f4": [
+            "context_sentence_ids"
+          ],
+          "374902/f1": [
+            "context_sentence_ids"
+          ],
+          "374902/f2": [
+            "context_sentence_ids"
+          ],
+          "374902/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:1",
+          "374902:3",
+          "374902:4"
+        ],
+        "score": 0.2013673905606378,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "374902:3": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:3",
+        "doc_id": 374902,
+        "sentence_id": 3,
+        "text": "METHODS We used mathematical models to explore the effect on the case reproduction number (stochastic model) and long-term dynamics of the HIV epidemic (deterministic transmission model) of testing all people in our test-case community (aged 15 years and older) for HIV every year and starting people on ART immediately after they are diagnosed HIV positive.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "374902/f8": [
+            "context_sentence_ids"
+          ],
+          "374902/f4": [
+            "context_sentence_ids"
+          ],
+          "374902/f1": [
+            "context_sentence_ids"
+          ],
+          "374902/f2": [
+            "context_sentence_ids"
+          ],
+          "374902/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:1",
+          "374902:2",
+          "374902:4",
+          "374902:5"
+        ],
+        "score": 0.18908486535241492,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "374902:4": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:4",
+        "doc_id": 374902,
+        "sentence_id": 4,
+        "text": "We used data from South Africa as the test case for a generalised epidemic, and assumed that all HIV transmission was heterosexual.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "374902/f8": [
+            "context_sentence_ids"
+          ],
+          "374902/f4": [
+            "context_sentence_ids"
+          ],
+          "374902/f1": [
+            "context_sentence_ids"
+          ],
+          "374902/f2": [
+            "context_sentence_ids"
+          ],
+          "374902/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:2",
+          "374902:3",
+          "374902:5",
+          "374902:6"
+        ],
+        "score": 0.16348831073391962,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "374902:5": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:5",
+        "doc_id": 374902,
+        "sentence_id": 5,
+        "text": "FINDINGS The studied strategy could greatly accelerate the transition from the present endemic phase, in which most adults living with HIV are not receiving ART, to an elimination phase, in which most are on ART, within 5 years.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "374902/f8": [
+            "context_sentence_ids"
+          ],
+          "374902/f4": [
+            "context_sentence_ids"
+          ],
+          "374902/f1": [
+            "result_sentence_ids"
+          ],
+          "374902/f2": [
+            "context_sentence_ids"
+          ],
+          "374902/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:3",
+          "374902:4",
+          "374902:6",
+          "374902:7"
+        ],
+        "score": 0.26070392338409076,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "374902:6": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:6",
+        "doc_id": 374902,
+        "sentence_id": 6,
+        "text": "It could reduce HIV incidence and mortality to less than one case per 1000 people per year by 2016, or within 10 years of full implementation of the strategy, and reduce the prevalence of HIV to less than 1% within 50 years.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "374902/f8": [
+            "context_sentence_ids"
+          ],
+          "374902/f4": [
+            "result_sentence_ids"
+          ],
+          "374902/f2": [
+            "result_sentence_ids"
+          ],
+          "374902/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:4",
+          "374902:5",
+          "374902:7",
+          "374902:8"
+        ],
+        "score": 0.2778410720970569,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "374902:7": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:7",
+        "doc_id": 374902,
+        "sentence_id": 7,
+        "text": "We estimate that in 2032, the yearly cost of the present strategy and the theoretical strategy would both be US$1.7 billion; however, after this time, the cost of the present strategy would continue to increase whereas that of the theoretical strategy would decrease.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "374902/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:5",
+          "374902:6",
+          "374902:8"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "374902:8": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:8",
+        "doc_id": 374902,
+        "sentence_id": 8,
+        "text": "INTERPRETATION Universal voluntary HIV testing and immediate ART, combined with present prevention approaches, could have a major effect on severe generalised HIV/AIDS epidemics.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "374902/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:6",
+          "374902:7"
+        ],
+        "score": 0.5832779295749424,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "374902:9": {
+        "node_id": "scifact_v1_2dad77882e:S:374902:9",
+        "doc_id": 374902,
+        "sentence_id": 9,
+        "text": "This approach merits further mathematical modelling, research, and broad consultation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "374902:7",
+          "374902:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1259359:0": {
+        "node_id": "scifact_v1_2dad77882e:S:1259359:0",
+        "doc_id": 1259359,
+        "sentence_id": 0,
+        "text": "The incidence of the acquired immunodeficiency syndrome (AIDS) in Malawi is one of the highest in Central Africa.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1259359/f2": [
+            "context_sentence_ids"
+          ],
+          "1259359/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1259359:1",
+          "1259359:2"
+        ],
+        "score": 0.38778108097537767,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1259359:1": {
+        "node_id": "scifact_v1_2dad77882e:S:1259359:1",
+        "doc_id": 1259359,
+        "sentence_id": 1,
+        "text": "Since tuberculosis is an important initial manifestations of the disease, consecutive patients admitted to the tuberculosis (TB) wards of Zomba General Hospital, Malawi, were asked for permission to undergo a human immunodeficiency virus (HIV)-antibodies test.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1259359/f2": [
+            "result_sentence_ids"
+          ],
+          "1259359/f3": [
+            "context_sentence_ids"
+          ],
+          "1259359/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1259359:0",
+          "1259359:2",
+          "1259359:3"
+        ],
+        "score": 0.35787169271470043,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1259359:2": {
+        "node_id": "scifact_v1_2dad77882e:S:1259359:2",
+        "doc_id": 1259359,
+        "sentence_id": 2,
+        "text": "In addition, two other studies were done: from September 1986 all medical in-patients, clinically suspected for immune deficiency and from April 1988 all blood donors were tested for HIV seropositivity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1259359/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1259359:0",
+          "1259359:1",
+          "1259359:3",
+          "1259359:4"
+        ],
+        "score": 0.2718382263527028,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1259359:3": {
+        "node_id": "scifact_v1_2dad77882e:S:1259359:3",
+        "doc_id": 1259359,
+        "sentence_id": 3,
+        "text": "Seventy-five percent of the TB patients volunteered; 32 out of 125 (26%) were seropositive.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1259359/f3": [
+            "result_sentence_ids"
+          ],
+          "1259359/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1259359:1",
+          "1259359:2",
+          "1259359:4",
+          "1259359:5"
+        ],
+        "score": 0.2660037780492559,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1259359:4": {
+        "node_id": "scifact_v1_2dad77882e:S:1259359:4",
+        "doc_id": 1259359,
+        "sentence_id": 4,
+        "text": "In the high-risk age groups (20-40 years)",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1259359/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1259359:2",
+          "1259359:3",
+          "1259359:5",
+          "1259359:6"
+        ],
+        "score": 0.175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1259359:5": {
+        "node_id": "scifact_v1_2dad77882e:S:1259359:5",
+        "doc_id": 1259359,
+        "sentence_id": 5,
+        "text": "this percentage rose to 32.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1259359/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1259359:3",
+          "1259359:4",
+          "1259359:6"
+        ],
+        "score": 0.175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1259359:6": {
+        "node_id": "scifact_v1_2dad77882e:S:1259359:6",
+        "doc_id": 1259359,
+        "sentence_id": 6,
+        "text": "Among the medical in-patients suspected of immune deficiency the seropositivity rose sharply from April 1987 to October 1988.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1259359/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1259359:4",
+          "1259359:5"
+        ],
+        "score": 0.25919566178524095,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1259359:7": {
+        "node_id": "scifact_v1_2dad77882e:S:1259359:7",
+        "doc_id": 1259359,
+        "sentence_id": 7,
+        "text": "Among the blood donors tested, 20% were seropositive.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1259359:5",
+          "1259359:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "11238951:0": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:0",
+        "doc_id": 11238951,
+        "sentence_id": 0,
+        "text": "Kaposi's sarcoma-associated herpesvirus (KSHV), also termed human herpesvirus type 8, is consistently identified in Kaposi's sarcoma, primary effusion lymphoma (PEL), and multicentric Castleman's disease.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:1",
+          "11238951:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "11238951:1": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:1",
+        "doc_id": 11238951,
+        "sentence_id": 1,
+        "text": "Here we report four cases of KSHV-bearing solid lymphomas that occurred in AIDS patients (cases 1 to 3) and in a human immunodeficiency virus (HIV)-seronegative person (case 4).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11238951/f4": [
+            "context_sentence_ids"
+          ],
+          "11238951/f8": [
+            "context_sentence_ids"
+          ],
+          "11238951/f9": [
+            "context_sentence_ids"
+          ],
+          "11238951/f5": [
+            "context_sentence_ids"
+          ],
+          "11238951/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:2",
+          "11238951:3"
+        ],
+        "score": 0.39449421729454265,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11238951:2": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:2",
+        "doc_id": 11238951,
+        "sentence_id": 2,
+        "text": "The patients presented extranodal masses in the abdomen (cases 1, 3, and 4) or skin (case 2), and nodal involvement, together with Kaposi's sarcoma (case 3).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11238951/f4": [
+            "result_sentence_ids"
+          ],
+          "11238951/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:1",
+          "11238951:3",
+          "11238951:4"
+        ],
+        "score": 0.1946662176067283,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11238951:3": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:3",
+        "doc_id": 11238951,
+        "sentence_id": 3,
+        "text": "The gastrointestinal tract was involved in two patients (cases 1 and 3).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11238951/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:1",
+          "11238951:2",
+          "11238951:4",
+          "11238951:5"
+        ],
+        "score": 0.2183076273319958,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11238951:4": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:4",
+        "doc_id": 11238951,
+        "sentence_id": 4,
+        "text": "The patients did not develop a lymphomatous effusion.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11238951/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:2",
+          "11238951:3",
+          "11238951:5",
+          "11238951:6"
+        ],
+        "score": 0.2274325660291261,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11238951:5": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:5",
+        "doc_id": 11238951,
+        "sentence_id": 5,
+        "text": "KSHV was detected in the tumor cells of all cases by immunohistochemistry and by polymerase chain reaction.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11238951/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:3",
+          "11238951:4",
+          "11238951:6"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11238951:6": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:6",
+        "doc_id": 11238951,
+        "sentence_id": 6,
+        "text": "Epstein-Barr virus was detected in two of the HIV-related cases.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:4",
+          "11238951:5",
+          "11238951:8"
+        ],
+        "score": 0.20187196880316854,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11238951:7": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:7",
+        "doc_id": 11238951,
+        "sentence_id": 7,
+        "text": "All KSHV-positive solid lymphomas exhibited PEL-like cell morphology.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:5",
+          "11238951:6",
+          "11238951:8",
+          "11238951:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "11238951:8": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:8",
+        "doc_id": 11238951,
+        "sentence_id": 8,
+        "text": "To investigate the relationship of these disorders to PEL and to other AIDS-associated diffuse large cell lymphomas, KSHV-positive solid lymphomas were tested for the expression of a set of genes that were previously shown by gene profiling analysis to define PEL tumor cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:6",
+          "11238951:9"
+        ],
+        "score": 0.16191511320712232,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11238951:9": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:9",
+        "doc_id": 11238951,
+        "sentence_id": 9,
+        "text": "The results showed that expression of this set of genes in KSHV-positive lymphomas is similar to that of PEL but distinct from KSHV-negative AIDS-associated diffuse large cell lymphomas.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:8"
+        ],
+        "score": 0.1919575322959749,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11238951:10": {
+        "node_id": "scifact_v1_2dad77882e:S:11238951:10",
+        "doc_id": 11238951,
+        "sentence_id": 10,
+        "text": "Because pathobiological features of KSHV-positive solid lymphomas closely mimic those of PEL, our results suggest that KSHV-positive solid lymphomas should be considered as a tissue-based variant of classical PEL, irrespective of HIV status.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11238951:8",
+          "11238951:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "17077004:0": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:0",
+        "doc_id": 17077004,
+        "sentence_id": 0,
+        "text": "OBJECTIVES To explore the association between a stable partnership and clinical outcome in HIV infected patients receiving highly active antiretroviral therapy (HAART).   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:1",
+          "17077004:2"
+        ],
+        "score": 0.8158062875931406,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17077004:1": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:1",
+        "doc_id": 17077004,
+        "sentence_id": 1,
+        "text": "DESIGN Prospective cohort study of adults with HIV (Swiss HIV cohort study).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17077004/f4": [
+            "context_sentence_ids"
+          ],
+          "17077004/f5": [
+            "context_sentence_ids"
+          ],
+          "17077004/f6": [
+            "context_sentence_ids"
+          ],
+          "17077004/f7": [
+            "context_sentence_ids"
+          ],
+          "17077004/f2": [
+            "context_sentence_ids"
+          ],
+          "17077004/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:0",
+          "17077004:2",
+          "17077004:3"
+        ],
+        "score": 0.37977900438023005,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17077004:2": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:2",
+        "doc_id": 17077004,
+        "sentence_id": 2,
+        "text": "SETTING Seven outpatient clinics throughout Switzerland.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17077004/f4": [
+            "context_sentence_ids"
+          ],
+          "17077004/f5": [
+            "context_sentence_ids"
+          ],
+          "17077004/f6": [
+            "context_sentence_ids"
+          ],
+          "17077004/f7": [
+            "context_sentence_ids"
+          ],
+          "17077004/f2": [
+            "context_sentence_ids"
+          ],
+          "17077004/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:0",
+          "17077004:1",
+          "17077004:3",
+          "17077004:4"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17077004:3": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:3",
+        "doc_id": 17077004,
+        "sentence_id": 3,
+        "text": "PARTICIPANTS The 3736 patients in the cohort who started HAART before 2002 (median age 36 years, 29% female, median follow up 3.6 years).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17077004/f4": [
+            "context_sentence_ids"
+          ],
+          "17077004/f5": [
+            "context_sentence_ids"
+          ],
+          "17077004/f6": [
+            "context_sentence_ids"
+          ],
+          "17077004/f7": [
+            "context_sentence_ids"
+          ],
+          "17077004/f2": [
+            "context_sentence_ids"
+          ],
+          "17077004/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:1",
+          "17077004:2",
+          "17077004:4",
+          "17077004:5"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17077004:4": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:4",
+        "doc_id": 17077004,
+        "sentence_id": 4,
+        "text": "MAIN OUTCOME MEASURES Time to AIDS or death (primary endpoint), death alone, increases in CD4 cell count of at least 50 and 100 above baseline, optimal viral suppression (a viral load below 400 copies/ml), and viral rebound.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17077004/f4": [
+            "context_sentence_ids"
+          ],
+          "17077004/f5": [
+            "context_sentence_ids"
+          ],
+          "17077004/f6": [
+            "context_sentence_ids"
+          ],
+          "17077004/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:2",
+          "17077004:3",
+          "17077004:5",
+          "17077004:6"
+        ],
+        "score": 0.3040567835464003,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17077004:5": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:5",
+        "doc_id": 17077004,
+        "sentence_id": 5,
+        "text": "RESULTS During follow up 2985 (80%) participants reported a stable partnership on at least one occasion.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:3",
+          "17077004:4",
+          "17077004:6",
+          "17077004:7"
+        ],
+        "score": 0.6696201203004148,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "17077004:6": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:6",
+        "doc_id": 17077004,
+        "sentence_id": 6,
+        "text": "When starting HAART, 52% (545/1042) of participants reported a stable partnership; after five years of follow up 46% (190/412) of participants reported a stable partnership.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17077004/f2": [
+            "result_sentence_ids"
+          ],
+          "17077004/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:4",
+          "17077004:5",
+          "17077004:7",
+          "17077004:8"
+        ],
+        "score": 0.8117101855842008,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17077004:7": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:7",
+        "doc_id": 17077004,
+        "sentence_id": 7,
+        "text": "In an analysis stratified by previous antiretroviral therapy and clinical stage when starting HAART (US Centers for Disease Control and Prevention group A, B, or C), the adjusted hazard ratio for progression to AIDS or death was 0.79 (95% confidence interval 0.63 to 0.98) for participants with a stable partnership compared with those without.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17077004/f4": [
+            "result_sentence_ids"
+          ],
+          "17077004/f5": [
+            "context_sentence_ids"
+          ],
+          "17077004/f6": [
+            "context_sentence_ids"
+          ],
+          "17077004/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:5",
+          "17077004:6",
+          "17077004:8",
+          "17077004:9"
+        ],
+        "score": 0.7264653769654308,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17077004:8": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:8",
+        "doc_id": 17077004,
+        "sentence_id": 8,
+        "text": "Adjusted hazards ratios for other endpoints were 0.59 (0.44 to 0.79) for progression to death, 1.15 (1.06 to 1.24) for an increase in CD4 cells of 100 counts/microl or more, and 1.06 (0.98 to 1.14) for optimal viral suppression.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17077004/f5": [
+            "result_sentence_ids"
+          ],
+          "17077004/f6": [
+            "result_sentence_ids"
+          ],
+          "17077004/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:6",
+          "17077004:7",
+          "17077004:9"
+        ],
+        "score": 0.34233535563947304,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "17077004:9": {
+        "node_id": "scifact_v1_2dad77882e:S:17077004:9",
+        "doc_id": 17077004,
+        "sentence_id": 9,
+        "text": "CONCLUSIONS A stable partnership is associated with a slower rate of progression to AIDS or death in HIV infected patients receiving HAART.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "17077004/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "17077004:7",
+          "17077004:8"
+        ],
+        "score": 1.33,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "21274496:3": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:3",
+        "doc_id": 21274496,
+        "sentence_id": 3,
+        "text": "At least 8 SIVs are currently considered as recombinant viruses, based on different clustering patterns in different genomic regions.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21274496:4": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:4",
+        "doc_id": 21274496,
+        "sentence_id": 4,
+        "text": "Only three types of genomes are known, based on the number of accessory genes: vpr-containing genomes, vpr-vpx containing genomes and vpr-vpu-containing genomes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:5",
+          "21274496:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21274496:5": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:5",
+        "doc_id": 21274496,
+        "sentence_id": 5,
+        "text": "vpx resulted by a duplication of the vpr gene following non-homologous recombination and is characteristic of SIVs infecting the Papionini tribe of monkeys and HIV-2 in humans.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21274496/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:6"
+        ],
+        "score": 0.2508612202673736,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21274496:6": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:6",
+        "doc_id": 21274496,
+        "sentence_id": 6,
+        "text": "vpu is characteristic of SIVcpz and HIV-1 and may have originated from a recombination involving SIVs from cercopitecini monkeys.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21274496/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:5"
+        ],
+        "score": 0.2726906427656489,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21274496:7": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:7",
+        "doc_id": 21274496,
+        "sentence_id": 7,
+        "text": "SIV seems to be non-pathogenic in the vast majority of natural hosts in spite of a high levels of viral replication.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:5",
+          "21274496:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21274496:8": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:8",
+        "doc_id": 21274496,
+        "sentence_id": 8,
+        "text": "This is probably a consequence of virus-host adaptation, in which the incubation period of the disease generally exceeds the life span of the African primate host.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21274496:11": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:11",
+        "doc_id": 21274496,
+        "sentence_id": 11,
+        "text": "The high diversity of SIVs was generated by a high mutation rate due to a low fidelity of the reverse-transcriptase and active viral and host cell turnover, host-dependent evolution and recombination.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:13"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21274496:12": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:12",
+        "doc_id": 21274496,
+        "sentence_id": 12,
+        "text": "Cross-species transmission is not rare, however preferential host switching may drive the majority of cross-species transmissions.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:13",
+          "21274496:14"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21274496:13": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:13",
+        "doc_id": 21274496,
+        "sentence_id": 13,
+        "text": "Numerous SIVs tested so far are able to grow in vitro on human PBMC, therefore it has been postulated that SIV represents a threat for infection of humans in Central Africa and that AIDS is a zoonosis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21274496/f19": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:14"
+        ],
+        "score": 0.27496239415196305,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21274496:14": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:14",
+        "doc_id": 21274496,
+        "sentence_id": 14,
+        "text": "However, although the simian origin of the two HIV types is broadly acknowledged, there are no data that AIDS is acquired like a zoonosis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21274496/f21": [
+            "result_sentence_ids"
+          ],
+          "21274496/f20": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:13"
+        ],
+        "score": 0.4531043605477947,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21274496:15": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:15",
+        "doc_id": 21274496,
+        "sentence_id": 15,
+        "text": "SIV may undergo adaptation in the new human host in order to emerge in the general population.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:13",
+          "21274496:14"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21274496:16": {
+        "node_id": "scifact_v1_2dad77882e:S:21274496:16",
+        "doc_id": 21274496,
+        "sentence_id": 16,
+        "text": "The study of SIV in their natural hosts should provide important clues to the real threat to human populations and also elucidate the mechanisms associated with a long-term persistent viral infection without clinical consequences for the host.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21274496:14"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "22705234:0": {
+        "node_id": "scifact_v1_2dad77882e:S:22705234:0",
+        "doc_id": 22705234,
+        "sentence_id": 0,
+        "text": "The African green monkey (AGM) is one of many African species endemically infected with simian immunodeficiency virus (SIV).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22705234/f2": [
+            "context_sentence_ids"
+          ],
+          "22705234/f3": [
+            "context_sentence_ids"
+          ],
+          "22705234/f4": [
+            "context_sentence_ids"
+          ],
+          "22705234/f1": [
+            "result_sentence_ids"
+          ],
+          "22705234/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22705234:1",
+          "22705234:2"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22705234:1": {
+        "node_id": "scifact_v1_2dad77882e:S:22705234:1",
+        "doc_id": 22705234,
+        "sentence_id": 1,
+        "text": "Like the other natural hosts, AGMs do not succumb to AIDS and understanding the basis for this resistance to disease progression would be of enormous theoretical and practical importance.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22705234/f2": [
+            "result_sentence_ids"
+          ],
+          "22705234/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22705234:0",
+          "22705234:2",
+          "22705234:3"
+        ],
+        "score": 0.4223347796438258,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22705234:2": {
+        "node_id": "scifact_v1_2dad77882e:S:22705234:2",
+        "doc_id": 22705234,
+        "sentence_id": 2,
+        "text": "Early efforts by our group that concentrated on identifying immune mechanisms presumed to keep the virus under control failed to find any obvious candidates.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22705234/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22705234:0",
+          "22705234:1",
+          "22705234:3"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22705234:3": {
+        "node_id": "scifact_v1_2dad77882e:S:22705234:3",
+        "doc_id": 22705234,
+        "sentence_id": 3,
+        "text": "The presumption of virus control was invalidated by the finding that SIVagm replicates in AGMs with the same vigor as HIV-1 does in humans.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22705234/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22705234:1",
+          "22705234:2",
+          "22705234:5"
+        ],
+        "score": 0.26599745337225333,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22705234:4": {
+        "node_id": "scifact_v1_2dad77882e:S:22705234:4",
+        "doc_id": 22705234,
+        "sentence_id": 4,
+        "text": "Focus therefore shifted to identifying possible immunopathologic features present in disease susceptible hosts but absent in the AGM natural host.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22705234:2",
+          "22705234:3",
+          "22705234:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "22705234:5": {
+        "node_id": "scifact_v1_2dad77882e:S:22705234:5",
+        "doc_id": 22705234,
+        "sentence_id": 5,
+        "text": "The apparent immunologic tolerance of AGMs to the SIVagm core protein led to the development of a hypothesis implicating anti-Gag antibodies in the formation of immune complexes, virus trapping in the lymph nodes and immune dysfunction.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "22705234/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22705234:3"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "22705234:6": {
+        "node_id": "scifact_v1_2dad77882e:S:22705234:6",
+        "doc_id": 22705234,
+        "sentence_id": 6,
+        "text": "The idea proved difficult to test in vivo and present work focuses on the possibility that Gag tolerance at the T-cell level plays an important role in preventing the catastrophic demise of the immune system characteristic of immunodeficiency virus infection of the heterologous primate host.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "22705234:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23304931:1": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:1",
+        "doc_id": 23304931,
+        "sentence_id": 1,
+        "text": "Models based on immunohistochemistry predict clinical outcome.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23304931:2": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:2",
+        "doc_id": 23304931,
+        "sentence_id": 2,
+        "text": "These include subdivision into germinal center (GC) versus non-GC subtypes; proliferation index (measured by expression of Ki-67), and expression of BCL-2, FOXP1, or B-lymphocyte-induced maturation protein (Blimp-1)/PRDM1.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:3",
+          "23304931:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23304931:3": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:3",
+        "doc_id": 23304931,
+        "sentence_id": 3,
+        "text": "We sought to determine whether immunohistochemical analyses of biopsies from patients with DLBCL having HIV infection are similarly relevant for prognosis.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23304931/f5": [
+            "context_sentence_ids"
+          ],
+          "23304931/f7": [
+            "context_sentence_ids"
+          ],
+          "23304931/f6": [
+            "context_sentence_ids"
+          ],
+          "23304931/f1": [
+            "context_sentence_ids"
+          ],
+          "23304931/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:4",
+          "23304931:5"
+        ],
+        "score": 0.2623251516021783,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23304931:4": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:4",
+        "doc_id": 23304931,
+        "sentence_id": 4,
+        "text": "PATIENTS AND METHODS We examined 81 DLBCLs from patients with AIDS in AMC010 (cyclophosphamide, doxorubicin, vincristine, and prednisone [CHOP] v CHOP-rituximab) and AMC034 (etoposide, doxorubicin, vincristine, prednisone, and dose-adjusted cyclophosphamide plus rituximab concurrent v sequential) clinical trials and compared the immunophenotype with survival data, Epstein-Barr virus (EBV) positivity, and CD4 counts.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23304931/f5": [
+            "context_sentence_ids"
+          ],
+          "23304931/f7": [
+            "context_sentence_ids"
+          ],
+          "23304931/f6": [
+            "context_sentence_ids"
+          ],
+          "23304931/f1": [
+            "context_sentence_ids"
+          ],
+          "23304931/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:3",
+          "23304931:5"
+        ],
+        "score": 0.23449860649071386,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23304931:5": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:5",
+        "doc_id": 23304931,
+        "sentence_id": 5,
+        "text": "RESULTS The GC and non-GC subtypes of DLBCL did not differ significantly with respect to overall survival or CD4 count at cancer presentation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23304931/f1": [
+            "result_sentence_ids"
+          ],
+          "23304931/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:3",
+          "23304931:4",
+          "23304931:7"
+        ],
+        "score": 0.16,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "23304931:6": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:6",
+        "doc_id": 23304931,
+        "sentence_id": 6,
+        "text": "EBV could be found in both subtypes of DLBCL, although less frequently in the GC subtype, and did not affect survival.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:4",
+          "23304931:5",
+          "23304931:7",
+          "23304931:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23304931:7": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:7",
+        "doc_id": 23304931,
+        "sentence_id": 7,
+        "text": "Expression of FOXP1, Blimp-1/PRDM1, or BCL-2 was not correlated with the outcome in patients with AIDS-related DLBCL.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23304931/f5": [
+            "result_sentence_ids"
+          ],
+          "23304931/f7": [
+            "result_sentence_ids"
+          ],
+          "23304931/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:5",
+          "23304931:8"
+        ],
+        "score": 0.41243255091947917,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23304931:8": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:8",
+        "doc_id": 23304931,
+        "sentence_id": 8,
+        "text": "CONCLUSION These data indicate that with current treatment strategies for lymphoma and control of HIV infection, commonly used immunohistochemical markers may not be clinically relevant in HIV-infected patients with DLBCL.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:7"
+        ],
+        "score": 0.3610780311634669,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "23304931:9": {
+        "node_id": "scifact_v1_2dad77882e:S:23304931:9",
+        "doc_id": 23304931,
+        "sentence_id": 9,
+        "text": "The only predictive immunohistochemical marker was found to be Ki-67, where a higher proliferation index was associated with better survival, suggesting a better response to therapy in patients whose tumors had higher proliferation rates.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23304931:7",
+          "23304931:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24596228:0": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:0",
+        "doc_id": 24596228,
+        "sentence_id": 0,
+        "text": "BACKGROUND/AIMS There is only limited information on the prevalence and influence of coinfection with either hepatitis B or C on the clinical course in patients infected with the human immunodeficiency virus (HIV).   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:1"
+        ],
+        "score": 0.2285032005255657,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24596228:1": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:1",
+        "doc_id": 24596228,
+        "sentence_id": 1,
+        "text": "METHODS Follow-up was available in 232 HIV-infected patients (age 37+/-8 years, CD4 count 167+/-167 microl; 46% had AIDS).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24596228/f7": [
+            "context_sentence_ids"
+          ],
+          "24596228/f6": [
+            "context_sentence_ids"
+          ],
+          "24596228/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:0"
+        ],
+        "score": 0.46341920641630335,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24596228:2": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:2",
+        "doc_id": 24596228,
+        "sentence_id": 2,
+        "text": "Samples were investigated for markers of HBV and HCV infection (HBsAg, HBeAg, HBV-DNA, Anti-HBs, anti-HBc, anti-HCV, HCV-RNA).   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:0",
+          "24596228:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24596228:3": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:3",
+        "doc_id": 24596228,
+        "sentence_id": 3,
+        "text": "RESULTS 60/232 patients (23%) were anti-HCV positive.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24596228:4": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:4",
+        "doc_id": 24596228,
+        "sentence_id": 4,
+        "text": "78% of these sera were positive for HCV-RNA.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24596228:5": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:5",
+        "doc_id": 24596228,
+        "sentence_id": 5,
+        "text": "22/232 patients (9%) suffered from chronic HBV infection (HBsAg positive), 18/22 (82%) of these sera had detectable HBeAg and 19/22 (86%) HBV-DNA.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:6",
+          "24596228:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24596228:6": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:6",
+        "doc_id": 24596228,
+        "sentence_id": 6,
+        "text": "Presence of HCV-RNA, HBeAg and amount of HBV-DNA were related to the degree of immunodeficiency.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24596228/f7": [
+            "result_sentence_ids"
+          ],
+          "24596228/f6": [
+            "result_sentence_ids"
+          ],
+          "24596228/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:7",
+          "24596228:8"
+        ],
+        "score": 0.1375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24596228:7": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:7",
+        "doc_id": 24596228,
+        "sentence_id": 7,
+        "text": "In contrast to the control group without HBV or HCV infection, patients infected with HIV and either HBV or HCV showed a direct correlation between a reduction in CD4 counts and decreased cholinesterase activity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24596228/f10": [
+            "context_sentence_ids"
+          ],
+          "24596228/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:6",
+          "24596228:8"
+        ],
+        "score": 0.22571352196056857,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24596228:8": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:8",
+        "doc_id": 24596228,
+        "sentence_id": 8,
+        "text": "In patients with AIDS, coinfection with HBV or HCV was associated with a reduced survival compared to controls (HBV: 212 days, 95%CI, 106-317; HCV: 267, 95%CI, 112-396; controls: 439 days, 95%CI, 364-513).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24596228/f10": [
+            "result_sentence_ids"
+          ],
+          "24596228/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:10",
+          "24596228:6",
+          "24596228:7"
+        ],
+        "score": 0.35367757613213624,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24596228:9": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:9",
+        "doc_id": 24596228,
+        "sentence_id": 9,
+        "text": "CONCLUSIONS Coinfection of HIV and HBV or HCV is frequently observed.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:10",
+          "24596228:7",
+          "24596228:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24596228:10": {
+        "node_id": "scifact_v1_2dad77882e:S:24596228:10",
+        "doc_id": 24596228,
+        "sentence_id": 10,
+        "text": "Our results suggest that with prolonged survival of HIV-infected patients, coinfection with either HBV or HCV correlates with a reduced survival rate.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24596228:8"
+        ],
+        "score": 0.2617397512821687,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "28821565:0": {
+        "node_id": "scifact_v1_2dad77882e:S:28821565:0",
+        "doc_id": 28821565,
+        "sentence_id": 0,
+        "text": "To prevent acquisition of HIV through oral sex, drugs used for preexposure prophylaxis (Prep) need to diffuse in saliva.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "28821565/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "28821565:1",
+          "28821565:2"
+        ],
+        "score": 0.27348643658552696,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "28821565:1": {
+        "node_id": "scifact_v1_2dad77882e:S:28821565:1",
+        "doc_id": 28821565,
+        "sentence_id": 1,
+        "text": "We measured tenofovir (TFV) and emtricitabine (FTC) concentrations simultaneously in the plasma and saliva of 41 HIV-infected patients under stable antiretroviral treatment.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "28821565/f2": [
+            "context_sentence_ids"
+          ],
+          "28821565/f3": [
+            "context_sentence_ids"
+          ],
+          "28821565/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "28821565:0",
+          "28821565:2",
+          "28821565:3"
+        ],
+        "score": 0.41481704364954214,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "28821565:2": {
+        "node_id": "scifact_v1_2dad77882e:S:28821565:2",
+        "doc_id": 28821565,
+        "sentence_id": 2,
+        "text": "Mean ratios of saliva/plasma concentration were 3% (±4%) and 86.9% (±124%) for TFV and FTC, respectively.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "28821565/f2": [
+            "result_sentence_ids"
+          ],
+          "28821565/f3": [
+            "result_sentence_ids"
+          ],
+          "28821565/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "28821565:0",
+          "28821565:1",
+          "28821565:3"
+        ],
+        "score": 0.11666666666666667,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "28821565:3": {
+        "node_id": "scifact_v1_2dad77882e:S:28821565:3",
+        "doc_id": 28821565,
+        "sentence_id": 3,
+        "text": "Tenofovir disoproxil fumarate (TDF) should be used in combination with FTC to prevent oral acquisition of HIV.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "28821565/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "28821565:1",
+          "28821565:2"
+        ],
+        "score": 0.2795803329308134,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "37444589:0": {
+        "node_id": "scifact_v1_2dad77882e:S:37444589:0",
+        "doc_id": 37444589,
+        "sentence_id": 0,
+        "text": "Although 13 years have passed since identification of human immunodeficiency virus-1 (HIV-1) as the cause of AIDS, we do not yet know how HIV kills its primary target, the T cell that carries the CD4 antigen.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "37444589/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "37444589:1"
+        ],
+        "score": 0.4734785211724051,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "37444589:1": {
+        "node_id": "scifact_v1_2dad77882e:S:37444589:1",
+        "doc_id": 37444589,
+        "sentence_id": 1,
+        "text": "We and others have shown an increase in the percentage of apoptotic cells among circulating CD4+ (and CD8+) T cells of HIV-seropositive individuals and an increase in frequency of apoptosis with disease progression.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "37444589/f3": [
+            "result_sentence_ids"
+          ],
+          "37444589/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "37444589:0",
+          "37444589:3"
+        ],
+        "score": 0.3850278134664461,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "37444589:2": {
+        "node_id": "scifact_v1_2dad77882e:S:37444589:2",
+        "doc_id": 37444589,
+        "sentence_id": 2,
+        "text": "However, it is not known if this apoptosis occurs in infected or uninfected T cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "37444589:0",
+          "37444589:1",
+          "37444589:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "37444589:3": {
+        "node_id": "scifact_v1_2dad77882e:S:37444589:3",
+        "doc_id": 37444589,
+        "sentence_id": 3,
+        "text": "We show here, using in situ labelling of lymph nodes from HIV-infected children and SIV-infected macaques, that apoptosis occurs predominantly in bystander cells and not in the productively infected cells themselves.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "37444589/f4": [
+            "result_sentence_ids"
+          ],
+          "37444589/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "37444589:1"
+        ],
+        "score": 0.2742786727322881,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "37444589:4": {
+        "node_id": "scifact_v1_2dad77882e:S:37444589:4",
+        "doc_id": 37444589,
+        "sentence_id": 4,
+        "text": "These data have implications for pathogenesis and therapy, namely, arguing that rational drug therapy may involve combination agents targeting viral replication in infected cells and apoptosis of uninfected cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "37444589:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      }
+    },
+    "context": {
+      "claim": "Patients in stable partnerships have a faster progression from HIV to AIDS.",
+      "papers": [
+        {
+          "doc_id": 17077004,
+          "title": "Stable partnership and progression to AIDS or death in HIV infected patients receiving highly active antiretroviral therapy: Swiss HIV cohort study.",
+          "rank": 1
+        },
+        {
+          "doc_id": 1259359,
+          "title": "HIV seropositivity and tuberculosis in a large general hospital in Malawi.",
+          "rank": 2
+        },
+        {
+          "doc_id": 37444589,
+          "title": "Apoptosis occurs predominantly in bystander cells and not in productively infected cells of HIV- and SIV-infected lymph nodes",
+          "rank": 3
+        },
+        {
+          "doc_id": 24596228,
+          "title": "Hepatitis B and C in HIV-infected patients. Prevalence and prognostic value.",
+          "rank": 4
+        },
+        {
+          "doc_id": 23304931,
+          "title": "Immunophenotypic analysis of AIDS-related diffuse large B-cell lymphoma and clinical implications in patients from AIDS malignancies consortium clinical trials 010 and 034",
+          "rank": 5
+        },
+        {
+          "doc_id": 22705234,
+          "title": "The role of the immune response during SIVagm infection of the African green monkey natural host.",
+          "rank": 6
+        },
+        {
+          "doc_id": 11238951,
+          "title": "Kaposi's sarcoma-associated herpesvirus/human herpesvirus type 8-positive solid lymphomas: a tissue-based variant of primary effusion lymphoma.",
+          "rank": 7
+        },
+        {
+          "doc_id": 21274496,
+          "title": "The history of SIVS and AIDS: epidemiology, phylogeny and biology of isolates from naturally SIV infected non-human primates (NHP) in Africa.",
+          "rank": 8
+        },
+        {
+          "doc_id": 28821565,
+          "title": "Concentrations of tenofovir and emtricitabine in saliva: implications for preexposure prophylaxis of oral HIV acquisition.",
+          "rank": 9
+        },
+        {
+          "doc_id": 374902,
+          "title": "Universal voluntary HIV testing with immediate antiretroviral therapy as a strategy for elimination of HIV transmission: a mathematical model.",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "17077004:7": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:7",
+          "doc_id": 17077004,
+          "sentence_id": 7,
+          "text": "In an analysis stratified by previous antiretroviral therapy and clinical stage when starting HAART (US Centers for Disease Control and Prevention group A, B, or C), the adjusted hazard ratio for progression to AIDS or death was 0.79 (95% confidence interval 0.63 to 0.98) for participants with a stable partnership compared with those without.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17077004/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:8": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:8",
+          "doc_id": 17077004,
+          "sentence_id": 8,
+          "text": "Adjusted hazards ratios for other endpoints were 0.59 (0.44 to 0.79) for progression to death, 1.15 (1.06 to 1.24) for an increase in CD4 cells of 100 counts/microl or more, and 1.06 (0.98 to 1.14) for optimal viral suppression.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:9": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:9",
+          "doc_id": 17077004,
+          "sentence_id": 9,
+          "text": "CONCLUSIONS A stable partnership is associated with a slower rate of progression to AIDS or death in HIV infected patients receiving HAART.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17077004/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1259359:0": {
+          "node_id": "scifact_v1_2dad77882e:S:1259359:0",
+          "doc_id": 1259359,
+          "sentence_id": 0,
+          "text": "The incidence of the acquired immunodeficiency syndrome (AIDS) in Malawi is one of the highest in Central Africa.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1259359/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1259359:1": {
+          "node_id": "scifact_v1_2dad77882e:S:1259359:1",
+          "doc_id": 1259359,
+          "sentence_id": 1,
+          "text": "Since tuberculosis is an important initial manifestations of the disease, consecutive patients admitted to the tuberculosis (TB) wards of Zomba General Hospital, Malawi, were asked for permission to undergo a human immunodeficiency virus (HIV)-antibodies test.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1259359/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1259359:2": {
+          "node_id": "scifact_v1_2dad77882e:S:1259359:2",
+          "doc_id": 1259359,
+          "sentence_id": 2,
+          "text": "In addition, two other studies were done: from September 1986 all medical in-patients, clinically suspected for immune deficiency and from April 1988 all blood donors were tested for HIV seropositivity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "37444589:0": {
+          "node_id": "scifact_v1_2dad77882e:S:37444589:0",
+          "doc_id": 37444589,
+          "sentence_id": 0,
+          "text": "Although 13 years have passed since identification of human immunodeficiency virus-1 (HIV-1) as the cause of AIDS, we do not yet know how HIV kills its primary target, the T cell that carries the CD4 antigen.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "37444589/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "37444589:1": {
+          "node_id": "scifact_v1_2dad77882e:S:37444589:1",
+          "doc_id": 37444589,
+          "sentence_id": 1,
+          "text": "We and others have shown an increase in the percentage of apoptotic cells among circulating CD4+ (and CD8+) T cells of HIV-seropositive individuals and an increase in frequency of apoptosis with disease progression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "37444589:2": {
+          "node_id": "scifact_v1_2dad77882e:S:37444589:2",
+          "doc_id": 37444589,
+          "sentence_id": 2,
+          "text": "However, it is not known if this apoptosis occurs in infected or uninfected T cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:0": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:0",
+          "doc_id": 24596228,
+          "sentence_id": 0,
+          "text": "BACKGROUND/AIMS There is only limited information on the prevalence and influence of coinfection with either hepatitis B or C on the clinical course in patients infected with the human immunodeficiency virus (HIV).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:1": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:1",
+          "doc_id": 24596228,
+          "sentence_id": 1,
+          "text": "METHODS Follow-up was available in 232 HIV-infected patients (age 37+/-8 years, CD4 count 167+/-167 microl; 46% had AIDS).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:2": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:2",
+          "doc_id": 24596228,
+          "sentence_id": 2,
+          "text": "Samples were investigated for markers of HBV and HCV infection (HBsAg, HBeAg, HBV-DNA, Anti-HBs, anti-HBc, anti-HCV, HCV-RNA).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:3": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:3",
+          "doc_id": 24596228,
+          "sentence_id": 3,
+          "text": "RESULTS 60/232 patients (23%) were anti-HCV positive.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:5": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:5",
+          "doc_id": 23304931,
+          "sentence_id": 5,
+          "text": "RESULTS The GC and non-GC subtypes of DLBCL did not differ significantly with respect to overall survival or CD4 count at cancer presentation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:6": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:6",
+          "doc_id": 23304931,
+          "sentence_id": 6,
+          "text": "EBV could be found in both subtypes of DLBCL, although less frequently in the GC subtype, and did not affect survival.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:7": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:7",
+          "doc_id": 23304931,
+          "sentence_id": 7,
+          "text": "Expression of FOXP1, Blimp-1/PRDM1, or BCL-2 was not correlated with the outcome in patients with AIDS-related DLBCL.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23304931/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:8": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:8",
+          "doc_id": 23304931,
+          "sentence_id": 8,
+          "text": "CONCLUSION These data indicate that with current treatment strategies for lymphoma and control of HIV infection, commonly used immunohistochemical markers may not be clinically relevant in HIV-infected patients with DLBCL.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:9": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:9",
+          "doc_id": 23304931,
+          "sentence_id": 9,
+          "text": "The only predictive immunohistochemical marker was found to be Ki-67, where a higher proliferation index was associated with better survival, suggesting a better response to therapy in patients whose tumors had higher proliferation rates.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22705234:0": {
+          "node_id": "scifact_v1_2dad77882e:S:22705234:0",
+          "doc_id": 22705234,
+          "sentence_id": 0,
+          "text": "The African green monkey (AGM) is one of many African species endemically infected with simian immunodeficiency virus (SIV).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "22705234/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22705234:1": {
+          "node_id": "scifact_v1_2dad77882e:S:22705234:1",
+          "doc_id": 22705234,
+          "sentence_id": 1,
+          "text": "Like the other natural hosts, AGMs do not succumb to AIDS and understanding the basis for this resistance to disease progression would be of enormous theoretical and practical importance.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "22705234/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22705234:2": {
+          "node_id": "scifact_v1_2dad77882e:S:22705234:2",
+          "doc_id": 22705234,
+          "sentence_id": 2,
+          "text": "Early efforts by our group that concentrated on identifying immune mechanisms presumed to keep the virus under control failed to find any obvious candidates.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22705234:3": {
+          "node_id": "scifact_v1_2dad77882e:S:22705234:3",
+          "doc_id": 22705234,
+          "sentence_id": 3,
+          "text": "The presumption of virus control was invalidated by the finding that SIVagm replicates in AGMs with the same vigor as HIV-1 does in humans.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:0": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:0",
+          "doc_id": 11238951,
+          "sentence_id": 0,
+          "text": "Kaposi's sarcoma-associated herpesvirus (KSHV), also termed human herpesvirus type 8, is consistently identified in Kaposi's sarcoma, primary effusion lymphoma (PEL), and multicentric Castleman's disease.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:1": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:1",
+          "doc_id": 11238951,
+          "sentence_id": 1,
+          "text": "Here we report four cases of KSHV-bearing solid lymphomas that occurred in AIDS patients (cases 1 to 3) and in a human immunodeficiency virus (HIV)-seronegative person (case 4).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "11238951/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:2": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:2",
+          "doc_id": 11238951,
+          "sentence_id": 2,
+          "text": "The patients presented extranodal masses in the abdomen (cases 1, 3, and 4) or skin (case 2), and nodal involvement, together with Kaposi's sarcoma (case 3).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "11238951/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:3": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:3",
+          "doc_id": 11238951,
+          "sentence_id": 3,
+          "text": "The gastrointestinal tract was involved in two patients (cases 1 and 3).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:12": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:12",
+          "doc_id": 21274496,
+          "sentence_id": 12,
+          "text": "Cross-species transmission is not rare, however preferential host switching may drive the majority of cross-species transmissions.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:13": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:13",
+          "doc_id": 21274496,
+          "sentence_id": 13,
+          "text": "Numerous SIVs tested so far are able to grow in vitro on human PBMC, therefore it has been postulated that SIV represents a threat for infection of humans in Central Africa and that AIDS is a zoonosis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:14": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:14",
+          "doc_id": 21274496,
+          "sentence_id": 14,
+          "text": "However, although the simian origin of the two HIV types is broadly acknowledged, there are no data that AIDS is acquired like a zoonosis.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "21274496/f21": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:15": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:15",
+          "doc_id": 21274496,
+          "sentence_id": 15,
+          "text": "SIV may undergo adaptation in the new human host in order to emerge in the general population.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:16": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:16",
+          "doc_id": 21274496,
+          "sentence_id": 16,
+          "text": "The study of SIV in their natural hosts should provide important clues to the real threat to human populations and also elucidate the mechanisms associated with a long-term persistent viral infection without clinical consequences for the host.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "28821565:0": {
+          "node_id": "scifact_v1_2dad77882e:S:28821565:0",
+          "doc_id": 28821565,
+          "sentence_id": 0,
+          "text": "To prevent acquisition of HIV through oral sex, drugs used for preexposure prophylaxis (Prep) need to diffuse in saliva.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "28821565:1": {
+          "node_id": "scifact_v1_2dad77882e:S:28821565:1",
+          "doc_id": 28821565,
+          "sentence_id": 1,
+          "text": "We measured tenofovir (TFV) and emtricitabine (FTC) concentrations simultaneously in the plasma and saliva of 41 HIV-infected patients under stable antiretroviral treatment.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "28821565:2": {
+          "node_id": "scifact_v1_2dad77882e:S:28821565:2",
+          "doc_id": 28821565,
+          "sentence_id": 2,
+          "text": "Mean ratios of saliva/plasma concentration were 3% (±4%) and 86.9% (±124%) for TFV and FTC, respectively.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "28821565:3": {
+          "node_id": "scifact_v1_2dad77882e:S:28821565:3",
+          "doc_id": 28821565,
+          "sentence_id": 3,
+          "text": "Tenofovir disoproxil fumarate (TDF) should be used in combination with FTC to prevent oral acquisition of HIV.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:6": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:6",
+          "doc_id": 374902,
+          "sentence_id": 6,
+          "text": "It could reduce HIV incidence and mortality to less than one case per 1000 people per year by 2016, or within 10 years of full implementation of the strategy, and reduce the prevalence of HIV to less than 1% within 50 years.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:7": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:7",
+          "doc_id": 374902,
+          "sentence_id": 7,
+          "text": "We estimate that in 2032, the yearly cost of the present strategy and the theoretical strategy would both be US$1.7 billion; however, after this time, the cost of the present strategy would continue to increase whereas that of the theoretical strategy would decrease.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:8": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:8",
+          "doc_id": 374902,
+          "sentence_id": 8,
+          "text": "INTERPRETATION Universal voluntary HIV testing and immediate ART, combined with present prevention approaches, could have a major effect on severe generalised HIV/AIDS epidemics.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:9": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:9",
+          "doc_id": 374902,
+          "sentence_id": 9,
+          "text": "This approach merits further mathematical modelling, research, and broad consultation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:0": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:0",
+          "doc_id": 17077004,
+          "sentence_id": 0,
+          "text": "OBJECTIVES To explore the association between a stable partnership and clinical outcome in HIV infected patients receiving highly active antiretroviral therapy (HAART).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:1": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:1",
+          "doc_id": 17077004,
+          "sentence_id": 1,
+          "text": "DESIGN Prospective cohort study of adults with HIV (Swiss HIV cohort study).   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17077004/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:2": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:2",
+          "doc_id": 17077004,
+          "sentence_id": 2,
+          "text": "SETTING Seven outpatient clinics throughout Switzerland.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17077004/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:4": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:4",
+          "doc_id": 17077004,
+          "sentence_id": 4,
+          "text": "MAIN OUTCOME MEASURES Time to AIDS or death (primary endpoint), death alone, increases in CD4 cell count of at least 50 and 100 above baseline, optimal viral suppression (a viral load below 400 copies/ml), and viral rebound.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17077004/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:5": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:5",
+          "doc_id": 17077004,
+          "sentence_id": 5,
+          "text": "RESULTS During follow up 2985 (80%) participants reported a stable partnership on at least one occasion.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:6": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:6",
+          "doc_id": 17077004,
+          "sentence_id": 6,
+          "text": "When starting HAART, 52% (545/1042) of participants reported a stable partnership; after five years of follow up 46% (190/412) of participants reported a stable partnership.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "17077004:3": {
+          "node_id": "scifact_v1_2dad77882e:S:17077004:3",
+          "doc_id": 17077004,
+          "sentence_id": 3,
+          "text": "PARTICIPANTS The 3736 patients in the cohort who started HAART before 2002 (median age 36 years, 29% female, median follow up 3.6 years).   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "17077004/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "37444589:3": {
+          "node_id": "scifact_v1_2dad77882e:S:37444589:3",
+          "doc_id": 37444589,
+          "sentence_id": 3,
+          "text": "We show here, using in situ labelling of lymph nodes from HIV-infected children and SIV-infected macaques, that apoptosis occurs predominantly in bystander cells and not in the productively infected cells themselves.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1259359:3": {
+          "node_id": "scifact_v1_2dad77882e:S:1259359:3",
+          "doc_id": 1259359,
+          "sentence_id": 3,
+          "text": "Seventy-five percent of the TB patients volunteered; 32 out of 125 (26%) were seropositive.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:6": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:6",
+          "doc_id": 24596228,
+          "sentence_id": 6,
+          "text": "Presence of HCV-RNA, HBeAg and amount of HBV-DNA were related to the degree of immunodeficiency.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:7": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:7",
+          "doc_id": 24596228,
+          "sentence_id": 7,
+          "text": "In contrast to the control group without HBV or HCV infection, patients infected with HIV and either HBV or HCV showed a direct correlation between a reduction in CD4 counts and decreased cholinesterase activity.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "24596228/f10": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:8": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:8",
+          "doc_id": 24596228,
+          "sentence_id": 8,
+          "text": "In patients with AIDS, coinfection with HBV or HCV was associated with a reduced survival compared to controls (HBV: 212 days, 95%CI, 106-317; HCV: 267, 95%CI, 112-396; controls: 439 days, 95%CI, 364-513).   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "24596228/f10": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:9": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:9",
+          "doc_id": 24596228,
+          "sentence_id": 9,
+          "text": "CONCLUSIONS Coinfection of HIV and HBV or HCV is frequently observed.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:10": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:10",
+          "doc_id": 24596228,
+          "sentence_id": 10,
+          "text": "Our results suggest that with prolonged survival of HIV-infected patients, coinfection with either HBV or HCV correlates with a reduced survival rate.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:4": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:4",
+          "doc_id": 374902,
+          "sentence_id": 4,
+          "text": "We used data from South Africa as the test case for a generalised epidemic, and assumed that all HIV transmission was heterosexual.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:5": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:5",
+          "doc_id": 374902,
+          "sentence_id": 5,
+          "text": "FINDINGS The studied strategy could greatly accelerate the transition from the present endemic phase, in which most adults living with HIV are not receiving ART, to an elimination phase, in which most are on ART, within 5 years.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:11": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:11",
+          "doc_id": 21274496,
+          "sentence_id": 11,
+          "text": "The high diversity of SIVs was generated by a high mutation rate due to a low fidelity of the reverse-transcriptase and active viral and host cell turnover, host-dependent evolution and recombination.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "37444589:4": {
+          "node_id": "scifact_v1_2dad77882e:S:37444589:4",
+          "doc_id": 37444589,
+          "sentence_id": 4,
+          "text": "These data have implications for pathogenesis and therapy, namely, arguing that rational drug therapy may involve combination agents targeting viral replication in infected cells and apoptosis of uninfected cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:4": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:4",
+          "doc_id": 21274496,
+          "sentence_id": 4,
+          "text": "Only three types of genomes are known, based on the number of accessory genes: vpr-containing genomes, vpr-vpx containing genomes and vpr-vpu-containing genomes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:5": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:5",
+          "doc_id": 21274496,
+          "sentence_id": 5,
+          "text": "vpx resulted by a duplication of the vpr gene following non-homologous recombination and is characteristic of SIVs infecting the Papionini tribe of monkeys and HIV-2 in humans.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:6": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:6",
+          "doc_id": 21274496,
+          "sentence_id": 6,
+          "text": "vpu is characteristic of SIVcpz and HIV-1 and may have originated from a recombination involving SIVs from cercopitecini monkeys.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:7": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:7",
+          "doc_id": 21274496,
+          "sentence_id": 7,
+          "text": "SIV seems to be non-pathogenic in the vast majority of natural hosts in spite of a high levels of viral replication.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:8": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:8",
+          "doc_id": 21274496,
+          "sentence_id": 8,
+          "text": "This is probably a consequence of virus-host adaptation, in which the incubation period of the disease generally exceeds the life span of the African primate host.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1259359:4": {
+          "node_id": "scifact_v1_2dad77882e:S:1259359:4",
+          "doc_id": 1259359,
+          "sentence_id": 4,
+          "text": "In the high-risk age groups (20-40 years)",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1259359:5": {
+          "node_id": "scifact_v1_2dad77882e:S:1259359:5",
+          "doc_id": 1259359,
+          "sentence_id": 5,
+          "text": "this percentage rose to 32.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22705234:4": {
+          "node_id": "scifact_v1_2dad77882e:S:22705234:4",
+          "doc_id": 22705234,
+          "sentence_id": 4,
+          "text": "Focus therefore shifted to identifying possible immunopathologic features present in disease susceptible hosts but absent in the AGM natural host.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "22705234:5": {
+          "node_id": "scifact_v1_2dad77882e:S:22705234:5",
+          "doc_id": 22705234,
+          "sentence_id": 5,
+          "text": "The apparent immunologic tolerance of AGMs to the SIVagm core protein led to the development of a hypothesis implicating anti-Gag antibodies in the formation of immune complexes, virus trapping in the lymph nodes and immune dysfunction.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:1": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:1",
+          "doc_id": 23304931,
+          "sentence_id": 1,
+          "text": "Models based on immunohistochemistry predict clinical outcome.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:2": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:2",
+          "doc_id": 23304931,
+          "sentence_id": 2,
+          "text": "These include subdivision into germinal center (GC) versus non-GC subtypes; proliferation index (measured by expression of Ki-67), and expression of BCL-2, FOXP1, or B-lymphocyte-induced maturation protein (Blimp-1)/PRDM1.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:3": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:3",
+          "doc_id": 23304931,
+          "sentence_id": 3,
+          "text": "We sought to determine whether immunohistochemical analyses of biopsies from patients with DLBCL having HIV infection are similarly relevant for prognosis.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23304931/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23304931:4": {
+          "node_id": "scifact_v1_2dad77882e:S:23304931:4",
+          "doc_id": 23304931,
+          "sentence_id": 4,
+          "text": "PATIENTS AND METHODS We examined 81 DLBCLs from patients with AIDS in AMC010 (cyclophosphamide, doxorubicin, vincristine, and prednisone [CHOP] v CHOP-rituximab) and AMC034 (etoposide, doxorubicin, vincristine, prednisone, and dose-adjusted cyclophosphamide plus rituximab concurrent v sequential) clinical trials and compared the immunophenotype with survival data, Epstein-Barr virus (EBV) positivity, and CD4 counts.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23304931/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:3": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:3",
+          "doc_id": 374902,
+          "sentence_id": 3,
+          "text": "METHODS We used mathematical models to explore the effect on the case reproduction number (stochastic model) and long-term dynamics of the HIV epidemic (deterministic transmission model) of testing all people in our test-case community (aged 15 years and older) for HIV every year and starting people on ART immediately after they are diagnosed HIV positive.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1259359:6": {
+          "node_id": "scifact_v1_2dad77882e:S:1259359:6",
+          "doc_id": 1259359,
+          "sentence_id": 6,
+          "text": "Among the medical in-patients suspected of immune deficiency the seropositivity rose sharply from April 1987 to October 1988.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1259359:7": {
+          "node_id": "scifact_v1_2dad77882e:S:1259359:7",
+          "doc_id": 1259359,
+          "sentence_id": 7,
+          "text": "Among the blood donors tested, 20% were seropositive.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21274496:3": {
+          "node_id": "scifact_v1_2dad77882e:S:21274496:3",
+          "doc_id": 21274496,
+          "sentence_id": 3,
+          "text": "At least 8 SIVs are currently considered as recombinant viruses, based on different clustering patterns in different genomic regions.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:4": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:4",
+          "doc_id": 11238951,
+          "sentence_id": 4,
+          "text": "The patients did not develop a lymphomatous effusion.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:5": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:5",
+          "doc_id": 11238951,
+          "sentence_id": 5,
+          "text": "KSHV was detected in the tumor cells of all cases by immunohistochemistry and by polymerase chain reaction.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:6": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:6",
+          "doc_id": 11238951,
+          "sentence_id": 6,
+          "text": "Epstein-Barr virus was detected in two of the HIV-related cases.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:5": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:5",
+          "doc_id": 24596228,
+          "sentence_id": 5,
+          "text": "22/232 patients (9%) suffered from chronic HBV infection (HBsAg positive), 18/22 (82%) of these sera had detectable HBeAg and 19/22 (86%) HBV-DNA.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:7": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:7",
+          "doc_id": 11238951,
+          "sentence_id": 7,
+          "text": "All KSHV-positive solid lymphomas exhibited PEL-like cell morphology.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:8": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:8",
+          "doc_id": 11238951,
+          "sentence_id": 8,
+          "text": "To investigate the relationship of these disorders to PEL and to other AIDS-associated diffuse large cell lymphomas, KSHV-positive solid lymphomas were tested for the expression of a set of genes that were previously shown by gene profiling analysis to define PEL tumor cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:0": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:0",
+          "doc_id": 374902,
+          "sentence_id": 0,
+          "text": "BACKGROUND Roughly 3 million people worldwide were receiving antiretroviral therapy (ART) at the end of 2007, but an estimated 6.7 million were still in need of treatment and a further 2.7 million became infected with HIV in 2007.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:1": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:1",
+          "doc_id": 374902,
+          "sentence_id": 1,
+          "text": "Prevention efforts might reduce HIV incidence but are unlikely to eliminate this disease.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "374902:2": {
+          "node_id": "scifact_v1_2dad77882e:S:374902:2",
+          "doc_id": 374902,
+          "sentence_id": 2,
+          "text": "We investigated a theoretical strategy of universal voluntary HIV testing and immediate treatment with ART, and examined the conditions under which the HIV epidemic could be driven towards elimination.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:9": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:9",
+          "doc_id": 11238951,
+          "sentence_id": 9,
+          "text": "The results showed that expression of this set of genes in KSHV-positive lymphomas is similar to that of PEL but distinct from KSHV-negative AIDS-associated diffuse large cell lymphomas.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11238951:10": {
+          "node_id": "scifact_v1_2dad77882e:S:11238951:10",
+          "doc_id": 11238951,
+          "sentence_id": 10,
+          "text": "Because pathobiological features of KSHV-positive solid lymphomas closely mimic those of PEL, our results suggest that KSHV-positive solid lymphomas should be considered as a tissue-based variant of classical PEL, irrespective of HIV status.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24596228:4": {
+          "node_id": "scifact_v1_2dad77882e:S:24596228:4",
+          "doc_id": 24596228,
+          "sentence_id": 4,
+          "text": "78% of these sera were positive for HCV-RNA.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "17077004/f4": {
+          "doc_id": 17077004,
+          "statement": "Among HIV infected patients receiving HAART, a stable partnership was associated with a slower rate of progression to AIDS or death; the adjusted hazard ratio versus participants without a stable partnership was 0.79 (95% confidence interval 0.63 to 0.98) in an analysis stratified by previous antiretroviral therapy and clinical stage when starting HAART.",
+          "relation_category": "ASSOCIATION",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "having a stable partnership",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "with a stable partnership"
+              }
+            ]
+          },
+          "object": {
+            "text": "progression to AIDS or death",
+            "combination": "COMPOSITE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_b4f9acf6a5d4b2df36570823",
+            "entity_e15b23fec2f3eada06184ef3",
+            "entity_4430cdee8a30f3ceecfc0c09",
+            "entity_83d6568613ed43640fbca567",
+            "entity_1b7aceddbfa245005cbee5b9",
+            "entity_45bdeaf124673845c6342ef9"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "17077004:3",
+            "17077004:2",
+            "17077004:7",
+            "17077004:9",
+            "17077004:1",
+            "17077004:4"
+          ]
+        },
+        "1259359/f2": {
+          "doc_id": 1259359,
+          "statement": "Tuberculosis is an important initial manifestation of AIDS.",
+          "relation_category": "CLASSIFICATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "Tuberculosis",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "AIDS",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B3",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_d256c8b6001f70bd2c7cdde1",
+            "entity_12628b41050e9a64b0136b8a"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "1259359:1",
+            "1259359:0"
+          ]
+        },
+        "37444589/f1": {
+          "doc_id": 37444589,
+          "statement": "Human immunodeficiency virus-1 (HIV-1) is the cause of AIDS.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "human immunodeficiency virus-1 (HIV-1)",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "AIDS",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B8",
+          "comparison_ref": "C7",
+          "entity_ids": [
+            "entity_1b7aceddbfa245005cbee5b9",
+            "entity_7329db70d2d4ee0b598b2e4f"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "37444589:0"
+          ]
+        },
+        "24596228/f10": {
+          "doc_id": 24596228,
+          "statement": "In patients with AIDS, HBV coinfection was associated with reduced survival compared with controls: 212 days (95% CI, 106-317) versus 439 days (95% CI, 364-513).",
+          "relation_category": "ASSOCIATION",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "HBV coinfection in patients with AIDS",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "coinfection",
+                "state_text": "coinfection with HBV"
+              }
+            ]
+          },
+          "object": {
+            "text": "Survival",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B12",
+          "comparison_ref": "C10",
+          "entity_ids": [
+            "entity_1b7aceddbfa245005cbee5b9",
+            "entity_314caf242dbd27e5c143a808",
+            "entity_8a4b4adb27591eca1078f5d6",
+            "entity_15c701b44e7d9e947b76feef"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "24596228:8",
+            "24596228:7"
+          ]
+        },
+        "23304931/f5": {
+          "doc_id": 23304931,
+          "statement": "FOXP1 expression was not correlated with outcome in patients with AIDS-related DLBCL.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "NEGATED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "FOXP1 expression",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "outcome in patients with AIDS-related DLBCL",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B14",
+          "comparison_ref": "C12",
+          "entity_ids": [
+            "entity_8ac66bf95ea9e4a267c66fde",
+            "entity_acb76f0256406f820d65e206",
+            "entity_0bf37ba5a3f58ab29082e012",
+            "entity_1b7aceddbfa245005cbee5b9"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "23304931:4",
+            "23304931:7",
+            "23304931:3"
+          ]
+        },
+        "22705234/f2": {
+          "doc_id": 22705234,
+          "statement": "Like the other natural hosts, African green monkeys do not succumb to AIDS.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "NEGATED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "African green monkeys",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "natural hosts"
+              }
+            ]
+          },
+          "object": {
+            "text": "AIDS",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B17",
+          "comparison_ref": "C14",
+          "entity_ids": [
+            "entity_5ce037bd0ca9baf389ec7454",
+            "entity_0f0e1be808c63628d2d3cd9e",
+            "entity_1b7aceddbfa245005cbee5b9"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "22705234:1",
+            "22705234:0"
+          ]
+        },
+        "11238951/f4": {
+          "doc_id": 11238951,
+          "statement": "Patients with KSHV-bearing solid lymphomas presented extranodal masses in the abdomen in cases 1, 3, and 4; cases 1 and 3 were AIDS patients and case 4 was HIV-seronegative.",
+          "relation_category": "LOCATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "patients with KSHV-bearing solid lymphomas",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "abdomen",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B22",
+          "comparison_ref": "C16",
+          "entity_ids": [
+            "entity_0cf74797174474bc22911daf",
+            "entity_bcfb83d9aefd9fd80f61dabb",
+            "entity_8c557f6f9c92f44a4ea00a37",
+            "entity_696ccb49d119004648ea9d70",
+            "entity_34ff240e66db92fbdc6179ee"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "11238951:2",
+            "11238951:1"
+          ]
+        },
+        "21274496/f21": {
+          "doc_id": 21274496,
+          "statement": "There are no data that AIDS is acquired like a zoonosis, although the simian origin of the two HIV types is broadly acknowledged.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "NEGATED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "the claim that AIDS is acquired like a zoonosis",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "the claim that AIDS is acquired like a zoonosis",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B27",
+          "comparison_ref": "C17",
+          "entity_ids": [
+            "entity_1b7aceddbfa245005cbee5b9",
+            "entity_e8514fe7967bc1a76d4b61ed"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "21274496:14"
+          ]
+        }
+      },
+      "entities": {
+        "entity_b4f9acf6a5d4b2df36570823": {
+          "name": "HIV",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_e15b23fec2f3eada06184ef3": {
+          "name": "highly active antiretroviral therapy",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_4430cdee8a30f3ceecfc0c09": {
+          "name": "stable partnership",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_83d6568613ed43640fbca567": {
+          "name": "death",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_1b7aceddbfa245005cbee5b9": {
+          "name": "AIDS",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_45bdeaf124673845c6342ef9": {
+          "name": "Swiss HIV cohort study",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_d256c8b6001f70bd2c7cdde1": {
+          "name": "tuberculosis",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_12628b41050e9a64b0136b8a": {
+          "name": "acquired immunodeficiency syndrome",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_7329db70d2d4ee0b598b2e4f": {
+          "name": "human immunodeficiency virus-1",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_314caf242dbd27e5c143a808": {
+          "name": "HIV-infected patients",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_8a4b4adb27591eca1078f5d6": {
+          "name": "survival",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_15c701b44e7d9e947b76feef": {
+          "name": "HBV",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_8ac66bf95ea9e4a267c66fde": {
+          "name": "FOXP1",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_acb76f0256406f820d65e206": {
+          "name": "outcome",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_0bf37ba5a3f58ab29082e012": {
+          "name": "Diffuse large B-cell lymphoma",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_5ce037bd0ca9baf389ec7454": {
+          "name": "simian immunodeficiency virus",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_0f0e1be808c63628d2d3cd9e": {
+          "name": "African green monkey",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_0cf74797174474bc22911daf": {
+          "name": "abdomen",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_bcfb83d9aefd9fd80f61dabb": {
+          "name": "patients with KSHV-bearing solid lymphomas",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_8c557f6f9c92f44a4ea00a37": {
+          "name": "AIDS patients",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_696ccb49d119004648ea9d70": {
+          "name": "KSHV-positive solid lymphomas",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_34ff240e66db92fbdc6179ee": {
+          "name": "human immunodeficiency virus (HIV)-seronegative person",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_e8514fe7967bc1a76d4b61ed": {
+          "name": "two HIV types",
+          "type": "ORGANISM",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 17077004,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "HIV"
+                ],
+                "text": "adults with HIV"
+              },
+              {
+                "entity_names": [
+                  "highly active antiretroviral therapy"
+                ],
+                "text": "started HAART before 2002"
+              }
+            ],
+            "population": [
+              {
+                "entity_names": [
+                  "Swiss HIV cohort study"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "The 3736 patients in the cohort who started HAART before 2002"
+              },
+              {
+                "kind": "AGE",
+                "text": "adults; median age 36 years"
+              },
+              {
+                "kind": "SEX",
+                "text": "29% female"
+              },
+              {
+                "kind": "GEOGRAPHY",
+                "text": "Switzerland"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION",
+            "timing": [
+              {
+                "kind": "FOLLOW_UP",
+                "text": "median follow up 3.6 years"
+              }
+            ]
+          }
+        },
+        "B3": {
+          "doc_id": 1259359,
+          "value": {}
+        },
+        "B8": {
+          "doc_id": 37444589,
+          "value": {}
+        },
+        "B12": {
+          "doc_id": 24596228,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "AIDS"
+                ],
+                "text": "AIDS"
+              }
+            ],
+            "population": [
+              {
+                "entity_names": [
+                  "AIDS"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "patients with AIDS"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B14": {
+          "doc_id": 23304931,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "Diffuse large B-cell lymphoma",
+                  "AIDS"
+                ],
+                "text": "AIDS-related DLBCL"
+              }
+            ],
+            "methods": [
+              {
+                "text": "immunohistochemical analyses of biopsies"
+              }
+            ],
+            "population": [
+              {
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "AMC010"
+              },
+              {
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "AMC034"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B17": {
+          "doc_id": 22705234,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "simian immunodeficiency virus"
+                ],
+                "text": "endemically infected with simian immunodeficiency virus (SIV)"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "African green monkey"
+                ],
+                "role": "HOST",
+                "species_text": "African green monkey"
+              }
+            ]
+          }
+        },
+        "B22": {
+          "doc_id": 11238951,
+          "value": {
+            "setting": "CLINICAL_OR_POPULATION",
+            "population": [
+              {
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "cases 1, 3, and 4",
+                "entity_names": [
+                  "patients with KSHV-bearing solid lymphomas"
+                ]
+              },
+              {
+                "kind": "OTHER",
+                "text": "AIDS patients (cases 1 to 3)",
+                "entity_names": [
+                  "AIDS patients"
+                ]
+              },
+              {
+                "kind": "OTHER",
+                "text": "human immunodeficiency virus (HIV)-seronegative person (case 4)",
+                "entity_names": [
+                  "human immunodeficiency virus (HIV)-seronegative person"
+                ]
+              }
+            ],
+            "anatomical_sites": [
+              {
+                "text": "abdomen",
+                "entity_names": [
+                  "abdomen"
+                ]
+              }
+            ],
+            "background_conditions": [
+              {
+                "text": "KSHV-bearing solid lymphomas",
+                "entity_names": [
+                  "KSHV-positive solid lymphomas"
+                ]
+              }
+            ]
+          }
+        },
+        "B27": {
+          "doc_id": 21274496,
+          "value": {}
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 17077004,
+          "value": {
+            "kind": "BETWEEN_GROUPS",
+            "reference_entity_names": [
+              "stable partnership"
+            ],
+            "reference_text": "participants without a stable partnership"
+          }
+        },
+        "C3": {
+          "doc_id": 1259359,
+          "value": {}
+        },
+        "C7": {
+          "doc_id": 37444589,
+          "value": {}
+        },
+        "C10": {
+          "doc_id": 24596228,
+          "value": {
+            "kind": "BETWEEN_GROUPS",
+            "reference_entity_names": [
+              "HIV-infected patients",
+              "AIDS"
+            ],
+            "reference_text": "AIDS controls without HBV or HCV infection"
+          }
+        },
+        "C12": {
+          "doc_id": 23304931,
+          "value": {}
+        },
+        "C14": {
+          "doc_id": 22705234,
+          "value": {}
+        },
+        "C16": {
+          "doc_id": 11238951,
+          "value": {}
+        },
+        "C17": {
+          "doc_id": 21274496,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47503,
+      "candidate_sentences": 87,
+      "final_sentences": 86,
+      "findings_in_context": 8,
+      "candidate_blocks": 60,
+      "accepted_seeds": 33,
+      "budget_rejected_blocks": 2,
+      "dropped_blocks": [
+        {
+          "seed": "22705234:5",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "22705234:6"
+          ]
+        },
+        {
+          "seed": "22705234:5",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "22705234:6"
+          ]
+        }
+      ],
+      "metadata_dropped": [
+        "28821565/f2",
+        "374902/f8",
+        "17077004/f5",
+        "1259359/f3",
+        "37444589/f3",
+        "24596228/f11",
+        "23304931/f7",
+        "22705234/f3",
+        "11238951/f8",
+        "21274496/f20",
+        "28821565/f3",
+        "374902/f4"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

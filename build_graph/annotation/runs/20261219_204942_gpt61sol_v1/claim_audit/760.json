@@ -1,0 +1,49 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 760,
+  "model_review": {
+    "claim_id": 760,
+    "coverage": "COMPLETE",
+    "explanation": "标注中的 f10 完整保留了金标准句13的关键证据：数学模型估计，在传播强度最高的环境中，有效、无特异性杀配子体作用但预防保护期较长的抗疟方案，比短效ACT更能降低传播。其干预特征、比较对象、结局、效应方向、适用条件及模型预测性质均得到保留。该证据并非直接证明ACT相对所有非杀配子体药物只有温和优势，而是显示特定长效非杀配子体方案可优于短效ACT；标注忠实保留了这一限定性比较，因此覆盖完整。",
+    "finding_refs": [
+      {
+        "doc_id": 1805641,
+        "finding_id": "f10"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "结果来自数学模型估计，而非直接观察到的干预效果。",
+      "比较限于传播强度最高的环境。",
+      "所比较的非杀配子体方案具有抗疟疗效、无特异性杀配子体作用且预防保护期较长。",
+      "比较对象是短效ACT，而非所有ACT方案。",
+      "模型估计该长效非杀配子体方案降低传播的效果优于短效ACT。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 1805641,
+      "gold_groups": [
+        [
+          13
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f10",
+        "f12"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 9769,
+    "completion_tokens": 337,
+    "total_tokens": 10106
+  },
+  "api_seconds": 7.719,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

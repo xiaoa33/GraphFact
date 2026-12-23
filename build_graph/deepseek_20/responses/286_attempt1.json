@@ -1,0 +1,32 @@
+{
+  "id": "38303f96-d415-45a0-8f56-38a444857bc4",
+  "object": "chat.completion",
+  "created": 1797995106,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"SUPPORT\",\"explanation_zh\":\"证据明确显示，在表达ApoE4的人iPSC来源神经元中，通过基因编辑将ApoE4转换为ApoE3可挽救tau磷酸化升高、Aβ生成增加及GABA能神经元退变等表型。\",\"citations\":[{\"finding_id\":\"4709641/f5\",\"doc_id\":4709641,\"sentence_ids\":[3],\"reason_zh\":\"直接支持基因编辑ApoE4→ApoE3挽救ApoE4相关表型。\"},{\"finding_id\":\"4709641/f3\",\"doc_id\":4709641,\"sentence_ids\":[1,2],\"reason_zh\":\"支持ApoE4增加人神经元Aβ生成这一待挽救表型。\"},{\"finding_id\":\"4709641/f2\",\"doc_id\":4709641,\"sentence_ids\":[1],\"reason_zh\":\"支持ApoE4表达神经元出现GABA能神经元退变。\"}],\"limitations_zh\":[\"证据来自人iPSC来源神经元体外模型，未涉及体内或临床症状终点。\",\"“预防”与“挽救已出现表型”措辞不同，证据为表型挽救而非预防性干预。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 11667,
+    "completion_tokens": 259,
+    "total_tokens": 11926,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 11539
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

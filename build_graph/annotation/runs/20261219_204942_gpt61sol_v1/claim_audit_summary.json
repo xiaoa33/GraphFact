@@ -1,0 +1,10 @@
+{
+  "requested": 50,
+  "validated": 50,
+  "coverage_counts": {
+    "COMPLETE": 50
+  },
+  "failed_or_blocked": 0,
+  "not_yet_produced": 0,
+  "evaluation_scope": "Training-set known-evidence coverage, not autonomous retrieval or verification accuracy. No gold claims were supplied to extraction."
+}

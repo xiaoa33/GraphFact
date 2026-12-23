@@ -1,0 +1,75 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 856,
+  "model_review": {
+    "claim_id": 856,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准证据中的用药暴露、结直肠癌风险结局、比较关系、基因型条件及效应方向和数值。f1保留总体风险降低的关联；f3、f4保留rs2965667不同基因型中风险降低与升高的差异；f6、f7保留rs16973225不同基因型中风险降低与无关联的差异。原文研究的是观察性的癌症发生风险及化学预防，而非已患癌症患者的治疗效果；标注没有将其夸大为治疗有效或无效的证据。覆盖判定为完整不意味着原文直接回答了该治疗主张。",
+    "finding_refs": [
+      {
+        "doc_id": 43334921,
+        "finding_id": "f1"
+      },
+      {
+        "doc_id": 43334921,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 43334921,
+        "finding_id": "f4"
+      },
+      {
+        "doc_id": 43334921,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 43334921,
+        "finding_id": "f7"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "规律使用阿司匹林和/或NSAIDs相较于非规律使用，与较低的结直肠癌风险相关：OR为0.69，95% CI为0.64–0.74，P=6.2×10^-28；保留了28%对38%的原始比例对比。",
+      "rs2965667-TT基因型人群中，用药与风险降低相关：OR为0.66，95% CI为0.61–0.70，P=7.7×10^-33；保留了28%对38%的比例对比。",
+      "罕见的rs2965667-TA或AA基因型（4%）人群中，用药与风险升高相关：OR为1.89，95% CI为1.27–2.81，P=.002；保留了35%对29%的比例对比。",
+      "rs16973225-AA基因型人群中，规律用药与风险降低相关：OR为0.66，95% CI为0.62–0.71，P=1.9×10^-30；保留了28%对38%的比例对比。",
+      "较少见的rs16973225-AC或CC基因型（9%）人群中，规律用药与风险无关联：OR为0.97，95% CI为0.78–1.20，P=.76；保留了36%对39%的比例对比。",
+      "保留了观察性研究性质、欧洲血统人群条件，以及结局为结直肠癌发生风险而非癌症治疗反应的含义。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 43334921,
+      "gold_groups": [
+        [
+          6
+        ],
+        [
+          8
+        ],
+        [
+          10
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f1",
+        "f3",
+        "f4",
+        "f6",
+        "f7"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 9649,
+    "completion_tokens": 680,
+    "total_tokens": 10329
+  },
+  "api_seconds": 6.547,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

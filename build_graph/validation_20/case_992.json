@@ -1,0 +1,1257 @@
+{
+  "id": 992,
+  "claim": "Pyridostatin deregulates G2/M progression.",
+  "gold_label": "SUPPORT",
+  "gold_evidence": {
+    "16472469": [
+      {
+        "sentences": [
+          5
+        ],
+        "label": "SUPPORT"
+      }
+    ]
+  },
+  "paper_hit_at_1": true,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 1,
+  "finding_gold_sentences_hit": 1,
+  "direct_sentence_gold_hits": 1,
+  "retrieval": {
+    "query_text": "Pyridostatin deregulates G2/M progression.",
+    "lucene_query": "\"Pyridostatin\" OR \"deregulates\" OR \"G2\" OR \"M\" OR \"progression\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 16472469,
+        "score": 2.0,
+        "title": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds"
+      },
+      {
+        "rank": 2,
+        "doc_id": 38131471,
+        "score": 1.330960200705952,
+        "title": "Molecular mechanisms of mammalian DNA repair and the DNA damage checkpoints."
+      },
+      {
+        "rank": 3,
+        "doc_id": 33638477,
+        "score": 1.1443315279940964,
+        "title": "BCL9 promotes tumor progression by conferring enhanced proliferative, metastatic, and angiogenic properties to cancer cells."
+      },
+      {
+        "rank": 4,
+        "doc_id": 23356816,
+        "score": 1.1435074725443612,
+        "title": "Cyclin A1 is required for meiosis in the male mouse"
+      },
+      {
+        "rank": 5,
+        "doc_id": 7165938,
+        "score": 1.1280594553914907,
+        "title": "Overexpression of the circadian clock gene Bmal1 increases sensitivity to oxaliplatin in colorectal cancer."
+      },
+      {
+        "rank": 6,
+        "doc_id": 7622767,
+        "score": 1.0041397242591636,
+        "title": "Human Cyclin a Is Required for Mitosis until Mid Prophase"
+      },
+      {
+        "rank": 7,
+        "doc_id": 5271210,
+        "score": 1.0003142480265848,
+        "title": "MicroRNAs: new tools for diagnosis, prognosis, and therapy in hepatocellular carcinoma?"
+      },
+      {
+        "rank": 8,
+        "doc_id": 27247460,
+        "score": 0.9889067072261037,
+        "title": "OVEREXPRESSION OF BOTH CLOCK AND BMAL1 INHIBITS ENTRY TO S PHASE IN HUMAN COLON CANCER CELLS."
+      },
+      {
+        "rank": 9,
+        "doc_id": 32852283,
+        "score": 0.9869906206308892,
+        "title": "Zoledronic acid is unable to induce apoptosis, but slows tumor growth and prolongs survival for non-small-cell lung cancers."
+      },
+      {
+        "rank": 10,
+        "doc_id": 18374364,
+        "score": 0.9757608281538399,
+        "title": "In vivo proliferation and cell cycle kinetics of long-term self-renewing hematopoietic stem cells."
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:16472469:f11",
+        "doc_id": 16472469,
+        "finding_id": "f11",
+        "statement": "PDS induces deregulated G2/M progression in HR-defective cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 16472469,
+            "sentence_id": 5,
+            "text": "Remarkably, PDS reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression and by enhancing the replication defect intrinsic to HR deficiency.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "pyridostatin",
+            "taxon": null,
+            "entity_id": "entity_b2c075603602bca1ff525261",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "homologous recombination",
+            "taxon": null,
+            "entity_id": "entity_6feeb732e243a62dae44c927",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "G2/M progression",
+            "taxon": null,
+            "entity_id": "entity_dd1030d5933783450e3344b4",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16472469:f8",
+        "doc_id": 16472469,
+        "finding_id": "f8",
+        "statement": "PDS reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression and by enhancing the replication defect intrinsic to HR deficiency.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 16472469,
+            "sentence_id": 5,
+            "text": "Remarkably, PDS reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression and by enhancing the replication defect intrinsic to HR deficiency.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "pyridostatin",
+            "taxon": null,
+            "entity_id": "entity_b2c075603602bca1ff525261",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "checkpoint activation",
+            "taxon": null,
+            "entity_id": "entity_eb21e92a8a0d956c1330dc83",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "proliferation",
+            "taxon": null,
+            "entity_id": "entity_41010ff450a3c918d0099830",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "G2/M progression",
+            "taxon": null,
+            "entity_id": "entity_dd1030d5933783450e3344b4",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "homologous recombination",
+            "taxon": null,
+            "entity_id": "entity_6feeb732e243a62dae44c927",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "DNA double-strand breaks",
+            "taxon": null,
+            "entity_id": "entity_f244ff95691ba173c495a4e7",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "replication defect",
+            "taxon": null,
+            "entity_id": "entity_2e4aaaa3d2c59b72ebe5eedf",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:38131471:f11",
+        "doc_id": 38131471,
+        "finding_id": "f11",
+        "statement": "DNA damage checkpoint signal transducers inactivate cyclin-dependent kinases to inhibit progression from G1 to S at the G1/S checkpoint, DNA replication at the intra-S checkpoint, or progression from G2 to mitosis at the G2/M checkpoint.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 38131471,
+            "sentence_id": 5,
+            "text": "The signal transducers activate p53 and inactivate cyclin-dependent kinases to inhibit cell cycle progression from G1 to S (the G1/S checkpoint), DNA replication (the intra-S checkpoint), or G2 to mitosis (the G2/M checkpoint).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 38131471,
+            "sentence_id": 4,
+            "text": "The DNA damage checkpoints employ damage sensor proteins, such as ATM, ATR, the Rad17-RFC complex, and the 9-1-1 complex, to detect DNA damage and to initiate signal transduction cascades that employ Chk1 and Chk2 Ser/Thr kinases and Cdc25 phosphatases.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "signal transduction cascades",
+            "taxon": null,
+            "entity_id": "entity_b21717c6df3fe307ecb649d6",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cell cycle progression",
+            "taxon": null,
+            "entity_id": "entity_d3b57d282eafa1acac54c1d2",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "DNA replication",
+            "taxon": null,
+            "entity_id": "entity_8c1a37f074bb0cc1363b8cfd",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cyclin-dependent kinases",
+            "taxon": null,
+            "entity_id": "entity_b68c896b52a79b361a0476fa",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:23356816:f2",
+        "doc_id": 23356816,
+        "finding_id": "f2",
+        "statement": "Cyclin A2 promotes both G1/S and G2/M transitions.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 23356816,
+            "sentence_id": 1,
+            "text": "Cyclin A2 promotes both G1/S and G2/M transitions, and targeted deletion of Ccna2 in mouse is embryonic lethal.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "G1/S transitions",
+            "taxon": null,
+            "entity_id": "entity_cb7a61b138eba630101db884",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "G2/M transitions",
+            "taxon": null,
+            "entity_id": "entity_ac1d999a11d9a0e55b922f42",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cyclin A2",
+            "taxon": null,
+            "entity_id": "entity_249afd7ce59303c888846fe9",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:33638477:f5",
+        "doc_id": 33638477,
+        "finding_id": "f5",
+        "statement": "Deregulation of BCL9 is an important contributing factor to tumor progression.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 33638477,
+            "sentence_id": 2,
+            "text": "We show that BCL9 enhances beta-catenin-mediated transcriptional activity regardless of the mutational status of the Wnt signaling components and increases cell proliferation, migration, invasion, and the metastatic potential of tumor cells by promoting loss of epithelial and gain of mesenchymal-like phenotype.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 33638477,
+            "sentence_id": 1,
+            "text": "Here, using expression profiling analysis as well as in vitro and in vivo functional studies, we show that the Wnt pathway component BCL9 is a novel oncogene that is aberrantly expressed in human multiple myeloma as well as colon carcinoma.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 33638477,
+            "sentence_id": 3,
+            "text": "Most importantly, BCL9 knockdown significantly increased the survival of xenograft mouse models of cancer by reducing tumor load, metastasis, and host angiogenesis through down-regulation of c-Myc, cyclin D1, CD44, and vascular endothelial growth factor expression by tumor cells.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 33638477,
+            "sentence_id": 4,
+            "text": "Together, these findings suggest that deregulation of BCL9 is an important contributing factor to tumor progression.",
+            "roles": [
+              "context_sentence_ids",
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tumor progression",
+            "taxon": null,
+            "entity_id": "entity_e47455c8d4dae25150cc742f",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "BCL9",
+            "taxon": null,
+            "entity_id": "entity_625c90e09fb70401e9daf2e2",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7165938:f7",
+        "doc_id": 7165938,
+        "finding_id": "f7",
+        "statement": "The effect of Bmal1 was associated with its ability to regulate G2-M arrest by activating the ATM pathway.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 7165938,
+            "sentence_id": 11,
+            "text": "Mechanistically, the effect of Bmal1 was associated with its ability to regulate G2-M arrest by activating the ATM pathway.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7165938,
+            "sentence_id": 8,
+            "text": "RESULTS Bmal1 overexpression inhibited colorectal cancer cell proliferation and increased colorectal cancer sensitivity to oxaliplatin in three colorectal cancer cell lines and HCT116 cells model in vivo.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Bmal1",
+            "taxon": null,
+            "entity_id": "entity_f281025981f2632b409865e8",
+            "type": "GENE"
+          },
+          {
+            "name": "G2-M arrest",
+            "taxon": null,
+            "entity_id": "entity_4fb642f97961d93f11d03e5b",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "ATM pathway",
+            "taxon": null,
+            "entity_id": "entity_a696a7d48a8eff2da970e415",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5271210:f6",
+        "doc_id": 5271210,
+        "finding_id": "f6",
+        "statement": "Growing evidence indicates that miRNA deregulation plays an important role in cancer onset and progression.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 5271210,
+            "sentence_id": 0,
+            "text": "MicroRNAs (miRNAs) are evolutionarily conserved small noncoding RNAs involved in the regulation of gene expression and protein translation.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5271210,
+            "sentence_id": 2,
+            "text": "Growing evidence indicates that their deregulation plays an important role in cancer onset and progression as well, where they act as oncogenes or oncosuppressors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "MicroRNAs",
+            "taxon": null,
+            "entity_id": "entity_2e1172b3ab87c34cb37f42ec",
+            "type": "RNA"
+          },
+          {
+            "name": "cancer onset and progression",
+            "taxon": null,
+            "entity_id": "entity_307fdf26006a76b6d9f9c65d",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7622767:f4",
+        "doc_id": 7622767,
+        "finding_id": "f4",
+        "statement": "Microinjecting cyclin A/CDK2 into S phase cells has no effect on progress through the following G2 phase.",
+        "direction": "NO_CHANGE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 7622767,
+            "sentence_id": 1,
+            "text": "We have injected purified, active cyclin A/cyclin-dependent kinase 2 (CDK2) into synchronized cells at specific points in the cell cycle and assayed its effect on cell division.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 0,
+            "text": "We have used microinjection and time-lapse video microscopy to study the role of cyclin A in mitosis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 4,
+            "text": "Remarkably, microinjecting cyclin A/CDK2 into S phase cells has no effect on progress through the following G2 phase or mitosis.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cyclin A/CDK2",
+            "taxon": null,
+            "entity_id": "entity_015974a771b8e450eed3a57a",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "G2 phase",
+            "taxon": null,
+            "entity_id": "entity_1b96fe6b5e214c57aa305b4d",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cells",
+            "taxon": null,
+            "entity_id": "entity_fbcc1b219f357404d9e8281c",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32852283:f2",
+        "doc_id": 32852283,
+        "finding_id": "f2",
+        "statement": "Following ZOL exposure in vitro, line-1 tumor cells typically arrested at the S/G2/M-phase of the cell-cycle.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 32852283,
+            "sentence_id": 1,
+            "text": "This study examined the effects of ZOL upon the line-1 tumor cell, using a murine lung adenocarcinoma cell line similar to the behavior of human lung adenocarcinoma.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32852283,
+            "sentence_id": 13,
+            "text": "The flow cytometrical analysis of cell-cycle demonstrated that ZOL induces no apoptosis but is able to arrest line-1 tumor cells at the S/G2/M-phase.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32852283,
+            "sentence_id": 2,
+            "text": "METHODS We investigated the anti-tumor effects of ZOL (3-100 microM) on line-1 tumor cells in vitro, including cellular proliferation, by means of an MTT assay, cell-cycle analysis by flow cytometry and by assessing the level of apoptosis by annexin V/propidium iodide (PI) and 4'-6-diamidino-2-phenylindole (DAPI) staining.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32852283,
+            "sentence_id": 6,
+            "text": "The treated line-1 tumor cells typically arrested at the S/G2/M-phase of the cell-cycle following ZOL exposure, but no apoptotic cells could be detected by either annexin V/PI or DAPI staining.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "flow cytometry",
+            "taxon": null,
+            "entity_id": "entity_39fb18bb2f1b47a1af317741",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "line-1 tumor cells",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_f8e8426cbc6d286cf5c12309",
+            "type": "CELL"
+          },
+          {
+            "name": "zoledronic acid",
+            "taxon": null,
+            "entity_id": "entity_93f619eb0345a9d1f970062e",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cell-cycle",
+            "taxon": null,
+            "entity_id": "entity_e1396efaae788ab42c72db81",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27247460:f5",
+        "doc_id": 27247460,
+        "finding_id": "f5",
+        "statement": "Overexpression of Clock and Bmal1 prevented SW480/T-REx/Clock/Bmal1 cells from entering into the G2/M phase induced by Paclitaxel.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 27247460,
+            "sentence_id": 6,
+            "text": "Furthermore, overexpression of Clock and Bmal1 prevented the cells from entering into the G2/M phase induced by Paclitaxel, and made the cells more resistant to the agent.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27247460,
+            "sentence_id": 5,
+            "text": "The observation that induction of both Clock and Bmal1 inhibited cell growth and the significant increase of the G1 phase proportion of in SW480/T-REx/Clock/Bmal1 cells indicated that entry from the G1 to S phase was inhibited by the induction of Clock and Bmal1.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27247460,
+            "sentence_id": 4,
+            "text": "The present study revealed that simultaneous induction of Bmal1 and Clock had an influential effect on the cell cycle in SW480/T-REx/Clock/Bmal1 cells, in which both Clock and Bmal1 could be induced by tetracycline.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "BMAL1",
+            "taxon": null,
+            "entity_id": "entity_2ed74dbf16d0e5ee428944f9",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "CLOCK",
+            "taxon": null,
+            "entity_id": "entity_efa9e41a80b7191d25779055",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "entering into the G2/M phase",
+            "taxon": null,
+            "entity_id": "entity_22b4f817e33edaa2264e97c2",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Paclitaxel",
+            "taxon": null,
+            "entity_id": "entity_484866fd7f18160a5bedc9fe",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "SW480/T-REx/Clock/Bmal1 cells",
+            "taxon": null,
+            "entity_id": "entity_d386f333b9ad688ef0b79400",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18374364:f1",
+        "doc_id": 18374364,
+        "finding_id": "f1",
+        "statement": "At any one time, approximately 5% of LT-HSC in normal adult mice were in S/G2/M phases of the cell cycle.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 18374364,
+            "sentence_id": 2,
+            "text": "We analyzed the proliferation and cell cycle kinetics of long-term self-renewing HSC (LT-HSC) in normal adult mice.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18374364,
+            "sentence_id": 3,
+            "text": "At any one time, approximately 5% of LT-HSC were in S/G2/M phases of the cell cycle and another 20% were in G1 phase.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "long-term self-renewing HSC",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_a59e10df0668dfcf5330aab0",
+            "type": "CELL"
+          },
+          {
+            "name": "cell cycle",
+            "taxon": null,
+            "entity_id": "entity_961076419826678e8cd53c13",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32852283:f9",
+        "doc_id": 32852283,
+        "finding_id": "f9",
+        "statement": "Using line-1/lacZ cells, ZOL exposure in vivo resulted in S/G2/M-phase arrest, described as identical to that observed in the in vitro culture.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 32852283,
+            "sentence_id": 10,
+            "text": "Indeed, mice lived significantly longer when they had been ZOL-treated than was the case for untreated mice (p<0.05).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32852283,
+            "sentence_id": 6,
+            "text": "The treated line-1 tumor cells typically arrested at the S/G2/M-phase of the cell-cycle following ZOL exposure, but no apoptotic cells could be detected by either annexin V/PI or DAPI staining.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32852283,
+            "sentence_id": 3,
+            "text": "Further, we evaluated the growth and survival of line-1 tumor cells following ZOL treatment (1 microg/kg/week) using an animal model.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32852283,
+            "sentence_id": 4,
+            "text": "We also examined the in vivo cell-cycle pattern using lacZ-expressing line-1 cells (line-1/lacZ).   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32852283,
+            "sentence_id": 11,
+            "text": "Using line-1/lacZ cells, the in vivo cell-cycle distribution of line-1 tumor cells subsequent to ZOL exposure revealed S/G2/M-phase arrest that was identical to the in vitro culture.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "line-1 tumor cells",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_f8e8426cbc6d286cf5c12309",
+            "type": "CELL"
+          },
+          {
+            "name": "zoledronic acid",
+            "taxon": null,
+            "entity_id": "entity_93f619eb0345a9d1f970062e",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cell-cycle",
+            "taxon": null,
+            "entity_id": "entity_e1396efaae788ab42c72db81",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "lacZ-expressing line-1 cells",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_f075e9150e0420178fd0e264",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16472469:f6",
+        "doc_id": 16472469,
+        "finding_id": "f6",
+        "statement": "Treatment with the G4-stabilizing compound pyridostatin increases telomere fragility in BRCA2-deficient cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 16472469,
+            "sentence_id": 4,
+            "text": "Treatment with the G4-stabilizing compound pyridostatin (PDS) increases telomere fragility in BRCA2-deficient cells, suggesting that G4 formation drives telomere instability.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "pyridostatin",
+            "taxon": null,
+            "entity_id": "entity_b2c075603602bca1ff525261",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_9bc268778e62f49271b9367c",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "telomere fragility",
+            "taxon": null,
+            "entity_id": "entity_e427eb62e48057d992585d6e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16472469:f7",
+        "doc_id": 16472469,
+        "finding_id": "f7",
+        "statement": "The increase in telomere fragility following pyridostatin treatment in BRCA2-deficient cells suggests that G4 formation drives telomere instability.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 16472469,
+            "sentence_id": 4,
+            "text": "Treatment with the G4-stabilizing compound pyridostatin (PDS) increases telomere fragility in BRCA2-deficient cells, suggesting that G4 formation drives telomere instability.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "telomere instability",
+            "taxon": null,
+            "entity_id": "entity_3ef886db4f1c1d83e1e4cffa",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "G4 formation",
+            "taxon": null,
+            "entity_id": "entity_19cae029ff1f54a983af136b",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_9bc268778e62f49271b9367c",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "pyridostatin",
+            "taxon": null,
+            "entity_id": "entity_b2c075603602bca1ff525261",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "telomere fragility",
+            "taxon": null,
+            "entity_id": "entity_e427eb62e48057d992585d6e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:38131471:f6",
+        "doc_id": 38131471,
+        "finding_id": "f6",
+        "statement": "Apoptosis eliminates heavily damaged or seriously deregulated cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 38131471,
+            "sentence_id": 2,
+            "text": "These DNA damage response reactions include: (a) removal of DNA damage and restoration of the continuity of the DNA duplex; (b) activation of a DNA damage checkpoint, which arrests cell cycle progression so as to allow for repair and prevention of the transmission of damaged or incompletely replicated chromosomes; (c) transcriptional response, which causes changes in the transcription profile that may be beneficial to the cell; and (d) apoptosis, which eliminates heavily damaged or seriously deregulated cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "heavily damaged or seriously deregulated cells",
+            "taxon": null,
+            "entity_id": "entity_45837cf883507d1f56c77265",
+            "type": "CELL"
+          },
+          {
+            "name": "apoptosis",
+            "taxon": null,
+            "entity_id": "entity_8e72bb78eb9acfad3ed6d3d3",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7622767:f7",
+        "doc_id": 7622767,
+        "finding_id": "f7",
+        "statement": "Microinjected p21N prevents G2 phase cells from entering mitosis.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 7622767,
+            "sentence_id": 5,
+            "text": "In complementary experiments we have microinjected the amino terminus of p21Cip1/Waf1/Sdi1 (p21N) into cells to inhibit cyclin A/CDK2 activity.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 6,
+            "text": "We find that p21N will prevent S phase or G2 phase cells from entering mitosis, and will cause early prophase cells to return to interphase.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cyclin A/CDK2",
+            "taxon": null,
+            "entity_id": "entity_015974a771b8e450eed3a57a",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "cells",
+            "taxon": null,
+            "entity_id": "entity_fbcc1b219f357404d9e8281c",
+            "type": "CELL"
+          },
+          {
+            "name": "p21N",
+            "taxon": null,
+            "entity_id": "entity_cff43f9495ecd5ead66c6a28",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "mitosis",
+            "taxon": null,
+            "entity_id": "entity_39e392f66d5e186528d275fc",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7622767:f3",
+        "doc_id": 7622767,
+        "finding_id": "f3",
+        "statement": "Premature mitosis induced by cyclin A/CDK2 microinjection into G2 phase cells is often abnormal, with daughter cells that fuse.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 7622767,
+            "sentence_id": 1,
+            "text": "We have injected purified, active cyclin A/cyclin-dependent kinase 2 (CDK2) into synchronized cells at specific points in the cell cycle and assayed its effect on cell division.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 3,
+            "text": "Often this premature mitosis is abnormal; the chromosomes do not completely condense and daughter cells fuse.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 2,
+            "text": "We find that cyclin A/CDK2 will drive G2 phase cells into mitosis within 30 min of microinjection, up to 4 h before control cells enter mitosis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 0,
+            "text": "We have used microinjection and time-lapse video microscopy to study the role of cyclin A in mitosis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cells",
+            "taxon": null,
+            "entity_id": "entity_fbcc1b219f357404d9e8281c",
+            "type": "CELL"
+          },
+          {
+            "name": "mitosis",
+            "taxon": null,
+            "entity_id": "entity_39e392f66d5e186528d275fc",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "daughter cells",
+            "taxon": null,
+            "entity_id": "entity_fb4a078f649ddd95c8f94054",
+            "type": "CELL"
+          },
+          {
+            "name": "cyclin A/CDK2",
+            "taxon": null,
+            "entity_id": "entity_015974a771b8e450eed3a57a",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7622767:f2",
+        "doc_id": 7622767,
+        "finding_id": "f2",
+        "statement": "Premature mitosis induced by cyclin A/CDK2 microinjection into G2 phase cells is often abnormal, with chromosomes that do not completely condense.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 7622767,
+            "sentence_id": 3,
+            "text": "Often this premature mitosis is abnormal; the chromosomes do not completely condense and daughter cells fuse.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 2,
+            "text": "We find that cyclin A/CDK2 will drive G2 phase cells into mitosis within 30 min of microinjection, up to 4 h before control cells enter mitosis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 0,
+            "text": "We have used microinjection and time-lapse video microscopy to study the role of cyclin A in mitosis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 1,
+            "text": "We have injected purified, active cyclin A/cyclin-dependent kinase 2 (CDK2) into synchronized cells at specific points in the cell cycle and assayed its effect on cell division.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cyclin A/CDK2",
+            "taxon": null,
+            "entity_id": "entity_015974a771b8e450eed3a57a",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "cells",
+            "taxon": null,
+            "entity_id": "entity_fbcc1b219f357404d9e8281c",
+            "type": "CELL"
+          },
+          {
+            "name": "chromosomes",
+            "taxon": null,
+            "entity_id": "entity_c35d20d6ffa10a3f7b233eb7",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "mitosis",
+            "taxon": null,
+            "entity_id": "entity_39e392f66d5e186528d275fc",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7622767:f1",
+        "doc_id": 7622767,
+        "finding_id": "f1",
+        "statement": "Microinjection of purified, active cyclin A/CDK2 drives G2 phase cells into mitosis within 30 min, up to 4 h before control cells enter mitosis.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 7622767,
+            "sentence_id": 1,
+            "text": "We have injected purified, active cyclin A/cyclin-dependent kinase 2 (CDK2) into synchronized cells at specific points in the cell cycle and assayed its effect on cell division.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 2,
+            "text": "We find that cyclin A/CDK2 will drive G2 phase cells into mitosis within 30 min of microinjection, up to 4 h before control cells enter mitosis.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7622767,
+            "sentence_id": 0,
+            "text": "We have used microinjection and time-lapse video microscopy to study the role of cyclin A in mitosis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cyclin A/CDK2",
+            "taxon": null,
+            "entity_id": "entity_015974a771b8e450eed3a57a",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "mitosis",
+            "taxon": null,
+            "entity_id": "entity_39e392f66d5e186528d275fc",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cells",
+            "taxon": null,
+            "entity_id": "entity_fbcc1b219f357404d9e8281c",
+            "type": "CELL"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:16472469:5",
+        "sentence_id": 5,
+        "text": "Remarkably, PDS reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression and by enhancing the replication defect intrinsic to HR deficiency.",
+        "doc_id": 16472469,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.808368682861328
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:38131471:5",
+        "sentence_id": 5,
+        "text": "The signal transducers activate p53 and inactivate cyclin-dependent kinases to inhibit cell cycle progression from G1 to S (the G1/S checkpoint), DNA replication (the intra-S checkpoint), or G2 to mitosis (the G2/M checkpoint).",
+        "doc_id": 38131471,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.432624816894531
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7165938:11",
+        "sentence_id": 11,
+        "text": "Mechanistically, the effect of Bmal1 was associated with its ability to regulate G2-M arrest by activating the ATM pathway.   \n",
+        "doc_id": 7165938,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.437051296234131
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:33638477:4",
+        "sentence_id": 4,
+        "text": "Together, these findings suggest that deregulation of BCL9 is an important contributing factor to tumor progression.",
+        "doc_id": 33638477,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.171529293060303
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:23356816:1",
+        "sentence_id": 1,
+        "text": "Cyclin A2 promotes both G1/S and G2/M transitions, and targeted deletion of Ccna2 in mouse is embryonic lethal.",
+        "doc_id": 23356816,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.116292953491211
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:27247460:6",
+        "sentence_id": 6,
+        "text": "Furthermore, overexpression of Clock and Bmal1 prevented the cells from entering into the G2/M phase induced by Paclitaxel, and made the cells more resistant to the agent.",
+        "doc_id": 27247460,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.690923690795898
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7622767:4",
+        "sentence_id": 4,
+        "text": "Remarkably, microinjecting cyclin A/CDK2 into S phase cells has no effect on progress through the following G2 phase or mitosis.",
+        "doc_id": 7622767,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.617369651794434
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32852283:13",
+        "sentence_id": 13,
+        "text": "The flow cytometrical analysis of cell-cycle demonstrated that ZOL induces no apoptosis but is able to arrest line-1 tumor cells at the S/G2/M-phase.",
+        "doc_id": 32852283,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.561984062194824
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18374364:3",
+        "sentence_id": 3,
+        "text": "At any one time, approximately 5% of LT-HSC were in S/G2/M phases of the cell cycle and another 20% were in G1 phase.",
+        "doc_id": 18374364,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.561984062194824
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5271210:2",
+        "sentence_id": 2,
+        "text": "Growing evidence indicates that their deregulation plays an important role in cancer onset and progression as well, where they act as oncogenes or oncosuppressors.",
+        "doc_id": 5271210,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.402709007263184
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32852283:11",
+        "sentence_id": 11,
+        "text": "Using line-1/lacZ cells, the in vivo cell-cycle distribution of line-1 tumor cells subsequent to ZOL exposure revealed S/G2/M-phase arrest that was identical to the in vitro culture.   \n",
+        "doc_id": 32852283,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.896360874176025
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32852283:6",
+        "sentence_id": 6,
+        "text": "The treated line-1 tumor cells typically arrested at the S/G2/M-phase of the cell-cycle following ZOL exposure, but no apoptotic cells could be detected by either annexin V/PI or DAPI staining.",
+        "doc_id": 32852283,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.800609588623047
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:16472469:4",
+        "sentence_id": 4,
+        "text": "Treatment with the G4-stabilizing compound pyridostatin (PDS) increases telomere fragility in BRCA2-deficient cells, suggesting that G4 formation drives telomere instability.",
+        "doc_id": 16472469,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.6218037605285645
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7622767:6",
+        "sentence_id": 6,
+        "text": "We find that p21N will prevent S phase or G2 phase cells from entering mitosis, and will cause early prophase cells to return to interphase.",
+        "doc_id": 7622767,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.3019728660583496
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7622767:2",
+        "sentence_id": 2,
+        "text": "We find that cyclin A/CDK2 will drive G2 phase cells into mitosis within 30 min of microinjection, up to 4 h before control cells enter mitosis.",
+        "doc_id": 7622767,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.0872631072998047
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:38131471:2",
+        "sentence_id": 2,
+        "text": "These DNA damage response reactions include: (a) removal of DNA damage and restoration of the continuity of the DNA duplex; (b) activation of a DNA damage checkpoint, which arrests cell cycle progression so as to allow for repair and prevention of the transmission of damaged or incompletely replicated chromosomes; (c) transcriptional response, which causes changes in the transcription profile that may be beneficial to the cell; and (d) apoptosis, which eliminates heavily damaged or seriously deregulated cells.",
+        "doc_id": 38131471,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 2.8860206604003906
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

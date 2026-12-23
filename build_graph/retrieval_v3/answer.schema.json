@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Graph answer citation protocol v3",
+  "type": "object",
+  "required": [
+    "label",
+    "explanation_zh",
+    "citations",
+    "limitations_zh"
+  ],
+  "properties": {
+    "label": {
+      "enum": [
+        "SUPPORT",
+        "CONTRADICT",
+        "NOINFO"
+      ]
+    },
+    "explanation_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations_zh": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "citations": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "kind",
+              "finding_id",
+              "doc_id",
+              "sentence_ids",
+              "reason_zh"
+            ],
+            "properties": {
+              "doc_id": {
+                "type": "integer"
+              },
+              "sentence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "reason_zh": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "const": "finding"
+              },
+              "finding_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "kind",
+              "doc_id",
+              "sentence_ids",
+              "reason_zh"
+            ],
+            "properties": {
+              "doc_id": {
+                "type": "integer"
+              },
+              "sentence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "reason_zh": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "const": "sentence"
+              },
+              "finding_id": {
+                "type": "null"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "label": {
+            "enum": [
+              "SUPPORT",
+              "CONTRADICT"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "citations": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

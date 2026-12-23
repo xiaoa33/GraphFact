@@ -1,0 +1,50 @@
+{
+  "version": "round2-local-rules-1",
+  "case_rule": "Same type/scope; non-molecular, non-chemical names with a long ordinary word; primary names differ only in case.",
+  "inflections": {
+    "axons": "axon",
+    "dendrites": "dendrite",
+    "arteries": "artery",
+    "veins": "vein",
+    "capillaries": "capillary",
+    "mitochondria": "mitochondrion",
+    "nuclei": "nucleus",
+    "synapses": "synapse",
+    "sera": "serum",
+    "neurons": "neuron",
+    "macrophages": "macrophage",
+    "neutrophils": "neutrophil",
+    "fibroblasts": "fibroblast",
+    "hepatocytes": "hepatocyte",
+    "osteoblasts": "osteoblast",
+    "dendritic cells": "dendritic cell",
+    "endothelial cells": "endothelial cell",
+    "t cells": "t cell",
+    "b cells": "b cell",
+    "tumours": "tumor",
+    "tumour": "tumor",
+    "tumors": "tumor",
+    "metastases": "metastasis"
+  },
+  "abbreviation_rule": "Original abstract explicitly has full name (ABBR), initials match, only one defined full meaning per type/scope; no molecular, chemical, OTHER or population abbreviation merging.",
+  "keep_rules": [
+    "explicit different species",
+    "gene versus protein",
+    "separate study populations",
+    "extra name qualifiers preserved"
+  ],
+  "review_rules": [
+    "other cross-type disagreement",
+    "unknown/incompatible species or document scope",
+    "OTHER type",
+    "unproven alias/symbol equivalence"
+  ],
+  "transitive_guard": "Reject a merge if any existing component pair is classified KEEP.",
+  "no_changes": [
+    "original annotations",
+    "round1 results",
+    "entity types",
+    "entity taxon fields",
+    "research findings"
+  ]
+}

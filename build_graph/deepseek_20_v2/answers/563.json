@@ -1,0 +1,62 @@
+{
+  "id": 563,
+  "claim": "In British Men, haplogroup I decreases risk of cardiovascular disease.",
+  "answer": {
+    "label": "CONTRADICT",
+    "explanation_zh": "证据显示在英国男性中，携带Y染色体单倍群I者冠心病风险升高约50%（OR 1.56–1.75），与声称的“降低风险”方向相反。",
+    "citations": [
+      {
+        "finding_id": "2867345/f5",
+        "doc_id": 2867345,
+        "sentence_ids": [
+          7
+        ],
+        "reason_zh": "联合分析示单倍群I携带者冠心病风险升高（OR 1.56）。"
+      },
+      {
+        "finding_id": "2867345/f3",
+        "doc_id": 2867345,
+        "sentence_ids": [
+          7
+        ],
+        "reason_zh": "BHF-FHS中单倍群I携带者冠心病风险升高（OR 1.75）。"
+      },
+      {
+        "finding_id": "2867345/f6",
+        "doc_id": 2867345,
+        "sentence_ids": [
+          8
+        ],
+        "reason_zh": "该风险升高独立于传统心血管及社会经济因素。"
+      }
+    ],
+    "limitations_zh": [
+      "证据为观察性遗传关联，不直接证明因果关系；结局为冠心病而非全部心血管疾病。"
+    ]
+  },
+  "model_requested": "deepseek-flash",
+  "model_returned": "deepseek-flash",
+  "thinking": "disabled",
+  "request_sha256": "800ca1b6fc5c3ecaf946d3d7ae1cd694c5cacb3ab458e984e0a98e0c30094b73",
+  "attempt": 1,
+  "elapsed_seconds": 2.359,
+  "usage": {
+    "prompt_tokens": 24923,
+    "completion_tokens": 221,
+    "total_tokens": 25144,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 24795
+  },
+  "citation_validation": "PASSED",
+  "input_findings": 50,
+  "input_sentences": 61,
+  "input_entities": 104,
+  "gold_in_request": false
+}

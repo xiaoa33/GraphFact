@@ -1,0 +1,58 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1184,
+  "model_review": {
+    "claim_id": 1184,
+    "coverage": "COMPLETE",
+    "finding_refs": [
+      {
+        "doc_id": 16737210,
+        "finding_id": "f8"
+      }
+    ],
+    "preserved_facts": [
+      "参与人群为等待肾移植的患者，假设参与比例仅为7%。",
+      "干预为优化的全国性肾脏配对捐赠（KPD）计划。",
+      "医疗保健系统可能节省高达7.5亿美元（$750 million），而非50亿美元。",
+      "该节省金额为模型预测，且以7%的患者参与为条件，并非已观察到的实际节省。"
+    ],
+    "missing_or_distorted_facts": [],
+    "explanation": "f8在研究发现及数值字段中完整保留了证据句10的人群、7%参与条件、优化全国性KPD计划和最高7.5亿美元的潜在节省，并标明其为模型预测。原文所给金额与主张中的50亿美元不符，但标注忠实保留了这一反驳主张的证据，因此覆盖程度为COMPLETE。"
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 16737210,
+      "gold_groups": [
+        [
+          10
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f8"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 9621,
+    "completion_tokens": 274,
+    "total_tokens": 9895,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0,
+      "cache_write_tokens": 9618
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "api_seconds": 7.875,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,85 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1134,
+  "model_review": {
+    "claim_id": 1134,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关的关键证据。A20与TNFAIP3的同一性已由实体别名明确记录；f2至f7保留了抑制A20导致胶质母细胞瘤干细胞生长和存活下降、相关细胞周期及p65/RelA磷酸化变化，以及TNFα诱导凋亡敏感性增加的实验结果。f13明确保留作者关于A20可能通过促进GSC存活而成为胶质瘤促肿瘤因子的解释，并保留“可能”的审慎程度，而非将其升级为确定结论。f12还保留了与淋巴瘤中A20失活突变的对比及胶质瘤测序中未发现类似突变的限定背景。两个备选金标准证据组的实质内容均已覆盖。",
+    "finding_refs": [
+      {
+        "doc_id": 33370,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f4"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f12"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f13"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "抑制A20表达降低GSC生长和存活，并与细胞周期进程减缓及p65/RelA磷酸化降低相关。",
+      "GSC比配对的非干性胶质瘤细胞更不易发生TNFα诱导的细胞死亡；敲低A20使GSC对TNFα介导的凋亡更敏感，保留了A20参与凋亡抵抗的关键证据。",
+      "作者提出A20可能通过促进GSC存活而在胶质瘤中发挥促肿瘤作用，标注保留了该结论的推测性及细胞类型限定。",
+      "淋巴瘤中A20失活突变提示其可发挥抑癌作用，但胶质瘤基因组测序未发现类似点突变，标注保留了这一肿瘤类型差异背景。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 33370,
+      "gold_groups": [
+        [
+          4
+        ],
+        [
+          9
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f7",
+        "f12",
+        "f13"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 8607,
+    "completion_tokens": 608,
+    "total_tokens": 9215
+  },
+  "api_seconds": 5.969,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,433 @@
+﻿候选组ID,匹配词,分级,原实体数,现实体数,已合并关系数,保留关系数,待定关系数,原因,名称预览（最多10项）
+cand_2c6414407072361fd160,acute kidney injury,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Acute kidney injury / acute kidney injury
+cand_9717b74a58f48700273d,acute lymphoblastic leukemia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Acute lymphoblastic leukemia / acute lymphoblastic leukemia
+cand_17344e4e88f42ee94f03,acute myelogenous leukemia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Acute Myelogenous Leukemia / acute myelogenous leukemia
+cand_7b2d613da554c7beb9e5,acute myeloid leukemia,整组已合并,3,1,3,0,0,普通非分子名称大小写差异,acute myeloid leukemia / Acute Myeloid Leukemia / Acute myeloid leukemia
+cand_e7d263ba7d54f082c790,acute renal failure,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,acute renal failure / Acute renal failure
+cand_50c71a14e116d8dbfa17,ades,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Adverse drug events / adverse drug events
+cand_ab98ba44cefc6735232e,adherens junctions,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Adherens junctions / adherens junctions
+cand_a443c7f2216f2bf62ec0,adipogenic differentiation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Adipogenic differentiation / adipogenic differentiation
+cand_80a95f6df03f37f60597,adipose tissue,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,adipose tissue / Adipose tissue
+cand_136bb5a7e85fb4b14c95,adipose tissue inflammation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Adipose tissue inflammation / adipose tissue inflammation
+cand_dc504f89c1eefad000a2,adverse drug events,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Adverse drug events / adverse drug events
+cand_21a02a500ecdff2e708e,adverse drug reactions,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,adverse drug reactions / Adverse drug reactions
+cand_beec19bd0b5e92e98f50,adverse events,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,adverse events / Adverse events
+cand_c903a4616458da1f9325,aerobic glycolysis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,aerobic glycolysis / Aerobic glycolysis
+cand_10737bc5234e84ba8ee1,age at menarche,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Age at menarche / age at menarche
+cand_e26e7d8f97670efffa9a,age-related macular degeneration,整组已合并,3,1,3,0,0,普通非分子名称大小写差异,Age-related Macular Degeneration / age-related macular degeneration / Age-related macular degeneration
+cand_e9122886f9911fdbfd61,ajs,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Adherens junctions / adherens junctions
+cand_82098d8280b22ebd8267,aki,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Acute kidney injury / acute kidney injury
+cand_5cf7504d9781301d8334,all,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Acute lymphoblastic leukemia / acute lymphoblastic leukemia
+cand_87c5063421f316fac160,all-cause in-hospital mortality,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,All-cause in-hospital mortality / all-cause in-hospital mortality
+cand_72202cdd774c3ec74cee,allergic asthma,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Allergic asthma / allergic asthma
+cand_17b426a772d08be2b29f,als,整组已合并,3,1,3,0,0,普通非分子名称大小写差异,Amyotrophic lateral sclerosis / amyotrophic lateral sclerosis / Amyotrophic Lateral Sclerosis
+cand_3eb25c0dbc8ec163b991,amyotrophic lateral sclerosis,整组已合并,3,1,3,0,0,普通非分子名称大小写差异,Amyotrophic lateral sclerosis / amyotrophic lateral sclerosis / Amyotrophic Lateral Sclerosis
+cand_291e0a598bde7c86acda,angiogenesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Angiogenesis / angiogenesis
+cand_a046263ca410c1c75d1e,ankylosing spondylitis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,ankylosing spondylitis / Ankylosing spondylitis
+cand_616d0a43c7957dedcf31,antigen presentation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Antigen presentation / antigen presentation
+cand_810c8b66cbc769069f3e,antimicrobial resistance,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,antimicrobial resistance / Antimicrobial resistance
+cand_48d37f00a5793acfd617,archaea,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,archaea / Archaea
+cand_13beeaab3019f0586ac0,arterial stiffness,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Arterial stiffness / arterial stiffness
+cand_1df233244fcdc7c8494d,ataxia telangiectasia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Ataxia telangiectasia / ataxia telangiectasia
+cand_2f8213d4f16285f5e5e4,atherosclerosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Atherosclerosis / atherosclerosis
+cand_a5f1eed1f3029b858aaf,attention deficit hyperactivity disorder,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Attention Deficit Hyperactivity Disorder / attention deficit hyperactivity disorder
+cand_f7a8773186bf9943c55f,attention-deficit hyperactivity disorder,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,attention-deficit hyperactivity disorder / Attention-deficit hyperactivity disorder
+cand_077418471c87abe27791,autoimmune diseases,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,autoimmune diseases / Autoimmune diseases
+cand_fd8267eb4b183517e9b5,autonomic function,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,autonomic function / Autonomic function
+cand_75c718a4925a784e14b4,autonomic neuropathy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Autonomic neuropathy / autonomic neuropathy
+cand_f01ecc30b576d2d6dd12,axon,整组已合并,2,1,1,0,0,固定词表中的单复数或拼写变体,axons / axon
+cand_380baf206d55f1e17156,bacteremia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,bacteremia / Bacteremia
+cand_25e873ad82b8c3a9068f,balf,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,bronchoalveolar lavage fluid / Bronchoalveolar lavage fluid
+cand_1d6c5780f43e17e047cb,bc,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,breast cancer / Breast cancer
+cand_b530c0cf3fa09e1cac9b,binge eating disorder,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Binge Eating Disorder / binge eating disorder
+cand_dabffb4b19a9035ecd65,biochemical recurrence,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,biochemical recurrence / Biochemical recurrence
+cand_29e6fadf47c9aeda083b,bipolar disorder,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Bipolar disorder / bipolar disorder
+cand_2a397a86b61103e080b5,birds,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Birds / birds
+cand_b9fe60d10a2ecb1333bb,birth length,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,birth length / Birth length
+cand_2727ecf20c02778d5134,birth size,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Birth size / birth size
+cand_19a327b6658b2d8a4e90,birth weight,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Birth weight / birth weight
+cand_094288aae973b177712b,blood loss,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,blood loss / Blood loss
+cand_3ffe3bdbd825a7e5ecb1,bmd,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Bone mineral density / bone mineral density
+cand_da5243eaf62b39a0ff5f,body mass index,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,body mass index / Body mass index
+cand_aa053b50dce8c3b201ad,body weight,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Body weight / body weight
+cand_2ec068a05bbdef1063cd,bone homeostasis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Bone homeostasis / bone homeostasis
+cand_3e79f47897df51a8cf1e,bone mineral density,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Bone mineral density / bone mineral density
+cand_554f3e956d6ac1e6f312,bone tissue,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Bone tissue / bone tissue
+cand_f1a355684846f5864f9e,brain mapping,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,brain mapping / Brain mapping
+cand_871d0d3624d1facc72f8,brain metastases,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Brain metastases / brain metastases
+cand_8eecc374fb413f03f68f,bronchoalveolar lavage fluid,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,bronchoalveolar lavage fluid / Bronchoalveolar lavage fluid
+cand_f9f5681158d1d59725ec,brown fat,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,brown fat / Brown fat
+cand_f59fe34bebf41bb70dd7,burns,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,burns / Burns
+cand_a0d5d045d97cfde47e9a,campylobacter,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,campylobacter / Campylobacter
+cand_ed8e07a005d940238abc,cardiac failure,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cardiac failure / cardiac failure
+cand_727bd19e59186b4d3d34,cardiac mri,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cardiac MRI / cardiac MRI
+cand_89d7806db03bf5c6d9fd,cardiac myocyte apoptosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cardiac myocyte apoptosis / cardiac myocyte apoptosis
+cand_c99832d1fd862c8f8a5c,cardiovascular disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,cardiovascular disease / Cardiovascular disease
+cand_dbac9d58922953b85455,cardiovascular diseases,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cardiovascular diseases / cardiovascular diseases
+cand_f6b37c323a0c9691b91d,celiac disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Celiac disease / celiac disease
+cand_6ad6ce62622d7ee7a05b,cell cycle progression,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,cell cycle progression / Cell cycle progression
+cand_5a9d0fc180adcb1870a6,cell membranes,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cell membranes / cell membranes
+cand_fc5c0e9c9f877c3be3d3,cell migration,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cell migration / cell migration
+cand_e4d366aa5535022a961e,cell-free systems,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cell-free systems / cell-free systems
+cand_46370afcaec772844e5f,cellular senescence,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,cellular senescence / Cellular senescence
+cand_899453ecf60f9888415c,cgd,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,chronic granulomatous disease / Chronic granulomatous disease
+cand_8438b08bffc5c7502d50,chromatin immunoprecipitation assays,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Chromatin immunoprecipitation assays / chromatin immunoprecipitation assays
+cand_a95849f5f053385fc6bc,chromosomal instability,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Chromosomal instability / chromosomal instability
+cand_92968b1ced470fb27b12,chromosome alignment,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,chromosome alignment / Chromosome alignment
+cand_8169b38e3b354d70dbad,chromosome segregation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,chromosome segregation / Chromosome segregation
+cand_df0e3e70c9221c4bd921,chronic diseases,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,chronic diseases / Chronic diseases
+cand_4e15cead02a52915da9a,chronic granulomatous disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,chronic granulomatous disease / Chronic granulomatous disease
+cand_ca659979d7f4a267369d,chronic hepatitis c,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Chronic hepatitis C / chronic hepatitis C
+cand_c24a209bb728fdacd301,chronic obstructive pulmonary disease,整组已合并,3,1,3,0,0,普通非分子名称大小写差异,chronic obstructive pulmonary disease / Chronic Obstructive Pulmonary Disease / Chronic obstructive pulmonary disease
+cand_f7baeafa921382e5888a,chronic tension-type headache,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,chronic tension-type headache / Chronic tension-type headache
+cand_871d17ccfe4b2e61de79,cigarette smoke,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cigarette smoke / cigarette smoke
+cand_8d5300bcd60f9511560f,cigarette smoke extract,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cigarette smoke extract / cigarette smoke extract
+cand_68e9423571072de858b4,clinical fractures,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Clinical fractures / clinical fractures
+cand_98f338eb8adab5a3716b,clonal competition,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,clonal competition / Clonal competition
+cand_d419c35f4a86c92956e1,clonal evolution,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Clonal evolution / clonal evolution
+cand_d83a6069c327d4f3e6f4,coarctation of the aorta,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,coarctation of the aorta / Coarctation of the aorta
+cand_d0e671a664140ffe2b74,cognitive deficits,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,cognitive deficits / Cognitive deficits
+cand_bef17b822ac42c8fdcda,colonization,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,colonization / Colonization
+cand_683c5cae2ecdc93a864e,colorectal cancer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,colorectal cancer / Colorectal cancer
+cand_96a9dd25a5e79091aa64,comparative genomic hybridization,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,comparative genomic hybridization / Comparative Genomic Hybridization
+cand_cb5935d87ff4757894d8,compliance,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Compliance / compliance
+cand_a8946f165610af335965,concordance,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,concordance / Concordance
+cand_b738da791ae77a60f95c,confirmatory factor analyses,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Confirmatory factor analyses / confirmatory factor analyses
+cand_67a147b450676edd3c24,confocal microscopy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Confocal microscopy / confocal microscopy
+cand_4a833b291f8b2bb20661,congenital heart disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Congenital heart disease / congenital heart disease
+cand_429ed53043975cf3d7a5,continuous glucose monitoring,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Continuous glucose monitoring / continuous glucose monitoring
+cand_ee72f58ec5c23007f997,coronary atherosclerosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Coronary atherosclerosis / coronary atherosclerosis
+cand_884947cc256ba535b799,coronary heart disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,coronary heart disease / Coronary heart disease
+cand_500b3b77eaf388d20894,cse,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cigarette smoke extract / cigarette smoke extract
+cand_e2d4f8807fa1d89afa2a,cystic fibrosis,整组已合并,3,1,3,0,0,普通非分子名称大小写差异,cystic fibrosis / Cystic Fibrosis / Cystic fibrosis
+cand_8e7c12fbde2eee943146,cytokinesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cytokinesis / cytokinesis
+cand_9bad5b5c4b32cf42e4c5,cytoplasmic membranes,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Cytoplasmic membranes / cytoplasmic membranes
+cand_f51c36f686c62b9f5b5f,dalys,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,disability-adjusted life-years / Disability-adjusted life-years
+cand_6fd38573d202e1858248,deep sequencing,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,deep sequencing / Deep sequencing
+cand_36247e5fd14b2cc310d7,dengue virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,dengue virus / Dengue virus
+cand_2c60e83eb172188c365e,depressed mood,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Depressed Mood / depressed mood
+cand_0619a20baf58f64edca4,developmental abnormalities,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,developmental abnormalities / Developmental abnormalities
+cand_b2daabb6d0eb2bb4d126,developmental delay,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,developmental delay / Developmental delay
+cand_40d9ca1d7147c867be52,diabetic nephropathy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,diabetic nephropathy / Diabetic nephropathy
+cand_bb88c9f3608579b09bb7,diffusion tensor imaging,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,diffusion tensor imaging / Diffusion tensor imaging
+cand_1c95ead2a28cc1987dce,diffusion tensor magnetic resonance imaging,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,diffusion tensor magnetic resonance imaging / Diffusion tensor magnetic resonance imaging
+cand_f903127cd78c36e95a84,direct sequencing,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Direct sequencing / direct sequencing
+cand_d2ce39c991d448df2262,disability-adjusted life-years,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,disability-adjusted life-years / Disability-adjusted life-years
+cand_c538fbcc20c76f71feab,dosage compensation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,dosage compensation / Dosage compensation
+cand_63659cab12577f4b4e61,drug costs,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Drug costs / drug costs
+cand_f19bce84cfce87d0ea05,dual-energy x-ray absorptiometry,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,dual-energy x-ray absorptiometry / dual-energy X-ray absorptiometry
+cand_56b2c617397b194cd611,duration of hospitalization,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Duration of hospitalization / duration of hospitalization
+cand_ece2e75a6dc542a4e5a7,eae,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,experimental autoimmune encephalomyelitis / Experimental Autoimmune Encephalomyelitis
+cand_9e08cfe67a110c743668,eam,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,experimental autoimmune myocarditis / Experimental autoimmune myocarditis
+cand_a975c6c99c547fa777dc,ectoderm,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Ectoderm / ectoderm
+cand_993499f0b58249c26bbc,electron cryo-microscopy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,electron cryo-microscopy / Electron Cryo-Microscopy
+cand_1250cf2e856248b6a41d,electron microscopy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,electron microscopy / Electron microscopy
+cand_c5da9b2bf2e617fd6274,endocytosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Endocytosis / endocytosis
+cand_e3a498588d97a380385c,endometriosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,endometriosis / Endometriosis
+cand_6393f0c5e65f4b233e44,endomitosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Endomitosis / endomitosis
+cand_3d9b8ddd538b0728e31a,endoplasmic reticulum (er) stress,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Endoplasmic reticulum (ER) stress / endoplasmic reticulum (ER) stress
+cand_4a2537430542c8f94264,endothelial activation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,endothelial activation / Endothelial activation
+cand_6f7422c002b068864e01,endotoxin tolerance,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,endotoxin tolerance / Endotoxin Tolerance
+cand_fcdac75064936947651d,energy intake,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Energy intake / energy intake
+cand_2de766c849e34bc01b37,eoc,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Epithelial ovarian cancer / epithelial ovarian cancer
+cand_80ee0e4da6b8267ada84,epigenetic mechanisms,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,epigenetic mechanisms / Epigenetic mechanisms
+cand_47c0aa66feb6364f225f,epithelial ovarian cancer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Epithelial ovarian cancer / epithelial ovarian cancer
+cand_86d223b1e6491e07dcc3,epithelial-mesenchymal transition,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Epithelial-mesenchymal transition / epithelial-mesenchymal transition
+cand_729d687975b3860c1c72,erythrocyte sedimentation rate,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Erythrocyte sedimentation rate / erythrocyte sedimentation rate
+cand_39f0c3b7c390acf8a233,estimated glomerular filtration rate,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Estimated glomerular filtration rate / estimated glomerular filtration rate
+cand_71a3a18b5a249b9f6427,exercise capacity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,exercise capacity / Exercise capacity
+cand_a15ca8af7e62c0b6be6e,exercise-induced asthma,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,exercise-induced asthma / Exercise-induced asthma
+cand_c2707b2301bf8e76ec92,experimental autoimmune encephalomyelitis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,experimental autoimmune encephalomyelitis / Experimental Autoimmune Encephalomyelitis
+cand_b8c3f1fa6fde851a3d7d,experimental autoimmune myocarditis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,experimental autoimmune myocarditis / Experimental autoimmune myocarditis
+cand_a8fc2d3c9abc7787122e,falciparum malaria,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Falciparum malaria / falciparum malaria
+cand_5f55848c4d2ec4b7d8f7,fcm,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,flow cytometry / Flow cytometry
+cand_bf718f7eeee7cd601b35,feline immunodeficiency virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,feline immunodeficiency virus / Feline Immunodeficiency Virus
+cand_1012d8fdfaba667f8140,feline leukemia virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,feline leukemia virus / Feline leukemia virus
+cand_db9787426a3322c17a93,felv,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,feline leukemia virus / Feline leukemia virus
+cand_bf0ef5c07953c17e522b,fiv,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,feline immunodeficiency virus / Feline Immunodeficiency Virus
+cand_efbced434849a9c07b9a,flow cytometry,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,flow cytometry / Flow cytometry
+cand_c3a1c2d5c8bbcfade0c4,fluorescence,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,fluorescence / Fluorescence
+cand_565b18e62ad45bed2e58,fluorescence in situ hybridization,整组已合并,3,1,3,0,0,普通非分子名称大小写差异,Fluorescence In Situ Hybridization / fluorescence in situ hybridization / Fluorescence in situ hybridization
+cand_90be6adca81ce23ea999,fluorescence recovery after photobleaching,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Fluorescence recovery after photobleaching / fluorescence recovery after photobleaching
+cand_d03eca1c3ca37d096f51,force transmission,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,force transmission / Force transmission
+cand_a17f7ae0303cd80f2b72,fractional anisotropy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Fractional anisotropy / fractional anisotropy
+cand_fa7577341d57c7e14aec,frailty,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Frailty / frailty
+cand_cc15689f24b30c3f0761,frequency,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Frequency / frequency
+cand_c88f50b43e4bb3591046,fumarase deficiency,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Fumarase deficiency / fumarase deficiency
+cand_9dcfd2e05b192058bd68,funnel plots,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,funnel plots / Funnel plots
+cand_d7b9dd6bb38c7e1850c1,gastric cancer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,gastric cancer / Gastric cancer
+cand_4a0916d69d5b16ecf367,gastric emptying,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,gastric emptying / Gastric emptying
+cand_028b51e36fb2c851aefc,gastroesophageal reflux,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Gastroesophageal reflux / gastroesophageal reflux
+cand_a89345815f80632bb6e5,gene expression profiles,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Gene expression profiles / gene expression profiles
+cand_b0da4384758d009ca04c,gene expression signatures,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,gene expression signatures / Gene expression signatures
+cand_7c44195c490708ac71c0,gene set enrichment analysis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Gene set enrichment analysis / Gene Set Enrichment Analysis
+cand_3249444b6044ec29e908,genome function,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,genome function / Genome function
+cand_310230bb3c79006d5c4b,genome-wide association studies,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,genome-wide association studies / Genome-wide association studies
+cand_c61dcea3051605acd121,gfr,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Glomerular filtration rate / glomerular filtration rate
+cand_12641be0800930cdba9e,glaucoma,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Glaucoma / glaucoma
+cand_393467149e467b6c6b16,glioblastoma,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Glioblastoma / glioblastoma
+cand_633f1fc483e762f548d2,glomerular basement membrane,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Glomerular basement membrane / glomerular basement membrane
+cand_89f994db6c567b6ed8b3,glomerular filtration rate,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Glomerular filtration rate / glomerular filtration rate
+cand_e351b03bfeccc3683c6e,gluconeogenesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Gluconeogenesis / gluconeogenesis
+cand_6d2b539a0a4d9230a7fb,glucose-stimulated insulin secretion,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,glucose-stimulated insulin secretion / Glucose-stimulated insulin secretion
+cand_bcde4b8efaafb81e1d49,glycosylation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Glycosylation / glycosylation
+cand_ea72f1d90d288890ee20,gonorrhoea,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,gonorrhoea / Gonorrhoea
+cand_26b1f460a75b1933023f,grade point average,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,grade point average / Grade point average
+cand_c1f46d99795766cd7b9a,graft-versus-host disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Graft-versus-host disease / graft-versus-host disease
+cand_8d153dc791fd8d8ef828,gram-negative bacteria,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Gram-negative bacteria / gram-negative bacteria
+cand_4abdf5d315bb7a82df5b,gram-positive bacteria,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Gram-positive bacteria / gram-positive bacteria
+cand_96a21e1e86789809647c,gsea,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Gene set enrichment analysis / Gene Set Enrichment Analysis
+cand_a7d996ca1d91f5a13a13,gvhd,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Graft-versus-host disease / graft-versus-host disease
+cand_fc25f6c03068161166e5,hair graying,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Hair graying / hair graying
+cand_1521851308a2314527b0,hdv,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,hepatitis delta virus / Hepatitis Delta Virus
+cand_69b7c75b4a0260f2e018,health,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Health / health
+cand_524b51ccafbc10c46c55,heart rate,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Heart rate / heart rate
+cand_48d332c2afc8154b7177,hemolysis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Hemolysis / hemolysis
+cand_eeb25fa9c08d6cff46d2,hepatitis b,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,hepatitis B / Hepatitis B
+cand_65ea182a2d46b888e4ed,hepatitis c virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,hepatitis C virus / Hepatitis C virus
+cand_c627cf0fe8ed2d327065,hepatitis delta virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,hepatitis delta virus / Hepatitis Delta Virus
+cand_2d8d9e61ce082f1b5b97,hepatocellular carcinoma,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,hepatocellular carcinoma / Hepatocellular carcinoma
+cand_b49bb5b4ce8ed41c2f39,herpesviruses,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Herpesviruses / herpesviruses
+cand_d1150d274243fc51af72,heterodimerization,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,heterodimerization / Heterodimerization
+cand_94061de6889cc0654841,homologous recombination,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,homologous recombination / Homologous recombination
+cand_ef0be455fcf978b50505,horizontal gene transfer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Horizontal gene transfer / horizontal gene transfer
+cand_1089cbcce440d37a9bee,hospital mortality,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Hospital mortality / hospital mortality
+cand_250c7458667a0aae1404,hpv,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Human papillomavirus / human papillomavirus
+cand_c9908f2b8ae8ee666a28,human cardiac progenitor cells,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Human cardiac progenitor cells / human cardiac progenitor cells
+cand_14d37051e28035c9a8d0,human cytomegalovirus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,human cytomegalovirus / Human cytomegalovirus
+cand_76a72f9870799141a8b1,human embryonic stem cells,整组已合并,3,1,3,0,0,普通非分子名称大小写差异,Human embryonic stem cells / human embryonic stem cells / human Embryonic Stem Cells
+cand_2f02ce7e07a59470003a,human endothelial cells,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,human endothelial cells / Human endothelial cells
+cand_131dd62f68477bbfe6f4,human immunodeficiency virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Human immunodeficiency virus / human immunodeficiency virus
+cand_1bb6561781d1ce2dac9f,human immunodeficiency virus (hiv) infection,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,human immunodeficiency virus (HIV) infection / Human immunodeficiency virus (HIV) infection
+cand_ba6aa0c969eba909bd10,human immunodeficiency virus infection,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Human immunodeficiency virus infection / human immunodeficiency virus infection
+cand_302618bb86b9c41890ef,human induced pluripotent stem cells,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,human induced pluripotent stem cells / Human induced pluripotent stem cells
+cand_c3569e1ca42046d9e163,human mesenchymal stem cells,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Human mesenchymal stem cells / human mesenchymal stem cells
+cand_abf970c95771386469d6,human monocyte-derived macrophages,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Human monocyte-derived macrophages / human monocyte-derived macrophages
+cand_b19896f61cf0544276ab,human papillomavirus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Human papillomavirus / human papillomavirus
+cand_7c666ebc49685645b218,human papillomavirus (hpv) dna testing,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,human papillomavirus (HPV) DNA testing / Human papillomavirus (HPV) DNA testing
+cand_ed5ac8de48311cb2137f,human papillomavirus (hpv) testing,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,human papillomavirus (HPV) testing / Human papillomavirus (HPV) testing
+cand_0281d42e8df3db6590b4,human pluripotent stem cells,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Human pluripotent stem cells / human pluripotent stem cells
+cand_8d2c7146f4b53eb8dcac,human tumours,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,human tumours / Human tumours
+cand_f4e2359d8c876a394d2d,humoral immune responses,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,humoral immune responses / Humoral immune responses
+cand_8e7e75707fe5073c637f,hydrolysis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Hydrolysis / hydrolysis
+cand_c4982c617063790a0993,hyperhomocysteinemia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Hyperhomocysteinemia / hyperhomocysteinemia
+cand_574b9e2f5c28ef0efb63,hyperinsulinemia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Hyperinsulinemia / hyperinsulinemia
+cand_314723bceea2dfb49959,hypertension,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Hypertension / hypertension
+cand_052862c23874970518b1,idiopathic pulmonary fibrosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Idiopathic pulmonary fibrosis / idiopathic pulmonary fibrosis
+cand_f6b44487adcb993690ec,immunofluorescence,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Immunofluorescence / immunofluorescence
+cand_7878ba1b9bd7fd476570,immunogenicity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,immunogenicity / Immunogenicity
+cand_c9af203d0dd6fb124595,immunohistochemical studies,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Immunohistochemical studies / immunohistochemical studies
+cand_cc4a5c93f2c3f2fe8f2e,immunohistochemistry,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,immunohistochemistry / Immunohistochemistry
+cand_35a07c487775712d5ac7,immunological memory,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Immunological memory / immunological memory
+cand_14b588fe737a4bbf2199,in situ hybridization,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,In situ hybridization / in situ hybridization
+cand_70e52d105ae66cfa456e,indirect immunofluorescence,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,indirect immunofluorescence / Indirect immunofluorescence
+cand_261701ae6d3195ef7d5a,infections,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,infections / Infections
+cand_afbe804bf8769de6af96,influenza a virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Influenza A virus / influenza A virus
+cand_2946393ae33587589b1e,ingenuity pathway analysis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Ingenuity pathway analysis / Ingenuity Pathway Analysis
+cand_8778d380a2097e8482a5,innate immunity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,innate immunity / Innate immunity
+cand_3361d1059cf7a48b2f14,insulitis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Insulitis / insulitis
+cand_e5fd26af474fb279b05c,internal consistency,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,internal consistency / Internal consistency
+cand_100bf9569b80ef28bdd7,intracranial aneurysm,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Intracranial aneurysm / intracranial aneurysm
+cand_b9fe5a3a16a12799d2a2,intravital imaging,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,intravital imaging / Intravital imaging
+cand_c12c2539d17f0ee836f2,kidney paired donation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Kidney paired donation / kidney paired donation
+cand_e4a3e1da4b214019ab2b,kinetochores,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Kinetochores / kinetochores
+cand_9102e0c82f067b6a225a,kpd,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Kidney paired donation / kidney paired donation
+cand_3e827ab16fb711fe2acc,lactic acidosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Lactic acidosis / lactic acidosis
+cand_87cb22da2386a39dcc54,lentivirus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Lentivirus / lentivirus
+cand_da8e51fcb18946318ba0,leukocyte count,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,leukocyte count / Leukocyte count
+cand_ed742d93c54a600e5f74,likelihood ratios,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Likelihood ratios / likelihood ratios
+cand_4ba4627f419d1aee9afe,lipid droplets,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,lipid droplets / Lipid droplets
+cand_6ea88e9e614752f7141a,lipid rafts,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,lipid rafts / Lipid rafts
+cand_448cef5f31737dcb8e5c,live cell imaging,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,live cell imaging / Live cell imaging
+cand_e407c3c89070bb70b056,liver disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,liver disease / Liver disease
+cand_4f8c04c02e5bb2799ea1,llins,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,long-lasting insecticide treated nets / Long-lasting insecticide treated nets
+cand_a18090276c569993633f,local control,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,local control / Local control
+cand_8ed2d7a8e18d4c66cdd4,logistic regression,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Logistic regression / logistic regression
+cand_c30f1c4df0fcd649f237,long-lasting insecticide treated nets,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,long-lasting insecticide treated nets / Long-lasting insecticide treated nets
+cand_fbe031162949132cdc96,long-term potentiation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Long-term potentiation / long-term potentiation
+cand_3098fd2425c566284b5f,lung cancer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Lung cancer / lung cancer
+cand_0ebbe3b953807cf76c6c,lysine acetylation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Lysine acetylation / lysine acetylation
+cand_7d35e9be1ab85de23987,macroautophagy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Macroautophagy / macroautophagy
+cand_11ed87335dbc87d92dcb,macropinocytosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,macropinocytosis / Macropinocytosis
+cand_a0075b26c6d8c4b1f550,magnetic resonance imaging,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Magnetic resonance imaging / magnetic resonance imaging
+cand_9248c8b93413be87c777,major depressive disorder,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Major Depressive Disorder / major depressive disorder
+cand_33178790c7d532003f8b,malaria elimination,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Malaria elimination / malaria elimination
+cand_f235ce2430bb28891d5e,malaria parasites,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,malaria parasites / Malaria parasites
+cand_cf0338622ecf635717bb,mammographic density,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Mammographic density / mammographic density
+cand_d007a8a5f9d3ed4bcd0e,maximal oxygen consumption,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,maximal oxygen consumption / Maximal oxygen consumption
+cand_cdbd257b862f5c8d643d,mdd,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Major Depressive Disorder / major depressive disorder
+cand_ad7649af5e687b7cd637,mean arterial pressure,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Mean arterial pressure / mean arterial pressure
+cand_af3267e115dd88be473f,mean platelet volume,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Mean platelet volume / mean platelet volume
+cand_b554677d43fff118a908,mescs,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,mouse embryonic stem cells / Mouse embryonic stem cells
+cand_1d059bde680e897f9db6,metastatic colorectal cancer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Metastatic colorectal cancer / metastatic colorectal cancer
+cand_8f2f0b796ca7e6f5ff97,metastatic disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,metastatic disease / Metastatic disease
+cand_17f6c4a4dbf34a9359b5,microarray analysis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Microarray analysis / microarray analysis
+cand_73586c0060a5803fbc3f,microarray studies,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Microarray studies / microarray studies
+cand_70180c4a01fb2f1cd67d,migraine,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,migraine / Migraine
+cand_f9338bcaa7efaf00ef0b,migraine with aura,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,migraine with aura / Migraine with aura
+cand_647f4b9a91e0e20e17a7,mitochondrial dynamics,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Mitochondrial dynamics / mitochondrial dynamics
+cand_d44f495d71423de80ebb,mitochondrial dysfunction,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,mitochondrial dysfunction / Mitochondrial dysfunction
+cand_b6d63fbc3da1c4ad2464,mitochondrial function,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,mitochondrial function / Mitochondrial function
+cand_f28e97b74204241acb28,molecular interactions,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Molecular interactions / molecular interactions
+cand_1410f428803113a50b3c,mouse embryonic fibroblasts,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Mouse embryonic fibroblasts / mouse embryonic fibroblasts
+cand_cc2948372b9483d63d9d,mouse embryonic stem (es) cells,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,mouse embryonic stem (ES) cells / Mouse embryonic stem (ES) cells
+cand_a100f1787fb57d5e32b2,mpv,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Mean platelet volume / mean platelet volume
+cand_6acc2d47c625d3d89002,mucolipidosis type iv,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,mucolipidosis type IV / Mucolipidosis type IV
+cand_b53aa5e4f5d2cd6b044b,multicellular eukaryotes,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,multicellular eukaryotes / Multicellular eukaryotes
+cand_5b79cbb69daa4a3fe567,multidrug-resistant tuberculosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Multidrug-resistant tuberculosis / multidrug-resistant tuberculosis
+cand_9c67a3819e97ce18d424,murine es cells,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Murine ES cells / murine ES cells
+cand_22ca2efbab877ac545fb,muscle sympathetic nerve activity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Muscle sympathetic nerve activity / muscle sympathetic nerve activity
+cand_927f97e426a27aa89857,myelodysplasia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,myelodysplasia / Myelodysplasia
+cand_91d5d41c93e529b22b32,myelodysplastic syndromes,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Myelodysplastic syndromes / myelodysplastic syndromes
+cand_d3e4ba241395cd6e2744,myocardial infarction,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,myocardial infarction / Myocardial infarction
+cand_34abb4c97100c3986626,nasopharyngeal carcinoma,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Nasopharyngeal carcinoma / nasopharyngeal carcinoma
+cand_6f29f3b8d1da0481f629,neural induction,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,neural induction / Neural induction
+cand_a0a7d563c240006c5b70,neurogenesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,neurogenesis / Neurogenesis
+cand_a7643536c79f3cc6191e,neuronal apoptosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Neuronal apoptosis / neuronal apoptosis
+cand_a15b5eae28dcc273298d,neutrophil recruitment,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,neutrophil recruitment / Neutrophil recruitment
+cand_ee6d3a42fa49c10ab9f3,niv,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Noninvasive ventilation / noninvasive ventilation
+cand_82b9b3fe6aee4f6b0bda,non-alcoholic fatty liver disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,non-alcoholic fatty liver disease / Non-alcoholic fatty liver disease
+cand_a9c9938243b86fefce22,non-cg methylation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,non-CG methylation / Non-CG methylation
+cand_d329db4fcc02bb1688e9,nonalcoholic fatty liver disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,nonalcoholic fatty liver disease / Nonalcoholic fatty liver disease
+cand_c4ecb31d3144f1f605a4,nonhomologous end joining,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Nonhomologous end joining / nonhomologous end joining
+cand_bc1f5e262d2a9f6bd096,noninvasive ventilation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Noninvasive ventilation / noninvasive ventilation
+cand_153b9d2da63434122f16,northern analysis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,northern analysis / Northern analysis
+cand_165a46d21f18b5adfd3a,nuclei,整组已合并,2,1,1,0,0,固定词表中的单复数或拼写变体,nuclei / nucleus
+cand_c7c72adbfca60f1c2fba,obstructive sleep apnea,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Obstructive sleep apnea / obstructive sleep apnea
+cand_c5219568cba73711488e,older age,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Older age / older age
+cand_0d9dd79d34f4114af586,oncogene-induced senescence,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Oncogene-induced senescence / oncogene-induced senescence
+cand_73467abc3d4e3c0faf14,optogenetic control,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Optogenetic control / optogenetic control
+cand_51e2ec09a524ab540819,oral squamous cell carcinoma,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,oral squamous cell carcinoma / Oral squamous cell carcinoma
+cand_e0e579b8a8c8c9ad2928,oscc,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,oral squamous cell carcinoma / Oral squamous cell carcinoma
+cand_1786528dd2018d9ca142,osteogenesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,osteogenesis / Osteogenesis
+cand_cf373178c59a672409c1,ovarian cancer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,ovarian cancer / Ovarian Cancer
+cand_a25d689ea1ce07e3dd4c,oxidative phosphorylation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,oxidative phosphorylation / Oxidative phosphorylation
+cand_d348b08ea4c2505270c5,oxphos,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,oxidative phosphorylation / Oxidative phosphorylation
+cand_18d58cff80d1ef2e2f3c,pancreatic ductal adenocarcinoma,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,pancreatic ductal adenocarcinoma / Pancreatic ductal adenocarcinoma
+cand_e16ba3ccf01a29a90ac8,pancreatic ductal adenocarcinomas,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Pancreatic ductal adenocarcinomas / pancreatic ductal adenocarcinomas
+cand_ca83061e5e3ec9a44fea,paraquat poisoning,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,paraquat poisoning / Paraquat poisoning
+cand_c28c99634242d1143325,patent ductus arteriosus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Patent ductus arteriosus / patent ductus arteriosus
+cand_027dfb2b345ae528407b,pathogenesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Pathogenesis / pathogenesis
+cand_4cba017a0f131798f62d,patient satisfaction,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,patient satisfaction / Patient satisfaction
+cand_81a781305df03a1505d5,patient survival,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,patient survival / Patient survival
+cand_efd04a51bf04d4cd1eb6,pattern recognition,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,pattern recognition / Pattern recognition
+cand_e8cb1ea9a4a3c8a01125,pdac,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,pancreatic ductal adenocarcinoma / Pancreatic ductal adenocarcinoma
+cand_56dd2470b6201e9fece7,peripheral artery disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Peripheral artery disease / peripheral artery disease
+cand_74e0f96dcd6e61eafcc5,peripheral vascular disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,peripheral vascular disease / Peripheral vascular disease
+cand_5caefeecc71c73376ab0,phagocytosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Phagocytosis / phagocytosis
+cand_d15699cc8b7e54d93d61,physical exercise,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,physical exercise / Physical exercise
+cand_42d316e78fc38f49e856,planar cell polarity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,planar cell polarity / Planar cell polarity
+cand_d9b369fb51f1f20752c6,plants,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,plants / Plants
+cand_20ba412b7b20b671de1a,pluripotential cells,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,pluripotential cells / Pluripotential cells
+cand_0771e11be68e44eaf83b,pneumonia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,pneumonia / Pneumonia
+cand_bae0c3aee5ac89f47081,podocyte foot processes,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Podocyte foot processes / podocyte foot processes
+cand_ed3d9577c591581819a5,podosomes,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,podosomes / Podosomes
+cand_5c065c08d16ab9ed2959,polyploidization,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,polyploidization / Polyploidization
+cand_4ba7ff2bfbed310bd36b,poor prognosis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Poor prognosis / poor prognosis
+cand_51ae012a80c79095a05f,porcine reproductive and respiratory syndrome virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Porcine reproductive and respiratory syndrome virus / porcine reproductive and respiratory syndrome virus
+cand_42e6c615dc00df5f4700,porphyria cutanea tarda,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Porphyria cutanea tarda / porphyria cutanea tarda
+cand_99ece0e4be57aa5b2797,positive selection,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Positive selection / positive selection
+cand_349e411a2ea29f36e117,pre-eclampsia,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,pre-eclampsia / Pre-eclampsia
+cand_77f1860ccf6c322b31af,pre-mrna splicing,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Pre-mRNA splicing / pre-mRNA splicing
+cand_1cf5ee951e59bdb02e2b,prion diseases,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Prion diseases / prion diseases
+cand_940f1b5e68c47888429c,prion infectivity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,prion infectivity / Prion infectivity
+cand_bb7950b9a7f53964e26c,proliferation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,proliferation / Proliferation
+cand_c4f429363b3b65b746c9,protein carbonyls,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Protein carbonyls / protein carbonyls
+cand_d739d1c59774a5705d3a,protein synthesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,protein synthesis / Protein synthesis
+cand_b3b77570e6b0d8860fce,protein turnover,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Protein turnover / protein turnover
+cand_6995af6532e0bd8bda44,protein-protein interactions,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Protein-protein interactions / protein-protein interactions
+cand_303bda5e553b45c17e3e,proteogenomics,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Proteogenomics / proteogenomics
+cand_209443b7f41637732444,proteostasis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Proteostasis / proteostasis
+cand_da4bf909336cba6ecb43,prrsv,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Porcine reproductive and respiratory syndrome virus / porcine reproductive and respiratory syndrome virus
+cand_6bf10b099965cc374b27,pulmonary hypertension,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Pulmonary hypertension / pulmonary hypertension
+cand_c972f5a1374115c1cb37,pulse pressure,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Pulse pressure / pulse pressure
+cand_cb042111bea0cbd0aa50,pulse wave velocity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,pulse wave velocity / Pulse wave velocity
+cand_e2250da45589cf0a382d,radioligand binding assay,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,radioligand binding assay / Radioligand binding assay
+cand_a110ea88f3f52778a6eb,red cell distribution width,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,red cell distribution width / Red cell distribution width
+cand_6be1cc6c2ab69cee08e5,renal disease,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,renal disease / Renal disease
+cand_1ca0aeb7415493a21306,replication profiles,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,replication profiles / Replication profiles
+cand_4b0f3562b7379df99aaa,repression,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Repression / repression
+cand_6fe9d5cf94fcada50a5e,response rates,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,response rates / Response rates
+cand_1c52dd43dbedfa8e7097,ribosome biogenesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,ribosome biogenesis / Ribosome biogenesis
+cand_258f1af83a19f87e6e93,ribosomopathies,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,ribosomopathies / Ribosomopathies
+cand_f788890aa9b72438a170,rotator cuff tears,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,rotator cuff tears / Rotator cuff tears
+cand_e034fc1d347e5836909d,s-nitrosylation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,S-nitrosylation / S-Nitrosylation
+cand_31425ad6b12001bf6dc0,scnt,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Somatic cell nuclear transfer / somatic cell nuclear transfer
+cand_93183ffd2256a9fba309,secretion,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Secretion / secretion
+cand_ecb31b2cc04b9a980350,sedation,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,sedation / Sedation
+cand_f7d16500be1f71d6ba55,sepsis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,sepsis / Sepsis
+cand_42a18a481f612f3e5e78,septic shock,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Septic shock / septic shock
+cand_8b8c0513eda6a052a080,sequence analysis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Sequence analysis / sequence analysis
+cand_32267fb75c34ad0c388b,sera,整组已合并,2,1,1,0,0,固定词表中的单复数或拼写变体,serum / Sera
+cand_9f4f98e3fb7d49098d2a,serum,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,serum / Serum
+cand_be5265d354d0712aa355,serum aminotransferase levels,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,serum aminotransferase levels / Serum aminotransferase levels
+cand_4e5d031a0c4a73f463b9,serum cholesterol concentrations,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,serum cholesterol concentrations / Serum cholesterol concentrations
+cand_7cb98562d5ad3ec58634,sex ratio,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Sex ratio / sex ratio
+cand_c965d4cd4aad8bfb1960,sexual reproduction,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,sexual reproduction / Sexual reproduction
+cand_a3e224d1d86facd5a671,sheehan disability scale,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Sheehan Disability Scale / Sheehan disability scale
+cand_227ba6dc3aa8d6e19be9,sids,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Sudden Infant Death Syndrome / sudden infant death syndrome
+cand_50a44a5652bf56289d72,signaling pathways,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Signaling pathways / signaling pathways
+cand_dcbc394650286c852876,signalling pathways,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Signalling pathways / signalling pathways
+cand_1e822c6aafedfff36895,simian immunodeficiency virus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,simian immunodeficiency virus / Simian immunodeficiency virus
+cand_28ff178f83b466ac1b91,sle,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Systemic lupus erythematosus / systemic lupus erythematosus
+cand_764a8f527abe9645f333,somatic cell nuclear transfer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Somatic cell nuclear transfer / somatic cell nuclear transfer
+cand_7203fbbb91aa987bcc9f,somatic cell reprogramming,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,somatic cell reprogramming / Somatic cell reprogramming
+cand_5c9414daf07cdf5d3fe3,soy protein,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,soy protein / Soy protein
+cand_9c3602e0895105aa0b3d,specificity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Specificity / specificity
+cand_ecb20b9be474c144c48e,spinal muscular atrophy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Spinal muscular atrophy / spinal muscular atrophy
+cand_37048f96b02a0dc9df98,stereotactic radiosurgery,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,stereotactic radiosurgery / Stereotactic radiosurgery
+cand_245227b72f89bf9aa3e8,sterol transport,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,sterol transport / Sterol transport
+cand_d5e54856fa007f9776e7,stimulated raman scattering (srs) microscopy,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,stimulated Raman scattering (SRS) microscopy / Stimulated Raman scattering (SRS) microscopy
+cand_6012679ff1fe1063a1fb,store-operated ca(2+) entry,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,store-operated Ca(2+) entry / Store-operated Ca(2+) entry
+cand_01e06895560e37fd46e5,strenuous exercise,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,strenuous exercise / Strenuous exercise
+cand_c913fc6aed7f4a1e4fb3,stroke,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,stroke / Stroke
+cand_aced9405f03c0f988fa4,sudden infant death syndrome,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Sudden Infant Death Syndrome / sudden infant death syndrome
+cand_e499db26fa7d1cceef87,synaptic plasticity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Synaptic plasticity / synaptic plasticity
+cand_cd6321f02b59738e2699,systemic lupus erythematosus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Systemic lupus erythematosus / systemic lupus erythematosus
+cand_0623b729cfd67c6099d0,systemic toxicity,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,systemic toxicity / Systemic toxicity
+cand_5e2ffb6d6c67f4e554a2,systolic blood pressure,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Systolic blood pressure / systolic blood pressure
+cand_0af95ec25ae86615bdc4,systolic bp,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Systolic BP / systolic BP
+cand_eebd08c155dbd1127543,t1d,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Type 1 diabetes / type 1 diabetes
+cand_a2c9939a8358c23a0f7f,t2dm,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,type 2 diabetes mellitus / Type 2 diabetes mellitus
+cand_627e5bd2af8fcf641ba9,tbs,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,trabecular bone score / Trabecular bone score
+cand_1be45b06d8b7036d1420,tissues,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,tissues / Tissues
+cand_2d3fb8f460a2d1013712,tnbc,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Triple-negative breast cancer / triple-negative breast cancer
+cand_438de1ae8041c124bfcf,tobacco smoking,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,tobacco smoking / Tobacco smoking
+cand_3f5a4b99dcc69be26691,total fat mass,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,total fat mass / Total fat mass
+cand_da647eb241517124bade,trabecular bone score,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,trabecular bone score / Trabecular bone score
+cand_b04be08a3d800f0e2c66,transcriptional profiling,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Transcriptional profiling / transcriptional profiling
+cand_0bdd486d74ee6379cea2,transendothelial migration,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,transendothelial migration / Transendothelial migration
+cand_828413b5933670613d17,treatment completion,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,treatment completion / Treatment completion
+cand_936760ae6c3b4587f609,treatment costs,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Treatment costs / treatment costs
+cand_5a6949dfdc98128da028,treatment failure,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,treatment failure / Treatment failure
+cand_6ffbaff5fc2c001fb1de,treatment-related adverse events,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Treatment-related adverse events / treatment-related adverse events
+cand_f9648a849feb67e1c72e,triple-negative breast cancer,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Triple-negative breast cancer / triple-negative breast cancer
+cand_3570c81a967cd088f011,tumor angiogenesis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,tumor angiogenesis / Tumor angiogenesis
+cand_8cccc6310fe52a4c95f2,tumor size,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,tumor size / Tumor size
+cand_65c28181c9ddf5dc95ee,type 1 diabetes,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Type 1 diabetes / type 1 diabetes
+cand_e4211db6452067c19853,type 1 diabetes mellitus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Type 1 diabetes mellitus / type 1 diabetes mellitus
+cand_cbfaf0af4f93f75c37ce,type 2 diabetes mellitus,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,type 2 diabetes mellitus / Type 2 diabetes mellitus
+cand_6c23680198d819c23f00,uc,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Ulcerative colitis / ulcerative colitis
+cand_d1c8a71f9a53ad58aa40,ulcerative colitis,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Ulcerative colitis / ulcerative colitis
+cand_64b11f2d8bd4a3bed752,ultrasound,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Ultrasound / ultrasound
+cand_3fee3bed52426bf56d5f,umbilical cord blood,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Umbilical cord blood / umbilical cord blood
+cand_489ca882594f990a30e5,underweight,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,underweight / Underweight
+cand_ad7bfbd7f1ef7484731d,unstable angina,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Unstable angina / unstable angina
+cand_4fa76c29d3e059cb102a,vascular calcification,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,vascular calcification / Vascular calcification
+cand_a65dcadc9615b1969967,vasoconstriction,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Vasoconstriction / vasoconstriction
+cand_98486c7b5ddf8c5eb62f,venous thromboembolism,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,venous thromboembolism / Venous thromboembolism
+cand_017bcdaa762129d18fa1,vertebrates,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,vertebrates / Vertebrates
+cand_8cbb219566e80b75cf74,visual impairment,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Visual impairment / visual impairment
+cand_285e62f781494f6cc2a4,vitamin d insufficiency,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,vitamin D insufficiency / Vitamin D insufficiency
+cand_b1a6d6606fad97e36ea5,vivax malaria,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,vivax malaria / Vivax malaria
+cand_57ff83f390450f506680,waist-to-hip ratio,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Waist-to-hip ratio / waist-to-hip ratio
+cand_b58ad67171dc420ab077,wat,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,White adipose tissue / white adipose tissue
+cand_8deaae71d09e76318d9a,weight,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Weight / weight
+cand_189cdf301e3e2c775d23,western blot,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Western blot / Western Blot
+cand_c9ca7cf09def7b418227,western blots,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,western blots / Western blots
+cand_018fd1c782ea15a10f24,white matter injury,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,white matter injury / White matter injury
+cand_bb442d755e37505b3e3f,wnt signaling pathway,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,WNT signaling pathway / Wnt signaling pathway
+cand_e23c9b1bd32ea22a37c0,xenografts,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Xenografts / xenografts
+cand_b4cce9e19af764ca916e,years lived with disability,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,years lived with disability / Years lived with disability
+cand_59bab189109e32fb9f04,zebrafish,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,zebrafish / Zebrafish
+cand_7b40cae9811a8d40052c,zucker diabetic fatty (zdf) rats,整组已合并,2,1,1,0,0,普通非分子名称大小写差异,Zucker diabetic fatty (ZDF) rats / Zucker Diabetic Fatty (ZDF) rats

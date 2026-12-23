@@ -1,0 +1,56 @@
+{
+  "id": 109,
+  "claim": "An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.",
+  "answer": {
+    "label": "NOINFO",
+    "explanation_zh": "证据显示冷暴露快速促进脂肪组织巨噬细胞替代激活（M2样），但未明确该细胞群定位于棕色脂肪组织；所有证据均为白色脂肪或泛指的脂肪组织。",
+    "citations": [
+      {
+        "finding_id": "4319174/f2",
+        "doc_id": 4319174,
+        "sentence_ids": [
+          4,
+          5
+        ],
+        "reason_zh": "冷暴露快速促进脂肪组织巨噬细胞替代性激活，但未限定为棕色脂肪组织。"
+      },
+      {
+        "finding_id": "4319174/f4",
+        "doc_id": 4319174,
+        "sentence_ids": [
+          5
+        ],
+        "reason_zh": "M2样巨噬细胞分泌儿茶酚胺诱导BAT产热基因表达，但未说明BAT内M2巨噬细胞被诱导。"
+      }
+    ],
+    "limitations_zh": [
+      "没有证据界定M2样巨噬细胞位于棕色脂肪组织内。",
+      "BAT相关证据仅涉及儿茶酚胺对BAT的作用，不涉及BAT巨噬细胞极化。"
+    ]
+  },
+  "model_requested": "deepseek-flash",
+  "model_returned": "deepseek-flash",
+  "thinking": "disabled",
+  "request_sha256": "3dac0da12f785f98f92852061062a12ad866e2c5a9d72f4aec6ba9fd2aa21593",
+  "attempt": 1,
+  "elapsed_seconds": 2.922,
+  "usage": {
+    "prompt_tokens": 19916,
+    "completion_tokens": 217,
+    "total_tokens": 20133,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 19788
+  },
+  "citation_validation": "PASSED",
+  "input_findings": 50,
+  "input_sentences": 37,
+  "input_entities": 88,
+  "gold_in_request": false
+}

@@ -1,0 +1,1855 @@
+{
+  "claim": "Female carriers of the Apolipoprotein E4 (APOE4) allele have decreased risk for dementia.",
+  "papers": [
+    {
+      "doc_id": 4709641,
+      "title": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector",
+      "rank": 1
+    },
+    {
+      "doc_id": 12443371,
+      "title": "Apolipoprotein E genotype and concussion in college athletes.",
+      "rank": 2
+    },
+    {
+      "doc_id": 18852643,
+      "title": "Apolipoprotein E and atherosclerosis: beyond lipid effect.",
+      "rank": 3
+    },
+    {
+      "doc_id": 20937018,
+      "title": "Apolipoprotein E: high-avidity binding to beta-amyloid and increased frequency of type 4 allele in late-onset familial Alzheimer disease.",
+      "rank": 4
+    },
+    {
+      "doc_id": 24906548,
+      "title": "Apolipoprotein E4 as a predictor of outcomes in pediatric mild traumatic brain injury.",
+      "rank": 5
+    },
+    {
+      "doc_id": 27076725,
+      "title": "Documented head injury in early adulthood and risk of Alzheimer's disease and other dementias.",
+      "rank": 6
+    },
+    {
+      "doc_id": 6309659,
+      "title": "Reproductive period and risk of dementia in postmenopausal women.",
+      "rank": 7
+    },
+    {
+      "doc_id": 51386222,
+      "title": "Effects of Age, Sex, and Ethnicity on the Association Between Apolipoprotein E Genotype and Alzheimer Disease: A Meta-analysis",
+      "rank": 8
+    },
+    {
+      "doc_id": 6947286,
+      "title": "Association analysis between anterior-pharynx defective-1 genes polymorphisms and Alzheimer's disease.",
+      "rank": 9
+    },
+    {
+      "doc_id": 15347087,
+      "title": "Amyloid accumulation is a late event in sporadic Alzheimer's disease-like pathology in nontransgenic rats",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "4709641:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:0",
+      "doc_id": 4709641,
+      "sentence_id": 0,
+      "text": "Efforts to develop drugs for Alzheimer's disease (AD) have shown promise in animal studies, only to fail in human trials, suggesting a pressing need to study AD in human model systems.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:1",
+      "doc_id": 4709641,
+      "sentence_id": 1,
+      "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4709641/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:2",
+      "doc_id": 4709641,
+      "sentence_id": 2,
+      "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:3",
+      "doc_id": 4709641,
+      "sentence_id": 3,
+      "text": "Converting ApoE4 to ApoE3 by gene editing rescued these phenotypes, indicating the specific effects of ApoE4.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:8": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:8",
+      "doc_id": 12443371,
+      "sentence_id": 8,
+      "text": "There was also a significant association (Wald χ² = 3.96, P = 0.04, odds ratio = 8.4) between carrying the APOE promoter minor allele and experiencing 2 or more concussions.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:9": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:9",
+      "doc_id": 12443371,
+      "sentence_id": 9,
+      "text": "CONCLUSIONS Carriers of all 3 APOE rare (or minor) alleles assessed in this study were nearly 10 times more likely to report a previous concussion and may be at a greater risk of concussion versus noncarriers.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12443371/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:10": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:10",
+      "doc_id": 12443371,
+      "sentence_id": 10,
+      "text": "Promoter minor allele carriers were 8.4 times more likely to report multiple concussions and may be at a greater risk of multiple concussions versus noncarriers.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:11": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:11",
+      "doc_id": 12443371,
+      "sentence_id": 11,
+      "text": "Research involving larger samples of individuals with multiple concussions and carriers of multiple APOE rare alleles is warranted.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18852643:0": {
+      "node_id": "scifact_v1_2dad77882e:S:18852643:0",
+      "doc_id": 18852643,
+      "sentence_id": 0,
+      "text": "In humans, apolipoprotein E (apoE) is a polymorphic multifunctional protein.1 It is coded by three alleles (e2, e3, e4) of a modulator gene (level, variability, and susceptibility gene) at the apoE locus on chromosome 19, determining six apoE genotypes and plasma phenotypes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "18852643/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18852643:1": {
+      "node_id": "scifact_v1_2dad77882e:S:18852643:1",
+      "doc_id": 18852643,
+      "sentence_id": 1,
+      "text": "Its pleiotropic effects are exerted on plasma lipoprotein metabolism, coagulation, oxidative processes, macrophage, glial cell and neuronal cell homeostasis, adrenal function, central nervous system physiology, inflammation, and cell proliferation.2,3 ApoE polymorphism modulates susceptibility to many diseases.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18852643:2": {
+      "node_id": "scifact_v1_2dad77882e:S:18852643:2",
+      "doc_id": 18852643,
+      "sentence_id": 2,
+      "text": "It is, however, particularly notorious for its role in neurodegenerative disorders4 and atherosclerotic arterial disease.5,6 The e4 allele (phenotypes E4/4 and E4/3) that is associated with higher low density lipoprotein cholesterol (LDL-C) is considered proatherogenic, whereas the presence of the e2 allele (E3/2, E2/2), being associated with lower LDL-C levels, is deemed to have the opposite effect (although it may be associated with increased plasma triglycerides and lipoprotein remnants).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:6": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:6",
+      "doc_id": 20937018,
+      "sentence_id": 6,
+      "text": "0.06; the allele frequency of APOE-epsilon 4 in 91 age-matched unrelated controls was 0.16 +/-",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:7": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:7",
+      "doc_id": 20937018,
+      "sentence_id": 7,
+      "text": "0.03 (Z = 2.44, P = 0.014).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:8": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:8",
+      "doc_id": 20937018,
+      "sentence_id": 8,
+      "text": "A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer disease is suggested.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "20937018/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:0": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:0",
+      "doc_id": 24906548,
+      "sentence_id": 0,
+      "text": "The epsilon4 allele of the apolipoprotein E (APOE) gene has been linked to negative outcomes among adults with traumatic brain injury (TBI) across the spectrum of severity, with preliminary evidence suggesting a similar pattern among children.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "24906548/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:1": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:1",
+      "doc_id": 24906548,
+      "sentence_id": 1,
+      "text": "This study investigated the relationship of the APOE epsilon4 allele to outcomes in children with mild TBI.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:2": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:2",
+      "doc_id": 24906548,
+      "sentence_id": 2,
+      "text": "Participants in this prospective, longitudinal study included 99 children with mild TBI between the ages of 8 and 15 recruited from consecutive admissions to Emergency Departments at two large children's hospitals.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:5": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:5",
+      "doc_id": 27076725,
+      "sentence_id": 5,
+      "text": "The entire sample was then evaluated for dementia and AD using a multistage procedure.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27076725/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:6": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:6",
+      "doc_id": 27076725,
+      "sentence_id": 6,
+      "text": "There were 548 veterans with head injury and 1228 without head injury who completed all assigned stages of the study.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:7": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:7",
+      "doc_id": 27076725,
+      "sentence_id": 7,
+      "text": "The authors estimated risk of dementia, specifically AD, using proportional hazards models.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:8": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:8",
+      "doc_id": 27076725,
+      "sentence_id": 8,
+      "text": "RESULTS Both moderate head injury (hazard ratio [HR] = 2.32; CI = 1.04 to 5.17) and severe head injury (HR = 4.51; CI = 1.77 to 11.47) were associated with increased risk of AD.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:9": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:9",
+      "doc_id": 27076725,
+      "sentence_id": 9,
+      "text": "Results were similar for dementia in general.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:10": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:10",
+      "doc_id": 6309659,
+      "sentence_id": 10,
+      "text": "The adjusted RR per year of increase was 1.04 (95% CI, 1.01-1.08).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:11": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:11",
+      "doc_id": 6309659,
+      "sentence_id": 11,
+      "text": "For risk of AD, the adjusted RRs were 1.51 (95% CI, 0.91-2.50) and 1.03 (95% CI, 1.00-1.07), respectively.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:12": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:12",
+      "doc_id": 6309659,
+      "sentence_id": 12,
+      "text": "Risk of dementia associated with a longer reproductive period was most pronounced in APOE epsilon4 carriers (adjusted RR for >39 reproductive years compared with <34 reproductive years, 4.20 [95% CI, 1.97-8.92] for dementia and 3.42 [95% CI, 1.51-7.75] for AD), whereas in noncarriers, no clear association with dementia or AD was observed.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:13": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:13",
+      "doc_id": 6309659,
+      "sentence_id": 13,
+      "text": "CONCLUSION Our findings do not support the hypothesis that a longer reproductive period reduces risk of dementia in women who have natural menopause.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "51386222:8": {
+      "node_id": "scifact_v1_2dad77882e:S:51386222:8",
+      "doc_id": 51386222,
+      "sentence_id": 8,
+      "text": "—Among Caucasian subjects from clinic- or autopsy-based studies, the risk of AD was significantly increased for people with genotypes ∈2/∈4 (OR=2.6, 95% Cl=1.6-4.0), ∈3/∈4 (OR=3.2, 95% Cl=2.8-3.8), and ∈4/∈4 (OR=14.9, 95% CI=10.8-20.6); whereas, the ORs were decreased for people with genotypes ∈2/∈2 (OR=0.6, 95% Cl=0.2-2.0) and ∈2/∈3 (OR=0.6, 95% Cl=0.5-0.8).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "51386222:9": {
+      "node_id": "scifact_v1_2dad77882e:S:51386222:9",
+      "doc_id": 51386222,
+      "sentence_id": 9,
+      "text": "TheAPOE∈4-AD association was weaker among African Americans and Hispanics, but there was significant heterogeneity in ORs among studies of African Americans (P Conclusions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "51386222:10": {
+      "node_id": "scifact_v1_2dad77882e:S:51386222:10",
+      "doc_id": 51386222,
+      "sentence_id": 10,
+      "text": "—TheAPOE∈4 allele represents a major risk factor for AD in all ethnic groups studied, across all ages between 40 and 90 years, and in both men and women.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "51386222/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "51386222:11": {
+      "node_id": "scifact_v1_2dad77882e:S:51386222:11",
+      "doc_id": 51386222,
+      "sentence_id": 11,
+      "text": "The association betweenAPOE∈4 and AD in African Americans requires clarification, and the attenuated effect ofAPOE∈4 in Hispanics should be investigated further.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6947286:1": {
+      "node_id": "scifact_v1_2dad77882e:S:6947286:1",
+      "doc_id": 6947286,
+      "sentence_id": 1,
+      "text": "We scanned APH-1 genes for the presence of sequence variations by denaturing high performance liquid chromatography and analyzed their distribution in an Italian sample of 113 AD patients and 132 controls.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6947286:2": {
+      "node_id": "scifact_v1_2dad77882e:S:6947286:2",
+      "doc_id": 6947286,
+      "sentence_id": 2,
+      "text": "We found six different polymorphisms: three of them, all in APH-1b, predict an aminoacid substitution (T27I, V199L and F217L); the others are either silent or in non-coding regions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6947286:3": {
+      "node_id": "scifact_v1_2dad77882e:S:6947286:3",
+      "doc_id": 6947286,
+      "sentence_id": 3,
+      "text": "None of them is significantly associated with the disease; data stratification by the apolipoprotein E epsilon4 carrier status show a trend for coexistence of the transversion c+651T>G (F217L) with the epsilon4 allele.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6947286:4": {
+      "node_id": "scifact_v1_2dad77882e:S:6947286:4",
+      "doc_id": 6947286,
+      "sentence_id": 4,
+      "text": "Our data suggest that polymorphisms in APH-1a/b coding regions are not linked with higher risk for sporadic AD in our Italian population sample.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:2": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:2",
+      "doc_id": 15347087,
+      "sentence_id": 2,
+      "text": "Here, using accelerated-senescence nontransgenic OXYS rats, we confirmed that aggregation of Aβ is a later event in AD-like pathology.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:3": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:3",
+      "doc_id": 15347087,
+      "sentence_id": 3,
+      "text": "We showed that an age-dependent increase in the levels of Aβ₁₋₄₂ and extracellular Aβ deposits in the brain of OXYS rats occur later than do synaptic losses, neuronal cell death, mitochondrial structural abnormalities, and hyperphosphorylation of the tau protein.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:4": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:4",
+      "doc_id": 15347087,
+      "sentence_id": 4,
+      "text": "We identified the variants of the genes that are strongly associated with the risk of either late-onset or early-onset AD, including App, Apoe4, Bace1, Psen1, Psen2, and Picalm.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:5": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:5",
+      "doc_id": 15347087,
+      "sentence_id": 5,
+      "text": "We found that in OXYS rats nonsynonymous SNPs were located only in the genes Casp3 and Sorl1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:6": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:6",
+      "doc_id": 15347087,
+      "sentence_id": 6,
+      "text": "Thus, we present proof that OXYS rats may be a model of sporadic AD.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:4",
+      "doc_id": 4709641,
+      "sentence_id": 4,
+      "text": "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:5",
+      "doc_id": 4709641,
+      "sentence_id": 5,
+      "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:2": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:2",
+      "doc_id": 20937018,
+      "sentence_id": 2,
+      "text": "Amino acids 12-28 of the beta A4 peptide are required.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:3": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:3",
+      "doc_id": 20937018,
+      "sentence_id": 3,
+      "text": "The gene for apolipoprotein E is located on chromosome 19q13.2, within the region previously associated with linkage of late-onset familial Alzheimer disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:4": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:4",
+      "doc_id": 20937018,
+      "sentence_id": 4,
+      "text": "Analysis of apolipoprotein E alleles in Alzheimer disease and controls demonstrated that there was a highly significant association of apolipoprotein E type 4 allele (APOE-epsilon 4) and late-onset familial Alzheimer disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:5": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:5",
+      "doc_id": 20937018,
+      "sentence_id": 5,
+      "text": "The allele frequency of the APOE-epsilon 4 in 30 random affected patients, each from a different Alzheimer disease family, was 0.50 +/-",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:7": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:7",
+      "doc_id": 12443371,
+      "sentence_id": 7,
+      "text": "RESULTS There was a significant association (Wald χ² = 3.82; P = 0.05; odds ratio = 9.8) between carrying all APOE rare alleles and the history of a previous concussion.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12443371/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18852643:3": {
+      "node_id": "scifact_v1_2dad77882e:S:18852643:3",
+      "doc_id": 18852643,
+      "sentence_id": 3,
+      "text": "This simple equation, however, is an oversimplification because these properties are subject to many environmental and genetic influences.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18852643:4": {
+      "node_id": "scifact_v1_2dad77882e:S:18852643:4",
+      "doc_id": 18852643,
+      "sentence_id": 4,
+      "text": "ApoE has allele- and gender-dependent effects on reverse cholesterol transport, platelet aggregation, and oxidative processes that are likely to affect the overall atherogenic potential ascribed to modulation of lipoprotein metabolism.2,3,6 Notwithstanding the context dependency, a recent meta-analysis fully supports the presence of the e4 allele as a significant risk factor for coronary artery disease.7 Several mechanisms have been evoked to link apoE with atherosclerosis, but the relationship is not fully unraveled in humans.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:0": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:0",
+      "doc_id": 12443371,
+      "sentence_id": 0,
+      "text": "OBJECTIVE To evaluate the association between apolipoprotein E (APOE) polymorphisms (E2, C/T Arg158Cys; E4, T/C Cys112Arg; and promoter, g-219t) and the history of concussion in college athletes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12443371/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:1": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:1",
+      "doc_id": 12443371,
+      "sentence_id": 1,
+      "text": "We hypothesized that carrying 1 or more APOE rare (or minor) allele assessed in this study would be associated with having a history of 1 or more concussions.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:2": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:2",
+      "doc_id": 12443371,
+      "sentence_id": 2,
+      "text": "DESIGN Multicenter cross-sectional study.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12443371/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:0": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:0",
+      "doc_id": 6309659,
+      "sentence_id": 0,
+      "text": "CONTEXT Exogenous estrogen use may lower risk of dementia in postmenopausal women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:1": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:1",
+      "doc_id": 6309659,
+      "sentence_id": 1,
+      "text": "A relationship between long-term exposure to endogenous estrogens and incident dementia has been hypothesized but not studied.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:2": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:2",
+      "doc_id": 6309659,
+      "sentence_id": 2,
+      "text": "OBJECTIVE To determine whether a longer reproductive period, as an indicator of longer exposure to endogenous estrogens, is associated with lower risk of dementia and Alzheimer disease (AD) in women who have natural menopause.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18852643:5": {
+      "node_id": "scifact_v1_2dad77882e:S:18852643:5",
+      "doc_id": 18852643,
+      "sentence_id": 5,
+      "text": "Nevertheless, some apoE mimetic peptides that promote LDL clearance are currently tested in animals for potential clinical applications.8,9  See page 436   The situation is relatively simpler in animals.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18852643:6": {
+      "node_id": "scifact_v1_2dad77882e:S:18852643:6",
+      "doc_id": 18852643,
+      "sentence_id": 6,
+      "text": "The mouse model has been prominently useful to test mechanisms …",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:10": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:10",
+      "doc_id": 27076725,
+      "sentence_id": 10,
+      "text": "The results for mild head injury were inconclusive.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:11": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:11",
+      "doc_id": 27076725,
+      "sentence_id": 11,
+      "text": "When the authors stratified by the number of APOE epsilon4 alleles, they observed a nonsignificant trend toward a stronger association between AD and head injury in men with more epsilon4 alleles.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27076725/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:12": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:12",
+      "doc_id": 27076725,
+      "sentence_id": 12,
+      "text": "CONCLUSIONS Moderate and severe head injuries in young men may be associated with increased risk of AD and other dementias in late life.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:13": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:13",
+      "doc_id": 27076725,
+      "sentence_id": 13,
+      "text": "However, the authors cannot exclude the possibility that other unmeasured factors may be influencing this association.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:4": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:4",
+      "doc_id": 12443371,
+      "sentence_id": 4,
+      "text": "PARTICIPANTS One hundred ninety-six male football (n = 163) and female soccer (n = 33) college athletes volunteered.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12443371/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:5",
+      "doc_id": 12443371,
+      "sentence_id": 5,
+      "text": "INTERVENTIONS Written concussion history questionnaire and saliva samples for genotyping.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12443371/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:6",
+      "doc_id": 12443371,
+      "sentence_id": 6,
+      "text": "MAIN OUTCOME MEASURES Self-reported history of a documented concussion and rare APOE genotype (E2, E4, promoter).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:0": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:0",
+      "doc_id": 27076725,
+      "sentence_id": 0,
+      "text": "BACKGROUND The association between antecedent head injury and AD is inconsistent.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:1": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:1",
+      "doc_id": 27076725,
+      "sentence_id": 1,
+      "text": "OBJECTIVE To examine the association between early adult head injury, as documented by military hospital records, and dementia in late life; and to evaluate the interaction between head injury and APOE epsilon4 as risk factors for dementia.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27076725/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:2": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:2",
+      "doc_id": 27076725,
+      "sentence_id": 2,
+      "text": "METHODS The study had a population-based prospective historical cohort design.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27076725/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:3": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:3",
+      "doc_id": 27076725,
+      "sentence_id": 3,
+      "text": "It included men who were World War II Navy and Marine veterans, and were hospitalized during their military service with a diagnosis of either a nonpenetrating head injury or another unrelated condition.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27076725/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:0": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:0",
+      "doc_id": 20937018,
+      "sentence_id": 0,
+      "text": "Apolipoprotein E is immunochemically localized to the senile plaques, vascular amyloid, and neurofibrillary tangles of Alzheimer disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20937018:1": {
+      "node_id": "scifact_v1_2dad77882e:S:20937018:1",
+      "doc_id": 20937018,
+      "sentence_id": 1,
+      "text": "In vitro, apolipoprotein E in cerebrospinal fluid binds to synthetic beta A4 peptide (the primary constituent of the senile plaque) with high avidity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:3": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:3",
+      "doc_id": 24906548,
+      "sentence_id": 3,
+      "text": "Outcomes were assessed acutely in the Emergency Department and at follow-ups at 2 weeks, 3 months, and 12 months post-injury.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:4": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:4",
+      "doc_id": 24906548,
+      "sentence_id": 4,
+      "text": "Among the 99 participants, 28 had at least one epsilon4 allele.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:5": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:5",
+      "doc_id": 24906548,
+      "sentence_id": 5,
+      "text": "Children with and without an epsilon4 allele did not differ demographically.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:6": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:6",
+      "doc_id": 24906548,
+      "sentence_id": 6,
+      "text": "Children with an epsilon4 allele were significantly more likely than those without an epsilon4 allele to have a Glasgow Coma Scale score of less than 15, but the groups did not differ on any other measures of injury severity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:7": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:7",
+      "doc_id": 24906548,
+      "sentence_id": 7,
+      "text": "Those with an epsilon4 allele exhibited better performance than children without an epsilon4 allele on a test of constructional skill, but the groups did not differ on any other neuropsychological tests.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:8": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:8",
+      "doc_id": 24906548,
+      "sentence_id": 8,
+      "text": "Children with and without an epsilon4 allele also did not differ on measures of post-concussive symptoms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:3": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:3",
+      "doc_id": 6309659,
+      "sentence_id": 3,
+      "text": "DESIGN AND SETTING The Rotterdam Study, a population-based prospective cohort study conducted in the Netherlands.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:4": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:4",
+      "doc_id": 6309659,
+      "sentence_id": 4,
+      "text": "PARTICIPANTS A total of 3601 women aged 55 years or older who did not have dementia at baseline (1990-1993) and had information on age at menarche, age at menopause, and type of menopause.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27076725:4": {
+      "node_id": "scifact_v1_2dad77882e:S:27076725:4",
+      "doc_id": 27076725,
+      "sentence_id": 4,
+      "text": "In 1996 to 1997, military medical records were abstracted to document the occurrence and details of closed head injury.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27076725/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:6": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:6",
+      "doc_id": 6309659,
+      "sentence_id": 6,
+      "text": "MAIN OUTCOME MEASURES Incidence of dementia, based on Diagnostic and Statistical Manual of Mental Disorders, Revised Third Edition criteria, and AD, based on National Institute of Neurological Disorders and Stroke/Alzheimer's Disease and Related Disorders Association criteria, compared by quartiles of reproductive period among women with natural menopause.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:7": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:7",
+      "doc_id": 6309659,
+      "sentence_id": 7,
+      "text": "RESULTS During 21 046 person-years of follow-up (median follow-up, 6.3 years), 199 women developed dementia, including 159 who developed AD.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:8": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:8",
+      "doc_id": 6309659,
+      "sentence_id": 8,
+      "text": "After adjusting for age, dementia was not clearly associated with length of reproductive period.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6309659:9": {
+      "node_id": "scifact_v1_2dad77882e:S:6309659:9",
+      "doc_id": 6309659,
+      "sentence_id": 9,
+      "text": "However, after adjusting for multiple covariates, women with natural menopause and more reproductive years had an increased risk of dementia (adjusted rate ratio [RR] for women with >39 reproductive years [highest quartile] compared with <34 reproductive years [lowest quartile], 1.78; 95% confidence interval [CI], 1.12-2.84).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12443371:3": {
+      "node_id": "scifact_v1_2dad77882e:S:12443371:3",
+      "doc_id": 12443371,
+      "sentence_id": 3,
+      "text": "SETTING University athletic facilities.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24906548:9": {
+      "node_id": "scifact_v1_2dad77882e:S:24906548:9",
+      "doc_id": 24906548,
+      "sentence_id": 9,
+      "text": "Overall, the findings suggest that the APOE epsilon4 allele is not consistently related to the outcomes of mild TBI in children.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "51386222:6": {
+      "node_id": "scifact_v1_2dad77882e:S:51386222:6",
+      "doc_id": 51386222,
+      "sentence_id": 6,
+      "text": "The influence of age and sex on the OR for each genotype was assessed using logistic regression procedures.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "51386222:7": {
+      "node_id": "scifact_v1_2dad77882e:S:51386222:7",
+      "doc_id": 51386222,
+      "sentence_id": 7,
+      "text": "Results.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "6947286:0": {
+      "node_id": "scifact_v1_2dad77882e:S:6947286:0",
+      "doc_id": 6947286,
+      "sentence_id": 0,
+      "text": "Recent biological studies indicate the importance of anterior-pharynx defective-1 (APH-1) proteins in Alzheimer's disease (AD) pathogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "4709641/f2": {
+      "doc_id": 4709641,
+      "statement": "Human iPSC-derived neurons expressing ApoE4 displayed GABAergic neuron degeneration.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ApoE4 expression in human iPSC-derived neurons",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "ApoE4-expressing neurons"
+          }
+        ]
+      },
+      "object": {
+        "text": "GABAergic neuron degeneration",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_705a7f8765f76c530ef555c4",
+        "entity_4670cf593b6bebdaf342db30",
+        "entity_d1a1c11f9ce6e698d38cbc3a",
+        "entity_638f03f6944c911ac4bbdd08"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4709641:1"
+      ]
+    },
+    "12443371/f3": {
+      "doc_id": 12443371,
+      "statement": "The authors suggest that college athletes carrying all three APOE rare alleles assessed in this study may be at greater risk of concussion than noncarriers.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "carrying all three APOE rare alleles assessed in this study",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "allele carriage",
+            "state_text": "carrying the rare allele"
+          },
+          {
+            "operation": null,
+            "aspect": "allele carriage",
+            "state_text": "carrying the rare allele"
+          },
+          {
+            "operation": null,
+            "aspect": "allele carriage",
+            "state_text": "carrying the minor allele"
+          }
+        ]
+      },
+      "object": {
+        "text": "risk of concussion",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_5600beefc042ddbf453f6a5d",
+        "entity_ab7a5c0e139515490871b45f",
+        "entity_0c5510133badf827ff152222",
+        "entity_dfd5a0489f6986e2f097a32c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12443371:5",
+        "12443371:0",
+        "12443371:9",
+        "12443371:7",
+        "12443371:2",
+        "12443371:4"
+      ]
+    },
+    "18852643/f2": {
+      "doc_id": 18852643,
+      "statement": "In humans, the apoE locus is on chromosome 19; apoE is coded by three alleles (e2, e3, e4), determining six apoE genotypes and plasma phenotypes.",
+      "relation_category": "LOCATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "the apoE locus",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "chromosome 19",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B7",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_81c9ed0c7d226ad10989b561",
+        "entity_a5c8ce92858591ba4c08081f",
+        "entity_c123fb3bcb3af7f696a7c1eb",
+        "entity_7b629c104dd15225cd72a653"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "18852643:0"
+      ]
+    },
+    "20937018/f7": {
+      "doc_id": 20937018,
+      "statement": "A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer disease is suggested.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "apolipoprotein E-E4 isoform",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "pathogenesis of late-onset familial Alzheimer disease",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B10",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_903de5cdd4f8e127737d3f79",
+        "entity_dd06d6aa58c072eb7bd71be5",
+        "entity_3222ee7ec8cbc5ce3a8d925e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "20937018:8"
+      ]
+    },
+    "24906548/f1": {
+      "doc_id": 24906548,
+      "statement": "The epsilon4 allele of the apolipoprotein E (APOE) gene has been linked to negative outcomes among adults with TBI across the spectrum of severity.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "epsilon4 allele of the apolipoprotein E (APOE) gene",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "negative outcomes",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B15",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_d75dc76056f30f995fd108c1",
+        "entity_80aa19b23bc5ef72be2e6a92",
+        "entity_e93f19743febf4cd897c8e69"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "24906548:0"
+      ]
+    },
+    "27076725/f6": {
+      "doc_id": 27076725,
+      "statement": "Stratification by APOE epsilon4 allele number showed a nonsignificant trend toward a stronger association between head injury and AD in men with more epsilon4 alleles.",
+      "relation_category": "INTERACTION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "higher number of APOE epsilon4 alleles",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "allele number",
+            "state_text": "more epsilon4 alleles"
+          }
+        ]
+      },
+      "object": {
+        "text": "the association between head injury and AD",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B18",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_61b05ad8eb84b9451d6ce641",
+        "entity_223e7369d1d7e8d9dd292bb1",
+        "entity_369cf367d9d378932a06bd05",
+        "entity_8fcd3d21cf1e03b1f2a25c1b",
+        "entity_b71aa55deecedc9afd28b6a5"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "27076725:11",
+        "27076725:2",
+        "27076725:3",
+        "27076725:1",
+        "27076725:4",
+        "27076725:5"
+      ]
+    },
+    "51386222/f9": {
+      "doc_id": 51386222,
+      "statement": "The authors concluded that the APOE∈4 allele represents a major risk factor for AD in all ethnic groups studied—Caucasian, African American, Hispanic, and Japanese—across ages 40 to 90 years and in both men and women.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "APOE∈4 allele",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "AD",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_c4cb7cf1a473c6d2ecfd5965",
+        "entity_7b4d2bdaaecce68752022b52"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "51386222:10"
+      ]
+    }
+  },
+  "entities": {
+    "entity_705a7f8765f76c530ef555c4": {
+      "name": "induced pluripotent stem cells",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_4670cf593b6bebdaf342db30": {
+      "name": "GABAergic neuron degeneration",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_d1a1c11f9ce6e698d38cbc3a": {
+      "name": "human neurons",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_638f03f6944c911ac4bbdd08": {
+      "name": "apolipoprotein E4",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_5600beefc042ddbf453f6a5d": {
+      "name": "concussion",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_ab7a5c0e139515490871b45f": {
+      "name": "E2, C/T Arg158Cys",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_0c5510133badf827ff152222": {
+      "name": "E4, T/C Cys112Arg",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_dfd5a0489f6986e2f097a32c": {
+      "name": "promoter, g-219t",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_81c9ed0c7d226ad10989b561": {
+      "name": "apoE locus",
+      "type": "GENE",
+      "taxon": "Homo sapiens"
+    },
+    "entity_a5c8ce92858591ba4c08081f": {
+      "name": "apolipoprotein E",
+      "type": "PROTEIN",
+      "taxon": "Homo sapiens"
+    },
+    "entity_c123fb3bcb3af7f696a7c1eb": {
+      "name": "humans",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_7b629c104dd15225cd72a653": {
+      "name": "chromosome 19",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": "Homo sapiens"
+    },
+    "entity_903de5cdd4f8e127737d3f79": {
+      "name": "pathogenesis of late-onset familial Alzheimer disease",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_dd06d6aa58c072eb7bd71be5": {
+      "name": "apolipoprotein E-E4 isoform",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_3222ee7ec8cbc5ce3a8d925e": {
+      "name": "late-onset familial Alzheimer disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_d75dc76056f30f995fd108c1": {
+      "name": "negative outcomes",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_80aa19b23bc5ef72be2e6a92": {
+      "name": "traumatic brain injury",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_e93f19743febf4cd897c8e69": {
+      "name": "epsilon4 allele of the apolipoprotein E (APOE) gene",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_61b05ad8eb84b9451d6ce641": {
+      "name": "APOE epsilon4",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_223e7369d1d7e8d9dd292bb1": {
+      "name": "head injury",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_369cf367d9d378932a06bd05": {
+      "name": "dementia",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_8fcd3d21cf1e03b1f2a25c1b": {
+      "name": "AD",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_b71aa55deecedc9afd28b6a5": {
+      "name": "men who were World War II Navy and Marine veterans",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_c4cb7cf1a473c6d2ecfd5965": {
+      "name": "APOE∈4",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_7b4d2bdaaecce68752022b52": {
+      "name": "Alzheimer disease",
+      "type": "DISEASE",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 4709641,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "human neurons"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "human neurons",
+              "induced pluripotent stem cells"
+            ],
+            "text": "human neurons derived from induced pluripotent stem cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B5": {
+      "doc_id": 12443371,
+      "value": {
+        "methods": [
+          {
+            "text": "Written concussion history questionnaire and saliva samples for genotyping"
+          }
+        ],
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "One hundred ninety-six male football (n = 163) and female soccer (n = 33) college athletes volunteered."
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B7": {
+      "doc_id": 18852643,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "humans"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "humans"
+          }
+        ]
+      }
+    },
+    "B10": {
+      "doc_id": 20937018,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "late-onset familial Alzheimer disease"
+            ],
+            "text": "late-onset familial Alzheimer disease"
+          }
+        ]
+      }
+    },
+    "B15": {
+      "doc_id": 24906548,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "traumatic brain injury"
+            ],
+            "text": "traumatic brain injury (TBI) across the spectrum of severity"
+          }
+        ],
+        "population": [
+          {
+            "kind": "AGE",
+            "text": "adults"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B18": {
+      "doc_id": 27076725,
+      "value": {
+        "methods": [
+          {
+            "text": "military medical records were abstracted to document the occurrence and details of closed head injury"
+          },
+          {
+            "entity_names": [
+              "AD",
+              "dementia"
+            ],
+            "text": "evaluated for dementia and AD using a multistage procedure"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "men who were World War II Navy and Marine veterans"
+            ],
+            "kind": "SEX",
+            "text": "men"
+          },
+          {
+            "entity_names": [
+              "men who were World War II Navy and Marine veterans"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "World War II Navy and Marine veterans"
+          },
+          {
+            "entity_names": [
+              "head injury"
+            ],
+            "kind": "INCLUSION",
+            "text": "hospitalized during their military service with a diagnosis of either a nonpenetrating head injury or another unrelated condition"
+          },
+          {
+            "entity_names": [
+              "APOE epsilon4"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "men with more epsilon4 alleles"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "AGE_OR_STAGE",
+            "text": "early adult head injury"
+          },
+          {
+            "kind": "OUTCOME_WINDOW",
+            "text": "late life"
+          }
+        ]
+      }
+    },
+    "B25": {
+      "doc_id": 51386222,
+      "value": {
+        "population": [
+          {
+            "kind": "ETHNICITY",
+            "text": "all ethnic groups studied"
+          },
+          {
+            "kind": "AGE",
+            "text": "across all ages between 40 and 90 years"
+          },
+          {
+            "kind": "SEX",
+            "text": "in both men and women"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 4709641,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 12443371,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_text": "noncarriers"
+      }
+    },
+    "C3": {
+      "doc_id": 18852643,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 20937018,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 24906548,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 27076725,
+      "value": {
+        "kind": "DOSE_OR_LEVEL_CONTRAST",
+        "reference_entity_names": [
+          "APOE epsilon4"
+        ],
+        "reference_text": "men with fewer APOE epsilon4 alleles"
+      }
+    },
+    "C12": {
+      "doc_id": 51386222,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

@@ -1,0 +1,1833 @@
+{
+  "claim": "There is an inverse relationship between hip fractures and statin use.",
+  "papers": [
+    {
+      "doc_id": 4687948,
+      "title": "HMG-CoA reductase inhibitors and the risk of hip fractures in elderly patients.",
+      "rank": 1
+    },
+    {
+      "doc_id": 1522336,
+      "title": "In vitro Anti-Tumor Effects of Statins on Head and Neck Squamous Cell Carcinoma: A Systematic Review",
+      "rank": 2
+    },
+    {
+      "doc_id": 16812091,
+      "title": "Clinical use of bone densitometry: scientific review.",
+      "rank": 3
+    },
+    {
+      "doc_id": 5691302,
+      "title": "Antidepressant use and risk of adverse outcomes in older people: population based cohort study",
+      "rank": 4
+    },
+    {
+      "doc_id": 5824985,
+      "title": "Bariatric Surgery in the United Kingdom: A Cohort Study of Weight Loss and Clinical Outcomes in Routine Clinical Care.",
+      "rank": 5
+    },
+    {
+      "doc_id": 4462079,
+      "title": "Estimation of optimal serum concentrations of 25-hydroxyvitamin D for multiple health outcomes.",
+      "rank": 6
+    },
+    {
+      "doc_id": 24724242,
+      "title": "Evaluation of cortical bone by peripheral quantitative computed tomography in renal transplant recipients.",
+      "rank": 7
+    },
+    {
+      "doc_id": 17482507,
+      "title": "Systematic review of role of bisphosphonates on skeletal morbidity in metastatic cancer.",
+      "rank": 8
+    },
+    {
+      "doc_id": 10430148,
+      "title": "Comparison of pioglitazone vs glimepiride on progression of coronary atherosclerosis in patients with type 2 diabetes: the PERISCOPE randomized controlled trial.",
+      "rank": 9
+    },
+    {
+      "doc_id": 3758260,
+      "title": "Parathyroid Hormone Directs Bone Marrow Mesenchymal Cell Fate.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "4687948:7": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:7",
+      "doc_id": 4687948,
+      "sentence_id": 7,
+      "text": "RESULTS Use of statins in either the prior 180 days (adjusted OR, 0.50; 95% confidence interval [CI], 0.33-0.76) or prior 3 years (adjusted OR, 0.57; 95% CI, 0.40-0.82) was associated with a significant reduction in the risk of hip fracture, even after controlling for variables such as race, insurance status, psychoactive medications, estrogen and thiazide use, ischemic heart disease, cancer, and diabetes mellitus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:8": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:8",
+      "doc_id": 4687948,
+      "sentence_id": 8,
+      "text": "No significant relationship was observed between use of nonstatin lipid-lowering agents and hip fracture risk.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:9": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:9",
+      "doc_id": 4687948,
+      "sentence_id": 9,
+      "text": "Clear relationships were observed between the degree of reduction in hip fracture risk and the extent of statin use; there was no evidence of such relationships with nonstatin lipid-lowering agents.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4687948/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:10": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:10",
+      "doc_id": 4687948,
+      "sentence_id": 10,
+      "text": "After adjusting for extent of statin use in the prior 3 years, current use (on the index date) was associated with a 71% reduction in risk (adjusted OR, 0.29; 95% CI, 0.10-0.81).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:11": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:11",
+      "doc_id": 4687948,
+      "sentence_id": 11,
+      "text": "The relationship between statin use and hip fracture risk persisted after controlling for variables such as the number of medications, the Charlson comorbidity index score, and hospitalization or nursing home stay in the last 180 days, as well as after excluding patients who were in a nursing home prior to their index date or who died in the year after their index date.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1522336:5": {
+      "node_id": "scifact_v1_2dad77882e:S:1522336:5",
+      "doc_id": 1522336,
+      "sentence_id": 5,
+      "text": "These studies demonstrated that statins had a significant effect on head and neck squamous cell carcinoma cell lines and influenced cell viability, cell cycle, cell death, and protein expression levels involved in pathways of carcinogenesis, which corroborates with the potential in vitro anti-tumor effects.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1522336/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1522336:6": {
+      "node_id": "scifact_v1_2dad77882e:S:1522336:6",
+      "doc_id": 1522336,
+      "sentence_id": 6,
+      "text": "It provides highlights about the biological mechanisms of statins used alone or associated with traditional therapy for cancer.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1522336:7": {
+      "node_id": "scifact_v1_2dad77882e:S:1522336:7",
+      "doc_id": 1522336,
+      "sentence_id": 7,
+      "text": "CONCLUSIONS Though there are few studies on the topic, currently available evidence suggests that statins shows that preclinical experiments supports the potentiality of statin as an adjuvant agent in chemotherapy and/or radiotherapy approaches routinely used in the management of HNSCC and should undergo further clinical assessment.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1522336/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:6": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:6",
+      "doc_id": 16812091,
+      "sentence_id": 6,
+      "text": "STUDY SELECTION AND DATA EXTRACTION When available, meta-analyses and systematic reviews are emphasized in the review.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:7": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:7",
+      "doc_id": 16812091,
+      "sentence_id": 7,
+      "text": "DATA SYNTHESIS Bone mineral density (BMD) predicts fracture and can be used in combination with age to estimate absolute risk of fractures in postmenopausal white women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:8": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:8",
+      "doc_id": 16812091,
+      "sentence_id": 8,
+      "text": "Hip BMD predicts hip fracture more strongly than other measurements of BMD.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "16812091/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:9": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:9",
+      "doc_id": 16812091,
+      "sentence_id": 9,
+      "text": "There are insufficient data to translate BMD results into risk of fracture for men and nonwhite women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:10": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:10",
+      "doc_id": 16812091,
+      "sentence_id": 10,
+      "text": "The benefits of treatments to prevent fractures depend on BMD: women with osteoporosis have a greater risk of fractures and greater benefit from treatments than women without osteoporosis.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:8": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:8",
+      "doc_id": 5691302,
+      "sentence_id": 8,
+      "text": "The associations with the adverse outcomes differed significantly between the antidepressant classes for seven outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:9",
+      "doc_id": 5691302,
+      "sentence_id": 9,
+      "text": "Selective serotonin reuptake inhibitors were associated with the highest adjusted hazard ratios for falls (1.66, 95% confidence interval 1.58 to 1.73) and hyponatraemia (1.52, 1.33 to 1.75) compared with when antidepressants were not being used.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:10": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:10",
+      "doc_id": 5691302,
+      "sentence_id": 10,
+      "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:11": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:11",
+      "doc_id": 5691302,
+      "sentence_id": 11,
+      "text": "Tricyclic antidepressants did not have the highest hazard ratio for any of the outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:12": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:12",
+      "doc_id": 5691302,
+      "sentence_id": 12,
+      "text": "Significantly different associations also existed between the individual drugs for the same seven outcomes; trazodone (tricyclic antidepressant), mirtazapine, and venlafaxine (both in the group of other antidepressants) were associated with the highest rates for some of these outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:9",
+      "doc_id": 5824985,
+      "sentence_id": 9,
+      "text": "Protective hazard ratios (HRs) were detected for bariatric surgery for incident T2DM, 0.68 (95% CI 0.55-0.83); hypertension, 0.35 (95% CI 0.27-0.45); angina, 0.59 (95% CI 0.40-0.87);MI, 0.28 (95% CI 0.10-0.74); and obstructive sleep apnoea, 0.55 (95% CI 0.40-0.87).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:10": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:10",
+      "doc_id": 5824985,
+      "sentence_id": 10,
+      "text": "Strong associations were found between bariatric surgery and the resolution of T2DM, with a HR of 9.29 (95% CI 6.84-12.62), and between bariatric surgery and the resolution of hypertension, with a HR of 5.64 (95% CI 2.65-11.99).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:11": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:11",
+      "doc_id": 5824985,
+      "sentence_id": 11,
+      "text": "No association was detected between bariatric surgery and fractures, cancer, or stroke.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5824985/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:12": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:12",
+      "doc_id": 5824985,
+      "sentence_id": 12,
+      "text": "Effect estimates for mortality found no protective association with bariatric surgery overall, with a HR of 0.97 (95% CI 0.66-1.43).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:13": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:13",
+      "doc_id": 5824985,
+      "sentence_id": 13,
+      "text": "The data used were recorded for the management of patients in primary care and may be subject to inaccuracy, which would tend to lead to underestimates of true relative effect sizes.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4462079:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4462079:1",
+      "doc_id": 4462079,
+      "sentence_id": 1,
+      "text": "However, optimal serum concentrations of 25-hydroxyvitamin D [25(OH)D] have not been defined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4462079:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4462079:2",
+      "doc_id": 4462079,
+      "sentence_id": 2,
+      "text": "This review summarizes evidence from studies that evaluated thresholds for serum 25(OH)D concentrations in relation to bone mineral density (BMD), lower-extremity function, dental health, and risk of falls, fractures, and colorectal cancer.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4462079/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4462079:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4462079:3",
+      "doc_id": 4462079,
+      "sentence_id": 3,
+      "text": "For all endpoints, the most advantageous serum concentrations of 25(OH)D begin at 75 nmol/L (30 ng/mL), and the best are between 90 and 100 nmol/L (36-40 ng/mL).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4462079/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4462079:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4462079:4",
+      "doc_id": 4462079,
+      "sentence_id": 4,
+      "text": "In most persons, these concentrations could not be reached with the currently recommended intakes of 200 and 600 IU vitamin D/d for younger and older adults, respectively.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4462079:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4462079:5",
+      "doc_id": 4462079,
+      "sentence_id": 5,
+      "text": "A comparison of vitamin D intakes with achieved serum concentrations of 25(OH)D for the purpose of estimating optimal intakes led us to suggest that, for bone health in younger adults and all studied outcomes in older adults, an increase in the currently recommended intake of vitamin D is warranted.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24724242:8": {
+      "node_id": "scifact_v1_2dad77882e:S:24724242:8",
+      "doc_id": 24724242,
+      "sentence_id": 8,
+      "text": "Male patients also had a decrease in cThK (2.54 vs 3.30 mm; P = .0001) and an increase in endosteal perimeter (31.2 vs 26.4 mm; P < .0001).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24724242:9": {
+      "node_id": "scifact_v1_2dad77882e:S:24724242:9",
+      "doc_id": 24724242,
+      "sentence_id": 9,
+      "text": "Total time on dialysis prior to renal graft correlated negatively with cortical thickness (r = .62; P < .01).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24724242:10": {
+      "node_id": "scifact_v1_2dad77882e:S:24724242:10",
+      "doc_id": 24724242,
+      "sentence_id": 10,
+      "text": "CONCLUSIONS Our results suggest that a marked thinning of cortical bone may explain the increased incidence of peripheral fractures among renal transplant patients.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "17482507:4": {
+      "node_id": "scifact_v1_2dad77882e:S:17482507:4",
+      "doc_id": 17482507,
+      "sentence_id": 4,
+      "text": "All trials measured at least one outcome of skeletal morbidity.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17482507:5": {
+      "node_id": "scifact_v1_2dad77882e:S:17482507:5",
+      "doc_id": 17482507,
+      "sentence_id": 5,
+      "text": "RESULTS 95 articles were identified; 30 studies fulfilled inclusion criteria.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17482507:6": {
+      "node_id": "scifact_v1_2dad77882e:S:17482507:6",
+      "doc_id": 17482507,
+      "sentence_id": 6,
+      "text": "In studies that lasted > or = 6 months, compared with placebo bisphosphonates significantly reduced the odds ratio for fractures (vertebral 0.69, 95% confidence interval 0.57 to 0.84, P < 0.0001; non-vertebral 0.65, 0.54 to 0.79, P < 0.0001; combined 0.65, 0.55 to 0.78, P < 0.0001), radiotherapy (0.67, 0.57 to 0.79, P < 0.0001), and hypercalcaemia (0.54, 0.36 to 0.81, P = 0.003) but not for orthopaedic surgery (0.70, 0.46 to 1.05, P = 0.086) or spinal cord compression (0.71, 0.47 to 1.08, P = 0.113).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17482507/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17482507:7": {
+      "node_id": "scifact_v1_2dad77882e:S:17482507:7",
+      "doc_id": 17482507,
+      "sentence_id": 7,
+      "text": "The reduction in orthopaedic surgery was significant in studies that lasted over a year (0.59, 0.39 to 0.88, P = 0.009).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17482507:8": {
+      "node_id": "scifact_v1_2dad77882e:S:17482507:8",
+      "doc_id": 17482507,
+      "sentence_id": 8,
+      "text": "Use of bisphosphonates significantly increased time to first skeletal related event but did not increase survival.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10430148:10": {
+      "node_id": "scifact_v1_2dad77882e:S:10430148:10",
+      "doc_id": 10430148,
+      "sentence_id": 10,
+      "text": "In the pioglitazone group, compared with glimepiride, high-density lipoprotein levels increased 5.7 mg/dL (95% CI, 4.4 to 7.0 mg/dL; 16.0%) vs 0.9 mg/dL (95% CI, -0.3 to 2.1 mg/dL; 4.1%), and median triglyceride levels decreased 16.3 mg/dL (95% CI, -27.7 to -11.0 mg/dL; 15.3%) vs an increase of 3.3 mg/dL (95% CI, -10.7 to 11.7 mg/dL; 0.6%) (P < .001 for both comparisons).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10430148:11": {
+      "node_id": "scifact_v1_2dad77882e:S:10430148:11",
+      "doc_id": 10430148,
+      "sentence_id": 11,
+      "text": "Median fasting insulin levels decreased with pioglitazone and increased with glimepiride (P < .001).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10430148:12": {
+      "node_id": "scifact_v1_2dad77882e:S:10430148:12",
+      "doc_id": 10430148,
+      "sentence_id": 12,
+      "text": "Hypoglycemia was more common in the glimepiride group and edema, fractures, and decreased hemoglobin levels occurred more frequently in the pioglitazone group.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "10430148:13": {
+      "node_id": "scifact_v1_2dad77882e:S:10430148:13",
+      "doc_id": 10430148,
+      "sentence_id": 13,
+      "text": "CONCLUSION In patients with type 2 diabetes and coronary artery disease, treatment with pioglitazone resulted in a significantly lower rate of progression of coronary atherosclerosis compared with glimepiride.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10430148:14": {
+      "node_id": "scifact_v1_2dad77882e:S:10430148:14",
+      "doc_id": 10430148,
+      "sentence_id": 14,
+      "text": "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00225277.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3758260:0": {
+      "node_id": "scifact_v1_2dad77882e:S:3758260:0",
+      "doc_id": 3758260,
+      "sentence_id": 0,
+      "text": "Intermittent PTH administration builds bone mass and prevents fractures, but its mechanism of action is unclear.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3758260:1": {
+      "node_id": "scifact_v1_2dad77882e:S:3758260:1",
+      "doc_id": 3758260,
+      "sentence_id": 1,
+      "text": "We genetically deleted the PTH/PTHrP receptor (PTH1R) in mesenchymal stem cells using Prx1Cre and found low bone formation, increased bone resorption, and high bone marrow adipose tissue (BMAT).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3758260:2": {
+      "node_id": "scifact_v1_2dad77882e:S:3758260:2",
+      "doc_id": 3758260,
+      "sentence_id": 2,
+      "text": "Bone marrow adipocytes traced to Prx1 and expressed classic adipogenic markers and high receptor activator of nuclear factor kappa B ligand (Rankl) expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:6",
+      "doc_id": 4687948,
+      "sentence_id": 6,
+      "text": "MAIN OUTCOME MEASURE Adjusted odds ratio (OR) of hip fracture by statin use in the 180 days and 3 years prior to the index date (the earliest date of admission for surgery), adjusted for demographic and clinical characteristics and health care utilization.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:12": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:12",
+      "doc_id": 4687948,
+      "sentence_id": 12,
+      "text": "Use of nonstatin lipid-lowering agents was not observed to be associated with reduction in hip fracture risk in any of these alternative models or analyses.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:13": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:13",
+      "doc_id": 4687948,
+      "sentence_id": 13,
+      "text": "CONCLUSIONS These findings support an association between statin use by elderly patients and reduction in the risk of hip fracture.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:14": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:14",
+      "doc_id": 4687948,
+      "sentence_id": 14,
+      "text": "Controlled trials are needed to exclude the possibility of unmeasured confounders.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:15": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:15",
+      "doc_id": 4687948,
+      "sentence_id": 15,
+      "text": "JAMA.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:0",
+      "doc_id": 4687948,
+      "sentence_id": 0,
+      "text": "CONTEXT Recent animal studies have found that 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) lipid-lowering drugs (statins) substantially increase bone formation, but whether statin use in humans results in clinically meaningful bone formation or a reduction in the risk of osteoporotic fractures is not known.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:1",
+      "doc_id": 4687948,
+      "sentence_id": 1,
+      "text": "OBJECTIVE To determine whether the use of statins is associated with reduced hip fracture risk.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:2",
+      "doc_id": 4687948,
+      "sentence_id": 2,
+      "text": "DESIGN Case-control study.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4687948/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:3",
+      "doc_id": 4687948,
+      "sentence_id": 3,
+      "text": "SETTING AND PATIENTS A total of 6110 New Jersey residents aged 65 years or older and enrolled in Medicare and either Medicaid or the Pharmacy Assistance for the Aged and Disabled program.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4687948/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:2": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:2",
+      "doc_id": 16812091,
+      "sentence_id": 2,
+      "text": "Bone mineral densitometry has become more widely available and commonly used in practice.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:3": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:3",
+      "doc_id": 16812091,
+      "sentence_id": 3,
+      "text": "OBJECTIVE To review evidence about the value of various clinical applications of bone densitometry.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:4": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:4",
+      "doc_id": 16812091,
+      "sentence_id": 4,
+      "text": "DATA SOURCES A MEDLINE search was performed to update previous meta-analyses of the relationship between various measurements of bone density and risk of vertebral and hip fracture.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:5": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:5",
+      "doc_id": 16812091,
+      "sentence_id": 5,
+      "text": "We used data from the prospective Study of Osteoporotic Fractures to estimate risk of fracture from bone density and age in postmenopausal women.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1522336:0": {
+      "node_id": "scifact_v1_2dad77882e:S:1522336:0",
+      "doc_id": 1522336,
+      "sentence_id": 0,
+      "text": "BACKGROUND Statins are commonly used against arteriosclerotic disease, but recent retrospective analyses have suggested that statins also prevent cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "1522336:1": {
+      "node_id": "scifact_v1_2dad77882e:S:1522336:1",
+      "doc_id": 1522336,
+      "sentence_id": 1,
+      "text": "The aim of this systematic review is to verify the vitro anti-tumor effects of statins on head and neck squamous cell carcinoma.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1522336:2": {
+      "node_id": "scifact_v1_2dad77882e:S:1522336:2",
+      "doc_id": 1522336,
+      "sentence_id": 2,
+      "text": "METHODS Studies were gathered by searching Cochrane, MEDLINE, EMBASE, LILACS, and PubMed, up until May 9, 2015, with no time or language restrictions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:11": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:11",
+      "doc_id": 16812091,
+      "sentence_id": 11,
+      "text": "CONCLUSIONS Guidelines based on systematic reviews and a cost-effectiveness analysis have suggested that it is worthwhile to measure BMD in white women older than 65 years and perhaps to use risk factors to select younger postmenopausal women for densitometry.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16812091:12": {
+      "node_id": "scifact_v1_2dad77882e:S:16812091:12",
+      "doc_id": 16812091,
+      "sentence_id": 12,
+      "text": "Other potential clinical applications of BMD that have not yet been adequately studied include screening men or nonwhite women, monitoring BMD in patients receiving treatment, and using BMD to identify patients who should be evaluated for secondary causes of osteoporosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1522336:4": {
+      "node_id": "scifact_v1_2dad77882e:S:1522336:4",
+      "doc_id": 1522336,
+      "sentence_id": 4,
+      "text": "RESULTS Of 153 identified papers, 14 studies met the inclusion criteria.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24724242:0": {
+      "node_id": "scifact_v1_2dad77882e:S:24724242:0",
+      "doc_id": 24724242,
+      "sentence_id": 0,
+      "text": "BACKGROUND The absolute risk of fractures in renal transplant patients is 3 times that of matched controls.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "24724242/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24724242:1": {
+      "node_id": "scifact_v1_2dad77882e:S:24724242:1",
+      "doc_id": 24724242,
+      "sentence_id": 1,
+      "text": "Most of the symptomatic fractures are peripheral, suggesting a greater compromise of cortical bone.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "24724242/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24724242:2": {
+      "node_id": "scifact_v1_2dad77882e:S:24724242:2",
+      "doc_id": 24724242,
+      "sentence_id": 2,
+      "text": "Peripheral quantitative computed tomography (pQCT) is a new imaging technique that allows separate noninvasive evaluations of cortical and trabecular bones.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24724242:3": {
+      "node_id": "scifact_v1_2dad77882e:S:24724242:3",
+      "doc_id": 24724242,
+      "sentence_id": 3,
+      "text": "We investigated cortical bone by pQCT in 12 renal transplant patients (seven men and five women) for comparison with 27 normal controls.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1522336:3": {
+      "node_id": "scifact_v1_2dad77882e:S:1522336:3",
+      "doc_id": 1522336,
+      "sentence_id": 3,
+      "text": "Only in vitro studies that discuss the effect of statins on head and neck carcinoma were selected.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1522336/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:6",
+      "doc_id": 5691302,
+      "sentence_id": 6,
+      "text": "RESULTS 54,038 (89.0%) patients received at least one prescription for an antidepressant during follow-up.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:7": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:7",
+      "doc_id": 5691302,
+      "sentence_id": 7,
+      "text": "A total of 1,398,359 antidepressant prescriptions were issued: 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for the group of other antidepressants.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:8": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:8",
+      "doc_id": 5824985,
+      "sentence_id": 8,
+      "text": "Slower weight loss was sustained to the end of 4 y. Gastric bypass (6.56 kg/mo) and sleeve gastrectomy (6.29 kg/mo) were associated with greater initial weight reduction than gastric banding (2.77 kg/mo).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:2",
+      "doc_id": 5691302,
+      "sentence_id": 2,
+      "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:3",
+      "doc_id": 5691302,
+      "sentence_id": 3,
+      "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:4",
+      "doc_id": 5691302,
+      "sentence_id": 4,
+      "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:5",
+      "doc_id": 5691302,
+      "sentence_id": 5,
+      "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:13": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:13",
+      "doc_id": 5691302,
+      "sentence_id": 13,
+      "text": "Absolute risks over 1 year for all cause mortality were 7.04% for patients while not taking antidepressants, 8.12% for those taking tricyclic antidepressants, 10.61% for selective serotonin reuptake inhibitors, and 11.43% for other antidepressants.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:14": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:14",
+      "doc_id": 5691302,
+      "sentence_id": 14,
+      "text": "CONCLUSIONS Selective serotonin reuptake inhibitors and drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:0",
+      "doc_id": 5691302,
+      "sentence_id": 0,
+      "text": "OBJECTIVES To investigate the association between antidepressant treatment and risk of several potential adverse outcomes in older people with depression and to examine risks by class of antidepressant, duration of use, and dose.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5691302:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5691302:1",
+      "doc_id": 5691302,
+      "sentence_id": 1,
+      "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5691302/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10430148:7": {
+      "node_id": "scifact_v1_2dad77882e:S:10430148:7",
+      "doc_id": 10430148,
+      "sentence_id": 7,
+      "text": "RESULTS Least squares mean PAV increased 0.73% (95% CI, 0.33% to 1.12%) with glimepiride and decreased 0.16% (95% CI, -0.57% to 0.25%) with pioglitazone(P = .002).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10430148:8": {
+      "node_id": "scifact_v1_2dad77882e:S:10430148:8",
+      "doc_id": 10430148,
+      "sentence_id": 8,
+      "text": "An alternative analysis imputing values for noncompleters based on baseline characteristics showed an increase in PAV of 0.64% (95% CI, 0.23% to 1.05%) for glimepiride and a decrease of 0.06% (-0.47% to 0.35%) for pioglitazone (between-group P = .02).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10430148:9": {
+      "node_id": "scifact_v1_2dad77882e:S:10430148:9",
+      "doc_id": 10430148,
+      "sentence_id": 9,
+      "text": "Mean (SD) baseline HbA(1c) levels were 7.4% (1.0%) in both groups and declined during treatment an average 0.55% (95% CI, -0.68% to -0.42%) with pioglitazone and 0.36% (95% CI, -0.48% to -0.24%) with glimepiride (between-group P = .03).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3758260:3": {
+      "node_id": "scifact_v1_2dad77882e:S:3758260:3",
+      "doc_id": 3758260,
+      "sentence_id": 3,
+      "text": "RANKL levels were also elevated in bone marrow supernatant and serum, but undetectable in other adipose depots.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4462079:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4462079:0",
+      "doc_id": 4462079,
+      "sentence_id": 0,
+      "text": "Recent evidence suggests that vitamin D intakes above current recommendations may be associated with better health outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4687948:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4687948:5",
+      "doc_id": 4687948,
+      "sentence_id": 5,
+      "text": "Control patients (n=4888) were identified at a ratio of 4:1 and frequency-matched to case patients for age and sex.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "4687948/f5": {
+      "doc_id": 4687948,
+      "statement": "Clear relationships were observed between the extent of statin use and the degree of reduction in hip fracture risk.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "extent of statin use",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": "extent of use",
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "degree of reduction in hip fracture risk",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_af6d859cd10bc2799c712d46",
+        "entity_c79df16159d3352ff68705b1"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4687948:9",
+        "4687948:3",
+        "4687948:2"
+      ]
+    },
+    "1522336/f8": {
+      "doc_id": 1522336,
+      "statement": "The authors interpret the limited preclinical evidence as supporting the potential of statin as an adjuvant agent in chemotherapy and/or radiotherapy approaches for HNSCC, while emphasizing the need for further clinical assessment.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "statin",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "management of HNSCC with chemotherapy and/or radiotherapy",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_45dae9b01a0307c5dd063978",
+        "entity_bb96b19e3857e88834ef9799"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "1522336:7",
+        "1522336:3",
+        "1522336:5"
+      ]
+    },
+    "16812091/f3": {
+      "doc_id": 16812091,
+      "statement": "Hip BMD predicts hip fracture more strongly than other measurements of BMD.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "Hip BMD",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "hip fracture",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_96eef311e14da803ca1b4b9b",
+        "entity_e7338cbf665f926ca29f8f59",
+        "entity_a4487f1b029a96d800a812d0"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "16812091:8"
+      ]
+    },
+    "5691302/f9": {
+      "doc_id": 5691302,
+      "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for fracture, 1.64 (interval 1.46 to 1.84), compared with when antidepressants were not being used.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "use of drugs in the group of other antidepressants",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": "use",
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "hazard of fracture",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B10",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_34ab1d458392c744ae4f579b",
+        "entity_13d5923836104de505bd10e4",
+        "entity_1ae1462bf191cd7f760ea080",
+        "entity_7cda2c6073cb7fd3ed83a17c",
+        "entity_69713ed6b015dda25b6486ce"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5691302:5",
+        "5691302:1",
+        "5691302:10",
+        "5691302:3",
+        "5691302:2",
+        "5691302:4"
+      ]
+    },
+    "5824985/f12": {
+      "doc_id": 5824985,
+      "statement": "No association was detected between bariatric surgery and fractures in the matched cohort.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "NEGATED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "bariatric surgery",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "patients with bariatric surgery"
+          }
+        ]
+      },
+      "object": {
+        "text": "fractures",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_b392d548e11f7e3d4b5bec05",
+        "entity_f7dc0e21146a24a18be9e6fc"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5824985:11"
+      ]
+    },
+    "4462079/f5": {
+      "doc_id": 4462079,
+      "statement": "For risk of fractures, the most advantageous serum 25(OH)D concentrations begin at 75 nmol/L (30 ng/mL), and the best are between 90 and 100 nmol/L (36-40 ng/mL).",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "serum 25(OH)D concentrations",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "risk of fractures",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B14",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_821f30757f7af59d2b2e1396",
+        "entity_887a334678b97f2697f16b93"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4462079:3",
+        "4462079:2"
+      ]
+    },
+    "24724242/f2": {
+      "doc_id": 24724242,
+      "statement": "Most symptomatic fractures in renal transplant patients are peripheral.",
+      "relation_category": "LOCATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "symptomatic fractures",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "symptomatic"
+          }
+        ]
+      },
+      "object": {
+        "text": "peripheral fractures",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "peripheral location",
+            "state_text": "peripheral"
+          }
+        ]
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_e9e0663ed1e4ee444912429d",
+        "entity_821f30757f7af59d2b2e1396"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "24724242:1",
+        "24724242:0"
+      ]
+    },
+    "17482507/f1": {
+      "doc_id": 17482507,
+      "statement": "In studies lasting at least 6 months, bisphosphonates significantly reduced the odds of vertebral fractures compared with placebo.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "bisphosphonate treatment",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "vertebral fractures",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B19",
+      "comparison_ref": "C14",
+      "entity_ids": [
+        "entity_64db5bdba8a1274810d2d0c0",
+        "entity_d7b43749f097b431795c57f7",
+        "entity_11568f880aaa866a0fb4f621",
+        "entity_3f82110e058a1c2c9e639606",
+        "entity_5fa73ef9b2ce94817a09e6cb"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "17482507:6"
+      ]
+    }
+  },
+  "entities": {
+    "entity_af6d859cd10bc2799c712d46": {
+      "name": "3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) lipid-lowering drugs (statins)",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_c79df16159d3352ff68705b1": {
+      "name": "hip fracture",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_45dae9b01a0307c5dd063978": {
+      "name": "Statins",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_bb96b19e3857e88834ef9799": {
+      "name": "head and neck squamous cell carcinoma",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_96eef311e14da803ca1b4b9b": {
+      "name": "hip fracture",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_e7338cbf665f926ca29f8f59": {
+      "name": "bone mineral density",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_a4487f1b029a96d800a812d0": {
+      "name": "Hip BMD",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_34ab1d458392c744ae4f579b": {
+      "name": "depression",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_13d5923836104de505bd10e4": {
+      "name": "antidepressant treatment",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_1ae1462bf191cd7f760ea080": {
+      "name": "patients",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_7cda2c6073cb7fd3ed83a17c": {
+      "name": "fracture",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_69713ed6b015dda25b6486ce": {
+      "name": "other antidepressants",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_b392d548e11f7e3d4b5bec05": {
+      "name": "bariatric surgery",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_f7dc0e21146a24a18be9e6fc": {
+      "name": "fractures",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_821f30757f7af59d2b2e1396": {
+      "name": "fractures",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_887a334678b97f2697f16b93": {
+      "name": "25-hydroxyvitamin D",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_e9e0663ed1e4ee444912429d": {
+      "name": "renal transplant patients",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_64db5bdba8a1274810d2d0c0": {
+      "name": "placebo",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_d7b43749f097b431795c57f7": {
+      "name": "vertebral",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_11568f880aaa866a0fb4f621": {
+      "name": "bisphosphonates",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_3f82110e058a1c2c9e639606": {
+      "name": "bone metastases",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_5fa73ef9b2ce94817a09e6cb": {
+      "name": "malignant disease",
+      "type": "DISEASE",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 4687948,
+      "value": {
+        "population": [
+          {
+            "kind": "GEOGRAPHY",
+            "text": "New Jersey residents"
+          },
+          {
+            "kind": "AGE",
+            "text": "aged 65 years or older"
+          },
+          {
+            "kind": "INCLUSION",
+            "text": "enrolled in Medicare and either Medicaid or the Pharmacy Assistance for the Aged and Disabled program"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B3": {
+      "doc_id": 1522336,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "head and neck squamous cell carcinoma"
+            ],
+            "text": "HNSCC"
+          }
+        ],
+        "other": [
+          {
+            "text": "chemotherapy and/or radiotherapy approaches routinely used in the management of HNSCC"
+          }
+        ]
+      }
+    },
+    "B6": {
+      "doc_id": 16812091,
+      "value": {
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B10": {
+      "doc_id": 5691302,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "depression"
+            ],
+            "text": "a new episode of depression"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "patients"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "60,746 patients"
+          },
+          {
+            "kind": "AGE",
+            "text": "between the ages of 65 and 100 years"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "United Kingdom"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "FOLLOW_UP",
+            "text": "followed up until 31 December 2008"
+          }
+        ]
+      }
+    },
+    "B11": {
+      "doc_id": 5824985,
+      "value": {
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014"
+          },
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "3,882 obese patients without surgery"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "United Kingdom"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B14": {
+      "doc_id": 4462079,
+      "value": {}
+    },
+    "B16": {
+      "doc_id": 24724242,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "renal transplant patients"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "renal transplant patients"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B19": {
+      "doc_id": 17482507,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "bisphosphonates",
+            "route_text": "oral or intravenous"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "malignant disease",
+              "bone metastases"
+            ],
+            "text": "malignant disease and bone metastases"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "malignant disease",
+              "bone metastases"
+            ],
+            "kind": "INCLUSION",
+            "text": "patients with malignant disease and bone metastases"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "OTHER",
+            "text": "studies that lasted > or = 6 months"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 4687948,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 1522336,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 16812091,
+      "value": {
+        "kind": "OTHER",
+        "reference_entity_names": [
+          "Bone mineral density"
+        ],
+        "reference_text": "other measurements of BMD"
+      }
+    },
+    "C6": {
+      "doc_id": 5691302,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "antidepressant treatment"
+        ],
+        "reference_text": "when antidepressants were not being used"
+      }
+    },
+    "C9": {
+      "doc_id": 5824985,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_text": "propensity-score-matched obese patients without surgery"
+      }
+    },
+    "C10": {
+      "doc_id": 4462079,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 24724242,
+      "value": {}
+    },
+    "C14": {
+      "doc_id": 17482507,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "placebo"
+        ],
+        "reference_text": "placebo"
+      }
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

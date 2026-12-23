@@ -1,0 +1,56 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 910,
+  "model_review": {
+    "claim_id": 910,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句5及其必要上下文：f2明确记录膜片钳结果，即伤害感受器特异性PKG-I敲除小鼠中，伤害感受器与投射至导水管周围灰质（PAG）的脊髓神经元之间突触的活动诱导LTP完全消失，并保留了敲除局限于突触前末梢的条件；f3同时保留基础突触传递不受影响的对照结果。f9进一步保留PKG-I对该LTP表达具有必要作用的作者结论。因此，尽管证据与训练主张的“没有很大影响”相反，相关科学证据仍被完整且准确地提取。",
+    "finding_refs": [
+      {
+        "doc_id": 11254556,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 11254556,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 11254556,
+        "finding_id": "f9"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "SNS-PKG-I(-/-)小鼠的PKG-I缺失特异发生于脊髓伤害感受器突触前末梢，而非突触后神经元或其他部位。",
+      "膜片钳记录显示，伤害感受器与脊髓-PAG投射神经元之间已鉴定突触的活动诱导LTP在敲除小鼠中完全消失。",
+      "同一敲除条件下基础突触传递不受影响。",
+      "作者认为突触前伤害感受器末梢的PKG-I对脊髓-PAG投射神经元突触LTP的表达具有必要作用。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 11254556,
+      "gold_groups": [
+        [
+          5
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f2",
+        "f3"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 6494,
+    "completion_tokens": 461,
+    "total_tokens": 6955
+  },
+  "api_seconds": 6.954,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

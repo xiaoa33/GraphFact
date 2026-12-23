@@ -1,0 +1,1092 @@
+{
+  "status": "PASSED",
+  "questions": 20,
+  "unique_original_sentences_checked": 1622,
+  "actual_paper_sentence_paths_checked": true,
+  "actual_finding_evidence_paths_checked": true,
+  "no_gold_fields_in_context": true,
+  "within_character_budget": true,
+  "citation_test_count": 160,
+  "citation_tests": [
+    {
+      "test": "109:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "109:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "109:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "109:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "109:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "109:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "109:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "109:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "119:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "119:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "119:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "119:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "119:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "119:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "119:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "119:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "159:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "159:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "159:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "159:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "159:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "159:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "159:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "159:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "164:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "164:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "164:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "164:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "164:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "164:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "164:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "164:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "224:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "224:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "224:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "224:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "224:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "224:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "224:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "224:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "286:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "286:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "286:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "286:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "286:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "286:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "286:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "286:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "326:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "326:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "326:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "326:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "326:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "326:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "326:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "326:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "413:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "413:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "413:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "413:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "413:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "413:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "413:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "413:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "466:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "466:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "466:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "466:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "466:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "466:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "466:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "466:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "547:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "547:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "547:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "547:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "547:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "547:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "547:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "547:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "548:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "548:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "548:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "548:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "548:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "548:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "548:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "548:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "563:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "563:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "563:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "563:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "563:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "563:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "563:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "563:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "992:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "992:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "992:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "992:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "992:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "992:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "992:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "992:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "1025:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1025:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1025:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "1025:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "1025:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "1025:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "1025:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "1025:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "1042:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1042:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1042:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "1042:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "1042:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "1042:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "1042:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "1042:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "1087:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1087:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1087:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "1087:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "1087:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "1087:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "1087:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "1087:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "1212:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1212:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1212:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "1212:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "1212:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "1212:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "1212:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "1212:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "1220:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1220:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1220:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "1220:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "1220:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "1220:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "1220:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "1220:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "1347:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1347:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1347:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "1347:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "1347:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "1347:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "1347:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "1347:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    },
+    {
+      "test": "1373:standalone",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1373:finding",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT"
+    },
+    {
+      "test": "1373:fabricated_finding_edge",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "No actual Finding-EVIDENCED_BY-Sentence path"
+    },
+    {
+      "test": "1373:absent_sentence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Cited sentence is absent from final context"
+    },
+    {
+      "test": "1373:forged_paper",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Citation paper is outside context"
+    },
+    {
+      "test": "1373:bool_as_sentence_id",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Invalid sentence_ids"
+    },
+    {
+      "test": "1373:sentence_with_fake_finding",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Independent sentence citation cannot claim a Finding link"
+    },
+    {
+      "test": "1373:decisive_without_citation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "reason": "Decisive answer requires citations"
+    }
+  ],
+  "false_and_zero_conditions_preserved": true,
+  "model_api_calls": 0,
+  "standard_sentence_independent_citation_checks": [
+    {
+      "claim_id": 109,
+      "sentence_key": "4319174:5",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 119,
+      "sentence_key": "14606752:6",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 119,
+      "sentence_key": "14606752:8",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 119,
+      "sentence_key": "14606752:10",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 159,
+      "sentence_key": "9394119:16",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 159,
+      "sentence_key": "9394119:17",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 164,
+      "sentence_key": "5824985:11",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 286,
+      "sentence_key": "4709641:3",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 413,
+      "sentence_key": "6309659:12",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 466,
+      "sentence_key": "22544171:0",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 466,
+      "sentence_key": "22544171:4",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 466,
+      "sentence_key": "22544171:5",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 547,
+      "sentence_key": "10648422:4",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 547,
+      "sentence_key": "10648422:5",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 548,
+      "sentence_key": "18199839:8",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 548,
+      "sentence_key": "18199839:9",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 548,
+      "sentence_key": "18199839:11",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 563,
+      "sentence_key": "2867345:7",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 992,
+      "sentence_key": "16472469:5",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1042,
+      "sentence_key": "17421851:6",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1042,
+      "sentence_key": "17421851:7",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1087,
+      "sentence_key": "39281140:7",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1087,
+      "sentence_key": "39281140:9",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1220,
+      "sentence_key": "13023410:0",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1220,
+      "sentence_key": "13023410:1",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1220,
+      "sentence_key": "13023410:5",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1347,
+      "sentence_key": "19005293:2",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1373,
+      "sentence_key": "21003930:10",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1373,
+      "sentence_key": "21003930:11",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1373,
+      "sentence_key": "21003930:12",
+      "independent_citation": "PASSED"
+    },
+    {
+      "claim_id": 1373,
+      "sentence_key": "21003930:15",
+      "independent_citation": "PASSED"
+    }
+  ],
+  "standard_sentence_independent_citation_accepts": 31
+}

@@ -1,0 +1,372 @@
+[
+  {
+    "id": 109,
+    "claim": "An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.",
+    "evidence": {
+      "4319174": [
+        {
+          "sentences": [
+            5
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      4319174
+    ]
+  },
+  {
+    "id": 119,
+    "claim": "Antidepressants increase the severity of migraines.",
+    "evidence": {
+      "14606752": [
+        {
+          "sentences": [
+            6
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            8
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            10
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      14606752
+    ]
+  },
+  {
+    "id": 159,
+    "claim": "BRCA 1 mutation carriers' risk of breast and ovarian cancer depends on where the mutation is located.",
+    "evidence": {
+      "9394119": [
+        {
+          "sentences": [
+            16
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            17
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      9394119
+    ]
+  },
+  {
+    "id": 164,
+    "claim": "Bariatric surgery increases rates of colorectal cancer.",
+    "evidence": {
+      "5824985": [
+        {
+          "sentences": [
+            11
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      5824985
+    ]
+  },
+  {
+    "id": 224,
+    "claim": "Cancer-associated fibroblasts (CAFs) are constituents of tumor microenvironments",
+    "evidence": {},
+    "cited_doc_ids": [
+      6944800
+    ]
+  },
+  {
+    "id": 286,
+    "claim": "Converting apoE4 to apoE3 by gene editing prevents the pathology associated with apoE4 in human iPSCderived neurons.",
+    "evidence": {
+      "4709641": [
+        {
+          "sentences": [
+            3
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      4709641
+    ]
+  },
+  {
+    "id": 326,
+    "claim": "Deletion of ATM and Rad3 related protein leads to acute tissue loss.",
+    "evidence": {},
+    "cited_doc_ids": [
+      40349336
+    ]
+  },
+  {
+    "id": 413,
+    "claim": "Female carriers of the Apolipoprotein E4 (APOE4) allele have decreased risk for dementia.",
+    "evidence": {
+      "6309659": [
+        {
+          "sentences": [
+            12
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      6309659
+    ]
+  },
+  {
+    "id": 466,
+    "claim": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.",
+    "evidence": {
+      "22544171": [
+        {
+          "sentences": [
+            0,
+            4,
+            5
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      22544171
+    ]
+  },
+  {
+    "id": 547,
+    "claim": "IL-10 production by monocytes inhibits CD4 + T cell response.",
+    "evidence": {
+      "10648422": [
+        {
+          "sentences": [
+            4
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            5
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      10648422
+    ]
+  },
+  {
+    "id": 548,
+    "claim": "IL-6 signaling plays a major role in atherosclerotic cardiovascular disease.",
+    "evidence": {
+      "18199839": [
+        {
+          "sentences": [
+            8,
+            9
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            11
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      18199839
+    ]
+  },
+  {
+    "id": 563,
+    "claim": "In British Men, haplogroup I decreases risk of cardiovascular disease.",
+    "evidence": {
+      "2867345": [
+        {
+          "sentences": [
+            7
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      2867345
+    ]
+  },
+  {
+    "id": 992,
+    "claim": "Pyridostatin deregulates G2/M progression.",
+    "evidence": {
+      "16472469": [
+        {
+          "sentences": [
+            5
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      16472469
+    ]
+  },
+  {
+    "id": 1025,
+    "claim": "Reduced levels of lipolysis leads to higher P38 phosphorylation in adipose tissue.",
+    "evidence": {},
+    "cited_doc_ids": [
+      32408470
+    ]
+  },
+  {
+    "id": 1042,
+    "claim": "Repressing IL-18 has negative effects on atherosclerotic lesion composition and progression.",
+    "evidence": {
+      "17421851": [
+        {
+          "sentences": [
+            6
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            7
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      17421851
+    ]
+  },
+  {
+    "id": 1087,
+    "claim": "Sildenafil worsens erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+    "evidence": {
+      "39281140": [
+        {
+          "sentences": [
+            7
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            9
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      39281140
+    ]
+  },
+  {
+    "id": 1212,
+    "claim": "The deregulated and prolonged activation of monocytes has deleterious effects in chronic infectious conditions.",
+    "evidence": {},
+    "cited_doc_ids": [
+      6493422,
+      44724517
+    ]
+  },
+  {
+    "id": 1220,
+    "claim": "The generation of reactive oxygen species by activated oncogenes contributes to the increased genomic instability of leukaemia cells.",
+    "evidence": {
+      "13023410": [
+        {
+          "sentences": [
+            0,
+            1
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            5
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      13023410
+    ]
+  },
+  {
+    "id": 1347,
+    "claim": "Upon viral challenge, influenza-specific memory CD4+ T cells greatly diminish the early production of inflammatory chemokines in the lung.",
+    "evidence": {
+      "19005293": [
+        {
+          "sentences": [
+            2
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      19005293
+    ]
+  },
+  {
+    "id": 1373,
+    "claim": "Walking in traffic areas in London improves lung function in elderly adults.",
+    "evidence": {
+      "21003930": [
+        {
+          "sentences": [
+            10
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            11,
+            12
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            15
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      21003930
+    ]
+  }
+]

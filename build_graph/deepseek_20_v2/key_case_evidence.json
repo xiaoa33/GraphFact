@@ -1,0 +1,1490 @@
+[
+  {
+    "claim_id": 159,
+    "answer": {
+      "label": "SUPPORT",
+      "explanation_zh": "证据显示BRCA1突变位置决定乳腺癌与卵巢癌的相对风险：BCCR1（c.179–c.505）携带者乳腺癌风险相对升高（RHR=1.46），即风险取决于突变所在区域。",
+      "citations": [
+        {
+          "finding_id": "9394119/f3",
+          "doc_id": 9394119,
+          "sentence_ids": [
+            11,
+            6
+          ],
+          "reason_zh": "BRCA1 c.179-c.505为乳腺癌聚集区，RHR=1.46，提示位置特异的相对风险。"
+        },
+        {
+          "finding_id": "9394119/f12",
+          "doc_id": 9394119,
+          "sentence_ids": [
+            16
+          ],
+          "reason_zh": "无义介导降解突变与BRCA1/2携带者的乳腺癌或卵巢癌差异风险相关。"
+        }
+      ],
+      "limitations_zh": [
+        "证据为观察性研究，未展示卵巢癌聚集区（OCCR）的具体数值，仅支持“位置相关”的方向性结论；未涉及其他BRCA1区域的具体效应。"
+      ]
+    },
+    "cited_findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:9394119:f3",
+        "doc_id": 9394119,
+        "finding_id": "f3",
+        "statement": "BRCA1 c.179 to c.505 was identified as breast cancer cluster region BCCR1, with an RHR of 1.46 (95% CI, 1.22-1.74).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "origin": "CURRENT_RESULT",
+        "evidence_basis": "OBSERVATIONAL",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": "mutation location",
+                "entity_id": "e6",
+                "operation": null,
+                "state_text": "BRCA1 BCCR1"
+              }
+            ],
+            "text": "Mutations in BRCA1 c.179 to c.505 (BCCR1)"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": "risk",
+                "entity_id": "e3",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "breast cancer risk"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [
+              {
+                "entity_ids": [],
+                "kind": "SEX",
+                "sentence_ids": [
+                  2
+                ],
+                "text": "women"
+              },
+              {
+                "entity_ids": [
+                  "e1"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "sentence_ids": [
+                  3
+                ],
+                "text": "carriers of BRCA1 mutations"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION",
+            "timing": [
+              {
+                "anchor_text": "ascertained",
+                "kind": "CALENDAR_PERIOD",
+                "sentence_ids": [
+                  2
+                ],
+                "text": "between 1937 and 2011 (median, 1999)"
+              }
+            ]
+          },
+          "qualifiers": []
+        },
+        "evidence": [
+          {
+            "doc_id": 9394119,
+            "sentence_id": 5,
+            "text": "We also estimated RHR, the ratio of breast vs ovarian cancer hazard ratios.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 3,
+            "text": "The international sample comprised 19,581 carriers of BRCA1 mutations and 11,900 carriers of BRCA2 mutations from 55 centers in 33 countries on 6 continents.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 6,
+            "text": "A value of RHR greater than 1 indicated elevated breast cancer risk; a value of RHR less than 1 indicated elevated ovarian cancer risk.   ",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 11,
+            "text": "In BRCA1, we identified 3 breast cancer cluster regions (BCCRs) located at c.179 to c.505 (BCCR1; RHR = 1.46; 95% CI, 1.22-1.74; P = 2 × 10(-6)), c.4328 to c.4945 (BCCR2; RHR = 1.34; 95% CI, 1.01-1.78; P = .04), and c. 5261 to c.5563 (BCCR2', RHR = 1.38; 95% CI, 1.22-1.55; P = 6 × 10(-9)).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PARTICIPANTS Observational study of women who were ascertained between 1937 and 2011 (median, 1999) and found to carry disease-associated BRCA1 or BRCA2 mutations.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_7a3441724a4047c454652636",
+            "name": "c.179 to c.505",
+            "type": "OTHER",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "name": "breast cancer",
+            "type": "DISEASE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_1e1d5584c6391788c6e24a50",
+            "name": "BRCA1",
+            "type": "GENE",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9394119:f12",
+        "doc_id": 9394119,
+        "finding_id": "f12",
+        "statement": "Mutations conferring nonsense-mediated decay were associated with differential breast or ovarian cancer risks for both BRCA1 and BRCA2 mutation carriers.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "origin": "CURRENT_RESULT",
+        "evidence_basis": "OBSERVATIONAL",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e15",
+                "operation": null,
+                "state_text": "conferring nonsense-mediated decay"
+              }
+            ],
+            "text": "Mutations conferring nonsense-mediated decay"
+          },
+          "object": {
+            "combination": "ANY_OF",
+            "members": [
+              {
+                "aspect": "risk",
+                "entity_id": "e3",
+                "operation": null,
+                "state_text": null
+              },
+              {
+                "aspect": "risk",
+                "entity_id": "e4",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "breast or ovarian cancer risks"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [
+              {
+                "entity_ids": [],
+                "kind": "SEX",
+                "sentence_ids": [
+                  2
+                ],
+                "text": "women"
+              },
+              {
+                "entity_ids": [
+                  "e1",
+                  "e2"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "sentence_ids": [
+                  16
+                ],
+                "text": "both BRCA1 and BRCA2 mutation carriers"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION",
+            "timing": [
+              {
+                "anchor_text": "ascertained",
+                "kind": "CALENDAR_PERIOD",
+                "sentence_ids": [
+                  2
+                ],
+                "text": "between 1937 and 2011 (median, 1999)"
+              }
+            ]
+          },
+          "qualifiers": [
+            {
+              "entity_ids": [
+                "e1",
+                "e2"
+              ],
+              "sentence_ids": [
+                16
+              ],
+              "text": "for both BRCA1 and BRCA2 mutation carriers"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "doc_id": 9394119,
+            "sentence_id": 16,
+            "text": "Mutations conferring nonsense-mediated decay were associated with differential breast or ovarian cancer risks and an earlier age of breast cancer diagnosis for both BRCA1 and BRCA2 mutation carriers.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PARTICIPANTS Observational study of women who were ascertained between 1937 and 2011 (median, 1999) and found to carry disease-associated BRCA1 or BRCA2 mutations.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_1e1d5584c6391788c6e24a50",
+            "name": "BRCA1",
+            "type": "GENE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_9ba0c4737b3a52c379b54739",
+            "name": "Mutations conferring nonsense-mediated decay",
+            "type": "GENETIC_VARIANT",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "name": "breast cancer",
+            "type": "DISEASE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_4bca167ebce777800b757989",
+            "name": "ovarian cancer",
+            "type": "DISEASE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_0b53d079f803c28d6b59986e",
+            "name": "BRCA2",
+            "type": "GENE",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      }
+    ]
+  },
+  {
+    "claim_id": 548,
+    "answer": {
+      "label": "SUPPORT",
+      "explanation_zh": "大型遗传与生物标志物荟萃分析显示IL6R通路与冠心病存在因果关联，且降低IL-6相关信号可降低心血管风险，支持IL-6信号在动脉粥样硬化性心血管病中的重要作用。",
+      "citations": [
+        {
+          "finding_id": "18199839/f15",
+          "doc_id": 18199839,
+          "sentence_ids": [
+            11
+          ],
+          "reason_zh": "大规模遗传与生物标志物数据支持IL6R通路与冠心病的因果关联。"
+        },
+        {
+          "finding_id": "18199839/f9",
+          "doc_id": 18199839,
+          "sentence_ids": [
+            8
+          ],
+          "reason_zh": "每继承一个358Ala拷贝，IL-6浓度升高14.6%，显示IL6R变异与IL-6水平相关。"
+        },
+        {
+          "finding_id": "33118292/f6",
+          "doc_id": 33118292,
+          "sentence_ids": [
+            5,
+            6
+          ],
+          "reason_zh": "抑制IL-6信号（如Tocilizumab）可能降低患者心血管风险。"
+        }
+      ],
+      "limitations_zh": [
+        "证据主要针对冠心病及IL6R信号通路，未直接覆盖全部动脉粥样硬化性心血管疾病表型。",
+        "Tocilizumab与天然化合物的心血管获益来自综述性推測，缺乏直接干预试验结果。"
+      ]
+    },
+    "cited_findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:18199839:f15",
+        "doc_id": 18199839,
+        "finding_id": "f15",
+        "statement": "Large-scale human genetic and biomarker data are consistent with a causal association between IL6R-related pathways and coronary heart disease.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "origin": "AUTHOR_INTERPRETATION",
+        "evidence_basis": "SYNTHESIS",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e16",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "IL6R-related pathways"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e5",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "coronary heart disease"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [
+              {
+                "entity_ids": [],
+                "role": "STUDIED_ORGANISM",
+                "sentence_ids": [
+                  11
+                ],
+                "species_text": "human",
+                "strain_or_genotype_text": null
+              }
+            ],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [],
+            "setting": "CLINICAL_OR_POPULATION",
+            "timing": []
+          },
+          "qualifiers": [
+            {
+              "entity_ids": [],
+              "sentence_ids": [
+                11
+              ],
+              "text": "Large-scale human genetic and biomarker data are consistent with a causal association"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "doc_id": 18199839,
+            "sentence_id": 8,
+            "text": "By contrast, for every copy of 358Ala inherited, mean concentration of IL6R increased by 34·3% (95% CI 30·4-38·2) and of interleukin 6 by 14·6% (10·7-18·4), and mean concentration of C-reactive protein was reduced by 7·5% (5·9-9·1) and of fibrinogen by 1·0% (0·7-1·3).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18199839,
+            "sentence_id": 7,
+            "text": "Asp358Ala was not associated with lipid concentrations, blood pressure, adiposity, dysglycaemia, or smoking (p value for association per minor allele ≥0·04 for each).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18199839,
+            "sentence_id": 10,
+            "text": "Asp358Ala was not related to IL6R mRNA levels or interleukin-6 production in monocytes.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18199839,
+            "sentence_id": 11,
+            "text": "INTERPRETATION Large-scale human genetic and biomarker data are consistent with a causal association between IL6R-related pathways and coronary heart disease.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18199839,
+            "sentence_id": 3,
+            "text": "METHODS In a collaborative meta-analysis, we studied Asp358Ala (rs2228145) in IL6R in relation to a panel of conventional risk factors and inflammation biomarkers in 125,222 participants.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18199839,
+            "sentence_id": 9,
+            "text": "For every copy of 358Ala inherited, risk of coronary heart disease was reduced by 3·4% (1·8-5·0).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18199839,
+            "sentence_id": 4,
+            "text": "We also compared the frequency of Asp358Ala in 51,441 patients with coronary heart disease and in 136,226 controls.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_34dead56fb7af7505710e692",
+            "name": "coronary heart disease",
+            "type": "DISEASE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_c8987aad66a1f084f345d981",
+            "name": "IL6R-related pathways",
+            "type": "BIOLOGICAL_PROCESS",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18199839:f9",
+        "doc_id": 18199839,
+        "finding_id": "f9",
+        "statement": "For every copy of 358Ala inherited, mean concentration of interleukin 6 increased by 14·6% (95% CI 10·7-18·4).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "origin": "CURRENT_RESULT",
+        "evidence_basis": "SYNTHESIS",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": "inherited copy number",
+                "entity_id": "e3",
+                "operation": null,
+                "state_text": "for every copy of 358Ala inherited"
+              }
+            ],
+            "text": "each inherited copy of 358Ala"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": "mean concentration",
+                "entity_id": "e11",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "mean concentration of interleukin 6"
+          },
+          "comparison": {
+            "kind": "DOSE_OR_LEVEL_CONTRAST",
+            "reference_entity_ids": [
+              "e3"
+            ],
+            "reference_text": "for every copy of 358Ala inherited",
+            "sentence_ids": [
+              8
+            ]
+          },
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [
+              {
+                "entity_ids": [],
+                "kind": "COHORT_OR_SUBGROUP",
+                "sentence_ids": [
+                  3
+                ],
+                "text": "125,222 participants"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION",
+            "timing": []
+          },
+          "qualifiers": []
+        },
+        "evidence": [
+          {
+            "doc_id": 18199839,
+            "sentence_id": 8,
+            "text": "By contrast, for every copy of 358Ala inherited, mean concentration of IL6R increased by 34·3% (95% CI 30·4-38·2) and of interleukin 6 by 14·6% (10·7-18·4), and mean concentration of C-reactive protein was reduced by 7·5% (5·9-9·1) and of fibrinogen by 1·0% (0·7-1·3).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18199839,
+            "sentence_id": 3,
+            "text": "METHODS In a collaborative meta-analysis, we studied Asp358Ala (rs2228145) in IL6R in relation to a panel of conventional risk factors and inflammation biomarkers in 125,222 participants.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_96e22eb9952f05f8b876c7a8",
+            "name": "358Ala",
+            "type": "GENETIC_VARIANT",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_83c2aebefe07d47549226cb2",
+            "name": "interleukin 6",
+            "type": "PROTEIN",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:33118292:f6",
+        "doc_id": 33118292,
+        "finding_id": "f6",
+        "statement": "Therapeutic interventions inhibiting IL-6 signalling with natural compounds, such as Ginko biloba, or the IL-6 receptor antibody Tocilizumab may lower cardiovascular risk of the patients.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "origin": "AUTHOR_INTERPRETATION",
+        "evidence_basis": "SYNTHESIS",
+        "structured_context": {
+          "subject": {
+            "combination": "ANY_OF",
+            "members": [
+              {
+                "aspect": "inhibition of IL-6 signalling",
+                "entity_id": "e12",
+                "operation": "ADMINISTRATION",
+                "state_text": "natural compounds (e.g., Ginko biloba)"
+              },
+              {
+                "aspect": "inhibition of IL-6 signalling",
+                "entity_id": "e14",
+                "operation": "ADMINISTRATION",
+                "state_text": "the IL-6 receptor antibody Tocilizumab"
+              }
+            ],
+            "text": "IL-6 signalling inhibition with natural compounds or Tocilizumab"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": "risk",
+                "entity_id": "e15",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "cardiovascular risk of the patients"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [
+              {
+                "entity_ids": [
+                  "e11"
+                ],
+                "sentence_ids": [
+                  5
+                ],
+                "text": "targeting the 'inflammatory pathways' by inhibition of Interleukin-6 (IL-6) signalling"
+              }
+            ],
+            "population": [],
+            "setting": null,
+            "timing": []
+          },
+          "qualifiers": [
+            {
+              "entity_ids": [
+                "e13"
+              ],
+              "sentence_ids": [
+                5
+              ],
+              "text": "natural compounds (e.g., Ginko biloba)"
+            },
+            {
+              "entity_ids": [
+                "e14"
+              ],
+              "sentence_ids": [
+                5
+              ],
+              "text": "the IL-6 receptor antibody Tocilizumab"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "doc_id": 33118292,
+            "sentence_id": 6,
+            "text": "These may both lower Lp(a) and cardiovascular risk of the patients.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 33118292,
+            "sentence_id": 5,
+            "text": "Promising results are emerging with therapeutic interventions targeting the 'inflammatory pathways' by inhibition of Interleukin-6 (IL-6) signalling with natural compounds (e.g., Ginko biloba) or the IL-6 receptor antibody Tocilizumab.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_fa0c9df74637aec52e022066",
+            "name": "cardiovascular risk",
+            "type": "PHENOTYPE_OR_MEASURE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_e2f1590f1c2966e12b5d9fb4",
+            "name": "Interleukin-6",
+            "type": "PROTEIN",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_6e85975e2e03b911bb1feb0c",
+            "name": "Tocilizumab",
+            "type": "PROTEIN",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_baf2965b7a71abc7484f0cc0",
+            "name": "natural compounds",
+            "type": "CHEMICAL",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_372f359bc17513a6b438ce5a",
+            "name": "Ginko biloba",
+            "type": "ORGANISM",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      }
+    ]
+  },
+  {
+    "claim_id": 1042,
+    "answer": {
+      "label": "NOINFO",
+      "explanation_zh": "现有证据仅显示中断IL18作用可减轻小鼠动脉粥样硬化，IL-18在人斑块中高表达并与斑块不稳定相关；未直接检验“抑制IL-18对斑块组成与进展产生负面影响”这一相反方向，且缺乏干预性组成终点数据。",
+      "citations": [
+        {
+          "finding_id": "24384587/f1",
+          "doc_id": 24384587,
+          "sentence_ids": [
+            1
+          ],
+          "reason_zh": "中断IL18作用减少小鼠动脉粥样硬化，方向与claim相反但为总体负荷终点。"
+        },
+        {
+          "finding_id": "17421851/f7",
+          "doc_id": 17421851,
+          "sentence_ids": [
+            7
+          ],
+          "reason_zh": "观察性结果提示IL-18与斑块不稳定相关，非干预性组成证据。"
+        },
+        {
+          "finding_id": "24384587/f2",
+          "doc_id": 24384587,
+          "sentence_ids": [
+            2
+          ],
+          "reason_zh": "单独缺失IL18r不影响Apoe-/-小鼠动脉粥样硬化，提示通路冗余。"
+        }
+      ],
+      "limitations_zh": [
+        "缺乏直接干预IL-18后斑块组成（如坏死核心、纤维帽）的定量终点",
+        "多数证据为小鼠总体斑块负荷或人观察性关联，不能替代因果性组成效应",
+        "IL18r单缺失无效应，效应可能依赖IL18r/NCC联合通路"
+      ]
+    },
+    "cited_findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:24384587:f1",
+        "doc_id": 24384587,
+        "finding_id": "f1",
+        "statement": "Interruption of IL18 action reduces atherosclerosis in mice.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "origin": "PRIOR_WORK",
+        "evidence_basis": "UNCLEAR",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": "action",
+                "entity_id": "e1",
+                "operation": "INHIBITION",
+                "state_text": "Interruption of IL18 action"
+              }
+            ],
+            "text": "Interruption of IL18 action"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e4",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "atherosclerosis"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [
+              {
+                "entity_ids": [
+                  "e12"
+                ],
+                "role": "HOST",
+                "sentence_ids": [
+                  1
+                ],
+                "species_text": "mice",
+                "strain_or_genotype_text": null
+              }
+            ],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [],
+            "setting": "IN_VIVO",
+            "timing": []
+          },
+          "qualifiers": []
+        },
+        "evidence": [
+          {
+            "doc_id": 24384587,
+            "sentence_id": 1,
+            "text": "Interruption of IL18 action reduces atherosclerosis in mice.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "name": "mice",
+            "type": "ORGANISM",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_227608cf32f76112e087563b",
+            "name": "Interleukin-18",
+            "type": "PROTEIN",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_a4645a1b42d4f0bda3fabd99",
+            "name": "atherosclerosis",
+            "type": "DISEASE",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17421851:f7",
+        "doc_id": 17421851,
+        "finding_id": "f7",
+        "statement": "The results suggest a major role for IL-18 in atherosclerotic plaque destabilization leading to acute ischemic syndromes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "origin": "AUTHOR_INTERPRETATION",
+        "evidence_basis": "OBSERVATIONAL",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e1",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "IL-18"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e11",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "atherosclerotic plaque destabilization leading to acute ischemic syndromes"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [],
+            "setting": null,
+            "timing": []
+          },
+          "qualifiers": [
+            {
+              "entity_ids": [
+                "e11",
+                "e12"
+              ],
+              "sentence_ids": [
+                7
+              ],
+              "text": "atherosclerotic plaque destabilization leading to acute ischemic syndromes"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "doc_id": 17421851,
+            "sentence_id": 7,
+            "text": "CONCLUSIONS These results suggest, for the first time, a major role for IL-18 in atherosclerotic plaque destabilization leading to acute ischemic syndromes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 3,
+            "text": "IL-18 was highly expressed in the atherosclerotic plaques compared with control normal arteries and was localized mainly in plaque macrophages.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 5,
+            "text": "To examine the role of IL-18 in atherosclerosis, we determined the relation between IL-18 mRNA expression and signs of plaque instability using real-time quantitative PCR.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 4,
+            "text": "IL-18 receptor was also upregulated in plaque macrophages and endothelial cells, suggesting potential biological effects.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 6,
+            "text": "Interestingly, significantly higher levels of IL-18 mRNA were found in symptomatic (unstable) plaques than asymptomatic (stable) plaques (P<0.01).   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 2,
+            "text": "METHODS AND RESULTS In the present study, we examined stable and unstable human carotid atherosclerotic plaques retrieved by endarterectomy for the presence of IL-18 using reverse transcription-polymerase chain reaction (PCR), Western blot, and immunohistochemical techniques.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_a79e47d7f82a9f4aea3e6f78",
+            "name": "atherosclerotic plaque destabilization",
+            "type": "BIOLOGICAL_PROCESS",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_288c14c98559b892a4620c24",
+            "name": "Interleukin (IL)-18",
+            "type": "PROTEIN",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_d6770556194999ff55e378b4",
+            "name": "acute ischemic syndromes",
+            "type": "DISEASE",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24384587:f2",
+        "doc_id": 24384587,
+        "finding_id": "f2",
+        "statement": "Absence of IL18r does not affect atherosclerosis in apolipoprotein E–deficient (Apoe−/−) mice.",
+        "direction": "NO_CHANGE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "origin": "CURRENT_RESULT",
+        "evidence_basis": "EXPERIMENTAL",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e2",
+                "operation": "DEFICIENCY",
+                "state_text": "absence of the IL18 receptor (IL18r)"
+              }
+            ],
+            "text": "Absence of IL18r"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e4",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "atherosclerosis"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [
+              {
+                "entity_ids": [],
+                "sentence_ids": [
+                  2
+                ],
+                "text": "apolipoprotein E–deficient (Apoe−/−)"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_ids": [
+                  "e12"
+                ],
+                "role": "HOST",
+                "sentence_ids": [
+                  2
+                ],
+                "species_text": "mice",
+                "strain_or_genotype_text": "apolipoprotein E–deficient (Apoe−/−)"
+              }
+            ],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [],
+            "setting": "IN_VIVO",
+            "timing": []
+          },
+          "qualifiers": []
+        },
+        "evidence": [
+          {
+            "doc_id": 24384587,
+            "sentence_id": 2,
+            "text": "Here, we show that absence of the IL18 receptor (IL18r) does not affect atherosclerosis in apolipoprotein E–deficient (Apoe−/−) mice, nor does it affect IL18 cell surface binding to or signaling in endothelial cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_a4645a1b42d4f0bda3fabd99",
+            "name": "atherosclerosis",
+            "type": "DISEASE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_b98aa08d2fb3a8437627d8d6",
+            "name": "IL18 receptor",
+            "type": "PROTEIN",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "name": "mice",
+            "type": "ORGANISM",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      }
+    ]
+  },
+  {
+    "claim_id": 1220,
+    "answer": {
+      "label": "SUPPORT",
+      "explanation_zh": "BCR/ABL诱导ROS、导致氧化性DNA损伤与双链断裂，并经不忠实修复可能促成Ph阳性白血病基因组不稳定，直接支持该论断。",
+      "citations": [
+        {
+          "finding_id": "13023410/f9",
+          "doc_id": 13023410,
+          "sentence_ids": [
+            5
+          ],
+          "reason_zh": "作者提出BCR/ABL→ROS→DSB→不忠实修复促进Ph阳性白血病基因组不稳定。"
+        },
+        {
+          "finding_id": "13023410/f2",
+          "doc_id": 13023410,
+          "sentence_ids": [
+            1
+          ],
+          "reason_zh": "实验显示BCR/ABL诱导ROS并造成慢性氧化性DNA损伤。"
+        },
+        {
+          "finding_id": "13023410/f3",
+          "doc_id": 13023410,
+          "sentence_ids": [
+            1
+          ],
+          "reason_zh": "BCR/ABL诱导的ROS导致慢性氧化性DNA损伤与双链断裂。"
+        }
+      ],
+      "limitations_zh": [
+        "核心归于作者推断的机制链条模型，且限于BCR/ABL阳性Ph阳性白血病。",
+        "ROS对基因组不稳定的贡献为关联性推断，缺乏直接的ROS干预可逆性证据。"
+      ]
+    },
+    "cited_findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:13023410:f9",
+        "doc_id": 13023410,
+        "finding_id": "f9",
+        "statement": "The authors propose that the sequence BCR/ABL --> ROSs --> oxidative DNA damage --> DSBs in proliferating cells --> unfaithful HRR and NHEJ repair may contribute to genomic instability of Ph-positive leukemias.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "origin": "AUTHOR_INTERPRETATION",
+        "evidence_basis": "UNCLEAR",
+        "structured_context": {
+          "subject": {
+            "combination": "UNRESOLVED",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e1",
+                "operation": null,
+                "state_text": null
+              },
+              {
+                "aspect": null,
+                "entity_id": "e2",
+                "operation": null,
+                "state_text": null
+              },
+              {
+                "aspect": null,
+                "entity_id": "e4",
+                "operation": null,
+                "state_text": null
+              },
+              {
+                "aspect": null,
+                "entity_id": "e5",
+                "operation": null,
+                "state_text": "in proliferating cells"
+              },
+              {
+                "aspect": "repair",
+                "entity_id": "e6",
+                "operation": null,
+                "state_text": "unfaithful"
+              },
+              {
+                "aspect": "repair",
+                "entity_id": "e7",
+                "operation": null,
+                "state_text": "unfaithful"
+              }
+            ],
+            "text": "BCR/ABL --> ROSs --> oxidative DNA damage --> DSBs in proliferating cells --> unfaithful HRR and NHEJ repair"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e13",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "genomic instability of Ph-positive leukemias"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [
+              {
+                "entity_ids": [
+                  "e14"
+                ],
+                "sentence_ids": [
+                  5
+                ],
+                "text": "Ph-positive leukemias"
+              }
+            ],
+            "biological_systems": [],
+            "cell_types_or_lines": [
+              {
+                "entity_ids": [],
+                "sentence_ids": [
+                  5
+                ],
+                "text": "proliferating cells"
+              }
+            ],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [],
+            "setting": null,
+            "timing": []
+          },
+          "qualifiers": [
+            {
+              "entity_ids": [
+                "e1",
+                "e2",
+                "e4",
+                "e5",
+                "e6",
+                "e7"
+              ],
+              "sentence_ids": [
+                5
+              ],
+              "text": "BCR/ABL --> ROSs --> oxidative DNA damage --> DSBs in proliferating cells --> unfaithful HRR and NHEJ repair"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "doc_id": 13023410,
+            "sentence_id": 5,
+            "text": "We propose that the following series of events may contribute to genomic instability of Ph-positive leukemias: BCR/ABL --> ROSs --> oxidative DNA damage --> DSBs in proliferating cells --> unfaithful HRR and NHEJ repair.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_72497e660373e375cfc19691",
+            "name": "BCR/ABL tyrosine kinase",
+            "type": "PROTEIN",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_b85cab178aa4749ccdd4f9a6",
+            "name": "genomic instability",
+            "type": "PHENOTYPE_OR_MEASURE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_b22a87b61cd8b5000b2cd223",
+            "name": "homologous recombination repair",
+            "type": "BIOLOGICAL_PROCESS",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_5a61d31fffb92bd42f0f3cbf",
+            "name": "Ph-positive leukemias",
+            "type": "DISEASE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_e161552aeff805e0ad0003a3",
+            "name": "double-strand breaks",
+            "type": "PHENOTYPE_OR_MEASURE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_e1c49d90a1c61f5b3e127ad1",
+            "name": "nonhomologous end-joining",
+            "type": "BIOLOGICAL_PROCESS",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_70391135ba5cedd225c32291",
+            "name": "oxidative DNA damage",
+            "type": "PHENOTYPE_OR_MEASURE",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "name": "reactive oxygen species",
+            "type": "CHEMICAL",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:13023410:f2",
+        "doc_id": 13023410,
+        "finding_id": "f2",
+        "statement": "BCR/ABL induces reactive oxygen species.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "origin": "CURRENT_RESULT",
+        "evidence_basis": "UNCLEAR",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e1",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "BCR/ABL"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e2",
+                "operation": null,
+                "state_text": null
+              }
+            ],
+            "text": "reactive oxygen species"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [],
+            "setting": null,
+            "timing": []
+          },
+          "qualifiers": []
+        },
+        "evidence": [
+          {
+            "doc_id": 13023410,
+            "sentence_id": 1,
+            "text": "We find that BCR/ABL-induced reactive oxygen species (ROSs) cause chronic oxidative DNA damage resulting in double-strand breaks (DSBs) in S and G(2)/M cell cycle phases.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "name": "reactive oxygen species",
+            "type": "CHEMICAL",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_72497e660373e375cfc19691",
+            "name": "BCR/ABL tyrosine kinase",
+            "type": "PROTEIN",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:13023410:f3",
+        "doc_id": 13023410,
+        "finding_id": "f3",
+        "statement": "BCR/ABL-induced reactive oxygen species cause chronic oxidative DNA damage.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "origin": "CURRENT_RESULT",
+        "evidence_basis": "UNCLEAR",
+        "structured_context": {
+          "subject": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e2",
+                "operation": null,
+                "state_text": "BCR/ABL-induced"
+              }
+            ],
+            "text": "BCR/ABL-induced reactive oxygen species"
+          },
+          "object": {
+            "combination": "SINGLE",
+            "members": [
+              {
+                "aspect": null,
+                "entity_id": "e4",
+                "operation": null,
+                "state_text": "chronic"
+              }
+            ],
+            "text": "chronic oxidative DNA damage"
+          },
+          "comparison": null,
+          "conditions": {
+            "administration": [],
+            "anatomical_sites": [],
+            "background_conditions": [],
+            "biological_systems": [],
+            "cell_types_or_lines": [],
+            "environment": [],
+            "methods": [],
+            "other": [],
+            "population": [],
+            "setting": null,
+            "timing": []
+          },
+          "qualifiers": []
+        },
+        "evidence": [
+          {
+            "doc_id": 13023410,
+            "sentence_id": 1,
+            "text": "We find that BCR/ABL-induced reactive oxygen species (ROSs) cause chronic oxidative DNA damage resulting in double-strand breaks (DSBs) in S and G(2)/M cell cycle phases.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "name": "reactive oxygen species",
+            "type": "CHEMICAL",
+            "taxon": null
+          },
+          {
+            "entity_id": "entity_70391135ba5cedd225c32291",
+            "name": "oxidative DNA damage",
+            "type": "PHENOTYPE_OR_MEASURE",
+            "taxon": null
+          }
+        ],
+        "transitions": []
+      }
+    ]
+  }
+]

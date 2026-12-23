@@ -1,0 +1,365 @@
+{
+  "query": "ApoE4",
+  "doc_id_filter": 4709641,
+  "entity_type_filter": "PROTEIN",
+  "matched_source_records": 1,
+  "matching_findings": 9,
+  "returned": 3,
+  "api_calls": 0,
+  "note": "Lexical candidate retrieval only; no fact-verification label is assigned. A document-filtered example tests connectivity, not autonomous retrieval.",
+  "results": [
+    {
+      "doc_id": 4709641,
+      "finding_id": "f1",
+      "statement": "Human iPSC-derived neurons expressing ApoE4 had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β peptides.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "finding": {
+        "analysis": {
+          "adjustment_text": null,
+          "covariates": [],
+          "method_text": null,
+          "population_text": null
+        },
+        "comparison": null,
+        "conditions": {
+          "administration": [],
+          "anatomical_sites": [],
+          "background_conditions": [],
+          "biological_systems": [
+            {
+              "entity_ids": [
+                "e6"
+              ],
+              "role": "CELL_OR_TISSUE_SOURCE",
+              "sentence_ids": [
+                1
+              ],
+              "species_text": "human",
+              "strain_or_genotype_text": null
+            }
+          ],
+          "cell_types_or_lines": [
+            {
+              "entity_ids": [
+                "e6",
+                "e8"
+              ],
+              "sentence_ids": [
+                1
+              ],
+              "text": "human neurons derived from induced pluripotent stem cells"
+            }
+          ],
+          "environment": [],
+          "methods": [],
+          "other": [],
+          "population": [],
+          "setting": "IN_VITRO",
+          "timing": []
+        },
+        "evidence": {
+          "context_sentence_ids": [],
+          "result_sentence_ids": [
+            1
+          ]
+        },
+        "evidence_basis": "EXPERIMENTAL",
+        "finding_id": "f1",
+        "measurements": [],
+        "object": {
+          "combination": "SINGLE",
+          "members": [
+            {
+              "aspect": "phosphorylation",
+              "entity_id": "e3",
+              "operation": null,
+              "state_text": null
+            }
+          ],
+          "text": "tau phosphorylation"
+        },
+        "origin": "CURRENT_RESULT",
+        "qualifiers": [
+          {
+            "entity_ids": [
+              "e4"
+            ],
+            "sentence_ids": [
+              1
+            ],
+            "text": "unrelated to their increased production of amyloid-β (Aβ) peptides"
+          }
+        ],
+        "relation": {
+          "category": "ASSOCIATION",
+          "comparison_conclusion": null,
+          "direction": "INCREASE",
+          "modality": "ASSERTED",
+          "polarity": "AFFIRMED",
+          "predicate_text": "is associated with higher levels of",
+          "significance": null
+        },
+        "review_flags": [],
+        "statement": "Human iPSC-derived neurons expressing ApoE4 had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β peptides.",
+        "study_design_text": null,
+        "subject": {
+          "combination": "SINGLE",
+          "members": [
+            {
+              "aspect": "expression",
+              "entity_id": "e1",
+              "operation": null,
+              "state_text": "ApoE4-expressing neurons"
+            }
+          ],
+          "text": "ApoE4 expression in human iPSC-derived neurons"
+        }
+      },
+      "evidence": [
+        {
+          "dataset": "scifact_v1_2dad77882e",
+          "doc_id": 4709641,
+          "sentence_id": 1,
+          "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+          "roles": [
+            "result_sentence_ids"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": 4709641,
+      "finding_id": "f10",
+      "statement": "The authors interpret the amelioration of detrimental effects in ApoE4-expressing neurons as showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "finding": {
+        "analysis": {
+          "adjustment_text": null,
+          "covariates": [],
+          "method_text": null,
+          "population_text": null
+        },
+        "comparison": null,
+        "conditions": {
+          "administration": [],
+          "anatomical_sites": [],
+          "background_conditions": [
+            {
+              "entity_ids": [
+                "e1",
+                "e11"
+              ],
+              "sentence_ids": [
+                5
+              ],
+              "text": "ApoE4-related AD"
+            }
+          ],
+          "biological_systems": [],
+          "cell_types_or_lines": [],
+          "environment": [],
+          "methods": [],
+          "other": [],
+          "population": [],
+          "setting": null,
+          "timing": []
+        },
+        "evidence": {
+          "context_sentence_ids": [
+            1
+          ],
+          "result_sentence_ids": [
+            5
+          ]
+        },
+        "evidence_basis": "EXPERIMENTAL",
+        "finding_id": "f10",
+        "measurements": [],
+        "object": {
+          "combination": "SINGLE",
+          "members": [
+            {
+              "aspect": "therapeutic approach",
+              "entity_id": "e11",
+              "operation": null,
+              "state_text": "ApoE4-related AD"
+            }
+          ],
+          "text": "therapy for ApoE4-related AD"
+        },
+        "origin": "AUTHOR_INTERPRETATION",
+        "qualifiers": [
+          {
+            "entity_ids": [
+              "e9",
+              "e1"
+            ],
+            "sentence_ids": [
+              5
+            ],
+            "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects"
+          }
+        ],
+        "relation": {
+          "category": "CAPABILITY",
+          "comparison_conclusion": null,
+          "direction": "NOT_APPLICABLE",
+          "modality": "ASSERTED",
+          "polarity": "AFFIRMED",
+          "predicate_text": "is a viable therapeutic approach for",
+          "significance": null
+        },
+        "review_flags": [],
+        "statement": "The authors interpret the amelioration of detrimental effects in ApoE4-expressing neurons as showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+        "study_design_text": null,
+        "subject": {
+          "combination": "SINGLE",
+          "members": [
+            {
+              "aspect": "pathogenic conformation",
+              "entity_id": "e1",
+              "operation": "OTHER",
+              "state_text": "correcting the pathogenic conformation of ApoE4"
+            }
+          ],
+          "text": "Correcting the pathogenic conformation of ApoE4"
+        }
+      },
+      "evidence": [
+        {
+          "dataset": "scifact_v1_2dad77882e",
+          "doc_id": 4709641,
+          "sentence_id": 1,
+          "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+          "roles": [
+            "context_sentence_ids"
+          ]
+        },
+        {
+          "dataset": "scifact_v1_2dad77882e",
+          "doc_id": 4709641,
+          "sentence_id": 5,
+          "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+          "roles": [
+            "result_sentence_ids"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": 4709641,
+      "finding_id": "f2",
+      "statement": "Human iPSC-derived neurons expressing ApoE4 displayed GABAergic neuron degeneration.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "finding": {
+        "analysis": {
+          "adjustment_text": null,
+          "covariates": [],
+          "method_text": null,
+          "population_text": null
+        },
+        "comparison": null,
+        "conditions": {
+          "administration": [],
+          "anatomical_sites": [],
+          "background_conditions": [],
+          "biological_systems": [
+            {
+              "entity_ids": [
+                "e6"
+              ],
+              "role": "CELL_OR_TISSUE_SOURCE",
+              "sentence_ids": [
+                1
+              ],
+              "species_text": "human",
+              "strain_or_genotype_text": null
+            }
+          ],
+          "cell_types_or_lines": [
+            {
+              "entity_ids": [
+                "e6",
+                "e8"
+              ],
+              "sentence_ids": [
+                1
+              ],
+              "text": "human neurons derived from induced pluripotent stem cells"
+            }
+          ],
+          "environment": [],
+          "methods": [],
+          "other": [],
+          "population": [],
+          "setting": "IN_VITRO",
+          "timing": []
+        },
+        "evidence": {
+          "context_sentence_ids": [],
+          "result_sentence_ids": [
+            1
+          ]
+        },
+        "evidence_basis": "EXPERIMENTAL",
+        "finding_id": "f2",
+        "measurements": [],
+        "object": {
+          "combination": "SINGLE",
+          "members": [
+            {
+              "aspect": null,
+              "entity_id": "e5",
+              "operation": null,
+              "state_text": null
+            }
+          ],
+          "text": "GABAergic neuron degeneration"
+        },
+        "origin": "CURRENT_RESULT",
+        "qualifiers": [],
+        "relation": {
+          "category": "ASSOCIATION",
+          "comparison_conclusion": null,
+          "direction": "UNSPECIFIED",
+          "modality": "ASSERTED",
+          "polarity": "AFFIRMED",
+          "predicate_text": "is associated with",
+          "significance": null
+        },
+        "review_flags": [],
+        "statement": "Human iPSC-derived neurons expressing ApoE4 displayed GABAergic neuron degeneration.",
+        "study_design_text": null,
+        "subject": {
+          "combination": "SINGLE",
+          "members": [
+            {
+              "aspect": "expression",
+              "entity_id": "e1",
+              "operation": null,
+              "state_text": "ApoE4-expressing neurons"
+            }
+          ],
+          "text": "ApoE4 expression in human iPSC-derived neurons"
+        }
+      },
+      "evidence": [
+        {
+          "dataset": "scifact_v1_2dad77882e",
+          "doc_id": 4709641,
+          "sentence_id": 1,
+          "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+          "roles": [
+            "result_sentence_ids"
+          ]
+        }
+      ]
+    }
+  ]
+}

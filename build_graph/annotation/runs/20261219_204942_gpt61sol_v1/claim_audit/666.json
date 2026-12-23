@@ -1,0 +1,60 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 666,
+  "model_review": {
+    "claim_id": 666,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句2的核心证据：在小鼠下丘脑室旁核（PVN）神经元中，α-MSH和AgRP对放电活动的调节可通过配体诱导的MC4R与Kir7.1关闭的耦联实现，且不依赖Gαs信号。f7明确记录了这些主体、机制、结果及实验条件，而非仅引用句号。f8和f9还保留了上下文中AgRP结合MC4R、开启Kir7.1并使神经元超极化的结果及其独立于抑制α-MSH结合的条件。因此，相关科学证据得到完整覆盖；此判断不代表认可训练声明中可能含混的调控方向。",
+    "finding_refs": [
+      {
+        "doc_id": 4469125,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 4469125,
+        "finding_id": "f8"
+      },
+      {
+        "doc_id": 4469125,
+        "finding_id": "f9"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究对象为小鼠下丘脑室旁核（PVN）神经元。",
+      "α-MSH和AgRP可调节PVN神经元的放电活动。",
+      "这种调节可由配体诱导的MC4R与内向整流钾通道Kir7.1关闭的耦联介导，并且不依赖Gαs信号。",
+      "上下文进一步表明，AgRP作为偏向性激动剂，结合MC4R并开启Kir7.1，使神经元超极化；该作用独立于其对α-MSH结合的抑制。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 4469125,
+      "gold_groups": [
+        [
+          2
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f7",
+        "f8",
+        "f9",
+        "f10",
+        "f11",
+        "f12"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 7140,
+    "completion_tokens": 444,
+    "total_tokens": 7584
+  },
+  "api_seconds": 6.453,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

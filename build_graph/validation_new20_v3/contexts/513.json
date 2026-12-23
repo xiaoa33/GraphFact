@@ -1,0 +1,1792 @@
+{
+  "claim": "High cardiopulmonary fitness causes increased mortality rate.",
+  "papers": [
+    {
+      "doc_id": 40156901,
+      "title": "Dose-dependent effect of statins on the incidence of acute kidney injury after cardiac surgery.",
+      "rank": 1
+    },
+    {
+      "doc_id": 12770738,
+      "title": "Cardiorespiratory fitness and body mass index as predictors of cardiovascular disease mortality among men with diabetes.",
+      "rank": 2
+    },
+    {
+      "doc_id": 13230773,
+      "title": "Prevalence and cardiovascular disease correlates of low cardiorespiratory fitness in adolescents and adults.",
+      "rank": 3
+    },
+    {
+      "doc_id": 36288526,
+      "title": "Effect of hydroxyethyl starch on bleeding after cardiopulmonary bypass: a meta-analysis of randomized trials.",
+      "rank": 4
+    },
+    {
+      "doc_id": 23573229,
+      "title": "Helicobacter hepaticus does not induce or potentiate colitis in interleukin-10-deficient mice.",
+      "rank": 5
+    },
+    {
+      "doc_id": 35495268,
+      "title": "Cardiovascular effects of intensive lifestyle intervention in type 2 diabetes.",
+      "rank": 6
+    },
+    {
+      "doc_id": 40867854,
+      "title": "Acute respiratory failure in patients with severe community-acquired pneumonia: a prospective randomized evaluation of noninvasive ventilation.",
+      "rank": 7
+    },
+    {
+      "doc_id": 11441172,
+      "title": "Fluconazole prophylaxis: can we eliminate invasive Candida infections in the neonatal ICU?",
+      "rank": 8
+    },
+    {
+      "doc_id": 14823313,
+      "title": "Changing mortality patterns in East and West Germany and Poland. II: short-term trends during transition and in the 1990s.",
+      "rank": 9
+    },
+    {
+      "doc_id": 4810810,
+      "title": "Mortality risk attributable to high and low ambient temperature: a multicountry observational study",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "40156901:4": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:4",
+      "doc_id": 40156901,
+      "sentence_id": 4,
+      "text": "All statins were converted to equivalent-dose simvastatin and divided at the median to construct high-dose (≥40 mg) and low-dose (<40 mg) statin groups.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40156901:5": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:5",
+      "doc_id": 40156901,
+      "sentence_id": 5,
+      "text": "RESULTS Of the 2,104 patients, 1,435 (68%) were taking statins (638 high-dose) and 495 (24%) developed AKI (25% high-dose vs 40% low-dose vs 35% no-statin; p = 0.014).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40156901:6": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:6",
+      "doc_id": 40156901,
+      "sentence_id": 6,
+      "text": "Estimated preoperative glomerular filtration rate (p = 0.003), diabetes mellitus (p=0.02), valve surgery with or without coronary artery bypass graft (p = 0.024), cardiopulmonary bypass time (p = 0.001), and intraaortic balloon pump (p = 0.055) were independent predictors of AKI.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "40156901/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40156901:7": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:7",
+      "doc_id": 40156901,
+      "sentence_id": 7,
+      "text": "After propensity adjustment statin treatment was not associated with postoperative AKI (odds ratio 0.79; 95% confidence interval 0.59 to 1.06; p = 0.11 for high-dose v. no-statin).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40156901:8": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:8",
+      "doc_id": 40156901,
+      "sentence_id": 8,
+      "text": "After full adjustment for all independent predictors of AKI, the results did not change.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12770738:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12770738:5",
+      "doc_id": 12770738,
+      "sentence_id": 5,
+      "text": "RESULTS We identified 179 CVD deaths during a mean (SD) follow-up of 15.9 (7.9) years and 36,710 man-years of exposure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12770738:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12770738:6",
+      "doc_id": 12770738,
+      "sentence_id": 6,
+      "text": "In a model containing age, examination year, fasting glucose level, systolic blood pressure, parental history of premature CVD, total cholesterol level, cigarette smoking, abnormal resting, and exercise electrocardiograms, a significantly higher adjusted risk of mortality was observed in men with a low fitness level who were normal weight (hazard ratio, 2.7 [95% confidence interval, 1.3-5.7]), overweight (hazard ratio, 2.7 [95% confidence interval, 1.4-5.1]), and class 1 obese (hazard ratio, 2.8 [95% confidence interval, 1.4-5.1]) compared with normal weight men with a high fitness level.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12770738/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12770738:7": {
+      "node_id": "scifact_v1_2dad77882e:S:12770738:7",
+      "doc_id": 12770738,
+      "sentence_id": 7,
+      "text": "CONCLUSION In this cohort of men with diabetes, low fitness level was associated with increased risk of CVD mortality within normal weight, overweight, and class 1 obese weight categories.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:8": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:8",
+      "doc_id": 13230773,
+      "sentence_id": 8,
+      "text": "Non-Hispanic blacks and Mexican Americans were less fit than non-Hispanic whites.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:9": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:9",
+      "doc_id": 13230773,
+      "sentence_id": 9,
+      "text": "In all age-sex groups, body mass index and waist circumference were inversely associated with fitness; age- and race-adjusted odds ratios of overweight or obesity (body mass index > or =25) ranged from 2.1 to 3.7 (P<.01 for all), comparing persons with low fitness with those with moderate or high fitness.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:10": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:10",
+      "doc_id": 13230773,
+      "sentence_id": 10,
+      "text": "Total cholesterol levels and systolic blood pressure were higher and levels of high-density lipoprotein cholesterol were lower among participants with low vs high fitness.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13230773/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:11": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:11",
+      "doc_id": 13230773,
+      "sentence_id": 11,
+      "text": "CONCLUSION Low fitness in adolescents and adults is common in the US population and is associated with an increased prevalence of CVD risk factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:10": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:10",
+      "doc_id": 36288526,
+      "sentence_id": 10,
+      "text": "Albumin improved hemodynamics.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "36288526/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:11": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:11",
+      "doc_id": 36288526,
+      "sentence_id": 11,
+      "text": "There were no differences in fluid balance, ventilator time, intensive care unit stay, or mortality.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "36288526/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:12": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:12",
+      "doc_id": 36288526,
+      "sentence_id": 12,
+      "text": "CONCLUSIONS Hydroxyethyl starch increased blood loss, reoperation for bleeding, and blood product transfusion after cardiopulmonary bypass.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:13": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:13",
+      "doc_id": 36288526,
+      "sentence_id": 13,
+      "text": "There was no evidence that these risks could be mitigated by lower molecular weight and substitution.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23573229:4": {
+      "node_id": "scifact_v1_2dad77882e:S:23573229:4",
+      "doc_id": 23573229,
+      "sentence_id": 4,
+      "text": "After 7 to 9 weeks of colonization, weight loss and mortality were assessed, the colon was isolated for histology and IL-12 secretion, and mesenteric lymph node cells were assessed for T-cell activation markers.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "23573229/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23573229:5": {
+      "node_id": "scifact_v1_2dad77882e:S:23573229:5",
+      "doc_id": 23573229,
+      "sentence_id": 5,
+      "text": "It was found that IL-10(-/-) mice monoassociated with H. hepaticus for up to 16 weeks showed almost no histologic colitis or increased IL-12 production.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23573229:6": {
+      "node_id": "scifact_v1_2dad77882e:S:23573229:6",
+      "doc_id": 23573229,
+      "sentence_id": 6,
+      "text": "SPF IL-10-knockout mice had no significant difference in weight loss, mortality rate, histologic scores, colonic IL-12 secretion, or T-cell activation with or without H. hepaticus.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "23573229/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23573229:7": {
+      "node_id": "scifact_v1_2dad77882e:S:23573229:7",
+      "doc_id": 23573229,
+      "sentence_id": 7,
+      "text": "We conclude that H. hepaticus does not induce or potentiate disease in our IL-10(-/-) mice and therefore is not required to induce colitis in genetically susceptible hosts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35495268:4": {
+      "node_id": "scifact_v1_2dad77882e:S:35495268:4",
+      "doc_id": 35495268,
+      "sentence_id": 4,
+      "text": "RESULTS The trial was stopped early on the basis of a futility analysis when the median follow-up was 9.6 years.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35495268:5": {
+      "node_id": "scifact_v1_2dad77882e:S:35495268:5",
+      "doc_id": 35495268,
+      "sentence_id": 5,
+      "text": "Weight loss was greater in the intervention group than in the control group throughout the study (8.6% vs. 0.7% at 1 year; 6.0% vs. 3.5% at study end).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35495268:6": {
+      "node_id": "scifact_v1_2dad77882e:S:35495268:6",
+      "doc_id": 35495268,
+      "sentence_id": 6,
+      "text": "The intensive lifestyle intervention also produced greater reductions in glycated hemoglobin and greater initial improvements in fitness and all cardiovascular risk factors, except for low-density-lipoprotein cholesterol levels.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35495268:7": {
+      "node_id": "scifact_v1_2dad77882e:S:35495268:7",
+      "doc_id": 35495268,
+      "sentence_id": 7,
+      "text": "The primary outcome occurred in 403 patients in the intervention group and in 418 in the control group (1.83 and 1.92 events per 100 person-years, respectively; hazard ratio in the intervention group, 0.95; 95% confidence interval, 0.83 to 1.09; P=0.51).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35495268:8": {
+      "node_id": "scifact_v1_2dad77882e:S:35495268:8",
+      "doc_id": 35495268,
+      "sentence_id": 8,
+      "text": "CONCLUSIONS An intensive lifestyle intervention focusing on weight loss did not reduce the rate of cardiovascular events in overweight or obese adults with type 2 diabetes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:6": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:6",
+      "doc_id": 40867854,
+      "sentence_id": 6,
+      "text": "The two groups had a similar intensity of nursing care workload, time interval from study entry to endotracheal intubation, duration of hospitalization, and hospital mortality.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:7": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:7",
+      "doc_id": 40867854,
+      "sentence_id": 7,
+      "text": "Among patients with chronic obstructive pulmonary disease (COPD), those randomized to NPPV had a lower intensity of nursing care workload (p = 0.04) and improved 2-mo survival (88.9% versus 37.5%; p = 0.05).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:8": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:8",
+      "doc_id": 40867854,
+      "sentence_id": 8,
+      "text": "We conclude that in selected patients with ARF caused by severe CAP, NPPV was associated with a significant reduction in the rate of endotracheal intubation and duration of ICU stay.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:9": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:9",
+      "doc_id": 40867854,
+      "sentence_id": 9,
+      "text": "A 2-mo survival advantage was seen in patients with COPD.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11441172:2": {
+      "node_id": "scifact_v1_2dad77882e:S:11441172:2",
+      "doc_id": 11441172,
+      "sentence_id": 2,
+      "text": "All of the studies have demonstrated efficacy and safety with no increase or emergence of fungal resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11441172:3": {
+      "node_id": "scifact_v1_2dad77882e:S:11441172:3",
+      "doc_id": 11441172,
+      "sentence_id": 3,
+      "text": "Analysis of these studies demonstrates that fluconazole prophylaxis decreased the incidence of invasive Candida infections in high-risk infants <1000 g by 91% (P = 0.0004) and all infants <1500 g by 85% (P < 0.0001).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11441172:4": {
+      "node_id": "scifact_v1_2dad77882e:S:11441172:4",
+      "doc_id": 11441172,
+      "sentence_id": 4,
+      "text": "The mortality rate from all causes was 25% lower (P = 0.029).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11441172:5": {
+      "node_id": "scifact_v1_2dad77882e:S:11441172:5",
+      "doc_id": 11441172,
+      "sentence_id": 5,
+      "text": "Furthermore, studies have demonstrated that all Candida-related mortality can be eliminated in an entire neonatal ICU by targeting fluconazole prophylaxis in infants <1000 g.   SUMMARY Targeting fluconazole prophylaxis to infants who are either <1000 g or < or =27 weeks is highly effective, safe and inexpensive, and can eliminate these infections as a cause of neurodevelopmental impairment and mortality.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14823313:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14823313:2",
+      "doc_id": 14823313,
+      "sentence_id": 2,
+      "text": "Changes in life expectancy during transition by cause of death were examined using data for 1988/89 and 1990/91 for the former GDR and Poland; examination of life expectancy changes after transition were based on 1992-97 data for Germany and 1991-96 data for Poland.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14823313:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14823313:3",
+      "doc_id": 14823313,
+      "sentence_id": 3,
+      "text": "RESULTS In both the former GDR and Poland male life expectancy at birth declined by almost one year during transition, mainly attributable to rising death rates from external causes and circulatory diseases.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14823313:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14823313:4",
+      "doc_id": 14823313,
+      "sentence_id": 4,
+      "text": "Female life expectancy in Poland deteriorated by 0.3 years, largely attributable to increasing circulatory mortality among the old, while in East German female rising death rates in children and young adults were nearly outbalanced by declining circulatory mortality among those over 70.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14823313:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14823313:5",
+      "doc_id": 14823313,
+      "sentence_id": 5,
+      "text": "Between 1991/92 and 1996/97, male life expectancy at birth increased by 2.4 years in the former GDR, 1.2 years in old Federal Republic, and 2.0 years in Poland (women: 2.3, 0.9, and 1.2 years).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14823313:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14823313:6",
+      "doc_id": 14823313,
+      "sentence_id": 6,
+      "text": "In East Germany and Poland, the overall improvement was largely attributable to falling mortality among men aged 40-64, while those over 65 contributed the largest proportion to life expectancy gains in women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:9": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:9",
+      "doc_id": 4810810,
+      "sentence_id": 9,
+      "text": "More temperature-attributable deaths were caused by cold (7·29%, 7·02-7·49) than by heat (0·42%, 0·39-0·44).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:10": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:10",
+      "doc_id": 4810810,
+      "sentence_id": 10,
+      "text": "Extreme cold and hot temperatures were responsible for 0·86% (0·84-0·87) of total mortality.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:11": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:11",
+      "doc_id": 4810810,
+      "sentence_id": 11,
+      "text": "INTERPRETATION Most of the temperature-related mortality burden was attributable to the contribution of cold.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:12": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:12",
+      "doc_id": 4810810,
+      "sentence_id": 12,
+      "text": "The effect of days of extreme temperature was substantially less than that attributable to milder but non-optimum weather.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:13": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:13",
+      "doc_id": 4810810,
+      "sentence_id": 13,
+      "text": "This evidence has important implications for the planning of public-health interventions to minimise the health consequences of adverse temperatures, and for predictions of future effect in climate-change scenarios.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12770738:2": {
+      "node_id": "scifact_v1_2dad77882e:S:12770738:2",
+      "doc_id": 12770738,
+      "sentence_id": 2,
+      "text": "METHODS This study was conducted using prospective observational data from the Aerobics Center Longitudinal Study.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12770738/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12770738:3": {
+      "node_id": "scifact_v1_2dad77882e:S:12770738:3",
+      "doc_id": 12770738,
+      "sentence_id": 3,
+      "text": "Study participants comprised 2316 men with no history of stroke or myocardial infarction and who were diagnosed as having diabetes (mean [SD] age, 50 [10] years); had a medical examination, including a maximal exercise test during 1970 to 1997 with mortality surveillance to December 31, 1998; and had a BMI of 18.5 or greater and less than 35.0.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12770738/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12770738:4": {
+      "node_id": "scifact_v1_2dad77882e:S:12770738:4",
+      "doc_id": 12770738,
+      "sentence_id": 4,
+      "text": "The main outcome measure was CVD mortality across levels of fitness with stratification by BMI.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12770738/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40156901:0": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:0",
+      "doc_id": 40156901,
+      "sentence_id": 0,
+      "text": "BACKGROUND Acute kidney injury (AKI) after cardiac surgery is associated with increased morbidity and mortality.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40156901:1": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:1",
+      "doc_id": 40156901,
+      "sentence_id": 1,
+      "text": "METHODS We assessed whether statin treatment is associated with a lower incidence of postoperative AKI in 2,104 consecutive patients who underwent coronary artery bypass graft or valve surgery at the Minneapolis Veterans Administration Medical Center.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "40156901/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40156901:2": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:2",
+      "doc_id": 40156901,
+      "sentence_id": 2,
+      "text": "Acute kidney injury was defined as absolute increase greater than 0.3 mg/dL or relative increase greater than 50% in serum creatinine from baseline, within 48 hours after surgery or requiring postoperative hemodialysis per AKI network.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "40156901/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:7": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:7",
+      "doc_id": 13230773,
+      "sentence_id": 7,
+      "text": "RESULTS Low fitness was identified in 33.6% of adolescents (approximately 7.5 million US adolescents) and 13.9% of adults (approximately 8.5 million US adults); the prevalence was similar in adolescent females (34.4%) and males (32.9%) (P = .40) but was higher in adult females (16.2%) than in males (11.8%) (P = .03).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:0",
+      "doc_id": 13230773,
+      "sentence_id": 0,
+      "text": "CONTEXT Population surveys indicate that physical activity levels are low in the United States.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:1",
+      "doc_id": 13230773,
+      "sentence_id": 1,
+      "text": "One consequence of inactivity, low cardiorespiratory fitness, is an established risk factor for cardiovascular disease (CVD) morbidity and mortality, but the prevalence of cardiorespiratory fitness has not been quantified in representative US population samples.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:2",
+      "doc_id": 13230773,
+      "sentence_id": 2,
+      "text": "OBJECTIVES To describe the prevalence of low fitness in the US population aged 12 through 49 years and to relate low fitness to CVD risk factors in this population.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:3",
+      "doc_id": 13230773,
+      "sentence_id": 3,
+      "text": "DESIGN, SETTING, AND PARTICIPANTS Inception cohort study using data from the cross-sectional nationally representative National Health and Nutrition Examination Survey 1999-2002.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13230773/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12770738:0": {
+      "node_id": "scifact_v1_2dad77882e:S:12770738:0",
+      "doc_id": 12770738,
+      "sentence_id": 0,
+      "text": "BACKGROUND Questions remain as to whether higher levels of cardiorespiratory fitness, a measure of regular physical activity, are associated with lower risk of cardiovascular disease (CVD) mortality in overweight and obese individuals with diabetes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12770738:1": {
+      "node_id": "scifact_v1_2dad77882e:S:12770738:1",
+      "doc_id": 12770738,
+      "sentence_id": 1,
+      "text": "Our objective was to quantify the independent and joint relations of cardiorespiratory fitness (hereafter, fitness) and body mass index (BMI; calculated as weight in kilograms divided by the square of height in meters) with CVD mortality in men with diabetes.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:0": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:0",
+      "doc_id": 36288526,
+      "sentence_id": 0,
+      "text": "OBJECTIVE The effects of hydroxyethyl starch on bleeding after cardiopulmonary bypass were determined.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:1": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:1",
+      "doc_id": 36288526,
+      "sentence_id": 1,
+      "text": "METHODS A meta-analysis was performed of postoperative blood loss in randomized clinical trials of hydroxyethyl starch versus albumin for fluid management in adult cardiopulmonary bypass surgery.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "36288526/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:2": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:2",
+      "doc_id": 36288526,
+      "sentence_id": 2,
+      "text": "Impacts of hydroxyethyl starch molecular weight and molar substitution were assessed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11441172:0": {
+      "node_id": "scifact_v1_2dad77882e:S:11441172:0",
+      "doc_id": 11441172,
+      "sentence_id": 0,
+      "text": "PURPOSE OF REVIEW Owing to the high mortality, risk of neurodevelopmental impairment and end-organ involvement with fungal infections in the neonate, prevention of invasive Candida infections in extremely preterm infants should be a priority for each neonatal ICU.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11441172:1": {
+      "node_id": "scifact_v1_2dad77882e:S:11441172:1",
+      "doc_id": 11441172,
+      "sentence_id": 1,
+      "text": "RECENT FINDINGS Even with prompt or empiric treatment, mortality and neurodevelopmental impairment is high (57%) in infants <1000 g. Multiple studies have been performed with fluconazole prophylaxis, including a recent multicenter randomized controlled trial.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:3": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:3",
+      "doc_id": 36288526,
+      "sentence_id": 3,
+      "text": "Randomized trials directly comparing different hydroxyethyl starch solutions were also included.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14823313:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14823313:1",
+      "doc_id": 14823313,
+      "sentence_id": 1,
+      "text": "METHODS Decomposition of life expectancy by age and cause of death.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36288526:9": {
+      "node_id": "scifact_v1_2dad77882e:S:36288526:9",
+      "doc_id": 36288526,
+      "sentence_id": 9,
+      "text": "Insufficient data were available for hydroxyethyl starch 130/0.4 versus albumin; however, no significant differences were detected in head-to-head comparisons of hydroxyethyl starch 130/0.4 with 200/0.5.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40156901:3": {
+      "node_id": "scifact_v1_2dad77882e:S:40156901:3",
+      "doc_id": 40156901,
+      "sentence_id": 3,
+      "text": "Propensity scores were utilized to adjust for the differences between the statin and the no-statin treatment groups.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35495268:9": {
+      "node_id": "scifact_v1_2dad77882e:S:35495268:9",
+      "doc_id": 35495268,
+      "sentence_id": 9,
+      "text": "(Funded by the National Institutes of Health and others; Look AHEAD ClinicalTrials.gov number, NCT00017953.).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:1": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:1",
+      "doc_id": 40867854,
+      "sentence_id": 1,
+      "text": "We conducted a prospective, randomized study comparing standard treatment plus NPPV delivered through a face mask to standard treatment alone in patients with severe CAP and ARF.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:2": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:2",
+      "doc_id": 40867854,
+      "sentence_id": 2,
+      "text": "Patients fitting the American Thoracic Society criteria for severe CAP were included in presence of ARF (refractory hypoxemia and/or hypercapnia with acidosis).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:3": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:3",
+      "doc_id": 40867854,
+      "sentence_id": 3,
+      "text": "Exclusion criteria were: severe hemodynamic instability, requirement for emergent cardiopulmonary resuscitation, home mechanical ventilation or oxygen long-term supplementation, concomitant severe disease with a low expectation of life, inability to expectorate or contraindications to the use of the mask.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:4": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:4",
+      "doc_id": 40867854,
+      "sentence_id": 4,
+      "text": "Fifty-six consecutive patients (28 in each arm) were enrolled, and the two groups were similar at study entry.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:5": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:5",
+      "doc_id": 40867854,
+      "sentence_id": 5,
+      "text": "The use of NPPV was well tolerated, safe, and associated with a significant reduction in respiratory rate, need for endotracheal intubation (21% versus 50%; p = 0.03), and duration of intensive care unit (ICU) stay (1.8 ± 0.7 d versus 6 ± 1.8 d; p = 0.04).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:1",
+      "doc_id": 4810810,
+      "sentence_id": 1,
+      "text": "We aimed to quantify the total mortality burden attributable to non-optimum ambient temperature, and the relative contributions from heat and cold and from moderate and extreme temperatures.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:2",
+      "doc_id": 4810810,
+      "sentence_id": 2,
+      "text": "METHODS We collected data for 384 locations in Australia, Brazil, Canada, China, Italy, Japan, South Korea, Spain, Sweden, Taiwan, Thailand, UK, and USA.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:3",
+      "doc_id": 4810810,
+      "sentence_id": 3,
+      "text": "We fitted a standard time-series Poisson model for each location, controlling for trends and day of the week.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:4",
+      "doc_id": 4810810,
+      "sentence_id": 4,
+      "text": "We estimated temperature-mortality associations with a distributed lag non-linear model with 21 days of lag, and then pooled them in a multivariate metaregression that included country indicators and temperature average and range.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:5",
+      "doc_id": 4810810,
+      "sentence_id": 5,
+      "text": "We calculated attributable deaths for heat and cold, defined as temperatures above and below the optimum temperature, which corresponded to the point of minimum mortality, and for moderate and extreme temperatures, defined using cutoffs at the 2·5th and 97·5th temperature percentiles.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14823313:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14823313:0",
+      "doc_id": 14823313,
+      "sentence_id": 0,
+      "text": "OBJECTIVES To examine trends in life expectancy at birth and age and cause specific patterns of mortality in the former German Democratic Republic (GDR) and Poland during political transition and throughout the 1990s in both parts of Germany and in Poland.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40867854:0": {
+      "node_id": "scifact_v1_2dad77882e:S:40867854:0",
+      "doc_id": 40867854,
+      "sentence_id": 0,
+      "text": "In uncontrolled studies, noninvasive positive pressure ventilation (NPPV) was found useful in avoiding endotracheal intubation in patients with acute respiratory failure (ARF) caused by severe community-acquired pneumonia (CAP).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:4",
+      "doc_id": 13230773,
+      "sentence_id": 4,
+      "text": "Participants were adolescents (aged 12-19 years; n = 3110) and adults (aged 20-49 years; n = 2205) free from previously diagnosed CVD who underwent submaximal graded exercise treadmill testing to achieve at least 75% to 90% of their age-predicted maximum heart rate.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13230773/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:5",
+      "doc_id": 13230773,
+      "sentence_id": 5,
+      "text": "Maximal oxygen consumption (VO2max) was estimated by measuring the heart rate response to reference levels of submaximal work.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13230773:6": {
+      "node_id": "scifact_v1_2dad77882e:S:13230773:6",
+      "doc_id": 13230773,
+      "sentence_id": 6,
+      "text": "MAIN OUTCOME MEASURES Low fitness defined using percentile cut points of estimated VO2max from existing external referent populations; anthropometric and other CVD risk factors measured according to standard methods.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13230773/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:7": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:7",
+      "doc_id": 4810810,
+      "sentence_id": 7,
+      "text": "In total, 7·71% (95% empirical CI 7·43-7·91) of mortality was attributable to non-optimum temperature in the selected countries within the study period, with substantial differences between countries, ranging from 3·37% (3·06 to 3·63) in Thailand to 11·00% (9·29 to 12·47) in China.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4810810:8": {
+      "node_id": "scifact_v1_2dad77882e:S:4810810:8",
+      "doc_id": 4810810,
+      "sentence_id": 8,
+      "text": "The temperature percentile of minimum mortality varied from roughly the 60th percentile in tropical areas to about the 80-90th percentile in temperate regions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "40156901/f6": {
+      "doc_id": 40156901,
+      "statement": "Cardiopulmonary bypass time was an independent predictor of AKI after coronary artery bypass graft or valve surgery (p = 0.001).",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "cardiopulmonary bypass time",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "postoperative AKI",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_dd8ced743f34e797a12fb39c",
+        "entity_7adfa5c9512ac14edba00b6c",
+        "entity_bcbdc1cb6cd9ee84797f5053"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "40156901:2",
+        "40156901:6",
+        "40156901:1"
+      ]
+    },
+    "12770738/f2": {
+      "doc_id": 12770738,
+      "statement": "Among men with diabetes, normal weight men with a low fitness level had a significantly higher adjusted risk of CVD mortality than normal weight men with a high fitness level (hazard ratio, 2.7; 95% confidence interval, 1.3-5.7).",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "low fitness level and normal weight",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "level",
+            "state_text": "low fitness level"
+          },
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "normal weight"
+          }
+        ]
+      },
+      "object": {
+        "text": "risk of CVD mortality",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B4",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_eb1ecba1d26458efaaf9ef15",
+        "entity_a4e0cd65cac15bf07d24c0fa",
+        "entity_d7234c636bde20c7958f2073",
+        "entity_cb4155aece57669f8d968d19",
+        "entity_198187354e8b732fb7394797",
+        "entity_8ae7b9eefc6d6bbb57f026a6"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12770738:3",
+        "12770738:2",
+        "12770738:4",
+        "12770738:6"
+      ]
+    },
+    "13230773/f12": {
+      "doc_id": 13230773,
+      "statement": "High-density lipoprotein cholesterol levels were lower among participants with low fitness than among participants with high fitness.",
+      "relation_category": "ASSOCIATION",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "low fitness",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "low fitness"
+          }
+        ]
+      },
+      "object": {
+        "text": "high-density lipoprotein cholesterol levels",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B8",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_deb7c8571e259855e461fe11",
+        "entity_765c2fdf1b45d94d7a3e1704",
+        "entity_56b296dd9c7ad81e93d3ab5e",
+        "entity_d216372f3893952fca8576f3",
+        "entity_6f5c4afce680dc39b2c9e381",
+        "entity_df5ab8fb741025d8925c5815",
+        "entity_7357b0f645ba40daa45af723"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13230773:6",
+        "13230773:4",
+        "13230773:10",
+        "13230773:3"
+      ]
+    },
+    "36288526/f12": {
+      "doc_id": 36288526,
+      "statement": "The meta-analysis reported no differences in mortality between hydroxyethyl starch and albumin for fluid management in adult cardiopulmonary bypass surgery.",
+      "relation_category": "EFFECT",
+      "direction": "NO_CHANGE",
+      "polarity": "NEGATED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "hydroxyethyl starch for fluid management",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": "for fluid management"
+          }
+        ]
+      },
+      "object": {
+        "text": "mortality",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_6ef2c3894a84d2986d3ebbac",
+        "entity_f39a2a693522ffc10946448d",
+        "entity_c9810ffd9d909450579e7172"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "36288526:10",
+        "36288526:1",
+        "36288526:11"
+      ]
+    },
+    "23573229/f5": {
+      "doc_id": 23573229,
+      "statement": "SPF IL-10-knockout mice with or without H. hepaticus had no significant difference in mortality rate after 7 to 9 weeks of colonization.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "NEGATED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "H. hepaticus in SPF IL-10-knockout mice",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": "colonization",
+            "state_text": "with H. hepaticus"
+          }
+        ]
+      },
+      "object": {
+        "text": "mortality rate",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B13",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_cf9b60b9e9e096b74967245b",
+        "entity_4e348efb46b52e9eafcbc314",
+        "entity_5b81d44874e14129a46cc74f",
+        "entity_3dc7d2b921aa818bb729afa2"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "23573229:4",
+        "23573229:6"
+      ]
+    }
+  },
+  "entities": {
+    "entity_dd8ced743f34e797a12fb39c": {
+      "name": "cardiopulmonary bypass time",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_7adfa5c9512ac14edba00b6c": {
+      "name": "acute kidney injury",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_bcbdc1cb6cd9ee84797f5053": {
+      "name": "postoperative hemodialysis",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_eb1ecba1d26458efaaf9ef15": {
+      "name": "cardiorespiratory fitness",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_a4e0cd65cac15bf07d24c0fa": {
+      "name": "body mass index",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_d7234c636bde20c7958f2073": {
+      "name": "cardiovascular disease (CVD) mortality",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_cb4155aece57669f8d968d19": {
+      "name": "diabetes",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_198187354e8b732fb7394797": {
+      "name": "normal weight",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_8ae7b9eefc6d6bbb57f026a6": {
+      "name": "men with diabetes",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_deb7c8571e259855e461fe11": {
+      "name": "cardiovascular disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_765c2fdf1b45d94d7a3e1704": {
+      "name": "Maximal oxygen consumption",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_56b296dd9c7ad81e93d3ab5e": {
+      "name": "high-density lipoprotein cholesterol",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_d216372f3893952fca8576f3": {
+      "name": "adolescents",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_6f5c4afce680dc39b2c9e381": {
+      "name": "fitness",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_df5ab8fb741025d8925c5815": {
+      "name": "low cardiorespiratory fitness",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_7357b0f645ba40daa45af723": {
+      "name": "adults",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_6ef2c3894a84d2986d3ebbac": {
+      "name": "mortality",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_f39a2a693522ffc10946448d": {
+      "name": "albumin",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_c9810ffd9d909450579e7172": {
+      "name": "hydroxyethyl starch",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_cf9b60b9e9e096b74967245b": {
+      "name": "mortality rate",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_4e348efb46b52e9eafcbc314": {
+      "name": "stool",
+      "type": "MATERIAL",
+      "taxon": "Mus musculus"
+    },
+    "entity_5b81d44874e14129a46cc74f": {
+      "name": "IL-10(-/-) mice",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_3dc7d2b921aa818bb729afa2": {
+      "name": "Helicobacter hepaticus",
+      "type": "ORGANISM",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 40156901,
+      "value": {
+        "background_conditions": [
+          {
+            "text": "underwent coronary artery bypass graft or valve surgery"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "Acute kidney injury",
+              "postoperative hemodialysis"
+            ],
+            "text": "Acute kidney injury was defined as absolute increase greater than 0.3 mg/dL or relative increase greater than 50% in serum creatinine from baseline, within 48 hours after surgery or requiring postoperative hemodialysis per AKI network."
+          }
+        ],
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "2,104 consecutive patients"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B4": {
+      "doc_id": 12770738,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "diabetes"
+            ],
+            "text": "diagnosed as having diabetes"
+          }
+        ],
+        "methods": [
+          {
+            "text": "a medical examination, including a maximal exercise test"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "men with diabetes"
+            ],
+            "kind": "SEX",
+            "text": "men"
+          },
+          {
+            "kind": "AGE",
+            "text": "mean [SD] age, 50 [10] years"
+          },
+          {
+            "kind": "EXCLUSION",
+            "text": "no history of stroke or myocardial infarction"
+          },
+          {
+            "entity_names": [
+              "body mass index"
+            ],
+            "kind": "INCLUSION",
+            "text": "a BMI of 18.5 or greater and less than 35.0"
+          },
+          {
+            "entity_names": [
+              "cardiorespiratory fitness",
+              "normal weight"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "men with a low fitness level who were normal weight"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "medical examination",
+            "kind": "CALENDAR_PERIOD",
+            "text": "during 1970 to 1997"
+          },
+          {
+            "anchor_text": "mortality surveillance",
+            "kind": "CALENDAR_PERIOD",
+            "text": "to December 31, 1998"
+          }
+        ]
+      }
+    },
+    "B8": {
+      "doc_id": 13230773,
+      "value": {
+        "methods": [
+          {
+            "entity_names": [
+              "low cardiorespiratory fitness",
+              "Maximal oxygen consumption"
+            ],
+            "text": "Low fitness defined using percentile cut points of estimated VO2max from existing external referent populations"
+          },
+          {
+            "text": "anthropometric and other CVD risk factors measured according to standard methods"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "adolescents"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "adolescents (aged 12-19 years; n = 3110)"
+          },
+          {
+            "entity_names": [
+              "adults"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "adults (aged 20-49 years; n = 2205)"
+          },
+          {
+            "entity_names": [
+              "cardiovascular disease"
+            ],
+            "kind": "INCLUSION",
+            "text": "free from previously diagnosed CVD"
+          },
+          {
+            "entity_names": [
+              "low cardiorespiratory fitness"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "participants with low vs high fitness"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "CALENDAR_PERIOD",
+            "text": "1999-2002"
+          }
+        ]
+      }
+    },
+    "B11": {
+      "doc_id": 36288526,
+      "value": {
+        "population": [
+          {
+            "kind": "AGE",
+            "text": "adult"
+          },
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "cardiopulmonary bypass surgery"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B13": {
+      "doc_id": 23573229,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "stool"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "IL-10(-/-) mice"
+            ],
+            "role": "HOST",
+            "species_text": "mice",
+            "strain_or_genotype_text": "IL-10(-/-)"
+          },
+          {
+            "role": "DONOR",
+            "species_text": "mice"
+          },
+          {
+            "entity_names": [
+              "Helicobacter hepaticus"
+            ],
+            "role": "PATHOGEN",
+            "species_text": "H. hepaticus"
+          }
+        ],
+        "environment": [
+          {
+            "text": "germfree"
+          },
+          {
+            "text": "stool from SPF mice that harbored or did not harbor endogenous H. hepaticus"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "IL-10(-/-) mice"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "SPF IL-10-knockout mice"
+          }
+        ],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "anchor_text": "colonization",
+            "kind": "OUTCOME_WINDOW",
+            "text": "After 7 to 9 weeks of colonization"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 40156901,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 12770738,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "normal weight",
+          "cardiorespiratory fitness"
+        ],
+        "reference_text": "normal weight men with a high fitness level"
+      }
+    },
+    "C5": {
+      "doc_id": 13230773,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "fitness"
+        ],
+        "reference_text": "participants with high fitness"
+      }
+    },
+    "C8": {
+      "doc_id": 36288526,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "albumin"
+        ],
+        "reference_text": "albumin for fluid management"
+      }
+    },
+    "C10": {
+      "doc_id": 23573229,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "IL-10(-/-) mice"
+        ],
+        "reference_text": "SPF IL-10-knockout mice without H. hepaticus"
+      }
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

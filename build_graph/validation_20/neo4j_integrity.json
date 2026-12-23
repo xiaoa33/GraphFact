@@ -1,0 +1,29 @@
+{
+  "status": "PASSED",
+  "node_counts": {
+    "Sentence": 45952,
+    "Paper": 5183,
+    "Entity": 58455,
+    "LexicalForm": 56033,
+    "SourceEntity": 71789,
+    "ParticipantGroup": 96550,
+    "Finding": 48275,
+    "AlignmentCandidate": 4646
+  },
+  "relationship_counts": {
+    "HAS_SENTENCE": 45952,
+    "MENTIONED_IN": 111499,
+    "HAS_FORM": 81925,
+    "RESOLVES_TO": 71789,
+    "HAS_SOURCE_ENTITY": 71789,
+    "REFERENCES": 168693,
+    "HAS_MEMBER": 107092,
+    "EVIDENCED_BY": 103170,
+    "HAS_FINDING": 48275,
+    "HAS_SUBJECT": 48275,
+    "HAS_OBJECT": 48275,
+    "HAS_CANDIDATE": 16157
+  },
+  "namespace": "scifact_v1_2dad77882e",
+  "findings_without_evidence": 0
+}

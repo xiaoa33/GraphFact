@@ -1,0 +1,461 @@
+[
+  {
+    "id": 53,
+    "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+    "evidence": {
+      "45638119": [
+        {
+          "sentences": [
+            4
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      45638119
+    ]
+  },
+  {
+    "id": 133,
+    "claim": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+    "evidence": {
+      "16280642": [
+        {
+          "sentences": [
+            3,
+            4
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      38485364,
+      6969753,
+      17934082,
+      16280642,
+      12640810
+    ]
+  },
+  {
+    "id": 141,
+    "claim": "Auditory entrainment is strengthened when people see congruent visual and auditory information.",
+    "evidence": {
+      "14437255": [
+        {
+          "sentences": [
+            0
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            1
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            6
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            8
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            9
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            13
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      6955746,
+      14437255
+    ]
+  },
+  {
+    "id": 163,
+    "claim": "Bariatric surgery has a positive impact on mental health.",
+    "evidence": {
+      "18872233": [
+        {
+          "sentences": [
+            9
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            12
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      18872233
+    ]
+  },
+  {
+    "id": 185,
+    "claim": "Breast cancer development is determined exclusively by genetic factors.",
+    "evidence": {
+      "18340282": [
+        {
+          "sentences": [
+            2
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            6
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      18340282
+    ]
+  },
+  {
+    "id": 233,
+    "claim": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.",
+    "evidence": {
+      "4388470": [
+        {
+          "sentences": [
+            3
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            6
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            7
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      4388470
+    ]
+  },
+  {
+    "id": 249,
+    "claim": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+    "evidence": {
+      "1568684": [
+        {
+          "sentences": [
+            1,
+            3
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            4
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      1568684
+    ]
+  },
+  {
+    "id": 513,
+    "claim": "High cardiopulmonary fitness causes increased mortality rate.",
+    "evidence": {
+      "13230773": [
+        {
+          "sentences": [
+            11
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      13230773
+    ]
+  },
+  {
+    "id": 589,
+    "claim": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+    "evidence": {
+      "10984005": [
+        {
+          "sentences": [
+            9,
+            10
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            12
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      10984005
+    ]
+  },
+  {
+    "id": 718,
+    "claim": "Low nucleosome occupancy correlates with low methylation levels across species.",
+    "evidence": {
+      "17587795": [
+        {
+          "sentences": [
+            4
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      17587795
+    ]
+  },
+  {
+    "id": 784,
+    "claim": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
+    "evidence": {
+      "2356950": [
+        {
+          "sentences": [
+            3
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      2356950
+    ]
+  },
+  {
+    "id": 823,
+    "claim": "N348I mutations cause resistance to zidovudine (AZT).",
+    "evidence": {
+      "15319019": [
+        {
+          "sentences": [
+            14
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      15319019
+    ]
+  },
+  {
+    "id": 845,
+    "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+    "evidence": {
+      "17741440": [
+        {
+          "sentences": [
+            1
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      17741440
+    ]
+  },
+  {
+    "id": 904,
+    "claim": "PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.",
+    "evidence": {
+      "7370282": [
+        {
+          "sentences": [
+            6
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      7370282
+    ]
+  },
+  {
+    "id": 922,
+    "claim": "Patients in stable partnerships have a faster progression from HIV to AIDS.",
+    "evidence": {
+      "17077004": [
+        {
+          "sentences": [
+            7
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            9
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      17077004
+    ]
+  },
+  {
+    "id": 1024,
+    "claim": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
+    "evidence": {
+      "5373138": [
+        {
+          "sentences": [
+            4
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      5373138
+    ]
+  },
+  {
+    "id": 1274,
+    "claim": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
+    "evidence": {
+      "4406819": [
+        {
+          "sentences": [
+            4,
+            5
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            7
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      12428814,
+      27731651,
+      4406819
+    ]
+  },
+  {
+    "id": 1290,
+    "claim": "There is an inverse relationship between hip fractures and statin use.",
+    "evidence": {
+      "4687948": [
+        {
+          "sentences": [
+            7
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            9
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            10
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            13
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      4687948
+    ]
+  },
+  {
+    "id": 1352,
+    "claim": "Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.",
+    "evidence": {
+      "12885341": [
+        {
+          "sentences": [
+            3
+          ],
+          "label": "SUPPORT"
+        },
+        {
+          "sentences": [
+            5
+          ],
+          "label": "SUPPORT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      12885341
+    ]
+  },
+  {
+    "id": 1382,
+    "claim": "aPKCz causes tumour enhancement by affecting glutamine metabolism.",
+    "evidence": {
+      "17755060": [
+        {
+          "sentences": [
+            3
+          ],
+          "label": "CONTRADICT"
+        },
+        {
+          "sentences": [
+            5
+          ],
+          "label": "CONTRADICT"
+        }
+      ]
+    },
+    "cited_doc_ids": [
+      17755060
+    ]
+  }
+]

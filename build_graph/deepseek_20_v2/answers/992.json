@@ -1,0 +1,55 @@
+{
+  "id": 992,
+  "claim": "Pyridostatin deregulates G2/M progression.",
+  "answer": {
+    "label": "SUPPORT",
+    "explanation_zh": "证据句明确称PDS通过诱导失控的G2/M进程等降低HR缺陷细胞增殖，直接支持该主张；但仅限HR缺陷细胞背景。",
+    "citations": [
+      {
+        "finding_id": "16472469/f11",
+        "doc_id": 16472469,
+        "sentence_ids": [
+          5
+        ],
+        "reason_zh": "该句直接声明PDS处理诱导HR缺陷细胞G2/M进程失控。"
+      },
+      {
+        "finding_id": "16472469/f8",
+        "doc_id": 16472469,
+        "sentence_ids": [
+          5
+        ],
+        "reason_zh": "同一句将失控G2/M进程列为PDS降低HR缺陷细胞增殖的机制。"
+      }
+    ],
+    "limitations_zh": [
+      "证据限定于HR缺陷细胞；未说明HR正常细胞或具体分子机制。",
+      "'deregulated'未指明方向（阻滞或加速）。"
+    ]
+  },
+  "model_requested": "deepseek-flash",
+  "model_returned": "deepseek-flash",
+  "thinking": "disabled",
+  "request_sha256": "ca6ebf99dba443c7c836f5ac3d7b93b3d74af6cc5223b45e2cb0d5e9f0154cd2",
+  "attempt": 1,
+  "elapsed_seconds": 1.797,
+  "usage": {
+    "prompt_tokens": 19362,
+    "completion_tokens": 180,
+    "total_tokens": 19542,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 19234
+  },
+  "citation_validation": "PASSED",
+  "input_findings": 50,
+  "input_sentences": 35,
+  "input_entities": 87,
+  "gold_in_request": false
+}

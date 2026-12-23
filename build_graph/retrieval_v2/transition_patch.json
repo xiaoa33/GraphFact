@@ -1,0 +1,21 @@
+{
+  "dataset": "scifact_v1_2dad77882e_transition_v2",
+  "transitions": [
+    {
+      "finding_node_id": "scifact_v1_2dad77882e:F:4709641:f5",
+      "doc_id": 4709641,
+      "finding_id": "f5",
+      "from_source_node": "scifact_v1_2dad77882e:R:4709641:e1",
+      "to_source_node": "scifact_v1_2dad77882e:R:4709641:e2",
+      "from_name": "apolipoprotein E4",
+      "to_name": "ApoE3",
+      "state_text": "Converting ApoE4 to ApoE3 by gene editing",
+      "result_sentence_ids": [
+        3
+      ],
+      "rule": "exact-local-entity conversion + direct-result co-mention",
+      "identity_assertion": false
+    }
+  ],
+  "policy": "No new identities or claims. Existing entities only; original raw findings are immutable."
+}

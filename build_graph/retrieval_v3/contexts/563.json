@@ -1,0 +1,1844 @@
+{
+  "claim": "In British Men, haplogroup I decreases risk of cardiovascular disease.",
+  "papers": [
+    {
+      "doc_id": 2867345,
+      "title": "Inheritance of coronary artery disease in men: an analysis of the role of the Y chromosome",
+      "rank": 1
+    },
+    {
+      "doc_id": 752423,
+      "title": "Aging, habitual exercise, and dynamic arterial compliance.",
+      "rank": 2
+    },
+    {
+      "doc_id": 409280,
+      "title": "National study of physician awareness and adherence to cardiovascular disease prevention guidelines.",
+      "rank": 3
+    },
+    {
+      "doc_id": 27466734,
+      "title": "Development and validation of QRISK3 risk prediction algorithms to estimate future risk of cardiovascular disease: prospective cohort study",
+      "rank": 4
+    },
+    {
+      "doc_id": 5939172,
+      "title": "Drinking pattern and mortality: the Italian Risk Factor and Life Expectancy pooling project.",
+      "rank": 5
+    },
+    {
+      "doc_id": 4841908,
+      "title": "Distinct Metabolomic Signatures Are Associated with Longevity in Humans",
+      "rank": 6
+    },
+    {
+      "doc_id": 5884524,
+      "title": "Impact of diabetes on long-term prognosis in patients with unstable angina and non-Q-wave myocardial infarction: results of the OASIS (Organization to Assess Strategies for Ischemic Syndromes) Registry.",
+      "rank": 7
+    },
+    {
+      "doc_id": 9617381,
+      "title": "Serum plant and other noncholesterol sterols, cholesterol metabolism and 22-year mortality among middle-aged men.",
+      "rank": 8
+    },
+    {
+      "doc_id": 19460822,
+      "title": "Extending healthy life span--from yeast to humans.",
+      "rank": 9
+    },
+    {
+      "doc_id": 43483151,
+      "title": "QT and QTc dispersion are accurate predictors of cardiac death in newly diagnosed non-insulin dependent diabetes: cohort study.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "2867345:4": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:4",
+      "doc_id": 2867345,
+      "sentence_id": 4,
+      "text": "We then examined associations between common Y chromosome haplogroups and the risk of coronary artery disease in cross-sectional BHF-FHS and prospective WOSCOPS.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2867345/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:5": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:5",
+      "doc_id": 2867345,
+      "sentence_id": 5,
+      "text": "Finally, we undertook functional analysis of Y chromosome effects on monocyte and macrophage transcriptome in British men from the Cardiogenics Study.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:6": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:6",
+      "doc_id": 2867345,
+      "sentence_id": 6,
+      "text": "FINDINGS Of nine haplogroups identified, two (R1b1b2 and I) accounted for roughly 90% of the Y chromosome variants among British men.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:7": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:7",
+      "doc_id": 2867345,
+      "sentence_id": 7,
+      "text": "Carriers of haplogroup I had about a 50% higher age-adjusted risk of coronary artery disease than did men with other Y chromosome lineages in BHF-FHS (odds ratio 1·75, 95% CI 1·20-2·54, p=0·004), WOSCOPS (1·45, 1·08-1·95, p=0·012), and joint analysis of both populations (1·56, 1·24-1·97, p=0·0002).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2867345/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:8": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:8",
+      "doc_id": 2867345,
+      "sentence_id": 8,
+      "text": "The association between haplogroup I and increased risk of coronary artery disease was independent of traditional cardiovascular and socioeconomic risk factors.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2867345/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:9": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:9",
+      "doc_id": 752423,
+      "sentence_id": 9,
+      "text": "These effects were independent of changes in body mass, adiposity, arterial blood pressure, or maximal oxygen consumption.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:10": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:10",
+      "doc_id": 752423,
+      "sentence_id": 10,
+      "text": "CONCLUSIONS Regular aerobic-endurance exercise attenuates age-related reductions in central arterial compliance and restores levels in previously sedentary healthy middle-aged and older men.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "752423/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:11": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:11",
+      "doc_id": 752423,
+      "sentence_id": 11,
+      "text": "This may be one mechanism by which habitual exercise lowers the risk of cardiovascular disease in this population.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "752423/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:7": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:7",
+      "doc_id": 409280,
+      "sentence_id": 7,
+      "text": "Fewer than 1 in 5 physicians knew that more women than men die each year from CVD.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:8": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:8",
+      "doc_id": 409280,
+      "sentence_id": 8,
+      "text": "CONCLUSIONS Perception of risk was the primary factor associated with CVD preventive recommendations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:9": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:9",
+      "doc_id": 409280,
+      "sentence_id": 9,
+      "text": "Gender disparities in recommendations for preventive therapy were explained largely by the lower perceived risk despite similar calculated risk for women versus men.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:10": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:10",
+      "doc_id": 409280,
+      "sentence_id": 10,
+      "text": "Educational interventions for physicians are needed to improve the quality of CVD preventive care and lower morbidity and mortality from CVD for men and women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:0": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:0",
+      "doc_id": 27466734,
+      "sentence_id": 0,
+      "text": "Objectives To develop and validate updated QRISK3 prediction algorithms to estimate the 10 year risk of cardiovascular disease in women and men accounting for potential new risk factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:1": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:1",
+      "doc_id": 27466734,
+      "sentence_id": 1,
+      "text": "Design Prospective open cohort study.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:2": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:2",
+      "doc_id": 27466734,
+      "sentence_id": 2,
+      "text": "Setting General practices in England providing data for the QResearch database.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5939172:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5939172:2",
+      "doc_id": 5939172,
+      "sentence_id": 2,
+      "text": "Eight-thousand six-hundred and forty-seven men and 6521 women, age 30-59 at baseline, and free of cardiovascular disease, were followed for mortality from all causes, cardiovascular and noncardiovascular, during an average follow-up of 7 years.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5939172/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5939172:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5939172:3",
+      "doc_id": 5939172,
+      "sentence_id": 3,
+      "text": "RESULTS Drinkers of wine outside meals exhibited higher death rates from all causes, noncardiovascular diseases, and cancer, as compared to drinkers of wine with meals.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5939172/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5939172:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5939172:4",
+      "doc_id": 5939172,
+      "sentence_id": 4,
+      "text": "This association was independent from the cardiovascular disease (CVD) risk factors measured at baseline and the amount of alcohol consumed and seemed to be stronger in women as compared to men.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5939172/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5939172:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5939172:5",
+      "doc_id": 5939172,
+      "sentence_id": 5,
+      "text": "CONCLUSIONS The present results indicate that drinking patterns may have important health implications, and attention should be given to this aspect of alcohol use and its relationship to health outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5939172:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5939172:6",
+      "doc_id": 5939172,
+      "sentence_id": 6,
+      "text": "The relationship between alcohol consumption and disease has been the focus of intensive scientific investigation (1-9).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4841908:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4841908:1",
+      "doc_id": 4841908,
+      "sentence_id": 1,
+      "text": "Here we use liquid chromatography/mass spectrometry to quantify 217 plasma metabolites and examine their relation to longevity in a large cohort of men and women followed for up to 20 years.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4841908:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4841908:2",
+      "doc_id": 4841908,
+      "sentence_id": 2,
+      "text": "We find that, higher concentrations of the citric acid cycle intermediate, isocitrate, and the bile acid, taurocholate, are associated with lower odds of longevity, defined as attaining 80 years of age.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4841908:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4841908:3",
+      "doc_id": 4841908,
+      "sentence_id": 3,
+      "text": "Higher concentrations of isocitrate, but not taurocholate, are also associated with worse cardiovascular health at baseline, as well as risk of future cardiovascular disease and death.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4841908:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4841908:4",
+      "doc_id": 4841908,
+      "sentence_id": 4,
+      "text": "None of the metabolites identified are associated with cancer risk.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4841908:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4841908:5",
+      "doc_id": 4841908,
+      "sentence_id": 5,
+      "text": "Our findings suggest that some, but not all, metabolic pathways related to human longevity are linked to the risk of common causes of death.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5884524:7": {
+      "node_id": "scifact_v1_2dad77882e:S:5884524:7",
+      "doc_id": 5884524,
+      "sentence_id": 7,
+      "text": "Interestingly, diabetic patients without prior cardiovascular disease had the same event rates for all outcomes as nondiabetic patients with previous vascular disease.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5884524:8": {
+      "node_id": "scifact_v1_2dad77882e:S:5884524:8",
+      "doc_id": 5884524,
+      "sentence_id": 8,
+      "text": "CONCLUSIONS Hospitalization for unstable angina or non-Q-wave myocardial infarction predicts a high 2-year morbidity and mortality; this is especially evident for patients with diabetes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5884524:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5884524:9",
+      "doc_id": 5884524,
+      "sentence_id": 9,
+      "text": "Diabetic patients with no previous cardiovascular disease have the same long-term morbidity and mortality as nondiabetic patients with established cardiovascular disease after hospitalization for unstable coronary artery disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9617381:0": {
+      "node_id": "scifact_v1_2dad77882e:S:9617381:0",
+      "doc_id": 9617381,
+      "sentence_id": 0,
+      "text": "OBJECTIVE To evaluate long-term prognostic effect of serum noncholesterol sterols, including plant sterols, in middle-aged men with high cardiovascular disease (CVD) risk, without statins at baseline.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9617381:1": {
+      "node_id": "scifact_v1_2dad77882e:S:9617381:1",
+      "doc_id": 9617381,
+      "sentence_id": 1,
+      "text": "METHODS This was a prospective study of 232 men (mean age 60 years) at high risk of CVD in 1985-1986.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "9617381/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9617381:2": {
+      "node_id": "scifact_v1_2dad77882e:S:9617381:2",
+      "doc_id": 9617381,
+      "sentence_id": 2,
+      "text": "Most were hypercholesterolemic, 29 (12%) had a history of CVD or cancer, 6 (3%) had diabetes, and 46 (20%) had metabolic syndrome (MS).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19460822:1": {
+      "node_id": "scifact_v1_2dad77882e:S:19460822:1",
+      "doc_id": 19460822,
+      "sentence_id": 1,
+      "text": "A similar effect is seen when the activity of nutrient-sensing pathways is reduced by mutations or chemical inhibitors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19460822:2": {
+      "node_id": "scifact_v1_2dad77882e:S:19460822:2",
+      "doc_id": 19460822,
+      "sentence_id": 2,
+      "text": "In rodents, both dietary restriction and decreased nutrient-sensing pathway activity can lower the incidence of age-related loss of function and disease, including tumors and neurodegeneration.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19460822:3": {
+      "node_id": "scifact_v1_2dad77882e:S:19460822:3",
+      "doc_id": 19460822,
+      "sentence_id": 3,
+      "text": "Dietary restriction also increases life span and protects against diabetes, cancer, and cardiovascular disease in rhesus monkeys, and in humans it causes changes that protect against these age-related pathologies.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19460822:4": {
+      "node_id": "scifact_v1_2dad77882e:S:19460822:4",
+      "doc_id": 19460822,
+      "sentence_id": 4,
+      "text": "Tumors and diabetes are also uncommon in humans with mutations in the growth hormone receptor, and natural genetic variants in nutrient-sensing pathways are associated with increased human life span.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19460822:5": {
+      "node_id": "scifact_v1_2dad77882e:S:19460822:5",
+      "doc_id": 19460822,
+      "sentence_id": 5,
+      "text": "Dietary restriction and reduced activity of nutrient-sensing pathways may thus slow aging by similar mechanisms, which have been conserved during evolution.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43483151:0": {
+      "node_id": "scifact_v1_2dad77882e:S:43483151:0",
+      "doc_id": 43483151,
+      "sentence_id": 0,
+      "text": "Patients with non-insulin dependent diabetes mellitus have an excess risk of dying from cardiovascular disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43483151:1": {
+      "node_id": "scifact_v1_2dad77882e:S:43483151:1",
+      "doc_id": 43483151,
+      "sentence_id": 1,
+      "text": "One small study suggested that a prolonged QT interval could predict cardiac death in patients with diabetic nephropathy who have received insulin treatment.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43483151:2": {
+      "node_id": "scifact_v1_2dad77882e:S:43483151:2",
+      "doc_id": 43483151,
+      "sentence_id": 2,
+      "text": "The question now is whether the same is true in newly diagnosed diabetes in patients who have no apparent complications.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:9": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:9",
+      "doc_id": 2867345,
+      "sentence_id": 9,
+      "text": "Analysis of macrophage transcriptome in the Cardiogenics Study revealed that 19 molecular pathways showing strong differential expression between men with haplogroup I and other lineages of the Y chromosome were interconnected by common genes related to inflammation and immunity, and that some of them have a strong relevance to atherosclerosis.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:10": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:10",
+      "doc_id": 2867345,
+      "sentence_id": 10,
+      "text": "INTERPRETATION The human Y chromosome is associated with risk of coronary artery disease in men of European ancestry, possibly through interactions of immunity and inflammation.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:11": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:11",
+      "doc_id": 2867345,
+      "sentence_id": 11,
+      "text": "FUNDING British Heart Foundation; UK National Institute for Health Research; LEW Carty Charitable Fund; National Health and Medical Research Council of Australia; European Union 6th Framework Programme; Wellcome Trust.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:2": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:2",
+      "doc_id": 2867345,
+      "sentence_id": 2,
+      "text": "METHODS We genotyped 11 markers of the male-specific region of the Y chromosome in 3233 biologically unrelated British men from three cohorts: the British Heart Foundation Family Heart Study (BHF-FHS), West of Scotland Coronary Prevention Study (WOSCOPS), and Cardiogenics Study.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2867345/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:3": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:3",
+      "doc_id": 2867345,
+      "sentence_id": 3,
+      "text": "On the basis of this information, each Y chromosome was tracked back into one of 13 ancient lineages defined as haplogroups.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:0": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:0",
+      "doc_id": 2867345,
+      "sentence_id": 0,
+      "text": "BACKGROUND A sexual dimorphism exists in the incidence and prevalence of coronary artery disease--men are more commonly affected than are age-matched women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2867345:1": {
+      "node_id": "scifact_v1_2dad77882e:S:2867345:1",
+      "doc_id": 2867345,
+      "sentence_id": 1,
+      "text": "We explored the role of the Y chromosome in coronary artery disease in the context of this sexual inequity.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:0": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:0",
+      "doc_id": 752423,
+      "sentence_id": 0,
+      "text": "BACKGROUND A reduction in compliance of the large-sized cardiothoracic (central) arteries is an independent risk factor for the development of cardiovascular disease with advancing age.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:1": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:1",
+      "doc_id": 752423,
+      "sentence_id": 1,
+      "text": "METHODS AND RESULTS We determined the role of habitual exercise on the age-related decrease in central arterial compliance by using both cross-sectional and interventional approaches.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:2": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:2",
+      "doc_id": 752423,
+      "sentence_id": 2,
+      "text": "First, we studied 151 healthy men aged 18 to 77 years: 54 were sedentary, 45 were recreationally active, and 53 were endurance exercise-trained.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5939172:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5939172:0",
+      "doc_id": 5939172,
+      "sentence_id": 0,
+      "text": "PURPOSE To analyze the relationship between an aspect of drinking pattern (i.e., drinking with or without meals) and risk of all-cause and specific-cause mortality.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5939172:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5939172:1",
+      "doc_id": 5939172,
+      "sentence_id": 1,
+      "text": "METHODS The Risk Factors and Life Expectancy Study, is a pooling of a series of epidemiological studies conducted in Italy.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5939172/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5884524:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5884524:5",
+      "doc_id": 5884524,
+      "sentence_id": 5,
+      "text": "Diabetes independently predicted mortality (relative risk [RR], 1.57; 95% CI, 1.38 to 1.81; P:<0.001), as well as cardiovascular death, new myocardial infarction, stroke, and new congestive heart failure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5884524:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5884524:6",
+      "doc_id": 5884524,
+      "sentence_id": 6,
+      "text": "Moreover, compared with their nondiabetic counterparts, women had a significantly higher risk than men (RR, 1.98; 95% CI, 1.60 to 2.44; and RR, 1.28; 95% CI, 1.06 to 1.56, respectively).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:1": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:1",
+      "doc_id": 409280,
+      "sentence_id": 1,
+      "text": "METHODS AND RESULTS An online study of 500 randomly selected physicians (300 primary care physicians, 100 obstetricians/gynecologists, and 100 cardiologists) used a standardized questionnaire to assess awareness of, adoption of, and barriers to national CVD prevention guidelines by specialty.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "409280/f1": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:2": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:2",
+      "doc_id": 409280,
+      "sentence_id": 2,
+      "text": "An experimental case study design tested physician accuracy and determinants of CVD risk level assignment and application of guidelines among high-, intermediate-, or low-risk patients.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "409280/f1": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:3": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:3",
+      "doc_id": 409280,
+      "sentence_id": 3,
+      "text": "Intermediate-risk women, as assessed by the Framingham risk score, were significantly more likely to be assigned to a lower-risk category by primary care physicians than men with identical risk profiles (P<0.0001), and trends were similar for obstetricians/gynecologists and cardiologists.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "409280/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:4": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:4",
+      "doc_id": 409280,
+      "sentence_id": 4,
+      "text": "Assignment of risk level significantly predicted recommendations for lifestyle and preventive pharmacotherapy.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:5": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:5",
+      "doc_id": 409280,
+      "sentence_id": 5,
+      "text": "After adjustment for risk assignment, the impact of patient gender on preventive care was not significant except for less aspirin (P<0.01) and more weight management recommended (P<0.04) for intermediate-risk women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:3": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:3",
+      "doc_id": 27466734,
+      "sentence_id": 3,
+      "text": "Participants 1309 QResearch general practices in England: 981 practices were used to develop the scores and a separate set of 328 practices were used to validate the scores.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:4": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:4",
+      "doc_id": 27466734,
+      "sentence_id": 4,
+      "text": "7.89 million patients aged 25-84 years were in the derivation cohort and 2.67 million patients in the validation cohort.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:5": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:5",
+      "doc_id": 27466734,
+      "sentence_id": 5,
+      "text": "Patients were free of cardiovascular disease and not prescribed statins at baseline.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:6": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:6",
+      "doc_id": 27466734,
+      "sentence_id": 6,
+      "text": "Methods Cox proportional hazards models in the derivation cohort to derive separate risk equations in men and women for evaluation at 10 years.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:7": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:7",
+      "doc_id": 27466734,
+      "sentence_id": 7,
+      "text": "Risk factors considered included those already in QRISK2 (age, ethnicity, deprivation, systolic blood pressure, body mass index, total cholesterol: high density lipoprotein cholesterol ratio, smoking, family history of coronary heart disease in a first degree relative aged less than 60 years, type 1 diabetes, type 2 diabetes, treated hypertension, rheumatoid arthritis, atrial fibrillation, chronic kidney disease (stage 4 or 5)) and new risk factors (chronic kidney disease (stage 3, 4, or 5), a measure of systolic blood pressure variability (standard deviation of repeated measures), migraine, corticosteroids, systemic lupus erythematosus (SLE), atypical antipsychotics, severe mental illness, and HIV/AIDs).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5884524:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5884524:3",
+      "doc_id": 5884524,
+      "sentence_id": 3,
+      "text": "Overall, 1718 of 8013 registry patients (21%) had diabetes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5884524:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5884524:4",
+      "doc_id": 5884524,
+      "sentence_id": 4,
+      "text": "Diabetic patients had a higher rate of coronary bypass surgery than nondiabetic patients (23% versus 20%, P:<0.001) but had similar rates of catheterization and angioplasty.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:3": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:3",
+      "doc_id": 752423,
+      "sentence_id": 3,
+      "text": "Central arterial compliance (simultaneous B-mode ultrasound and arterial applanation tonometry on the common carotid artery) was lower (P:<0.05) in middle-aged and older men than in young men in all 3 groups.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:4": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:4",
+      "doc_id": 752423,
+      "sentence_id": 4,
+      "text": "There were no significant differences between sedentary and recreationally active men at any age.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:5": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:5",
+      "doc_id": 752423,
+      "sentence_id": 5,
+      "text": "However, arterial compliance in the endurance-trained middle-aged and older men was 20% to 35% higher than in the 2 less active groups (P:<0.01).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "752423:6": {
+      "node_id": "scifact_v1_2dad77882e:S:752423:6",
+      "doc_id": 752423,
+      "sentence_id": 6,
+      "text": "As such, age-related differences in central arterial compliance were smaller in the endurance-trained men than in the sedentary and recreationally active men.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9617381:9": {
+      "node_id": "scifact_v1_2dad77882e:S:9617381:9",
+      "doc_id": 9617381,
+      "sentence_id": 9,
+      "text": "In multivariable analyses, highest sitosterol-to-cholesterol tertile was associated with significantly lower mortality risk (HR 0.51, 95% CI 0.30-0.87) as compared to lowest tertile.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9617381:10": {
+      "node_id": "scifact_v1_2dad77882e:S:9617381:10",
+      "doc_id": 9617381,
+      "sentence_id": 10,
+      "text": "Other associations were nonsignificant, although a \"global\" index of cholesterol metabolism (desmosterol-to-sitosterol ratio) suggested higher cholesterol synthesis and lower absorption to be associated with higher total and CVD mortality.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9617381:11": {
+      "node_id": "scifact_v1_2dad77882e:S:9617381:11",
+      "doc_id": 9617381,
+      "sentence_id": 11,
+      "text": "CONCLUSION Higher serum plant sterol levels in middle-aged men predicted lower long-term mortality risk, possibly reflecting an association between higher synthesis/lower absorption of cholesterol and mortality.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "409280:0": {
+      "node_id": "scifact_v1_2dad77882e:S:409280:0",
+      "doc_id": 409280,
+      "sentence_id": 0,
+      "text": "BACKGROUND Few data have evaluated physician adherence to cardiovascular disease (CVD) prevention guidelines according to physician specialty or patient characteristics, particularly gender.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19460822:0": {
+      "node_id": "scifact_v1_2dad77882e:S:19460822:0",
+      "doc_id": 19460822,
+      "sentence_id": 0,
+      "text": "When the food intake of organisms such as yeast and rodents is reduced (dietary restriction), they live longer than organisms fed a normal diet.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:8": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:8",
+      "doc_id": 27466734,
+      "sentence_id": 8,
+      "text": "We also considered erectile dysfunction diagnosis or treatment in men.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:9": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:9",
+      "doc_id": 27466734,
+      "sentence_id": 9,
+      "text": "Measures of calibration and discrimination were determined in the validation cohort for men and women separately and for individual subgroups by age group, ethnicity, and baseline disease status.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:10": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:10",
+      "doc_id": 27466734,
+      "sentence_id": 10,
+      "text": "Main outcome measures Incident cardiovascular disease recorded on any of the following three linked data sources: general practice, mortality, or hospital admission records.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:11": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:11",
+      "doc_id": 27466734,
+      "sentence_id": 11,
+      "text": "Results 363 565 incident cases of cardiovascular disease were identified in the derivation cohort during follow-up arising from 50.8 million person years of observation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:12": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:12",
+      "doc_id": 27466734,
+      "sentence_id": 12,
+      "text": "All new risk factors considered met the model inclusion criteria except for HIV/AIDS, which was not statistically significant.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9617381:3": {
+      "node_id": "scifact_v1_2dad77882e:S:9617381:3",
+      "doc_id": 9617381,
+      "sentence_id": 3,
+      "text": "Measured noncholesterol sterols (expressed as absolute concentrations or ratios to serum cholesterol to standardize for cholesterol concentrations) included lathosterol and desmosterol (reflect cholesterol synthesis), and plant sterols (campesterol and sitosterol) and cholestanol (reflect cholesterol absorption).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:13": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:13",
+      "doc_id": 27466734,
+      "sentence_id": 13,
+      "text": "The models had good calibration and high levels of explained variation and discrimination.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:14": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:14",
+      "doc_id": 27466734,
+      "sentence_id": 14,
+      "text": "In women, the algorithm explained 59.6% of the variation in time to diagnosis of cardiovascular disease (R2, with higher values indicating more variation), and the D statistic was 2.48 and Harrell's C statistic was 0.88 (both measures of discrimination, with higher values indicating better discrimination).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:15": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:15",
+      "doc_id": 27466734,
+      "sentence_id": 15,
+      "text": "The corresponding values for men were 54.8%, 2.26, and 0.86.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27466734/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:16": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:16",
+      "doc_id": 27466734,
+      "sentence_id": 16,
+      "text": "Overall performance of the updated QRISK3 algorithms was similar to the QRISK2 algorithms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27466734:17": {
+      "node_id": "scifact_v1_2dad77882e:S:27466734:17",
+      "doc_id": 27466734,
+      "sentence_id": 17,
+      "text": "Conclusion Updated QRISK3 risk prediction models were developed and validated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "2867345/f6": {
+      "doc_id": 2867345,
+      "statement": "The association between haplogroup I and increased risk of coronary artery disease was independent of traditional cardiovascular and socioeconomic risk factors; cohort-specific adjusted estimates were not reported.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "haplogroup I",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "increased risk of coronary artery disease",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_a9b0a1bb55c6149db6b45f9d",
+        "entity_176b477046c49bbe0e57affa",
+        "entity_83cceecabfca13d18f2e820f",
+        "entity_1f7639bf45e375acd97779e6",
+        "entity_e319881b66d02fcdaa16dc15",
+        "entity_815d028795208efda1222386"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "2867345:2",
+        "2867345:7",
+        "2867345:4",
+        "2867345:8"
+      ]
+    },
+    "752423/f7": {
+      "doc_id": 752423,
+      "statement": "Attenuation of age-related reductions in central arterial compliance and restoration of compliance may be one mechanism by which habitual exercise lowers cardiovascular disease risk in previously sedentary healthy middle-aged and older men.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "exercise-related attenuation and restoration of central arterial compliance",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "attenuation of age-related reductions and restoration of levels",
+            "state_text": "with regular aerobic-endurance exercise"
+          }
+        ]
+      },
+      "object": {
+        "text": "cardiovascular disease risk",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_093e489207191eb65ba8b902",
+        "entity_1b1d240044ea8fa03bdd282e",
+        "entity_deb7c8571e259855e461fe11",
+        "entity_06ab2dea4e73b8a5fb3c9ba7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "752423:10",
+        "752423:11"
+      ]
+    },
+    "409280/f1": {
+      "doc_id": 409280,
+      "statement": "Intermediate-risk women, as assessed by the Framingham risk score, were significantly more likely than men with identical risk profiles to be assigned to a lower-risk category by primary care physicians.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Intermediate-risk women",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "Intermediate-risk"
+          }
+        ]
+      },
+      "object": {
+        "text": "assignment to a lower-risk category",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_98523a0ac8d9e4489b41d57c",
+        "entity_eb22f97eddc19bec18397a31",
+        "entity_15901704c0f72c676a94c59b",
+        "entity_189ee346bd5ce6ef20e60403",
+        "entity_faf770acca26db993f58c0a0"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "409280:2",
+        "409280:3",
+        "409280:1"
+      ]
+    },
+    "27466734/f6": {
+      "doc_id": 27466734,
+      "statement": "In men, the QRISK3 algorithm explained 54.8% of the variation in time to diagnosis of cardiovascular disease; the D statistic was 2.26 and Harrell's C statistic was 0.86.",
+      "relation_category": "MEASUREMENT",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "QRISK3 algorithm for men",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "predictive performance",
+            "state_text": "men"
+          }
+        ]
+      },
+      "object": {
+        "text": "explained variation in time to cardiovascular disease diagnosis and discrimination",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B15",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_300c656104dbfd53e813479b",
+        "entity_9c1be6ac60029eb35eec21c2",
+        "entity_04bcde0456736d4bab80de01",
+        "entity_deb7c8571e259855e461fe11",
+        "entity_6c42d959d383fa6c449c721e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "27466734:9",
+        "27466734:14",
+        "27466734:15",
+        "27466734:1",
+        "27466734:5",
+        "27466734:6"
+      ]
+    },
+    "5939172/f2": {
+      "doc_id": 5939172,
+      "statement": "Drinkers of wine outside meals exhibited higher death rates from noncardiovascular diseases than drinkers of wine with meals. This association was independent of baseline CVD risk factors and the amount of alcohol consumed, and seemed stronger in women than in men.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "drinking wine outside meals",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": "drinking pattern",
+            "state_text": "drinking wine outside meals"
+          }
+        ]
+      },
+      "object": {
+        "text": "death rates from noncardiovascular diseases",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B20",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_2165b20d3ab7bc4ed73b1b16",
+        "entity_5007cf3cb4e03632d2b3c50d",
+        "entity_29783a04b2aecce8bfc34d90",
+        "entity_e3b5fb609756dee7dd892c87",
+        "entity_deb7c8571e259855e461fe11"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5939172:2",
+        "5939172:4",
+        "5939172:1",
+        "5939172:3"
+      ]
+    },
+    "9617381/f2": {
+      "doc_id": 9617381,
+      "statement": "During the 22-year follow-up, 101 men (43%) died.",
+      "relation_category": "MEASUREMENT",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "men in the prospective study",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "total mortality",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B26",
+      "comparison_ref": "C16",
+      "entity_ids": [
+        "entity_8f1f6a31d938db1abef5a1c8",
+        "entity_deb7c8571e259855e461fe11",
+        "entity_9bddae187dc5643711226def"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "9617381:1"
+      ]
+    }
+  },
+  "entities": {
+    "entity_a9b0a1bb55c6149db6b45f9d": {
+      "name": "men",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_176b477046c49bbe0e57affa": {
+      "name": "West of Scotland Coronary Prevention Study",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_83cceecabfca13d18f2e820f": {
+      "name": "coronary artery disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_1f7639bf45e375acd97779e6": {
+      "name": "British Heart Foundation Family Heart Study",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_e319881b66d02fcdaa16dc15": {
+      "name": "Y chromosome",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": "Homo sapiens"
+    },
+    "entity_815d028795208efda1222386": {
+      "name": "haplogroup I",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_093e489207191eb65ba8b902": {
+      "name": "habitual exercise",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_1b1d240044ea8fa03bdd282e": {
+      "name": "middle-aged and older sedentary healthy men",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_deb7c8571e259855e461fe11": {
+      "name": "cardiovascular disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_06ab2dea4e73b8a5fb3c9ba7": {
+      "name": "central arterial compliance",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_98523a0ac8d9e4489b41d57c": {
+      "name": "Intermediate-risk women",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_eb22f97eddc19bec18397a31": {
+      "name": "assigned to a lower-risk category",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_15901704c0f72c676a94c59b": {
+      "name": "Framingham risk score",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_189ee346bd5ce6ef20e60403": {
+      "name": "men with identical risk profiles",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_faf770acca26db993f58c0a0": {
+      "name": "primary care physicians",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_300c656104dbfd53e813479b": {
+      "name": "discrimination",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_9c1be6ac60029eb35eec21c2": {
+      "name": "variation in time to diagnosis of cardiovascular disease",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_04bcde0456736d4bab80de01": {
+      "name": "validation cohort",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_6c42d959d383fa6c449c721e": {
+      "name": "QRISK3 algorithms",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_2165b20d3ab7bc4ed73b1b16": {
+      "name": "men",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_5007cf3cb4e03632d2b3c50d": {
+      "name": "women",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_29783a04b2aecce8bfc34d90": {
+      "name": "noncardiovascular diseases",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_e3b5fb609756dee7dd892c87": {
+      "name": "wine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_8f1f6a31d938db1abef5a1c8": {
+      "name": "men",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_9bddae187dc5643711226def": {
+      "name": "total mortality",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 2867345,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "British Heart Foundation Family Heart Study",
+              "West of Scotland Coronary Prevention Study"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "BHF-FHS"
+          },
+          {
+            "entity_names": [
+              "West of Scotland Coronary Prevention Study"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "WOSCOPS"
+          },
+          {
+            "entity_names": [
+              "men"
+            ],
+            "kind": "INCLUSION",
+            "text": "biologically unrelated British men"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B6": {
+      "doc_id": 752423,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "middle-aged and older sedentary healthy men"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "previously sedentary healthy middle-aged and older men"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B11": {
+      "doc_id": 409280,
+      "value": {
+        "methods": [
+          {
+            "entity_names": [
+              "Framingham risk score"
+            ],
+            "text": "as assessed by the Framingham risk score"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "primary care physicians"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "primary care physicians"
+          },
+          {
+            "entity_names": [
+              "Intermediate-risk women"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "Intermediate-risk women"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B15": {
+      "doc_id": 27466734,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "cardiovascular disease"
+            ],
+            "text": "free of cardiovascular disease"
+          },
+          {
+            "text": "not prescribed statins at baseline"
+          }
+        ],
+        "methods": [
+          {
+            "text": "R2"
+          },
+          {
+            "text": "D statistic"
+          },
+          {
+            "text": "Harrell's C statistic"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "validation cohort"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "validation cohort"
+          },
+          {
+            "kind": "SEX",
+            "text": "men"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "OUTCOME_WINDOW",
+            "text": "for evaluation at 10 years"
+          }
+        ]
+      }
+    },
+    "B20": {
+      "doc_id": 5939172,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "men",
+              "women"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "Eight-thousand six-hundred and forty-seven men and 6521 women"
+          },
+          {
+            "entity_names": [
+              "men",
+              "women"
+            ],
+            "kind": "SEX",
+            "text": "men and 6521 women"
+          },
+          {
+            "kind": "AGE",
+            "text": "age 30-59 at baseline"
+          },
+          {
+            "entity_names": [
+              "cardiovascular disease"
+            ],
+            "kind": "INCLUSION",
+            "text": "free of cardiovascular disease"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "Italy"
+          },
+          {
+            "entity_names": [
+              "wine"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "Drinkers of wine outside meals"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "FOLLOW_UP",
+            "text": "an average follow-up of 7 years"
+          }
+        ]
+      }
+    },
+    "B26": {
+      "doc_id": 9617381,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "men",
+              "cardiovascular disease"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "232 men (mean age 60 years) at high risk of CVD"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "FOLLOW_UP",
+            "text": "22-year follow-up"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 2867345,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "Y chromosome"
+        ],
+        "reference_text": "men with other Y chromosome lineages"
+      }
+    },
+    "C3": {
+      "doc_id": 752423,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 409280,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "men with identical risk profiles"
+        ],
+        "reference_text": "men with identical risk profiles"
+      }
+    },
+    "C9": {
+      "doc_id": 27466734,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 5939172,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "wine"
+        ],
+        "reference_text": "drinkers of wine with meals"
+      }
+    },
+    "C16": {
+      "doc_id": 9617381,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

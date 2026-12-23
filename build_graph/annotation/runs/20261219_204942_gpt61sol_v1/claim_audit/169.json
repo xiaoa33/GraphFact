@@ -1,0 +1,46 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 169,
+  "model_review": {
+    "claim_id": 169,
+    "coverage": "COMPLETE",
+    "explanation": "该研究报告的是总体癌症结局，并未发现减重手术与癌症之间存在关联；对应发现保留了这一否定结果。证据没有说明绝经后乳腺癌这一特定人群和癌种，但未声称对其有风险降低，故该研究对训练主张提供的相关反证已被完整保留。",
+    "finding_refs": [
+      {
+        "doc_id": 5824985,
+        "finding_id": "f13"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "在英国临床队列中，未检测到减重手术与癌症发生之间的关联。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 5824985,
+      "gold_groups": [
+        [
+          11
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f12",
+        "f13",
+        "f14"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 16257,
+    "completion_tokens": 160,
+    "total_tokens": 16417
+  },
+  "api_seconds": 10.516,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

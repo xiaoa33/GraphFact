@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\xiamu\Desktop\作业\知识图谱\code\build_graph\neo4j_local\graph_service.py", line 51, in <module>
+    DRIVER.verify_connectivity();log('VIEWER_STARTED',url='http://127.0.0.1:8765');ThreadingHTTPServer(('127.0.0.1',8765),Handler).serve_forever()
+                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xiamu\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 457, in __init__
+    self.server_bind()
+  File "C:\Users\xiamu\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "C:\Users\xiamu\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 473, in server_bind
+    self.socket.bind(self.server_address)
+PermissionError: [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。

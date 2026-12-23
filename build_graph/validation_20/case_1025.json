@@ -1,0 +1,1765 @@
+{
+  "id": 1025,
+  "claim": "Reduced levels of lipolysis leads to higher P38 phosphorylation in adipose tissue.",
+  "gold_label": "NOINFO",
+  "gold_evidence": {},
+  "paper_hit_at_1": null,
+  "paper_hit_at_5": null,
+  "paper_hit_at_10": null,
+  "finding_evidence_hit": null,
+  "finding_evidence_complete": null,
+  "gold_sentence_count": 0,
+  "finding_gold_sentences_hit": 0,
+  "direct_sentence_gold_hits": 0,
+  "retrieval": {
+    "query_text": "Reduced levels of lipolysis leads to higher P38 phosphorylation in adipose tissue.",
+    "lucene_query": "\"Reduced\" OR \"levels\" OR \"lipolysis\" OR \"leads\" OR \"higher\" OR \"P38\" OR \"phosphorylation\" OR \"adipose\" OR \"tissue\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 17933691,
+        "score": 1.9674345351865492,
+        "title": "Characterization of adipocytes derived from fibro/adipogenic progenitors resident in human skeletal muscle"
+      },
+      {
+        "rank": 2,
+        "doc_id": 4319174,
+        "score": 1.942719128653929,
+        "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis"
+      },
+      {
+        "rank": 3,
+        "doc_id": 39187170,
+        "score": 1.9350834729658861,
+        "title": "Mitochondrial respiration in subcutaneous and visceral adipose tissue from patients with morbid obesity."
+      },
+      {
+        "rank": 4,
+        "doc_id": 32408470,
+        "score": 1.6833755893873388,
+        "title": "Activation of AMPKα2 in adipocytes is essential for nicotine-induced insulin resistance in vivo"
+      },
+      {
+        "rank": 5,
+        "doc_id": 10889845,
+        "score": 1.4743906203077652,
+        "title": "Blockade of class IB phosphoinositide-3 kinase ameliorates obesity-induced inflammation and insulin resistance."
+      },
+      {
+        "rank": 6,
+        "doc_id": 9178310,
+        "score": 1.3964569522580326,
+        "title": "Involvement of lysosomal dysfunction in autophagosome accumulation and early pathologies in adipose tissue of obese mice"
+      },
+      {
+        "rank": 7,
+        "doc_id": 2605032,
+        "score": 1.39464794132584,
+        "title": "Intrauterine protein restriction combined with early postnatal overfeeding was not associated with adult-onset obesity but produced glucose intolerance by pancreatic dysfunction"
+      },
+      {
+        "rank": 8,
+        "doc_id": 52865789,
+        "score": 1.3756778679110526,
+        "title": "Deficiency of Interleukin-15 Confers Resistance to Obesity by Diminishing Inflammation and Enhancing the Thermogenic Function of Adipose Tissues"
+      },
+      {
+        "rank": 9,
+        "doc_id": 43192375,
+        "score": 1.3645135285819956,
+        "title": "Obesity induces a phenotypic switch in adipose tissue macrophage polarization."
+      },
+      {
+        "rank": 10,
+        "doc_id": 18450716,
+        "score": 1.3550602390013586,
+        "title": "Noncanonical Wnt Signaling Promotes Obesity-Induced Adipose Tissue Inflammation and Metabolic Dysfunction Independent of Adipose Tissue Expansion"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:17933691:f5",
+        "doc_id": 17933691,
+        "finding_id": "f5",
+        "statement": "Muscle progenitor-derived adipocytes performed lipolysis at levels similar to subcutaneous adipose tissue progenitor-derived adipocytes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 17933691,
+            "sentence_id": 4,
+            "text": "Here fibro/adipogenic progenitors were isolated from a panel of 15 human muscle biopsies on the basis of the specific cell-surface immunophenotype CD15+/PDGFRα+CD56-.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17933691,
+            "sentence_id": 7,
+            "text": "Similarly, basic adipocyte functions, such as triglyceride synthesis and lipolysis occurred at levels similar to those observed with subcutaneous adipose tissue progenitor-derived adipocytes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17933691,
+            "sentence_id": 5,
+            "text": "This allowed investigations of their differentiation into adipocytes and the cellular functions of terminally differentiated adipocytes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "fibro/adipogenic progenitors",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_f93b90210e1210f4b459d236",
+            "type": "CELL"
+          },
+          {
+            "name": "muscle progenitor-derived adipocytes",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_b621d8a53aa7b0ba790a7b27",
+            "type": "CELL"
+          },
+          {
+            "name": "subcutaneous adipose tissue progenitor-derived adipocytes",
+            "taxon": null,
+            "entity_id": "entity_8e106fe67aa562c2769d4a64",
+            "type": "CELL"
+          },
+          {
+            "name": "lipolysis",
+            "taxon": null,
+            "entity_id": "entity_5fb6c23eb796a702f33b341b",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4319174:f5",
+        "doc_id": 4319174,
+        "finding_id": "f5",
+        "statement": "Catecholamines secreted by alternatively activated adipose tissue macrophages induce lipolysis in white adipose tissue in the reported mouse response to cold.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4319174,
+            "sentence_id": 5,
+            "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4319174,
+            "sentence_id": 4,
+            "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cold temperature",
+            "taxon": null,
+            "entity_id": "entity_3717a073cbecbd4cefd41622",
+            "type": "OTHER"
+          },
+          {
+            "name": "lipolysis",
+            "taxon": null,
+            "entity_id": "entity_5fb6c23eb796a702f33b341b",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_b0f0ad814c65ad089a02faef",
+            "type": "CELL"
+          },
+          {
+            "name": "white adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1caaf7439aa0780460462d04",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "catecholamines",
+            "taxon": null,
+            "entity_id": "entity_c109aca248705b94a41216dd",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39187170:f11",
+        "doc_id": 39187170,
+        "finding_id": "f11",
+        "statement": "Oxidative phosphorylation has a higher relative activity in visceral than subcutaneous adipose tissue.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 39187170,
+            "sentence_id": 12,
+            "text": "We conclude that visceral fat is bioenergetically more active and more sensitive to mitochondrial substrate supply than subcutaneous fat.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39187170,
+            "sentence_id": 2,
+            "text": "Using high resolution respirometry, mitochondrial respiration was quantified in human abdominal subcutaneous and intra-abdominal visceral (omentum majus) adipose tissue from biopsies obtained in 20 obese patients undergoing bariatric surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39187170,
+            "sentence_id": 13,
+            "text": "Oxidative phosphorylation has a higher relative activity in visceral compared with subcutaneous adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "visceral adipose tissue",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e0557e4f216c94c6b2945443",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "subcutaneous adipose tissue",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_f8a6f42406f6fb3165991569",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "oxidative phosphorylation",
+            "taxon": null,
+            "entity_id": "entity_39d968f3979ed7c6ae188a73",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32408470:f12",
+        "doc_id": 32408470,
+        "finding_id": "f12",
+        "statement": "IRS1 phosphorylation at serine 307 leads to loss of insulin-mediated inhibition of lipolysis in the described nicotine-dependent adipocyte pathway.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 32408470,
+            "sentence_id": 4,
+            "text": "Phosphorylation of IRS1 leads to its degradation, protein kinase B inhibition, and the loss of insulin-mediated inhibition of lipolysis.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32408470,
+            "sentence_id": 3,
+            "text": "The nicotine-dependent reduction of MKP1 induces the aberrant activation of both p38 mitogen-activated protein kinase and c-Jun N-terminal kinase, leading to increased phosphorylation of insulin receptor substrate 1 (IRS1) at serine 307.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32408470,
+            "sentence_id": 2,
+            "text": "Here we show that nicotine, a major constituent of cigarette smoke, selectively activates AMP-activated protein kinase α2 (AMPKα2) in adipocytes, which in turn phosphorylates MAP kinase phosphatase-1 (MKP1) at serine 334, initiating its proteasome-dependent degradation.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "nicotine",
+            "taxon": null,
+            "entity_id": "entity_3c6cc875e8a30098a2308c07",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "adipocytes",
+            "taxon": null,
+            "entity_id": "entity_5f3e1bc44c6ae74e62983e8e",
+            "type": "CELL"
+          },
+          {
+            "name": "MAP kinase phosphatase-1",
+            "taxon": null,
+            "entity_id": "entity_72fba0aac99f0cfa2da36184",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "lipolysis",
+            "taxon": null,
+            "entity_id": "entity_5fb6c23eb796a702f33b341b",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "insulin receptor substrate 1",
+            "taxon": null,
+            "entity_id": "entity_29dde6aa46f404e451db14b5",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f3",
+        "doc_id": 9178310,
+        "finding_id": "f3",
+        "statement": "CTSL protein levels were suppressed in obese adipose tissue.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 1,
+            "text": "To clarify dysregulation of autophagy and its role in pathologies of obese adipose tissue, we focused on lysosomal function, protease maturation and activity, both in vivo and in vitro.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9178310,
+            "sentence_id": 3,
+            "text": "We also found protein and activity levels of CTSL (cathepsin L) were suppressed in obese adipose tissue, while the activity of CTSB (cathepsin B) was significantly enhanced.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "CTSL",
+            "taxon": null,
+            "entity_id": "entity_310aa65eda5ac01ba108be0b",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f4",
+        "doc_id": 9178310,
+        "finding_id": "f4",
+        "statement": "CTSL activity levels were suppressed in obese adipose tissue.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 3,
+            "text": "We also found protein and activity levels of CTSL (cathepsin L) were suppressed in obese adipose tissue, while the activity of CTSB (cathepsin B) was significantly enhanced.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9178310,
+            "sentence_id": 1,
+            "text": "To clarify dysregulation of autophagy and its role in pathologies of obese adipose tissue, we focused on lysosomal function, protease maturation and activity, both in vivo and in vitro.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CTSL",
+            "taxon": null,
+            "entity_id": "entity_310aa65eda5ac01ba108be0b",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39187170:f7",
+        "doc_id": 39187170,
+        "finding_id": "f7",
+        "statement": "Substrate control ratios were higher in visceral than subcutaneous adipose tissue.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 39187170,
+            "sentence_id": 4,
+            "text": "Adipose tissue samples were permeabilized and respirometric measurements were performed in duplicate at 37 degrees C. Substrates (glutamate (G) + malate (M) + octanoyl carnitine (O) + succinate (S)) were added sequentially to provide electrons to complex I + II.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39187170,
+            "sentence_id": 11,
+            "text": "Substrate control ratios were higher and uncoupling control ratio lower (P < 0.05) in visceral compared with subcutaneous adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39187170,
+            "sentence_id": 2,
+            "text": "Using high resolution respirometry, mitochondrial respiration was quantified in human abdominal subcutaneous and intra-abdominal visceral (omentum majus) adipose tissue from biopsies obtained in 20 obese patients undergoing bariatric surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Substrate control ratios",
+            "taxon": null,
+            "entity_id": "entity_92a2e48a153ff45a917e1751",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "visceral adipose tissue",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e0557e4f216c94c6b2945443",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "subcutaneous adipose tissue",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_f8a6f42406f6fb3165991569",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43192375:f1",
+        "doc_id": 43192375,
+        "finding_id": "f1",
+        "statement": "Adipose tissue macrophages infiltrate adipose tissue during obesity.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 43192375,
+            "sentence_id": 0,
+            "text": "Adipose tissue macrophages (ATMs) infiltrate adipose tissue during obesity and contribute to insulin resistance.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_2fce8afaf37a6d1fdb5361cc",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_915f2f44877faeb0b5dc4c19",
+            "type": "CELL"
+          },
+          {
+            "name": "obesity",
+            "taxon": null,
+            "entity_id": "entity_61d29922c2ba0eb300d344b5",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f13",
+        "doc_id": 9178310,
+        "finding_id": "f13",
+        "statement": "The authors suggest that lysosomal dysfunction observed in obese adipose tissue leads to lower autophagic clearance.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 7,
+            "text": "Therefore, we suggest lysosomal dysfunction observed in obese adipose tissue leads to lower autophagic clearance, resulting in autophagosome accumulation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "lysosomal dysfunction",
+            "taxon": null,
+            "entity_id": "entity_210de2a79fbdd9bc3b203e88",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "autophagic clearance",
+            "taxon": null,
+            "entity_id": "entity_57d66df7c4f071a51f898efe",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32408470:f16",
+        "doc_id": 32408470,
+        "finding_id": "f16",
+        "statement": "Nicotine-induced increased lipolysis causes insulin resistance in insulin-sensitive tissues through elevated levels of circulating free fatty acids.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 32408470,
+            "sentence_id": 5,
+            "text": "Consequently, nicotine increases lipolysis, which results in body weight reduction, but this increase also elevates the levels of circulating free fatty acids and thus causes IR in insulin-sensitive tissues.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lipolysis",
+            "taxon": null,
+            "entity_id": "entity_5fb6c23eb796a702f33b341b",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "insulin resistance",
+            "taxon": null,
+            "entity_id": "entity_1966cfa9ed52e1e7a699d0d7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "insulin-sensitive tissues",
+            "taxon": null,
+            "entity_id": "entity_8d16f8aeb2621b1df18c3444",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "circulating free fatty acids",
+            "taxon": null,
+            "entity_id": "entity_4cd48f730dd7e38b182d6fbc",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "nicotine",
+            "taxon": null,
+            "entity_id": "entity_3c6cc875e8a30098a2308c07",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18450716:f5",
+        "doc_id": 18450716,
+        "finding_id": "f5",
+        "statement": "In obese mice, Wnt5a ablation reduces adipose tissue inflammation in parallel with amelioration of insulin resistance.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 18450716,
+            "sentence_id": 5,
+            "text": "In obese mice, Wnt5a ablation ameliorates insulin resistance, in parallel with reductions in adipose tissue inflammation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "insulin resistance",
+            "taxon": null,
+            "entity_id": "entity_8f891c0789c32cbf57a9c0ad",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Adipose tissue inflammation",
+            "taxon": null,
+            "entity_id": "entity_c6831cb96c5d0b8828fc5d80",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "Wnt5a",
+            "taxon": null,
+            "entity_id": "entity_34ce6ad75baae349f7e1bcdf",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:52865789:f10",
+        "doc_id": 52865789,
+        "finding_id": "f10",
+        "statement": "IL-15-promoted inflammation in adipose tissues could sustain chronic inflammation leading to obesity-associated metabolic syndrome.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 52865789,
+            "sentence_id": 12,
+            "text": "IL-15 also promotes inflammation in adipose tissues that could sustain chronic inflammation leading to obesity-associated metabolic syndrome.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "inflammation",
+            "taxon": null,
+            "entity_id": "entity_2a71d9ee72d7510721c647a6",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "obesity-associated metabolic syndrome",
+            "taxon": null,
+            "entity_id": "entity_64d20e344ea055f8c9abea0c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_2a49af3228852c9258130f5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f14",
+        "doc_id": 9178310,
+        "finding_id": "f14",
+        "statement": "The authors suggest that lower autophagic clearance resulting from lysosomal dysfunction in obese adipose tissue leads to autophagosome accumulation.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 7,
+            "text": "Therefore, we suggest lysosomal dysfunction observed in obese adipose tissue leads to lower autophagic clearance, resulting in autophagosome accumulation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lysosomal dysfunction",
+            "taxon": null,
+            "entity_id": "entity_210de2a79fbdd9bc3b203e88",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "autophagic clearance",
+            "taxon": null,
+            "entity_id": "entity_57d66df7c4f071a51f898efe",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "autophagosome accumulation",
+            "taxon": null,
+            "entity_id": "entity_7f6d66daedbd2704e3840112",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2605032:f7",
+        "doc_id": 2605032,
+        "finding_id": "f7",
+        "statement": "The LC and LO rats exhibited higher brown adipose tissue weight and lipid content than the CO and CC rats.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 2605032,
+            "sentence_id": 4,
+            "text": "Compared with the CO and CC rats, the LC and LO rats exhibited higher relative food intake, brown adipose tissue weight and lipid content, reduced oxygen consumption, carbon dioxide production and spontaneous activity, increased relative retroperitoneal adipose tissue weight and unaltered absolute white adipose tissue weight and lipid content.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2605032,
+            "sentence_id": 2,
+            "text": "All of the offspring were fed a diet containing 12% protein from the time of weaning until they were 90 d old.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2605032,
+            "sentence_id": 1,
+            "text": "After birth, litters from dams fed with control (17% protein) and low protein (6% protein) diets were adjusted to a size of four (CO and LO groups, respectively) or eight (CC and LC groups, respectively) pups.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "LC group",
+            "taxon": null,
+            "entity_id": "entity_6d2bb1165d58f5a544eb29ec",
+            "type": "POPULATION"
+          },
+          {
+            "name": "CC group",
+            "taxon": null,
+            "entity_id": "entity_894a757fb1b3f5f17a2ecfb3",
+            "type": "POPULATION"
+          },
+          {
+            "name": "brown adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1176b2a50ba7ad902d5e1d94",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "LO group",
+            "taxon": null,
+            "entity_id": "entity_0dae50c71367b650679caa1e",
+            "type": "POPULATION"
+          },
+          {
+            "name": "rats",
+            "taxon": null,
+            "entity_id": "entity_ba48290831eef0c69a6e779a",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "CO group",
+            "taxon": null,
+            "entity_id": "entity_1d70fd27c409c1ddc0f900ce",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32408470:f15",
+        "doc_id": 32408470,
+        "finding_id": "f15",
+        "statement": "Nicotine-induced increased lipolysis elevates the levels of circulating free fatty acids.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 32408470,
+            "sentence_id": 5,
+            "text": "Consequently, nicotine increases lipolysis, which results in body weight reduction, but this increase also elevates the levels of circulating free fatty acids and thus causes IR in insulin-sensitive tissues.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lipolysis",
+            "taxon": null,
+            "entity_id": "entity_5fb6c23eb796a702f33b341b",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "nicotine",
+            "taxon": null,
+            "entity_id": "entity_3c6cc875e8a30098a2308c07",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "circulating free fatty acids",
+            "taxon": null,
+            "entity_id": "entity_4cd48f730dd7e38b182d6fbc",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:10889845:f3",
+        "doc_id": 10889845,
+        "finding_id": "f3",
+        "statement": "In adipose tissues and livers of obese Pik3cg(-/-) mice lacking p110γ, numbers of infiltrated proinflammatory macrophages were markedly reduced.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 10889845,
+            "sentence_id": 3,
+            "text": "Mice lacking p110γ (Pik3cg(-/-)), the catalytic subunit of PI3Kγ, exhibited improved systemic insulin sensitivity with enhanced insulin signaling in the tissues of obese animals.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 10889845,
+            "sentence_id": 4,
+            "text": "In adipose tissues and livers of obese Pik3cg(-/-) mice, the numbers of infiltrated proinflammatory macrophages were markedly reduced, leading to suppression of inflammatory reactions in these tissues.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "obesity",
+            "taxon": null,
+            "entity_id": "entity_61d29922c2ba0eb300d344b5",
+            "type": "DISEASE"
+          },
+          {
+            "name": "adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_2a49af3228852c9258130f5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "livers",
+            "taxon": null,
+            "entity_id": "entity_8a9234a945d92d4d71649c20",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "p110γ",
+            "taxon": null,
+            "entity_id": "entity_6680f4c25edc02d1711ce421",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "proinflammatory macrophages",
+            "taxon": null,
+            "entity_id": "entity_22dc993c8cf85abf4be569b0",
+            "type": "CELL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32408470:f9",
+        "doc_id": 32408470,
+        "finding_id": "f9",
+        "statement": "Aberrant activation of both p38 mitogen-activated protein kinase and c-Jun N-terminal kinase downstream of nicotine-dependent MKP1 reduction leads to increased IRS1 phosphorylation at serine 307.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 32408470,
+            "sentence_id": 2,
+            "text": "Here we show that nicotine, a major constituent of cigarette smoke, selectively activates AMP-activated protein kinase α2 (AMPKα2) in adipocytes, which in turn phosphorylates MAP kinase phosphatase-1 (MKP1) at serine 334, initiating its proteasome-dependent degradation.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32408470,
+            "sentence_id": 3,
+            "text": "The nicotine-dependent reduction of MKP1 induces the aberrant activation of both p38 mitogen-activated protein kinase and c-Jun N-terminal kinase, leading to increased phosphorylation of insulin receptor substrate 1 (IRS1) at serine 307.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "MAP kinase phosphatase-1",
+            "taxon": null,
+            "entity_id": "entity_72fba0aac99f0cfa2da36184",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "adipocytes",
+            "taxon": null,
+            "entity_id": "entity_5f3e1bc44c6ae74e62983e8e",
+            "type": "CELL"
+          },
+          {
+            "name": "nicotine",
+            "taxon": null,
+            "entity_id": "entity_3c6cc875e8a30098a2308c07",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "insulin receptor substrate 1",
+            "taxon": null,
+            "entity_id": "entity_29dde6aa46f404e451db14b5",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "c-Jun N-terminal kinase",
+            "taxon": null,
+            "entity_id": "entity_086429c59ce7ad3c9c7db565",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "p38 mitogen-activated protein kinase",
+            "taxon": null,
+            "entity_id": "entity_cf67d7d5c1352d30435c50b3",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f6",
+        "doc_id": 9178310,
+        "finding_id": "f6",
+        "statement": "Cellular senescence was activated in obese adipose tissue.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 4,
+            "text": "Moreover, cellular senescence and inflammasomes were activated in obese adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9178310,
+            "sentence_id": 1,
+            "text": "To clarify dysregulation of autophagy and its role in pathologies of obese adipose tissue, we focused on lysosomal function, protease maturation and activity, both in vivo and in vitro.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cellular senescence",
+            "taxon": null,
+            "entity_id": "entity_7874749e8f549308ce3ee023",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f7",
+        "doc_id": 9178310,
+        "finding_id": "f7",
+        "statement": "Inflammasomes were activated in obese adipose tissue.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 4,
+            "text": "Moreover, cellular senescence and inflammasomes were activated in obese adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9178310,
+            "sentence_id": 1,
+            "text": "To clarify dysregulation of autophagy and its role in pathologies of obese adipose tissue, we focused on lysosomal function, protease maturation and activity, both in vivo and in vitro.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "inflammasomes",
+            "taxon": null,
+            "entity_id": "entity_16a95bf6a5d9d56e905dd224",
+            "type": "OTHER"
+          },
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f2",
+        "doc_id": 9178310,
+        "finding_id": "f2",
+        "statement": "Autophagic clearance was impaired in obese adipose tissue.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 1,
+            "text": "To clarify dysregulation of autophagy and its role in pathologies of obese adipose tissue, we focused on lysosomal function, protease maturation and activity, both in vivo and in vitro.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9178310,
+            "sentence_id": 2,
+            "text": "First, we showed that autophagosome formation was accelerated, but autophagic clearance was impaired in obese adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "autophagic clearance",
+            "taxon": null,
+            "entity_id": "entity_57d66df7c4f071a51f898efe",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f1",
+        "doc_id": 9178310,
+        "finding_id": "f1",
+        "statement": "Autophagosome formation was accelerated in obese adipose tissue.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 2,
+            "text": "First, we showed that autophagosome formation was accelerated, but autophagic clearance was impaired in obese adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9178310,
+            "sentence_id": 1,
+            "text": "To clarify dysregulation of autophagy and its role in pathologies of obese adipose tissue, we focused on lysosomal function, protease maturation and activity, both in vivo and in vitro.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "autophagosome formation",
+            "taxon": null,
+            "entity_id": "entity_f862620c7294c0a12217ca50",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17933691:f4",
+        "doc_id": 17933691,
+        "finding_id": "f4",
+        "statement": "Muscle progenitor-derived adipocytes performed triglyceride synthesis at levels similar to subcutaneous adipose tissue progenitor-derived adipocytes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 17933691,
+            "sentence_id": 5,
+            "text": "This allowed investigations of their differentiation into adipocytes and the cellular functions of terminally differentiated adipocytes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17933691,
+            "sentence_id": 7,
+            "text": "Similarly, basic adipocyte functions, such as triglyceride synthesis and lipolysis occurred at levels similar to those observed with subcutaneous adipose tissue progenitor-derived adipocytes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17933691,
+            "sentence_id": 4,
+            "text": "Here fibro/adipogenic progenitors were isolated from a panel of 15 human muscle biopsies on the basis of the specific cell-surface immunophenotype CD15+/PDGFRα+CD56-.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "triglyceride synthesis",
+            "taxon": null,
+            "entity_id": "entity_7fbdfd059a8432b813f5738a",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "muscle progenitor-derived adipocytes",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_b621d8a53aa7b0ba790a7b27",
+            "type": "CELL"
+          },
+          {
+            "name": "subcutaneous adipose tissue progenitor-derived adipocytes",
+            "taxon": null,
+            "entity_id": "entity_8e106fe67aa562c2769d4a64",
+            "type": "CELL"
+          },
+          {
+            "name": "fibro/adipogenic progenitors",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_f93b90210e1210f4b459d236",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32408470:f13",
+        "doc_id": 32408470,
+        "finding_id": "f13",
+        "statement": "Nicotine increases lipolysis as a consequence of the described loss of insulin-mediated inhibition of lipolysis.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 32408470,
+            "sentence_id": 5,
+            "text": "Consequently, nicotine increases lipolysis, which results in body weight reduction, but this increase also elevates the levels of circulating free fatty acids and thus causes IR in insulin-sensitive tissues.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32408470,
+            "sentence_id": 4,
+            "text": "Phosphorylation of IRS1 leads to its degradation, protein kinase B inhibition, and the loss of insulin-mediated inhibition of lipolysis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lipolysis",
+            "taxon": null,
+            "entity_id": "entity_5fb6c23eb796a702f33b341b",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "nicotine",
+            "taxon": null,
+            "entity_id": "entity_3c6cc875e8a30098a2308c07",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4319174:f4",
+        "doc_id": 4319174,
+        "finding_id": "f4",
+        "statement": "Catecholamines secreted by alternatively activated adipose tissue macrophages induce thermogenic gene expression in brown adipose tissue in the reported mouse response to cold.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4319174,
+            "sentence_id": 5,
+            "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4319174,
+            "sentence_id": 4,
+            "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "catecholamines",
+            "taxon": null,
+            "entity_id": "entity_c109aca248705b94a41216dd",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "thermogenic gene expression",
+            "taxon": null,
+            "entity_id": "entity_41de5b1a44eb9dc8e81cd53a",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cold temperature",
+            "taxon": null,
+            "entity_id": "entity_3717a073cbecbd4cefd41622",
+            "type": "OTHER"
+          },
+          {
+            "name": "brown adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1176b2a50ba7ad902d5e1d94",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_b0f0ad814c65ad089a02faef",
+            "type": "CELL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9178310:f5",
+        "doc_id": 9178310,
+        "finding_id": "f5",
+        "statement": "CTSB activity was significantly enhanced in obese adipose tissue.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9178310,
+            "sentence_id": 3,
+            "text": "We also found protein and activity levels of CTSL (cathepsin L) were suppressed in obese adipose tissue, while the activity of CTSB (cathepsin B) was significantly enhanced.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9178310,
+            "sentence_id": 1,
+            "text": "To clarify dysregulation of autophagy and its role in pathologies of obese adipose tissue, we focused on lysosomal function, protease maturation and activity, both in vivo and in vitro.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CTSB",
+            "taxon": null,
+            "entity_id": "entity_5308d86cbcff1f271e3402a5",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "obese adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_b7d18468c455cd8fdd793729",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18450716:f6",
+        "doc_id": 18450716,
+        "finding_id": "f6",
+        "statement": "Wnt5a overexpression in myeloid cells augments adipose tissue inflammation.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 18450716,
+            "sentence_id": 6,
+            "text": "Conversely, Wnt5a overexpression in myeloid cells augments adipose tissue inflammation and leads to greater impairments in glucose homeostasis.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Wnt5a",
+            "taxon": null,
+            "entity_id": "entity_34ce6ad75baae349f7e1bcdf",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "Adipose tissue inflammation",
+            "taxon": null,
+            "entity_id": "entity_c6831cb96c5d0b8828fc5d80",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "myeloid cells",
+            "taxon": null,
+            "entity_id": "entity_2129e24432463c776196eba4",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43192375:f2",
+        "doc_id": 43192375,
+        "finding_id": "f2",
+        "statement": "Adipose tissue macrophages contribute to insulin resistance during obesity.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 43192375,
+            "sentence_id": 0,
+            "text": "Adipose tissue macrophages (ATMs) infiltrate adipose tissue during obesity and contribute to insulin resistance.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "insulin resistance",
+            "taxon": null,
+            "entity_id": "entity_8f891c0789c32cbf57a9c0ad",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_915f2f44877faeb0b5dc4c19",
+            "type": "CELL"
+          },
+          {
+            "name": "obesity",
+            "taxon": null,
+            "entity_id": "entity_61d29922c2ba0eb300d344b5",
+            "type": "DISEASE"
+          },
+          {
+            "name": "adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_2fce8afaf37a6d1fdb5361cc",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:52865789:f9",
+        "doc_id": 52865789,
+        "finding_id": "f9",
+        "statement": "The authors conclude that IL-15 promotes inflammation in adipose tissues.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 52865789,
+            "sentence_id": 12,
+            "text": "IL-15 also promotes inflammation in adipose tissues that could sustain chronic inflammation leading to obesity-associated metabolic syndrome.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 52865789,
+            "sentence_id": 10,
+            "text": "In addition, IL-15 KO mice showed decreased expression of pro-inflammatory mediators in their adipose tissues.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "inflammation",
+            "taxon": null,
+            "entity_id": "entity_2a71d9ee72d7510721c647a6",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "IL-15",
+            "taxon": null,
+            "entity_id": "entity_7cfedef95e19dfddc1dbc879",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_2a49af3228852c9258130f5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39187170:f8",
+        "doc_id": 39187170,
+        "finding_id": "f8",
+        "statement": "The uncoupling control ratio was lower in visceral than subcutaneous adipose tissue (P < 0.05).",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 39187170,
+            "sentence_id": 4,
+            "text": "Adipose tissue samples were permeabilized and respirometric measurements were performed in duplicate at 37 degrees C. Substrates (glutamate (G) + malate (M) + octanoyl carnitine (O) + succinate (S)) were added sequentially to provide electrons to complex I + II.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39187170,
+            "sentence_id": 2,
+            "text": "Using high resolution respirometry, mitochondrial respiration was quantified in human abdominal subcutaneous and intra-abdominal visceral (omentum majus) adipose tissue from biopsies obtained in 20 obese patients undergoing bariatric surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39187170,
+            "sentence_id": 11,
+            "text": "Substrate control ratios were higher and uncoupling control ratio lower (P < 0.05) in visceral compared with subcutaneous adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39187170,
+            "sentence_id": 6,
+            "text": "Uncoupled respiration was measured after addition of FCCP.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "uncoupling control ratio",
+            "taxon": null,
+            "entity_id": "entity_a1dfc70a386339620ef27e54",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "visceral adipose tissue",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e0557e4f216c94c6b2945443",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "subcutaneous adipose tissue",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_f8a6f42406f6fb3165991569",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:39187170:13",
+        "sentence_id": 13,
+        "text": "Oxidative phosphorylation has a higher relative activity in visceral compared with subcutaneous adipose tissue.",
+        "doc_id": 39187170,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.644316673278809
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4319174:5",
+        "sentence_id": 5,
+        "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+        "doc_id": 4319174,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.380005836486816
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17933691:7",
+        "sentence_id": 7,
+        "text": "Similarly, basic adipocyte functions, such as triglyceride synthesis and lipolysis occurred at levels similar to those observed with subcutaneous adipose tissue progenitor-derived adipocytes.",
+        "doc_id": 17933691,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.330245018005371
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32408470:4",
+        "sentence_id": 4,
+        "text": "Phosphorylation of IRS1 leads to its degradation, protein kinase B inhibition, and the loss of insulin-mediated inhibition of lipolysis.",
+        "doc_id": 32408470,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.591793060302734
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:10889845:4",
+        "sentence_id": 4,
+        "text": "In adipose tissues and livers of obese Pik3cg(-/-) mice, the numbers of infiltrated proinflammatory macrophages were markedly reduced, leading to suppression of inflammatory reactions in these tissues.",
+        "doc_id": 10889845,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.365362167358398
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2605032:4",
+        "sentence_id": 4,
+        "text": "Compared with the CO and CC rats, the LC and LO rats exhibited higher relative food intake, brown adipose tissue weight and lipid content, reduced oxygen consumption, carbon dioxide production and spontaneous activity, increased relative retroperitoneal adipose tissue weight and unaltered absolute white adipose tissue weight and lipid content.",
+        "doc_id": 2605032,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.463779449462891
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:52865789:5",
+        "sentence_id": 5,
+        "text": "After 16 weeks, body weight, adipose tissue and skeletal mass, serum lipid levels and gene/protein expression in the adipose tissues were evaluated.",
+        "doc_id": 52865789,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.031827926635742
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18450716:6",
+        "sentence_id": 6,
+        "text": "Conversely, Wnt5a overexpression in myeloid cells augments adipose tissue inflammation and leads to greater impairments in glucose homeostasis.",
+        "doc_id": 18450716,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.672351837158203
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:52865789:12",
+        "sentence_id": 12,
+        "text": "IL-15 also promotes inflammation in adipose tissues that could sustain chronic inflammation leading to obesity-associated metabolic syndrome.",
+        "doc_id": 52865789,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.347950458526611
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9178310:7",
+        "sentence_id": 7,
+        "text": "Therefore, we suggest lysosomal dysfunction observed in obese adipose tissue leads to lower autophagic clearance, resulting in autophagosome accumulation.",
+        "doc_id": 9178310,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.347950458526611
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43192375:0",
+        "sentence_id": 0,
+        "text": "Adipose tissue macrophages (ATMs) infiltrate adipose tissue during obesity and contribute to insulin resistance.",
+        "doc_id": 43192375,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.311087131500244
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39187170:11",
+        "sentence_id": 11,
+        "text": "Substrate control ratios were higher and uncoupling control ratio lower (P < 0.05) in visceral compared with subcutaneous adipose tissue.",
+        "doc_id": 39187170,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.245884895324707
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32408470:5",
+        "sentence_id": 5,
+        "text": "Consequently, nicotine increases lipolysis, which results in body weight reduction, but this increase also elevates the levels of circulating free fatty acids and thus causes IR in insulin-sensitive tissues.",
+        "doc_id": 32408470,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.171483039855957
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32408470:3",
+        "sentence_id": 3,
+        "text": "The nicotine-dependent reduction of MKP1 induces the aberrant activation of both p38 mitogen-activated protein kinase and c-Jun N-terminal kinase, leading to increased phosphorylation of insulin receptor substrate 1 (IRS1) at serine 307.",
+        "doc_id": 32408470,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.905914783477783
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2605032:3",
+        "sentence_id": 3,
+        "text": "Compared to the CC and LC groups, the CO and LO groups had higher relative and absolute food intakes, oxygen consumption and carbon dioxide production; lower brown adipose tissue weight and lipid content and greater weight gain and absolute and relative white adipose tissue weight and absolute lipid content.",
+        "doc_id": 2605032,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.641607284545898
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4319174:1",
+        "sentence_id": 1,
+        "text": "In the prevailing model of thermogenesis, when the hypothalamus senses cold temperatures it triggers sympathetic discharge, resulting in the release of noradrenaline in brown adipose tissue and white adipose tissue.",
+        "doc_id": 4319174,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.527976989746094
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9178310:4",
+        "sentence_id": 4,
+        "text": "Moreover, cellular senescence and inflammasomes were activated in obese adipose tissue.",
+        "doc_id": 9178310,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.220238208770752
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39187170:0",
+        "sentence_id": 0,
+        "text": "Adipose tissue exerts important endocrine and metabolic functions in health and disease.",
+        "doc_id": 39187170,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.220238208770752
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9178310:0",
+        "sentence_id": 0,
+        "text": "Whether obesity accelerates or suppresses autophagy in adipose tissue is still debatable.",
+        "doc_id": 9178310,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.220238208770752
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9178310:3",
+        "sentence_id": 3,
+        "text": "We also found protein and activity levels of CTSL (cathepsin L) were suppressed in obese adipose tissue, while the activity of CTSB (cathepsin B) was significantly enhanced.",
+        "doc_id": 9178310,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.217803001403809
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18450716:0",
+        "sentence_id": 0,
+        "text": "Adipose tissue dysfunction plays a pivotal role in the development of insulin resistance in obese individuals.",
+        "doc_id": 18450716,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.931319236755371
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17933691:3",
+        "sentence_id": 3,
+        "text": "They are considered as being the cellular origin of intermuscular adipose tissue that develops in several pathophysiological situations.",
+        "doc_id": 17933691,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.931319236755371
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9178310:2",
+        "sentence_id": 2,
+        "text": "First, we showed that autophagosome formation was accelerated, but autophagic clearance was impaired in obese adipose tissue.",
+        "doc_id": 9178310,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.798530101776123
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18450716:5",
+        "sentence_id": 5,
+        "text": "In obese mice, Wnt5a ablation ameliorates insulin resistance, in parallel with reductions in adipose tissue inflammation.",
+        "doc_id": 18450716,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.798530101776123
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:52865789:3",
+        "sentence_id": 3,
+        "text": "The aim of this study is to investigate the mechanisms underlying the pro-obesity role of IL-15 in adipose tissues.   \n",
+        "doc_id": 52865789,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.798530101776123
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9178310:9",
+        "sentence_id": 9,
+        "text": "Our findings strongly suggest lysosomal dysfunction is involved in early pathologies of obese adipose tissue.",
+        "doc_id": 9178310,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.798530101776123
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:52865789:10",
+        "sentence_id": 10,
+        "text": "In addition, IL-15 KO mice showed decreased expression of pro-inflammatory mediators in their adipose tissues.   \n",
+        "doc_id": 52865789,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.672703742980957
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39187170:10",
+        "sentence_id": 10,
+        "text": "Expressed per mtDNA, visceral adipose tissue had significantly (P < 0.05) lower mitochondrial respiration.",
+        "doc_id": 39187170,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.672703742980957
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

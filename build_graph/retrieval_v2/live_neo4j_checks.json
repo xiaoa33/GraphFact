@@ -1,0 +1,10 @@
+{
+  "status": "PASSED",
+  "nodes": 386883,
+  "relationships": 922893,
+  "original_node_counts_unchanged": true,
+  "original_relationship_type_counts_unchanged": true,
+  "added_transition_from": 1,
+  "added_transition_to": 1,
+  "transition_target": "ApoE3"
+}

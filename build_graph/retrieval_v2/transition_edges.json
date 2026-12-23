@@ -1,0 +1,28 @@
+[
+  {
+    "id": "scifact_v1_2dad77882e_transition_v2:a72ebd6807972af06213bc0f",
+    "source": "scifact_v1_2dad77882e:F:4709641:f5",
+    "target": "scifact_v1_2dad77882e:R:4709641:e1",
+    "type": "TRANSITION_FROM",
+    "props": {
+      "dataset": "scifact_v1_2dad77882e_transition_v2",
+      "rule": "exact-local-entity conversion + direct-result co-mention",
+      "state_text": "Converting ApoE4 to ApoE3 by gene editing",
+      "result_sentence_ids_json": "[3]",
+      "identity_assertion": false
+    }
+  },
+  {
+    "id": "scifact_v1_2dad77882e_transition_v2:870f448d3dbc1f7d767edfc1",
+    "source": "scifact_v1_2dad77882e:F:4709641:f5",
+    "target": "scifact_v1_2dad77882e:R:4709641:e2",
+    "type": "TRANSITION_TO",
+    "props": {
+      "dataset": "scifact_v1_2dad77882e_transition_v2",
+      "rule": "exact-local-entity conversion + direct-result co-mention",
+      "state_text": "Converting ApoE4 to ApoE3 by gene editing",
+      "result_sentence_ids_json": "[3]",
+      "identity_assertion": false
+    }
+  }
+]

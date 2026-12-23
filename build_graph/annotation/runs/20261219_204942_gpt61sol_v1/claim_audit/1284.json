@@ -1,0 +1,51 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1284,
+  "model_review": {
+    "claim_id": 1284,
+    "coverage": "COMPLETE",
+    "explanation": "标注中的 f7 完整保留了金标准第9句中与该主张直接相关的证据：在多变量分析中，获得加速批准的新型治疗药物上市后安全事件发生率显著更高，而非更低，并准确记录了发生率比、置信区间及P值。标注还保留了研究人群、随访期限和安全事件复合终点的构成。该证据反驳主张，但覆盖审计关注证据是否被忠实保留，因此判定为 COMPLETE。原文摘要未明确参照类别，标注对此作出提示，并未造成证据缺失或歪曲。",
+    "finding_refs": [
+      {
+        "doc_id": 3578380,
+        "finding_id": "f7"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究对象为2001年至2010年获FDA批准的新型治疗药物，随访至2017年2月28日。",
+      "多变量分析显示，加速批准与上市后安全事件发生率显著升高相关，而不是降低。",
+      "加速批准对应的发生率比为2.20，95%置信区间为1.15–4.21，P=0.02。",
+      "上市后安全事件包括因安全问题撤市、上市后新增黑框警告和FDA发布安全通告。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 3578380,
+      "gold_groups": [
+        [
+          9
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f5",
+        "f6",
+        "f7",
+        "f8",
+        "f9"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 10009,
+    "completion_tokens": 354,
+    "total_tokens": 10363
+  },
+  "api_seconds": 5.796,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

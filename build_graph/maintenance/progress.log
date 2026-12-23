@@ -1,0 +1,135 @@
+2026-12-23T20:45:43+08:00 STARTED {"phase": "verified project cleanup", "model_api_calls": 0}
+2026-12-23T20:46:14+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 500, "total": 28006, "percent": 1.79}
+2026-12-23T20:46:21+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 1000, "total": 28006, "percent": 3.57}
+2026-12-23T20:46:30+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 1500, "total": 28006, "percent": 5.36}
+2026-12-23T20:46:37+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 2000, "total": 28006, "percent": 7.14}
+2026-12-23T20:46:45+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 2500, "total": 28006, "percent": 8.93}
+2026-12-23T20:46:53+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 3000, "total": 28006, "percent": 10.71}
+2026-12-23T20:47:01+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 3500, "total": 28006, "percent": 12.5}
+2026-12-23T20:47:07+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 4000, "total": 28006, "percent": 14.28}
+2026-12-23T20:47:13+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 4500, "total": 28006, "percent": 16.07}
+2026-12-23T20:47:18+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 5000, "total": 28006, "percent": 17.85}
+2026-12-23T20:47:24+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 5500, "total": 28006, "percent": 19.64}
+2026-12-23T20:47:30+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 6000, "total": 28006, "percent": 21.42}
+2026-12-23T20:47:38+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 6500, "total": 28006, "percent": 23.21}
+2026-12-23T20:47:46+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 7000, "total": 28006, "percent": 24.99}
+2026-12-23T20:47:52+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 7500, "total": 28006, "percent": 26.78}
+2026-12-23T20:47:59+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 8000, "total": 28006, "percent": 28.57}
+2026-12-23T20:48:07+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 8500, "total": 28006, "percent": 30.35}
+2026-12-23T20:48:16+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 9000, "total": 28006, "percent": 32.14}
+2026-12-23T20:48:22+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 9500, "total": 28006, "percent": 33.92}
+2026-12-23T20:48:29+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 10000, "total": 28006, "percent": 35.71}
+2026-12-23T20:48:37+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 10500, "total": 28006, "percent": 37.49}
+2026-12-23T20:48:45+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 11000, "total": 28006, "percent": 39.28}
+2026-12-23T20:48:53+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 11500, "total": 28006, "percent": 41.06}
+2026-12-23T20:49:00+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 12000, "total": 28006, "percent": 42.85}
+2026-12-23T20:49:08+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 12500, "total": 28006, "percent": 44.63}
+2026-12-23T20:49:15+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 13000, "total": 28006, "percent": 46.42}
+2026-12-23T20:49:23+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 13500, "total": 28006, "percent": 48.2}
+2026-12-23T20:49:31+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 14000, "total": 28006, "percent": 49.99}
+2026-12-23T20:49:39+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 14500, "total": 28006, "percent": 51.77}
+2026-12-23T20:49:47+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 15000, "total": 28006, "percent": 53.56}
+2026-12-23T20:49:54+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 15500, "total": 28006, "percent": 55.35}
+2026-12-23T20:50:01+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 16000, "total": 28006, "percent": 57.13}
+2026-12-23T20:50:06+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 16500, "total": 28006, "percent": 58.92}
+2026-12-23T20:50:12+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 17000, "total": 28006, "percent": 60.7}
+2026-12-23T20:50:17+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 17500, "total": 28006, "percent": 62.49}
+2026-12-23T20:50:22+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 18000, "total": 28006, "percent": 64.27}
+2026-12-23T20:50:27+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 18500, "total": 28006, "percent": 66.06}
+2026-12-23T20:50:32+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 19000, "total": 28006, "percent": 67.84}
+2026-12-23T20:50:37+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 19500, "total": 28006, "percent": 69.63}
+2026-12-23T20:50:43+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 20000, "total": 28006, "percent": 71.41}
+2026-12-23T20:50:48+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 20500, "total": 28006, "percent": 73.2}
+2026-12-23T20:50:53+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 21000, "total": 28006, "percent": 74.98}
+2026-12-23T20:50:59+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 21500, "total": 28006, "percent": 76.77}
+2026-12-23T20:51:03+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 22000, "total": 28006, "percent": 78.55}
+2026-12-23T20:51:08+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 22500, "total": 28006, "percent": 80.34}
+2026-12-23T20:51:13+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 23000, "total": 28006, "percent": 82.13}
+2026-12-23T20:51:20+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 23500, "total": 28006, "percent": 83.91}
+2026-12-23T20:51:27+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 24000, "total": 28006, "percent": 85.7}
+2026-12-23T20:51:36+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 24500, "total": 28006, "percent": 87.48}
+2026-12-23T20:51:44+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 25000, "total": 28006, "percent": 89.27}
+2026-12-23T20:51:51+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 25500, "total": 28006, "percent": 91.05}
+2026-12-23T20:52:00+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 26000, "total": 28006, "percent": 92.84}
+2026-12-23T20:52:11+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 26500, "total": 28006, "percent": 94.62}
+2026-12-23T20:52:22+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 27000, "total": 28006, "percent": 96.41}
+2026-12-23T20:52:36+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 27500, "total": 28006, "percent": 98.19}
+2026-12-23T20:52:52+08:00 ARCHIVING {"archive": "原始请求响应_归档.zip", "completed": 28000, "total": 28006, "percent": 99.98}
+2026-12-23T20:52:53+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 500, "total": 28006, "percent": 1.79}
+2026-12-23T20:52:54+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 1000, "total": 28006, "percent": 3.57}
+2026-12-23T20:52:54+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 1500, "total": 28006, "percent": 5.36}
+2026-12-23T20:52:54+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 2000, "total": 28006, "percent": 7.14}
+2026-12-23T20:52:54+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 2500, "total": 28006, "percent": 8.93}
+2026-12-23T20:52:54+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 3000, "total": 28006, "percent": 10.71}
+2026-12-23T20:52:55+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 3500, "total": 28006, "percent": 12.5}
+2026-12-23T20:52:55+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 4000, "total": 28006, "percent": 14.28}
+2026-12-23T20:52:55+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 4500, "total": 28006, "percent": 16.07}
+2026-12-23T20:52:55+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 5000, "total": 28006, "percent": 17.85}
+2026-12-23T20:52:55+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 5500, "total": 28006, "percent": 19.64}
+2026-12-23T20:52:56+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 6000, "total": 28006, "percent": 21.42}
+2026-12-23T20:52:56+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 6500, "total": 28006, "percent": 23.21}
+2026-12-23T20:52:56+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 7000, "total": 28006, "percent": 24.99}
+2026-12-23T20:52:56+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 7500, "total": 28006, "percent": 26.78}
+2026-12-23T20:52:56+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 8000, "total": 28006, "percent": 28.57}
+2026-12-23T20:52:56+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 8500, "total": 28006, "percent": 30.35}
+2026-12-23T20:52:57+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 9000, "total": 28006, "percent": 32.14}
+2026-12-23T20:52:57+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 9500, "total": 28006, "percent": 33.92}
+2026-12-23T20:52:57+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 10000, "total": 28006, "percent": 35.71}
+2026-12-23T20:52:57+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 10500, "total": 28006, "percent": 37.49}
+2026-12-23T20:52:57+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 11000, "total": 28006, "percent": 39.28}
+2026-12-23T20:52:58+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 11500, "total": 28006, "percent": 41.06}
+2026-12-23T20:52:58+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 12000, "total": 28006, "percent": 42.85}
+2026-12-23T20:52:58+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 12500, "total": 28006, "percent": 44.63}
+2026-12-23T20:52:58+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 13000, "total": 28006, "percent": 46.42}
+2026-12-23T20:52:58+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 13500, "total": 28006, "percent": 48.2}
+2026-12-23T20:52:58+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 14000, "total": 28006, "percent": 49.99}
+2026-12-23T20:52:59+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 14500, "total": 28006, "percent": 51.77}
+2026-12-23T20:52:59+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 15000, "total": 28006, "percent": 53.56}
+2026-12-23T20:52:59+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 15500, "total": 28006, "percent": 55.35}
+2026-12-23T20:52:59+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 16000, "total": 28006, "percent": 57.13}
+2026-12-23T20:52:59+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 16500, "total": 28006, "percent": 58.92}
+2026-12-23T20:52:59+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 17000, "total": 28006, "percent": 60.7}
+2026-12-23T20:53:00+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 17500, "total": 28006, "percent": 62.49}
+2026-12-23T20:53:00+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 18000, "total": 28006, "percent": 64.27}
+2026-12-23T20:53:00+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 18500, "total": 28006, "percent": 66.06}
+2026-12-23T20:53:00+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 19000, "total": 28006, "percent": 67.84}
+2026-12-23T20:53:00+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 19500, "total": 28006, "percent": 69.63}
+2026-12-23T20:53:00+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 20000, "total": 28006, "percent": 71.41}
+2026-12-23T20:53:01+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 20500, "total": 28006, "percent": 73.2}
+2026-12-23T20:53:01+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 21000, "total": 28006, "percent": 74.98}
+2026-12-23T20:53:01+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 21500, "total": 28006, "percent": 76.77}
+2026-12-23T20:53:01+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 22000, "total": 28006, "percent": 78.55}
+2026-12-23T20:53:01+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 22500, "total": 28006, "percent": 80.34}
+2026-12-23T20:53:02+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 23000, "total": 28006, "percent": 82.13}
+2026-12-23T20:53:02+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 23500, "total": 28006, "percent": 83.91}
+2026-12-23T20:53:02+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 24000, "total": 28006, "percent": 85.7}
+2026-12-23T20:53:02+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 24500, "total": 28006, "percent": 87.48}
+2026-12-23T20:53:02+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 25000, "total": 28006, "percent": 89.27}
+2026-12-23T20:53:03+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 25500, "total": 28006, "percent": 91.05}
+2026-12-23T20:53:03+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 26000, "total": 28006, "percent": 92.84}
+2026-12-23T20:53:03+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 26500, "total": 28006, "percent": 94.62}
+2026-12-23T20:53:03+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 27000, "total": 28006, "percent": 96.41}
+2026-12-23T20:53:04+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 27500, "total": 28006, "percent": 98.19}
+2026-12-23T20:53:04+08:00 VERIFYING_ARCHIVE {"archive": "原始请求响应_归档.zip", "completed": 28000, "total": 28006, "percent": 99.98}
+2026-12-23T20:53:04+08:00 ARCHIVE_VERIFIED {"archive": "annotation\\runs\\20261219_204942_gpt61sol_v1\\原始请求响应_归档.zip", "files": 28006, "bytes": 119478017}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "entity\\_review_archive", "bytes": 170323057}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "kg_ready\\_review_archive", "bytes": 656034654}
+2026-12-23T20:54:18+08:00 ARCHIVE_VERIFIED {"archive": "exploration\\一次性维护脚本_归档.zip", "files": 11, "bytes": 29015}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "neo4j_local\\downloads", "bytes": 351382268}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "deepseek_20\\__pycache__", "bytes": 27002}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "deepseek_20_v2\\__pycache__", "bytes": 23921}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "kg_ready\\__pycache__", "bytes": 34408}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "maintenance\\__pycache__", "bytes": 17249}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "retrieval\\__pycache__", "bytes": 59729}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "retrieval_v2\\__pycache__", "bytes": 36674}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "retrieval_v3\\__pycache__", "bytes": 49393}
+2026-12-23T20:54:18+08:00 REMOVED {"path": "validation_20\\__pycache__", "bytes": 22630}
+2026-12-23T20:54:18+08:00 FINISHED {"phase": "cleanup", "exit_code": 0, "removed_original_MB": 1696.27}
+2026-12-23T21:02:07+08:00 HANDOFF STARTED final verification; model_api_calls=0
+2026-12-23T21:02:08+08:00 HANDOFF 1/3 33.3% post-cleanup retrieval and citation checks passed
+2026-12-23T21:02:08+08:00 HANDOFF 2/3 66.7% module compilation and overlay dry-run passed; graph writes=0
+2026-12-23T21:02:09+08:00 HANDOFF 3/3 100.0% FINISHED status=READY_FOR_HANDOFF exit_code=0; handoff_manifest.json written
+2026-12-23T21:24:41+08:00 HANDOFF STARTED final verification; model_api_calls=0
+2026-12-23T21:24:42+08:00 HANDOFF 1/3 33.3% post-cleanup retrieval and citation checks passed
+2026-12-23T21:24:42+08:00 HANDOFF 2/3 66.7% module compilation and overlay dry-run passed; graph writes=0
+2026-12-23T21:24:43+08:00 HANDOFF 3/3 100.0% FINISHED status=READY_FOR_HANDOFF exit_code=0; handoff_manifest.json written

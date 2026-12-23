@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "model": "gpt-6.1-sol",
+  "base_url": "https://api.openlux.ai/v1",
+  "workers": 4,
+  "semantic_attempts": 3,
+  "http_timeout_seconds": 300,
+  "pilot_doc_ids": [
+    4709641,
+    13734012,
+    4983
+  ],
+  "frozen_hashes": {
+    "spec/extraction.schema.json": "92be2054f469c656889a12101e4791ab8a93559734297db938a4adf303299b16",
+    "spec/抽取提示词.txt": "93016a82e4bd4d9d70c86df1a761ce3b3c032d4a8fdb057c71f734531e86c999",
+    "data/corpus.jsonl": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+    "data/claims_train.jsonl": "f4c8fa82d8bd0653a9cc8d61a6ea48c25eacea64e90af5dbf390ebb1b74372f0",
+    "graph_pipeline.py": "655a5de79bbe2a487456e0861ec96184824f85ff0416599305a99565dccdd189"
+  },
+  "audit": {
+    "count": 50,
+    "seed": 20261219,
+    "source": "claims_train.jsonl",
+    "eligible": "claims with nonempty annotated evidence; NOINFO excluded because no gold evidence coverage can be measured",
+    "eligible_count": 505,
+    "scope": "known-evidence coverage, separate from extraction; not autonomous retrieval or truth-label accuracy"
+  },
+  "created": "2026-12-19T20:49:42.928802+08:00"
+}

@@ -1,0 +1,54 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 341,
+  "model_review": {
+    "claim_id": 341,
+    "coverage": "COMPLETE",
+    "explanation": "标注中的 f3 完整保留了与该主张直接相关的组间比较证据，包括腹腔镜可调节胃束带术联合常规糖尿病护理与常规治疗的干预区别、2年随访时的缓解人数和比例，以及相对风险及其置信区间。研究结果显示手术组缓解率更高，与主张的方向相反；标注忠实保留了这一反驳证据，因此覆盖度为 COMPLETE，而不是因其不支持主张而降低评级。",
+    "finding_refs": [
+      {
+        "doc_id": 7098463,
+        "finding_id": "f3"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究为非盲随机对照试验，纳入60名近期确诊（不足2年）的肥胖2型糖尿病患者，BMI大于30且小于40，并采用意向性治疗分析。",
+      "比较腹腔镜可调节胃束带术联合常规糖尿病护理与以生活方式减重为重点的常规糖尿病治疗。",
+      "2年随访时，手术组22人（73%）达到糖尿病缓解，常规治疗组4人（13%）达到缓解，手术组缓解率更高。",
+      "手术组相对于常规治疗组的缓解相对风险为5.5，95%置信区间为2.2–14.0。",
+      "缓解定义为不使用降糖治疗时，空腹血糖低于126 mg/dL（7.0 mmol/L），且HbA1c低于6.2%。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 7098463,
+      "gold_groups": [
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          14
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f3"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 7869,
+    "completion_tokens": 418,
+    "total_tokens": 8287
+  },
+  "api_seconds": 6.5,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

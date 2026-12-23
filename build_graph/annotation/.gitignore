@@ -1,0 +1,3 @@
+.secrets/
+_vendor/
+__pycache__/

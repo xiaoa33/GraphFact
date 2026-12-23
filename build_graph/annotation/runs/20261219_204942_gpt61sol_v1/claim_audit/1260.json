@@ -1,0 +1,79 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1260,
+  "model_review": {
+    "claim_id": 1260,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关、且反驳其“独立于遗传构成”说法的证据。f10明确记录：在接受他莫昔芬治疗的乳腺癌女性中，CYP2D6遗传变异与临床结局相关，两个功能性等位基因对应较好结局，无功能或功能降低的等位基因对应较差结局。f5–f9进一步保留了不同代谢能力组的参照关系、复发风险及生存结局的方向、效应量和置信区间，包括总体生存无显著差异这一限定。因此，这不是仅在背景中提及基因，而是在研究发现中保留了遗传变异、代谢能力与治疗结局的关联。",
+    "finding_refs": [
+      {
+        "doc_id": 24341590,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 24341590,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 24341590,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 24341590,
+        "finding_id": "f8"
+      },
+      {
+        "doc_id": 24341590,
+        "finding_id": "f9"
+      },
+      {
+        "doc_id": 24341590,
+        "finding_id": "f10"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "接受他莫昔芬治疗的乳腺癌女性中，CYP2D6变异与临床结局相关；两个功能性等位基因与较好结局相关，无功能或功能降低的等位基因与较差结局相关。",
+      "相比广泛代谢者，杂合广泛/中间代谢者复发风险显著升高，调整后HR为1.40，95% CI为1.04–1.90；弱代谢者HR为1.90，95% CI为1.10–3.28。",
+      "CYP2D6活性降低组相较广泛代谢者，无事件生存较差（HR 1.33，95% CI 1.06–1.68），无病生存较差（HR 1.29，95% CI 1.03–1.61）。",
+      "CYP2D6活性降低组与广泛代谢者的总体生存无显著差异（HR 1.15，95% CI 0.88–1.51）。",
+      "上述定量结局来自接受辅助他莫昔芬治疗的早期乳腺癌女性队列，而非不限定治疗或疾病情境的一般性结论。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 24341590,
+      "gold_groups": [
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f5",
+        "f6",
+        "f7",
+        "f8",
+        "f9",
+        "f10"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 10816,
+    "completion_tokens": 634,
+    "total_tokens": 11450
+  },
+  "api_seconds": 7.656,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

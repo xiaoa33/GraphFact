@@ -1,0 +1,1099 @@
+{
+  "id": 1220,
+  "claim": "The generation of reactive oxygen species by activated oncogenes contributes to the increased genomic instability of leukaemia cells.",
+  "gold_label": "SUPPORT",
+  "gold_evidence": {
+    "13023410": [
+      {
+        "sentences": [
+          0,
+          1
+        ],
+        "label": "SUPPORT"
+      },
+      {
+        "sentences": [
+          5
+        ],
+        "label": "SUPPORT"
+      }
+    ]
+  },
+  "paper_hit_at_1": false,
+  "paper_hit_at_5": false,
+  "paper_hit_at_10": false,
+  "finding_evidence_hit": false,
+  "finding_evidence_complete": false,
+  "gold_sentence_count": 3,
+  "finding_gold_sentences_hit": 0,
+  "direct_sentence_gold_hits": 0,
+  "retrieval": {
+    "query_text": "The generation of reactive oxygen species by activated oncogenes contributes to the increased genomic instability of leukaemia cells.",
+    "lucene_query": "\"generation\" OR \"reactive\" OR \"oxygen\" OR \"species\" OR \"activated\" OR \"oncogenes\" OR \"contributes\" OR \"increased\" OR \"genomic\" OR \"instability\" OR \"leukaemia\" OR \"cells\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 35543846,
+        "score": 1.8761054992642343,
+        "title": "Metabolic analysis of senescent human fibroblasts reveals a role for AMP in cellular senescence."
+      },
+      {
+        "rank": 2,
+        "doc_id": 6308416,
+        "score": 1.866504329061644,
+        "title": "Role of boundary conditions in an experimental model of epithelial wound healing."
+      },
+      {
+        "rank": 3,
+        "doc_id": 6609935,
+        "score": 1.8608482001906945,
+        "title": "Differential regulation of actin microfilaments by human MICAL proteins."
+      },
+      {
+        "rank": 4,
+        "doc_id": 6000423,
+        "score": 1.8088858958966134,
+        "title": "The NLRP3 inflammasome functions as a driver of the myelodysplastic syndrome phenotype."
+      },
+      {
+        "rank": 5,
+        "doc_id": 26121646,
+        "score": 1.7951083427017336,
+        "title": "Targeting oxidative stress to treat endometriosis."
+      },
+      {
+        "rank": 6,
+        "doc_id": 44693226,
+        "score": 1.7253552417408873,
+        "title": "Effect of lipid restriction on mitochondrial free radical production and oxidative DNA damage."
+      },
+      {
+        "rank": 7,
+        "doc_id": 14092737,
+        "score": 1.7231527778980875,
+        "title": "Alpha-Synuclein Induces Lysosomal Rupture and Cathepsin Dependent Reactive Oxygen Species Following Endocytosis"
+      },
+      {
+        "rank": 8,
+        "doc_id": 23887844,
+        "score": 1.7226189759522308,
+        "title": "Glucose Metabolism Inhibits Apoptosis in Neurons and Cancer Cells by Redox Inactivation of Cytochrome c"
+      },
+      {
+        "rank": 9,
+        "doc_id": 9588931,
+        "score": 1.7164561700513883,
+        "title": "Quercetin attenuates vascular calcification by inhibiting oxidative stress and mitochondrial fission."
+      },
+      {
+        "rank": 10,
+        "doc_id": 1941721,
+        "score": 1.709364051046581,
+        "title": "Oxygen Metabolism Causes Chromosome Breaks and Is Associated with the Neuronal Apoptosis Observed in DNA Double-Strand Break Repair Mutants"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:23887844:f4",
+        "doc_id": 23887844,
+        "finding_id": "f4",
+        "statement": "Increases in reactive oxygen species following an apoptotic insult lead to activation of cytochrome c.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 23887844,
+            "sentence_id": 3,
+            "text": "We report that the pro-apoptotic activity of cytochrome c is influenced by its redox state and that increases in reactive oxygen species (ROS) following an apoptotic insult lead to the oxidation and activation of cytochrome c. In healthy neurons and cancer cells, however, cytochrome c is reduced and held inactive by intracellular glutathione (GSH), generated as a result of glucose metabolism by the pentose phosphate pathway.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cytochrome c",
+            "taxon": null,
+            "entity_id": "entity_2be0c50e6bf395393a01d066",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6609935:f11",
+        "doc_id": 6609935,
+        "finding_id": "f11",
+        "statement": "The generation of reactive oxygen species by MICAL proteins is crucial for their actin-regulatory function.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 6609935,
+            "sentence_id": 3,
+            "text": "In this study we show that in non-neural cells human MICALs are required for normal actin organization, and all three MICALs regulate actin stress fibers.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6609935,
+            "sentence_id": 4,
+            "text": "Moreover, we provide evidence that the generation of reactive oxygen species by MICAL proteins is crucial for their actin-regulatory function.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "human MICALs",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_6e91d5566c6ad003b89a33a4",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6000423:f10",
+        "doc_id": 6000423,
+        "finding_id": "f10",
+        "statement": "NADPH oxidase activation in the S100A9-induced signaling pathway increases reactive oxygen species levels.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6000423,
+            "sentence_id": 4,
+            "text": "Further, like somatic gene mutations, S100A9-induced signaling activates NADPH oxidase (NOX), increasing levels of reactive oxygen species (ROS) that initiate cation influx, cell swelling, and β-catenin activation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6000423,
+            "sentence_id": 3,
+            "text": "Mechanistically, pyroptosis is triggered by the alarmin S100A9 that is found in excess in MDS HSPCs and bone marrow plasma.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "NADPH oxidase",
+            "taxon": null,
+            "entity_id": "entity_b834613cde1ac8d577933af0",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "S100A9",
+            "taxon": null,
+            "entity_id": "entity_fe278df8ad5b844da05fb2df",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "myelodysplastic syndromes",
+            "taxon": null,
+            "entity_id": "entity_503eeac738fff413258279a0",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9588931:f3",
+        "doc_id": 9588931,
+        "finding_id": "f3",
+        "statement": "Increased production of reactive oxygen species was observed in Pi-treated VSMCs.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 9588931,
+            "sentence_id": 4,
+            "text": "Increased production of reactive oxygen species, enhanced expression and phosphorylation of Drp1, and excessive mitochondrial fragmentation were also observed in Pi-treated VSMCs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9588931,
+            "sentence_id": 1,
+            "text": "The present study investigated the effects of quercetin on vascular calcification caused by oxidative stress and abnormal mitochondrial dynamics both in vitro and in vivo.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9588931,
+            "sentence_id": 2,
+            "text": "Calcifying vascular smooth muscle cells (VSMCs) treated with inorganic phosphate (Pi) exhibited mitochondrial dysfunction, as demonstrated by decreased mitochondrial potential and ATP production.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "vascular smooth muscle cells",
+            "taxon": null,
+            "entity_id": "entity_8bac601547bd51b24b504e7a",
+            "type": "CELL"
+          },
+          {
+            "name": "inorganic phosphate",
+            "taxon": null,
+            "entity_id": "entity_161588b62744c41d3425ea35",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:35543846:f3",
+        "doc_id": 35543846,
+        "finding_id": "f3",
+        "statement": "Reactive oxygen species are considered important intermediates contributing to the phenotype of stress-induced premature senescence.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 35543846,
+            "sentence_id": 2,
+            "text": "In the case of stress-induced premature senescence, reactive oxygen species are considered important intermediates contributing to the phenotype.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "stress-induced premature senescence",
+            "taxon": null,
+            "entity_id": "entity_f1b0deddf18febba58e48eb8",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6000423:f13",
+        "doc_id": 6000423,
+        "finding_id": "f13",
+        "statement": "Reactive oxygen species increased through S100A9-induced NADPH oxidase signaling initiate β-catenin activation.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6000423,
+            "sentence_id": 3,
+            "text": "Mechanistically, pyroptosis is triggered by the alarmin S100A9 that is found in excess in MDS HSPCs and bone marrow plasma.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6000423,
+            "sentence_id": 4,
+            "text": "Further, like somatic gene mutations, S100A9-induced signaling activates NADPH oxidase (NOX), increasing levels of reactive oxygen species (ROS) that initiate cation influx, cell swelling, and β-catenin activation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "myelodysplastic syndromes",
+            "taxon": null,
+            "entity_id": "entity_503eeac738fff413258279a0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "β-catenin",
+            "taxon": null,
+            "entity_id": "entity_c1af395bb23043b040c98bdb",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "S100A9",
+            "taxon": null,
+            "entity_id": "entity_fe278df8ad5b844da05fb2df",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6000423:f12",
+        "doc_id": 6000423,
+        "finding_id": "f12",
+        "statement": "Reactive oxygen species increased through S100A9-induced NADPH oxidase signaling initiate cell swelling.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6000423,
+            "sentence_id": 4,
+            "text": "Further, like somatic gene mutations, S100A9-induced signaling activates NADPH oxidase (NOX), increasing levels of reactive oxygen species (ROS) that initiate cation influx, cell swelling, and β-catenin activation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6000423,
+            "sentence_id": 3,
+            "text": "Mechanistically, pyroptosis is triggered by the alarmin S100A9 that is found in excess in MDS HSPCs and bone marrow plasma.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "myelodysplastic syndromes",
+            "taxon": null,
+            "entity_id": "entity_503eeac738fff413258279a0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "S100A9",
+            "taxon": null,
+            "entity_id": "entity_fe278df8ad5b844da05fb2df",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cell swelling",
+            "taxon": null,
+            "entity_id": "entity_daf867e22682fedf9c64a2c6",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:23887844:f3",
+        "doc_id": 23887844,
+        "finding_id": "f3",
+        "statement": "Increases in reactive oxygen species following an apoptotic insult lead to oxidation of cytochrome c.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 23887844,
+            "sentence_id": 3,
+            "text": "We report that the pro-apoptotic activity of cytochrome c is influenced by its redox state and that increases in reactive oxygen species (ROS) following an apoptotic insult lead to the oxidation and activation of cytochrome c. In healthy neurons and cancer cells, however, cytochrome c is reduced and held inactive by intracellular glutathione (GSH), generated as a result of glucose metabolism by the pentose phosphate pathway.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cytochrome c",
+            "taxon": null,
+            "entity_id": "entity_2be0c50e6bf395393a01d066",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1941721:f4",
+        "doc_id": 1941721,
+        "finding_id": "f4",
+        "statement": "Elevating reactive oxygen species by overexpressing SOD1 in a transgenic mouse increases chromosome breakage.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 1941721,
+            "sentence_id": 2,
+            "text": "Conversely, elevating the level of reactive oxygen species by overexpressing the antioxidant enzyme superoxide dismutase 1 (SOD1), in a transgenic mouse, increases chromosome breakage.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "transgenic mouse",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_ba681f0e722b79157a14bd4c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "superoxide dismutase 1",
+            "taxon": null,
+            "entity_id": "entity_7f285894ddd732a72063996e",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "chromosome breaks",
+            "taxon": null,
+            "entity_id": "entity_69991eb38e7ef8641626ba9e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14092737:f7",
+        "doc_id": 14092737,
+        "finding_id": "f7",
+        "statement": "Lysosomal rupture by α-synuclein induces a cathepsin B dependent increase in reactive oxygen species in target cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 14092737,
+            "sentence_id": 6,
+            "text": "We also observe that lysosomal rupture by α-synuclein induces a cathepsin B dependent increase in reactive oxygen species (ROS) in target cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lysosomal rupture",
+            "taxon": null,
+            "entity_id": "entity_f6b38a54cb16bb4ed28ebff5",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cathepsin B",
+            "taxon": null,
+            "entity_id": "entity_6461634c96e1c037ccf854d9",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6308416:f6",
+        "doc_id": 6308416,
+        "finding_id": "f6",
+        "statement": "In the Madin-Darby canine kidney sheet migration study, propagation of waves of MAPK activation depends on generation of reactive oxygen species at the wound edge.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 6308416,
+            "sentence_id": 3,
+            "text": "We studied Madin-Darby canine kidney sheet migration under three different conditions: 1) the classic wound healing assay, 2) empty space induction, where a confluent monolayer is grown adjacent to a slab of polydimethylsiloxane and the monolayer is not injured but allowed to migrate upon removal of the slab, and 3) injury via polydimethylsiloxane membrane peel-off, where an injured monolayer migrates onto plain tissue culture surface, as in the case of empty space induction allowing for direct comparison.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6308416,
+            "sentence_id": 5,
+            "text": "In addition, we demonstrate that the propagation of the waves of MAPK activation depends on the generation of reactive oxygen species at the wound edge.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Madin-Darby canine kidney epithelial monolayers",
+            "taxon": "canine",
+            "entity_id": "entity_8394d8330b80a0d0e8304372",
+            "type": "CELL"
+          },
+          {
+            "name": "wound edge",
+            "taxon": null,
+            "entity_id": "entity_d441c91cea737870bccd2b69",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "MAPK",
+            "taxon": null,
+            "entity_id": "entity_c903897c4acd9e9f06f6f41e",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:44693226:f1",
+        "doc_id": 44693226,
+        "finding_id": "f1",
+        "statement": "Many studies have shown that 40% caloric restriction decreases mitochondrial reactive oxygen species generation in rodents.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 44693226,
+            "sentence_id": 0,
+            "text": "Many studies have shown that caloric restriction (40%) decreases mitochondrial reactive oxygen species (ROS) generation in rodents.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "rodents",
+            "taxon": null,
+            "entity_id": "entity_54710fb548ad1a7106f5ecbd",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "caloric restriction",
+            "taxon": null,
+            "entity_id": "entity_6b5d33202b999fc2844d6d68",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:26121646:f4",
+        "doc_id": 26121646,
+        "finding_id": "f4",
+        "statement": "In the described endometriosis cycle, generation of high amounts of reactive oxygen species further triggers a state of oxidative stress.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 26121646,
+            "sentence_id": 4,
+            "text": "Recent studies addressing the pathological characteristics of endometriosis have revealed a vicious cycle in which oxidative stress (OS) is generated, which in turn facilitates the implantation of the ectopic endometrium.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 26121646,
+            "sentence_id": 5,
+            "text": "At the same time, the generation of high amounts of reactive oxygen species further triggers a state of OS.   ",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Endometriosis",
+            "taxon": null,
+            "entity_id": "entity_ad5a6b1650836ec9e7baad0c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "oxidative stress",
+            "taxon": null,
+            "entity_id": "entity_bb76764c3ed1bfe6cdbcef97",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1941721:f9",
+        "doc_id": 1941721,
+        "finding_id": "f9",
+        "statement": "The authors presume that oxygen metabolism is a major source of genomic instability in all cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 1941721,
+            "sentence_id": 5,
+            "text": "Therefore, oxygen metabolism is a major source of the genomic instability observed in NHEJ-deficient cells and, presumably, in all cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "oxygen metabolism",
+            "taxon": null,
+            "entity_id": "entity_aea2e09cd0496c1f7f21613f",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "genomic instability",
+            "taxon": null,
+            "entity_id": "entity_b85cab178aa4749ccdd4f9a6",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6000423:f11",
+        "doc_id": 6000423,
+        "finding_id": "f11",
+        "statement": "Reactive oxygen species increased through S100A9-induced NADPH oxidase signaling initiate cation influx.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6000423,
+            "sentence_id": 4,
+            "text": "Further, like somatic gene mutations, S100A9-induced signaling activates NADPH oxidase (NOX), increasing levels of reactive oxygen species (ROS) that initiate cation influx, cell swelling, and β-catenin activation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6000423,
+            "sentence_id": 3,
+            "text": "Mechanistically, pyroptosis is triggered by the alarmin S100A9 that is found in excess in MDS HSPCs and bone marrow plasma.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "myelodysplastic syndromes",
+            "taxon": null,
+            "entity_id": "entity_503eeac738fff413258279a0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "S100A9",
+            "taxon": null,
+            "entity_id": "entity_fe278df8ad5b844da05fb2df",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "cation influx",
+            "taxon": null,
+            "entity_id": "entity_0818efe8b19361098d8ab6d2",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1941721:f8",
+        "doc_id": 1941721,
+        "finding_id": "f8",
+        "statement": "The authors conclude that oxygen metabolism is a major source of the genomic instability observed in NHEJ-deficient cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 1941721,
+            "sentence_id": 4,
+            "text": "The elevated chromosome breakage correlates histologically with a significant increase in the amount of neuronal cell death in Ku86(-/-) SOD1 transgenic embryos over that seen in Ku86(-/-) embryos.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1941721,
+            "sentence_id": 1,
+            "text": "Here, we show that the observed spontaneous chromosome breaks are partially suppressed by reducing the cellular oxygen tension.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1941721,
+            "sentence_id": 2,
+            "text": "Conversely, elevating the level of reactive oxygen species by overexpressing the antioxidant enzyme superoxide dismutase 1 (SOD1), in a transgenic mouse, increases chromosome breakage.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1941721,
+            "sentence_id": 3,
+            "text": "The effect of SOD1 can also be modulated by cellular oxygen tension.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1941721,
+            "sentence_id": 5,
+            "text": "Therefore, oxygen metabolism is a major source of the genomic instability observed in NHEJ-deficient cells and, presumably, in all cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "genomic instability",
+            "taxon": null,
+            "entity_id": "entity_b85cab178aa4749ccdd4f9a6",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "nonhomologous DNA end joining",
+            "taxon": null,
+            "entity_id": "entity_f7c90f742885a1d17eb0ddfc",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "oxygen metabolism",
+            "taxon": null,
+            "entity_id": "entity_aea2e09cd0496c1f7f21613f",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "NHEJ-deficient cells",
+            "taxon": null,
+            "entity_id": "entity_18f7cb8bbd183cc7b054af74",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1941721:f3",
+        "doc_id": 1941721,
+        "finding_id": "f3",
+        "statement": "Overexpressing the antioxidant enzyme superoxide dismutase 1 (SOD1) in a transgenic mouse elevates the level of reactive oxygen species.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 1941721,
+            "sentence_id": 2,
+            "text": "Conversely, elevating the level of reactive oxygen species by overexpressing the antioxidant enzyme superoxide dismutase 1 (SOD1), in a transgenic mouse, increases chromosome breakage.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "transgenic mouse",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_ba681f0e722b79157a14bd4c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "superoxide dismutase 1",
+            "taxon": null,
+            "entity_id": "entity_7f285894ddd732a72063996e",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9588931:f7",
+        "doc_id": 9588931,
+        "finding_id": "f7",
+        "statement": "In Pi-treated VSMCs, increased reactive oxygen species production, enhanced Drp1 expression and phosphorylation, and excessive mitochondrial fragmentation were accompanied by mitochondria-dependent apoptotic events, including release of cytochrome c from mitochondria into the cytosol and subsequent caspase-3 activation.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 9588931,
+            "sentence_id": 4,
+            "text": "Increased production of reactive oxygen species, enhanced expression and phosphorylation of Drp1, and excessive mitochondrial fragmentation were also observed in Pi-treated VSMCs.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9588931,
+            "sentence_id": 1,
+            "text": "The present study investigated the effects of quercetin on vascular calcification caused by oxidative stress and abnormal mitochondrial dynamics both in vitro and in vivo.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9588931,
+            "sentence_id": 5,
+            "text": "These effects were accompanied by mitochondria-dependent apoptotic events, including release of cytochrome c from the mitochondria into the cytosol and subsequent activation of caspase-3.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9588931,
+            "sentence_id": 2,
+            "text": "Calcifying vascular smooth muscle cells (VSMCs) treated with inorganic phosphate (Pi) exhibited mitochondrial dysfunction, as demonstrated by decreased mitochondrial potential and ATP production.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "apoptosis",
+            "taxon": null,
+            "entity_id": "entity_8e72bb78eb9acfad3ed6d3d3",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Drp1",
+            "taxon": null,
+            "entity_id": "entity_737df7bb5535c1c035116356",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "caspase-3",
+            "taxon": null,
+            "entity_id": "entity_fc8736930c622d3642c59145",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "reactive oxygen species",
+            "taxon": null,
+            "entity_id": "entity_4d0b3722513d5d1ca09cb1d8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "inorganic phosphate",
+            "taxon": null,
+            "entity_id": "entity_161588b62744c41d3425ea35",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "vascular smooth muscle cells",
+            "taxon": null,
+            "entity_id": "entity_8bac601547bd51b24b504e7a",
+            "type": "CELL"
+          },
+          {
+            "name": "cytochrome c",
+            "taxon": null,
+            "entity_id": "entity_4886af5d4ac97c90360bf2b5",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "mitochondrial fragmentation",
+            "taxon": null,
+            "entity_id": "entity_e8a3310158aaae213be1e422",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:35543846:f2",
+        "doc_id": 35543846,
+        "finding_id": "f2",
+        "statement": "Activation of the ras proto-oncogene is an example of an oncogenic insult that triggers initiation of the senescence programme.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 35543846,
+            "sentence_id": 0,
+            "text": "Cellular senescence is considered a major tumour-suppressor mechanism in mammals, and many oncogenic insults, such as the activation of the ras proto-oncogene, trigger initiation of the senescence programme.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ras proto-oncogene",
+            "taxon": null,
+            "entity_id": "entity_214f8c00d2d88d67ebd37905",
+            "type": "GENE"
+          },
+          {
+            "name": "cellular senescence",
+            "taxon": null,
+            "entity_id": "entity_7874749e8f549308ce3ee023",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:6308416:5",
+        "sentence_id": 5,
+        "text": "In addition, we demonstrate that the propagation of the waves of MAPK activation depends on the generation of reactive oxygen species at the wound edge.",
+        "doc_id": 6308416,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.930795669555664
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:35543846:2",
+        "sentence_id": 2,
+        "text": "In the case of stress-induced premature senescence, reactive oxygen species are considered important intermediates contributing to the phenotype.",
+        "doc_id": 35543846,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.238296508789062
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:26121646:5",
+        "sentence_id": 5,
+        "text": "At the same time, the generation of high amounts of reactive oxygen species further triggers a state of OS.   ",
+        "doc_id": 26121646,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.200730323791504
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6609935:4",
+        "sentence_id": 4,
+        "text": "Moreover, we provide evidence that the generation of reactive oxygen species by MICAL proteins is crucial for their actin-regulatory function.",
+        "doc_id": 6609935,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.679437637329102
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:44693226:0",
+        "sentence_id": 0,
+        "text": "Many studies have shown that caloric restriction (40%) decreases mitochondrial reactive oxygen species (ROS) generation in rodents.",
+        "doc_id": 44693226,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.438273429870605
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14092737:6",
+        "sentence_id": 6,
+        "text": "We also observe that lysosomal rupture by α-synuclein induces a cathepsin B dependent increase in reactive oxygen species (ROS) in target cells.",
+        "doc_id": 14092737,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.233922004699707
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6000423:4",
+        "sentence_id": 4,
+        "text": "Further, like somatic gene mutations, S100A9-induced signaling activates NADPH oxidase (NOX), increasing levels of reactive oxygen species (ROS) that initiate cation influx, cell swelling, and β-catenin activation.",
+        "doc_id": 6000423,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.17919921875
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1941721:5",
+        "sentence_id": 5,
+        "text": "Therefore, oxygen metabolism is a major source of the genomic instability observed in NHEJ-deficient cells and, presumably, in all cells.",
+        "doc_id": 1941721,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.015878677368164
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9588931:4",
+        "sentence_id": 4,
+        "text": "Increased production of reactive oxygen species, enhanced expression and phosphorylation of Drp1, and excessive mitochondrial fragmentation were also observed in Pi-treated VSMCs.",
+        "doc_id": 9588931,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.435521125793457
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1941721:2",
+        "sentence_id": 2,
+        "text": "Conversely, elevating the level of reactive oxygen species by overexpressing the antioxidant enzyme superoxide dismutase 1 (SOD1), in a transgenic mouse, increases chromosome breakage.",
+        "doc_id": 1941721,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.435521125793457
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:23887844:3",
+        "sentence_id": 3,
+        "text": "We report that the pro-apoptotic activity of cytochrome c is influenced by its redox state and that increases in reactive oxygen species (ROS) following an apoptotic insult lead to the oxidation and activation of cytochrome c. In healthy neurons and cancer cells, however, cytochrome c is reduced and held inactive by intracellular glutathione (GSH), generated as a result of glucose metabolism by the pentose phosphate pathway.",
+        "doc_id": 23887844,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.898800373077393
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

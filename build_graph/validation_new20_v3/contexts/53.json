@@ -1,0 +1,1844 @@
+{
+  "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+  "papers": [
+    {
+      "doc_id": 45638119,
+      "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+      "rank": 1
+    },
+    {
+      "doc_id": 25973484,
+      "title": "Breast cancer and obesity: an update.",
+      "rank": 2
+    },
+    {
+      "doc_id": 7821634,
+      "title": "Profiling of residual breast cancers after neoadjuvant chemotherapy identifies DUSP4 deficiency as a mechanism of drug resistance",
+      "rank": 3
+    },
+    {
+      "doc_id": 22401720,
+      "title": "Expression of the angiogenic factors vascular endothelial cell growth factor, acidic and basic fibroblast growth factor, tumor growth factor beta-1, platelet-derived endothelial cell growth factor, placenta growth factor, and pleiotrophin in human primary breast cancer and its relation to angiogenes",
+      "rank": 4
+    },
+    {
+      "doc_id": 15113221,
+      "title": "Poor prognosis in carcinoma is associated with a gene expression signature of aberrant PTEN tumor suppressor pathway activity.",
+      "rank": 5
+    },
+    {
+      "doc_id": 5372432,
+      "title": "Geographical access to healthcare in Northern England and post-mortem diagnosis of cancer.",
+      "rank": 6
+    },
+    {
+      "doc_id": 16691520,
+      "title": "Genome-wide analysis of estrogen receptor binding sites",
+      "rank": 7
+    },
+    {
+      "doc_id": 22482820,
+      "title": "An overview of the effective combination therapies for the treatment of breast cancer.",
+      "rank": 8
+    },
+    {
+      "doc_id": 13007205,
+      "title": "Intrinsic genetic characteristics determine tumor-modifying capacity of fibroblasts: matrix metalloproteinase-3 5A/5A genotype enhances breast cancer cell invasion",
+      "rank": 9
+    },
+    {
+      "doc_id": 20886584,
+      "title": "Genetic predictors of taxane-induced neurotoxicity in a SWOG phase III intergroup adjuvant breast cancer treatment trial (S0221)",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "45638119:2": {
+      "node_id": "scifact_v1_2dad77882e:S:45638119:2",
+      "doc_id": 45638119,
+      "sentence_id": 2,
+      "text": "These cells contain the subpopulation of normal breast epithelium with the broadest lineage differentiation potential and greatest growth capacity in a xenotransplant model.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "45638119:3": {
+      "node_id": "scifact_v1_2dad77882e:S:45638119:3",
+      "doc_id": 45638119,
+      "sentence_id": 3,
+      "text": "In breast carcinomas, high ALDH activity identifies the tumorigenic cell fraction, capable of self-renewal and of generating tumors that recapitulate the heterogeneity of the parental tumor.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "45638119:4": {
+      "node_id": "scifact_v1_2dad77882e:S:45638119:4",
+      "doc_id": 45638119,
+      "sentence_id": 4,
+      "text": "In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "45638119/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "45638119:5": {
+      "node_id": "scifact_v1_2dad77882e:S:45638119:5",
+      "doc_id": 45638119,
+      "sentence_id": 5,
+      "text": "These findings offer an important new tool for the study of normal and malignant breast stem cells and facilitate the clinical application of stem cell concepts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25973484:2": {
+      "node_id": "scifact_v1_2dad77882e:S:25973484:2",
+      "doc_id": 25973484,
+      "sentence_id": 2,
+      "text": "However, before menopause increased body weight is inversely related to breast cancer risk.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25973484:3": {
+      "node_id": "scifact_v1_2dad77882e:S:25973484:3",
+      "doc_id": 25973484,
+      "sentence_id": 3,
+      "text": "In both premenopausal and postmenopausal breast cancer, the mechanisms by which body weight and obesity affect risk have been related to estrogenic activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25973484:4": {
+      "node_id": "scifact_v1_2dad77882e:S:25973484:4",
+      "doc_id": 25973484,
+      "sentence_id": 4,
+      "text": "Obesity has also been related to advanced disease at diagnosis and with a poor prognosis in both premenopausal and postmenopausal breast cancer.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "25973484/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25973484:5": {
+      "node_id": "scifact_v1_2dad77882e:S:25973484:5",
+      "doc_id": 25973484,
+      "sentence_id": 5,
+      "text": "Breast cancer in African-American women, considering its relationship to obesity, exhibits some important differences from those described in white women, although the high prevalence of obesity in African-American women may contribute to the relatively poor prognosis compared with white American women.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25973484:6": {
+      "node_id": "scifact_v1_2dad77882e:S:25973484:6",
+      "doc_id": 25973484,
+      "sentence_id": 6,
+      "text": "Despite the emphasis on estrogens to explain the effects of obesity on breast cancer, other factors may prove to be equally or more important, particularly as they relate to expression of an aggressive tumor phenotype.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7821634:3": {
+      "node_id": "scifact_v1_2dad77882e:S:7821634:3",
+      "doc_id": 7821634,
+      "sentence_id": 3,
+      "text": "Digital transcript counting was used to profile surgically resected breast cancers after NAC.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7821634:4": {
+      "node_id": "scifact_v1_2dad77882e:S:7821634:4",
+      "doc_id": 7821634,
+      "sentence_id": 4,
+      "text": "Low concentrations of dual specificity protein phosphatase 4 (DUSP4), an ERK phosphatase, correlated with high post-NAC tumor cell proliferation and with basal-like breast cancer (BLBC) status.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7821634:5": {
+      "node_id": "scifact_v1_2dad77882e:S:7821634:5",
+      "doc_id": 7821634,
+      "sentence_id": 5,
+      "text": "BLBC had higher DUSP4 promoter methylation and gene expression patterns of Ras-ERK pathway activation relative to other breast cancer subtypes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7821634:6": {
+      "node_id": "scifact_v1_2dad77882e:S:7821634:6",
+      "doc_id": 7821634,
+      "sentence_id": 6,
+      "text": "DUSP4 overexpression increased chemotherapy-induced apoptosis, whereas DUSP4 depletion dampened the response to chemotherapy.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7821634:7": {
+      "node_id": "scifact_v1_2dad77882e:S:7821634:7",
+      "doc_id": 7821634,
+      "sentence_id": 7,
+      "text": "Reduced DUSP4 expression in primary tumors after NAC was associated with treatment-refractory high Ki-67 scores and shorter recurrence-free survival.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:10": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:10",
+      "doc_id": 22401720,
+      "sentence_id": 10,
+      "text": "There were significant associations of pleiotrophin with acidic FGF expression (P = 0.001) and TGF-beta with platelet-derived endothelial cell growth factor expression (P = 0.001).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:11": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:11",
+      "doc_id": 22401720,
+      "sentence_id": 11,
+      "text": "Thus, angiogenesis may involve a coordinate regulation of some vascular growth factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:12": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:12",
+      "doc_id": 22401720,
+      "sentence_id": 12,
+      "text": "High VEGF expression correlated with poor prognosis in univariate analysis (P = 0.03), as did ER and epidermal growth factor receptor expression.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22401720/f13": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "22401720:13": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:13",
+      "doc_id": 22401720,
+      "sentence_id": 13,
+      "text": "Basic FGF was also assessed by ELISA and was more highly expressed in tumors than normal breast tissues (median, 346 microg/ml cytosol; range, 54-1323 versus median, 149; range, 32-509; P = 0.01).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:14": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:14",
+      "doc_id": 22401720,
+      "sentence_id": 14,
+      "text": "Implications for therapy are that broad spectrum agents that block features common to these factors may be useful (e.g., antagonism of heparin-binding activity agents), because so many angiogenic factors are expressed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:0": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:0",
+      "doc_id": 15113221,
+      "sentence_id": 0,
+      "text": "Pathway-specific therapy is the future of cancer management.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:1": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:1",
+      "doc_id": 15113221,
+      "sentence_id": 1,
+      "text": "The oncogenic phosphatidylinositol 3-kinase (PI3K) pathway is frequently activated in solid tumors; however, currently, no reliable test for PI3K pathway activation exists for human tumors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:2": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:2",
+      "doc_id": 15113221,
+      "sentence_id": 2,
+      "text": "Taking advantage of the observation that loss of PTEN, the negative regulator of PI3K, results in robust activation of this pathway, we developed and validated a microarray gene expression signature for immunohistochemistry (IHC)-detectable PTEN loss in breast cancer (BC).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15113221/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:3": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:3",
+      "doc_id": 15113221,
+      "sentence_id": 3,
+      "text": "The most significant signature gene was PTEN itself, indicating that PTEN mRNA levels are the primary determinant of PTEN protein levels in BC.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:4": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:4",
+      "doc_id": 15113221,
+      "sentence_id": 4,
+      "text": "Some PTEN IHC-positive BCs exhibited the signature of PTEN loss, which was associated to moderately reduced PTEN mRNA levels cooperating with specific types of PIK3CA mutations and/or amplification of HER2.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5372432:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5372432:4",
+      "doc_id": 5372432,
+      "sentence_id": 4,
+      "text": "For all sites except breast, the highest odds of being a cancer diagnosed at death fell among those living in the highest quartile of hospital travel time, although it was only statistically significant for colorectal and ovary tumours.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5372432:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5372432:5",
+      "doc_id": 5372432,
+      "sentence_id": 5,
+      "text": "Those in the most deprived and furthest travel time to hospital quartile were 2.6 times more likely to be a diagnosis at death case compared with those in the most affluent and proximal areas.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5372432:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5372432:6",
+      "doc_id": 5372432,
+      "sentence_id": 6,
+      "text": "CONCLUSIONS There is some evidence that poorer geographical access to tertiary care, in particular when coupled with social disadvantages, may be associated with increased odds of diagnosis at death.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5372432/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16691520:0": {
+      "node_id": "scifact_v1_2dad77882e:S:16691520:0",
+      "doc_id": 16691520,
+      "sentence_id": 0,
+      "text": "The estrogen receptor is the master transcriptional regulator of breast cancer phenotype and the archetype of a molecular therapeutic target.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16691520:1": {
+      "node_id": "scifact_v1_2dad77882e:S:16691520:1",
+      "doc_id": 16691520,
+      "sentence_id": 1,
+      "text": "We mapped all estrogen receptor and RNA polymerase II binding sites on a genome-wide scale, identifying the authentic cis binding sites and target genes, in breast cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "16691520/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16691520:2": {
+      "node_id": "scifact_v1_2dad77882e:S:16691520:2",
+      "doc_id": 16691520,
+      "sentence_id": 2,
+      "text": "Combining this unique resource with gene expression data demonstrates distinct temporal mechanisms of estrogen-mediated gene regulation, particularly in the case of estrogen-suppressed genes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "16691520/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22482820:0": {
+      "node_id": "scifact_v1_2dad77882e:S:22482820:0",
+      "doc_id": 22482820,
+      "sentence_id": 0,
+      "text": "Breast cancer (BC) is generally classified based on the receptors overexpressed on the cell nucleus, which include hormone receptors such as progesterone (PR) and estrogen (ER), and HER2.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22482820:1": {
+      "node_id": "scifact_v1_2dad77882e:S:22482820:1",
+      "doc_id": 22482820,
+      "sentence_id": 1,
+      "text": "Triple-negative breast cancer (TNBC) is a type of cancer that lacks any of these three types of receptor proteins (ER/PR/HER2).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22482820:2": {
+      "node_id": "scifact_v1_2dad77882e:S:22482820:2",
+      "doc_id": 22482820,
+      "sentence_id": 2,
+      "text": "Tumor cells exhibit drug resistant phenotypes that decrease the efficacy of chemotherapeutic treatments.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22482820:3": {
+      "node_id": "scifact_v1_2dad77882e:S:22482820:3",
+      "doc_id": 22482820,
+      "sentence_id": 3,
+      "text": "Generally, drug resistance has a genetic basis that is caused by an abnormal gene expression, nevertheless, there are several types of drug resistance: efflux pumps reducing the cellular concentration of the drug, alterations in membrane lipids that reduce cellular uptake, increased or altered drug targets, metabolic alteration of the drug, inhibition of apoptosis, repair of the damaged DNA, and alteration of the cell cycle checkpoints.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:12": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:12",
+      "doc_id": 13007205,
+      "sentence_id": 12,
+      "text": "Despite a high-expressing genotype, normal fibroblasts do not exhibit higher IPC or enhanced MMP release.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:13": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:13",
+      "doc_id": 13007205,
+      "sentence_id": 13,
+      "text": "This suggests that more complex changes occur in tumor-derived fibroblasts, enabling full expression of the MMP SNP genotype and these possibly are epigenetic in nature.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:14": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:14",
+      "doc_id": 13007205,
+      "sentence_id": 14,
+      "text": "The results do suggest that, in women with breast cancer, a high-expressing MMP-3 genotype may promote tumor progression more effectively.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:0": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:0",
+      "doc_id": 20886584,
+      "sentence_id": 0,
+      "text": "Taxanes have resulted in improved survival for breast cancer patients, but often cause neurological toxicities.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:1": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:1",
+      "doc_id": 20886584,
+      "sentence_id": 1,
+      "text": "Identification of biomarkers related to toxicities could be important for dictating treatment regimen.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:2": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:2",
+      "doc_id": 20886584,
+      "sentence_id": 2,
+      "text": "We evaluated single nucleotide polymorphisms (SNPs) in the Fanconi Anemia (FA)/BRCA pathway in relation to grade 3/4 neurotoxicities in patients (n = 888) from SWOG0221, a phase III adjuvant trial for breast cancer of 4 dose/schedules of cyclophosphamide (C), doxorubicin (A), and paclitaxel (T).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25973484:7": {
+      "node_id": "scifact_v1_2dad77882e:S:25973484:7",
+      "doc_id": 25973484,
+      "sentence_id": 7,
+      "text": "Among these, this review serves to stress insulin, insulin-like growth factor-I, and leptin, and their relationship to angiogenesis, and transcriptional factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7821634:0": {
+      "node_id": "scifact_v1_2dad77882e:S:7821634:0",
+      "doc_id": 7821634,
+      "sentence_id": 0,
+      "text": "Neoadjuvant chemotherapy (NAC) induces a pathological complete response (pCR) in ∼30% of patients with breast cancer.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7821634/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7821634:1": {
+      "node_id": "scifact_v1_2dad77882e:S:7821634:1",
+      "doc_id": 7821634,
+      "sentence_id": 1,
+      "text": "However, many patients have residual cancer after chemotherapy, which correlates with a higher risk of metastatic recurrence and poorer outcome than those who achieve a pCR.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7821634/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7821634:2": {
+      "node_id": "scifact_v1_2dad77882e:S:7821634:2",
+      "doc_id": 7821634,
+      "sentence_id": 2,
+      "text": "We hypothesized that molecular profiling of tumors after NAC would identify genes associated with drug resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:0",
+      "doc_id": 13007205,
+      "sentence_id": 0,
+      "text": "Stromal fibroblasts can contribute to tumor invasion through the release of matrix metalloproteinases (MMPs).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:1",
+      "doc_id": 13007205,
+      "sentence_id": 1,
+      "text": "Population studies have suggested that single nucleotide polymorphisms (SNPs) in MMP genes influence levels of expression and may be associated with breast cancer risk and with disease progression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:2",
+      "doc_id": 13007205,
+      "sentence_id": 2,
+      "text": "This study directly examined the impact of MMP SNP genotype on the ability of host fibroblasts to promote tumor cell invasion.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:3",
+      "doc_id": 13007205,
+      "sentence_id": 3,
+      "text": "Primary breast fibroblasts were isolated from patients with (n = 13) or without (n = 19) breast cancer, and their ability to promote breast cancer cell invasion was measured in in vitro invasion assays.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22482820:4": {
+      "node_id": "scifact_v1_2dad77882e:S:22482820:4",
+      "doc_id": 22482820,
+      "sentence_id": 4,
+      "text": "The use of \"combination therapy\" is recognized as an efficient solution to treat human diseases, in particular, breast cancer.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22482820/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22482820:5": {
+      "node_id": "scifact_v1_2dad77882e:S:22482820:5",
+      "doc_id": 22482820,
+      "sentence_id": 5,
+      "text": "In this review, we give examples of different nanocarriers used to co-deliver multiple therapeutics (chemotherapeutic agent and nucleic acid) to drug-resistant tumor cells, and lastly, we give our recommendations for the future directions for the co-delivery treatments.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "45638119:0": {
+      "node_id": "scifact_v1_2dad77882e:S:45638119:0",
+      "doc_id": 45638119,
+      "sentence_id": 0,
+      "text": "Application of stem cell biology to breast cancer research has been limited by the lack of simple methods for identification and isolation of normal and malignant stem cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "45638119:1": {
+      "node_id": "scifact_v1_2dad77882e:S:45638119:1",
+      "doc_id": 45638119,
+      "sentence_id": 1,
+      "text": "Utilizing in vitro and in vivo experimental systems, we show that normal and cancer human mammary epithelial cells with increased aldehyde dehydrogenase activity (ALDH) have stem/progenitor properties.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25973484:0": {
+      "node_id": "scifact_v1_2dad77882e:S:25973484:0",
+      "doc_id": 25973484,
+      "sentence_id": 0,
+      "text": "Obesity has a complicated relationship to both breast cancer risk and the clinical behavior of the established disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25973484:1": {
+      "node_id": "scifact_v1_2dad77882e:S:25973484:1",
+      "doc_id": 25973484,
+      "sentence_id": 1,
+      "text": "In postmenopausal women, particularly the elderly, various measures of obesity have been positively associated with risk.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:7": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:7",
+      "doc_id": 20886584,
+      "sentence_id": 7,
+      "text": "Expression analyses revealed that significant FANCD2 SNPs were associated with FANCD2 expression levels (P = 0.03).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:8": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:8",
+      "doc_id": 20886584,
+      "sentence_id": 8,
+      "text": "There were no associations between SNPs in BRCA1 and neurotoxicities.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:9": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:9",
+      "doc_id": 20886584,
+      "sentence_id": 9,
+      "text": "In this trial of CA+T for breast cancer, SNPs in FANCD2, but not in BRCA1, were associated with a 70–80% increase in the odds of grade 3/4 neurological toxicities and increased expression of the gene.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:10": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:10",
+      "doc_id": 20886584,
+      "sentence_id": 10,
+      "text": "If replicated, women with these genotypes should be closely monitored for toxicities and could be targeted for preventive measures or alternative therapeutic approaches.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:4",
+      "doc_id": 13007205,
+      "sentence_id": 4,
+      "text": "Fibroblast invasion-promoting capacity (IPC) was analyzed in relation to donor type (tumor or non-tumor patient), MMP-1, MMP-3, and MMP-9 SNP genotype and MMP activity using independent samples t test and analysis of variance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:5",
+      "doc_id": 13007205,
+      "sentence_id": 5,
+      "text": "All statistical tests were two-sided.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:0": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:0",
+      "doc_id": 22401720,
+      "sentence_id": 0,
+      "text": "Angiogenesis is a significant prognostic factor in breast cancer, but the factors that control angiogenesis in vivo are not well defined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:1": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:1",
+      "doc_id": 22401720,
+      "sentence_id": 1,
+      "text": "Multiple angiogenic polypeptides are known, and we have determined the expression of seven of these in primary human breast cancers; the relationship of expression to estrogen receptor and vascular density was also examined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:2": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:2",
+      "doc_id": 22401720,
+      "sentence_id": 2,
+      "text": "Vascular endothelial growth factor (VEGF) and its four isoforms (121, 165, 189, and 206 amino acids), transforming growth factor (TGF)-beta1, pleiotrophin, acidic and basic fibroblast growth factor (FGF), placental growth factor, and thymidine phosphorylase (platelet-derived endothelial cell growth factor) were quantitated by RNase protection analysis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:3": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:3",
+      "doc_id": 22401720,
+      "sentence_id": 3,
+      "text": "beta-FGF was also measured by ELISA.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "16691520:3": {
+      "node_id": "scifact_v1_2dad77882e:S:16691520:3",
+      "doc_id": 16691520,
+      "sentence_id": 3,
+      "text": "Furthermore, this resource has allowed the identification of cis-regulatory sites in previously unexplored regions of the genome and the cooperating transcription factors underlying estrogen signaling in breast cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5372432:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5372432:2",
+      "doc_id": 5372432,
+      "sentence_id": 2,
+      "text": "Logistic regression was used to identify predictors of records where diagnosis was at death.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5372432:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5372432:3",
+      "doc_id": 5372432,
+      "sentence_id": 3,
+      "text": "RESULTS There was no association between the odds diagnosis at death and access to primary care.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:4": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:4",
+      "doc_id": 22401720,
+      "sentence_id": 4,
+      "text": "The estrogen receptor (ER), epidermal growth factor receptor, and vascular density were analyzed in 64 primary breast cancers.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22401720/f13": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "22401720:5": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:5",
+      "doc_id": 22401720,
+      "sentence_id": 5,
+      "text": "All tumors expressed at least six different vascular growth factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22401720:6": {
+      "node_id": "scifact_v1_2dad77882e:S:22401720:6",
+      "doc_id": 22401720,
+      "sentence_id": 6,
+      "text": "VEGF was most abundant, and the transcript for the 121-amino acid form predominated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:5": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:5",
+      "doc_id": 15113221,
+      "sentence_id": 5,
+      "text": "This demonstrates that the signature is more sensitive than PTEN IHC for identifying tumors with pathway activation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:6": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:6",
+      "doc_id": 15113221,
+      "sentence_id": 6,
+      "text": "In independent data sets of breast, prostate, and bladder carcinoma, prediction of pathway activity by the signature correlated significantly to poor patient outcome.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:7": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:7",
+      "doc_id": 15113221,
+      "sentence_id": 7,
+      "text": "Stathmin, encoded by the signature gene STMN1, was an accurate IHC marker of the signature and had prognostic significance in BC.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15113221:8": {
+      "node_id": "scifact_v1_2dad77882e:S:15113221:8",
+      "doc_id": 15113221,
+      "sentence_id": 8,
+      "text": "Stathmin was also pathway-pharmacodynamic in vitro and in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5372432:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5372432:0",
+      "doc_id": 5372432,
+      "sentence_id": 0,
+      "text": "BACKGROUND There is some previous evidence that diagnosis of cancer at death, recorded as registry death certificate only records, is associated with problems of access to care.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5372432:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5372432:1",
+      "doc_id": 5372432,
+      "sentence_id": 1,
+      "text": "METHODS Records from the Northern and Yorkshire Cancer Registry for patients registered with breast, colorectal, lung, ovarian or prostate cancer between 1994 and 2002 were supplemented with measures of travel time to general practitioner and hospital services, and social deprivation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5372432/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:10": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:10",
+      "doc_id": 13007205,
+      "sentence_id": 10,
+      "text": "In contrast, normal fibroblasts showed no variation in IPC in relation to MMP genotype, with MMP-3 5A/5A fibroblasts exhibiting significantly lower levels of IPC than their tumor-derived counterparts (p = 0.04).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:11": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:11",
+      "doc_id": 13007205,
+      "sentence_id": 11,
+      "text": "This study has shown that tumor-derived fibroblasts exhibit higher levels of IPC than normal fibroblasts and that the MMP-3 5A/5A genotype contributes to this through enhanced MMP-3 release.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:3": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:3",
+      "doc_id": 20886584,
+      "sentence_id": 3,
+      "text": "In a separate cohort, we measured the correlation of significant FANCD2 SNPs with corresponding gene expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:4": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:4",
+      "doc_id": 20886584,
+      "sentence_id": 4,
+      "text": "For FANCD2, permutation testing revealed that 4 (out of 20) SNPs were significantly associated with an almost two-fold increased risk of toxicity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:7": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:7",
+      "doc_id": 13007205,
+      "sentence_id": 7,
+      "text": "When IPC was related to genotype, higher levels of IPC were generated by tumor fibroblasts with the high-expressing MMP-3 5A/5A genotype compared with the 5A/6A and 6A/6A genotypes (p = 0.05 and 0.07, respectively), and this was associated with enhanced MMP-3 release.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:8": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:8",
+      "doc_id": 13007205,
+      "sentence_id": 8,
+      "text": "The functional importance of MMP-3 was demonstrated by enhanced invasion in the presence of recombinant MMP-3, whereas reduction occurred in the presence of a specific MMP-3 inhibitor.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:9": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:9",
+      "doc_id": 13007205,
+      "sentence_id": 9,
+      "text": "An inverse relationship was demonstrated between fibroblast IPC and the high-expressing MMP-1 genotype (p = 0.031), but no relationship was seen with MMP-9 SNP status.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "20886584:5": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:5",
+      "doc_id": 20886584,
+      "sentence_id": 5,
+      "text": "Two FANCD2 haplotypes were also associated with neurological toxicity, with odds ratios (OR) in the overall population of 1.8 (95% confidence interval (CI) 1.3, 2.5) and 1.7 (95% CI, 1.2, 2.4).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20886584:6": {
+      "node_id": "scifact_v1_2dad77882e:S:20886584:6",
+      "doc_id": 20886584,
+      "sentence_id": 6,
+      "text": "Although numbers were small, an African-American-specific haplotype was associated with an almost 3-fold increase in risk of neurologic toxicity (OR = 2.84, 95% CI = 1.2, 6.9).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13007205:6": {
+      "node_id": "scifact_v1_2dad77882e:S:13007205:6",
+      "doc_id": 13007205,
+      "sentence_id": 6,
+      "text": "Tumor-derived fibroblasts promoted higher levels of invasion than normal fibroblasts (p = 0.041).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "45638119/f7": {
+      "doc_id": 45638119,
+      "statement": "In a series of 577 breast carcinomas, ALDH1 expression detected by immunostaining correlated with poor prognosis.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "ALDH1 expression detected by immunostaining",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "detected by immunostaining"
+          }
+        ]
+      },
+      "object": {
+        "text": "poor prognosis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_4522c1c18dfe7d5b1d997e3b",
+        "entity_19339172538514161eb9170d",
+        "entity_96c6cd69c909a2ad70f45fd3",
+        "entity_5aa78ed3ea42689b9cb9abaf"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "45638119:4"
+      ]
+    },
+    "25973484/f5": {
+      "doc_id": 25973484,
+      "statement": "Obesity has been related to a poor prognosis in both premenopausal and postmenopausal breast cancer.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "obesity",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "poor prognosis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B4",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_96c6cd69c909a2ad70f45fd3",
+        "entity_3bff18b8560402b07f25000c",
+        "entity_e9b5e4b67f091c957ef6876e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "25973484:4"
+      ]
+    },
+    "7821634/f3": {
+      "doc_id": 7821634,
+      "statement": "Residual breast cancer after chemotherapy correlates with poorer outcome than achieving a pathological complete response.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "Residual cancer after chemotherapy",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "residual cancer after chemotherapy"
+          }
+        ]
+      },
+      "object": {
+        "text": "poorer outcome",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "poorer outcome"
+          }
+        ]
+      },
+      "condition_ref": "B8",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_acb76f0256406f820d65e206",
+        "entity_b3bad897774c8f9def24fc49",
+        "entity_1050242928d55d2ffdee682b",
+        "entity_3bff18b8560402b07f25000c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "7821634:0",
+        "7821634:1"
+      ]
+    },
+    "22401720/f13": {
+      "doc_id": 22401720,
+      "statement": "ER expression correlated with poor prognosis in univariate analysis.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "ER expression",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "poor prognosis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_96c6cd69c909a2ad70f45fd3",
+        "entity_31bf79e8c37f5347b0b3e7d5",
+        "entity_f0c478afc6d3d99aaeb70c44"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "22401720:12",
+        "22401720:4"
+      ]
+    },
+    "15113221/f2": {
+      "doc_id": 15113221,
+      "statement": "A microarray gene expression signature was developed and validated for IHC-detectable PTEN loss in breast cancer.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "microarray gene expression signature",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "IHC-detectable PTEN loss",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "IHC-detectable loss",
+            "state_text": "IHC-detectable PTEN loss"
+          }
+        ]
+      },
+      "condition_ref": "B14",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_3bff18b8560402b07f25000c",
+        "entity_ceb59fa621605298201e9485",
+        "entity_21c1bf89cca25763b4e87011",
+        "entity_f86dee1101bb9f4928ac6e17"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "15113221:2"
+      ]
+    },
+    "5372432/f8": {
+      "doc_id": 5372432,
+      "statement": "Poorer geographical access to tertiary care may be associated with increased odds of diagnosis at death, in particular when coupled with social disadvantages.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "poorer geographical access to tertiary care",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "odds of diagnosis at death",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B19",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_3fc7f3eddc7682ba2d8a5443",
+        "entity_b5a7558691d7e3fc44f45e41",
+        "entity_dc2523a56dd21c219a588711",
+        "entity_250d8ea7787e8dbd0ec7b037",
+        "entity_19780dd75a6c6e0d1cd701f4",
+        "entity_15ca5208a8f5142a8658e838",
+        "entity_110d6b9125a30fad78fa52c4",
+        "entity_a8971d2644d4c4b84cdbba5a"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5372432:1",
+        "5372432:6"
+      ]
+    },
+    "16691520/f3": {
+      "doc_id": 16691520,
+      "statement": "Combining the genome-wide estrogen receptor and RNA polymerase II binding-site resource with gene expression data demonstrates distinct temporal mechanisms of estrogen-mediated gene regulation, particularly for estrogen-suppressed genes.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "the genome-wide binding-site resource combined with gene expression data",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "object": {
+        "text": "distinct temporal mechanisms of estrogen-mediated gene regulation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B24",
+      "comparison_ref": "C14",
+      "entity_ids": [
+        "entity_06db777883ee8a12620a7a22",
+        "entity_aa1e0fcd47e98dd0d92688f0",
+        "entity_218cf0e3933374525e3c750f",
+        "entity_0ae4796298d46ac5fbbf46a2",
+        "entity_fa41abfb1263261196ece64e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "16691520:2",
+        "16691520:1"
+      ]
+    },
+    "22482820/f6": {
+      "doc_id": 22482820,
+      "statement": "Combination therapy is recognized as an efficient solution to treat human diseases, in particular breast cancer.",
+      "relation_category": "CAPABILITY",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "the use of combination therapy",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "treatment of human diseases, in particular breast cancer",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B28",
+      "comparison_ref": "C15",
+      "entity_ids": [
+        "entity_3bff18b8560402b07f25000c",
+        "entity_3cb573e59a0020d9a93f223a",
+        "entity_7e59bb0ff7c73e2d36e70fe7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "22482820:4"
+      ]
+    }
+  },
+  "entities": {
+    "entity_4522c1c18dfe7d5b1d997e3b": {
+      "name": "breast carcinomas",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_19339172538514161eb9170d": {
+      "name": "immunostaining",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_96c6cd69c909a2ad70f45fd3": {
+      "name": "poor prognosis",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_5aa78ed3ea42689b9cb9abaf": {
+      "name": "ALDH1",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_3bff18b8560402b07f25000c": {
+      "name": "breast cancer",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_e9b5e4b67f091c957ef6876e": {
+      "name": "obesity",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_acb76f0256406f820d65e206": {
+      "name": "outcome",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_b3bad897774c8f9def24fc49": {
+      "name": "pathological complete response",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_1050242928d55d2ffdee682b": {
+      "name": "residual cancer after chemotherapy",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_31bf79e8c37f5347b0b3e7d5": {
+      "name": "estrogen receptor",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_f0c478afc6d3d99aaeb70c44": {
+      "name": "breast cancer",
+      "type": "DISEASE",
+      "taxon": "Homo sapiens"
+    },
+    "entity_ceb59fa621605298201e9485": {
+      "name": "microarray gene expression signature",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_21c1bf89cca25763b4e87011": {
+      "name": "immunohistochemistry",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_f86dee1101bb9f4928ac6e17": {
+      "name": "PTEN",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_3fc7f3eddc7682ba2d8a5443": {
+      "name": "breast",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_b5a7558691d7e3fc44f45e41": {
+      "name": "prostate cancer",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_dc2523a56dd21c219a588711": {
+      "name": "social disadvantages",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_250d8ea7787e8dbd0ec7b037": {
+      "name": "poorer geographical access to tertiary care",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_19780dd75a6c6e0d1cd701f4": {
+      "name": "diagnosis of cancer at death",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_15ca5208a8f5142a8658e838": {
+      "name": "ovarian",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_110d6b9125a30fad78fa52c4": {
+      "name": "lung",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_a8971d2644d4c4b84cdbba5a": {
+      "name": "colorectal",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_06db777883ee8a12620a7a22": {
+      "name": "gene expression data",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_aa1e0fcd47e98dd0d92688f0": {
+      "name": "estrogen-mediated gene regulation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_218cf0e3933374525e3c750f": {
+      "name": "estrogen-suppressed genes",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_0ae4796298d46ac5fbbf46a2": {
+      "name": "genome-wide mapping of estrogen receptor and RNA polymerase II binding sites",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_fa41abfb1263261196ece64e": {
+      "name": "breast cancer cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_3cb573e59a0020d9a93f223a": {
+      "name": "combination therapy",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_7e59bb0ff7c73e2d36e70fe7": {
+      "name": "human diseases",
+      "type": "DISEASE",
+      "taxon": "Homo sapiens"
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 45638119,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "breast carcinomas"
+            ],
+            "text": "breast carcinomas"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "immunostaining"
+            ],
+            "text": "immunostaining"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "breast carcinomas"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "a series of 577 breast carcinomas"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B4": {
+      "doc_id": 25973484,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "breast cancer"
+            ],
+            "text": "both premenopausal and postmenopausal breast cancer"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B8": {
+      "doc_id": 7821634,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "breast cancer"
+            ],
+            "text": "breast cancer"
+          }
+        ],
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "patients have residual cancer after chemotherapy"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "chemotherapy",
+            "kind": "OTHER",
+            "text": "after chemotherapy"
+          }
+        ]
+      }
+    },
+    "B11": {
+      "doc_id": 22401720,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "breast cancer"
+            ],
+            "text": "primary breast cancers"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B14": {
+      "doc_id": 15113221,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "breast cancer"
+            ],
+            "text": "breast cancer (BC)"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "immunohistochemistry"
+            ],
+            "text": "immunohistochemistry (IHC)"
+          }
+        ]
+      }
+    },
+    "B19": {
+      "doc_id": 5372432,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "breast",
+              "colorectal",
+              "lung",
+              "ovarian",
+              "prostate cancer"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "patients registered with breast, colorectal, lung, ovarian or prostate cancer"
+          },
+          {
+            "kind": "OTHER",
+            "text": "Records from the Northern and Yorkshire Cancer Registry"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "patients registered",
+            "kind": "CALENDAR_PERIOD",
+            "text": "between 1994 and 2002"
+          }
+        ]
+      }
+    },
+    "B24": {
+      "doc_id": 16691520,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "breast cancer cells"
+            ],
+            "text": "breast cancer cells"
+          }
+        ]
+      }
+    },
+    "B28": {
+      "doc_id": 22482820,
+      "value": {}
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 45638119,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 25973484,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 7821634,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "pathological complete response"
+        ],
+        "reference_text": "those who achieve a pCR"
+      }
+    },
+    "C9": {
+      "doc_id": 22401720,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 15113221,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 5372432,
+      "value": {}
+    },
+    "C14": {
+      "doc_id": 16691520,
+      "value": {}
+    },
+    "C15": {
+      "doc_id": 22482820,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

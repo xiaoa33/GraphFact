@@ -1,0 +1,56 @@
+{"time": "2026-12-21T18:18:02+08:00", "event": "STARTED", "phase": "installing local Java21 and Neo4j5.26", "api_calls": 0}
+{"time": "2026-12-21T18:18:04+08:00", "event": "DOWNLOADING", "file": "zulu21.54.201-ca-jdk21.0.13.1-win_x64.zip", "completed": 1048576, "total": 211168365, "percent": 0.5}
+{"time": "2026-12-21T18:18:14+08:00", "event": "DOWNLOADING", "file": "zulu21.54.201-ca-jdk21.0.13.1-win_x64.zip", "completed": 177209344, "total": 211168365, "percent": 83.92}
+{"time": "2026-12-21T18:18:15+08:00", "event": "DOWNLOADED", "file": "zulu21.54.201-ca-jdk21.0.13.1-win_x64.zip", "bytes": 211168365}
+{"time": "2026-12-21T18:18:15+08:00", "event": "EXTRACTING", "package": "java"}
+{"time": "2026-12-21T18:18:24+08:00", "event": "DOWNLOADING", "file": "neo4j-community-5.26.35-windows.zip", "completed": 1048576, "total": 140213903, "percent": 0.75}
+{"time": "2026-12-21T18:18:32+08:00", "event": "DOWNLOADED", "file": "neo4j-community-5.26.35-windows.zip", "bytes": 140213903}
+{"time": "2026-12-21T18:18:32+08:00", "event": "EXTRACTING", "package": "neo4j"}
+{"time": "2026-12-21T18:19:17+08:00", "event": "PASSWORD_INITIALIZED", "exit_code": 0, "output": "Changed password for user 'neo4j'. IMPORTANT: this change will only take effect if performed before the database is started for the first time.\n", "error": ""}
+{"time": "2026-12-21T18:19:43+08:00", "event": "SERVER_STARTING", "pid": 7036}
+{"time": "2026-12-21T18:19:43+08:00", "event": "SETUP_FINISHED", "exit_code": 0, "api_calls": 0}
+{"time": "2026-12-21T18:20:24+08:00", "event": "IMPORT_PREPARING", "phase": "waiting for server", "api_calls": 0}
+{"time": "2026-12-21T18:20:24+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-21T18:20:25+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 0}
+{"time": "2026-12-21T18:20:45+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 20}
+{"time": "2026-12-21T18:21:05+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 40}
+{"time": "2026-12-21T18:21:26+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 60}
+{"time": "2026-12-21T18:21:48+08:00", "event": "ASCII_PATH_FIX", "exit_code": 1, "output": "", "error": "Failed to read config: server.https.enabled declared multiple times.\nRun with '--verbose' for a more detailed error message.\n"}
+{"time": "2026-12-21T18:21:50+08:00", "event": "IMPORT_PREPARING", "phase": "waiting for server", "api_calls": 0}
+{"time": "2026-12-21T18:21:52+08:00", "event": "SERVER_STARTING", "pid": 31872}
+{"time": "2026-12-21T18:21:54+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 0}
+{"time": "2026-12-21T18:22:35+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 20}
+{"time": "2026-12-21T18:23:15+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 40}
+{"time": "2026-12-21T18:23:56+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 60}
+{"time": "2026-12-21T18:24:02+08:00", "event": "ASCII_PATH_FIX", "exit_code": 0, "output": "Changed password for user 'neo4j'. IMPORTANT: this change will only take effect if performed before the database is started for the first time.\n", "error": ""}
+{"time": "2026-12-21T18:24:04+08:00", "event": "SERVER_STARTING", "pid": 25900}
+{"time": "2026-12-21T18:24:36+08:00", "event": "SERVER_INITIALIZING", "elapsed_seconds": 80}
+{"time": "2026-12-21T18:24:40+08:00", "event": "IMPORT_STARTED", "pid": 29136, "progress_log": "C:\\Users\\xiamu\\Desktop\\作业\\知识图谱\\code\\build_graph\\kg_ready\\neo4j_import_progress.log"}
+{"time": "2026-12-21T18:24:40+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:25:26+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:26:12+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:26:58+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:27:44+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:28:30+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:29:16+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:30:02+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:30:48+08:00", "event": "IMPORT_RUNNING", "pid": 29136, "phase": "CSV validation / nodes / relationships; see neo4j_import_progress.log"}
+{"time": "2026-12-21T18:31:08+08:00", "event": "IMPORT_EXITED", "exit_code": 0}
+{"time": "2026-12-23T10:14:19+08:00", "event": "SERVER_STARTING", "pid": 16192}
+{"time": "2026-12-23T10:14:21+08:00", "event": "WAITING_FOR_DATABASE", "elapsed_seconds": 0}
+{"time": "2026-12-23T10:14:43+08:00", "event": "SERVER_STARTING", "pid": 6172}
+{"time": "2026-12-23T10:15:24+08:00", "event": "VIEWER_STARTED", "url": "http://127.0.0.1:8765"}
+{"time": "2026-12-23T10:17:40+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-23T10:17:44+08:00", "event": "VIEWER_STARTED", "url": "http://127.0.0.1:18765"}
+{"time": "2026-12-23T10:17:46+08:00", "event": "GRAPH_OPENED", "url": "http://127.0.0.1:18765"}
+{"time": "2026-12-23T11:25:57+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-23T11:25:59+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-23T11:27:53+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-23T11:29:21+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-23T11:34:05+08:00", "event": "VIEWER_STARTED", "url": "http://127.0.0.1:18765"}
+{"time": "2026-12-23T11:51:06+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-23T11:53:28+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-23T11:58:28+08:00", "event": "VIEWER_STARTED", "url": "http://127.0.0.1:18765"}
+{"time": "2026-12-23T12:07:14+08:00", "event": "ALREADY_LISTENING", "port": 7687}
+{"time": "2026-12-23T20:47:55+08:00", "event": "SERVER_STARTING", "pid": 24780}
+{"time": "2026-12-23T20:51:54+08:00", "event": "VIEWER_STARTED", "url": "http://127.0.0.1:18765"}

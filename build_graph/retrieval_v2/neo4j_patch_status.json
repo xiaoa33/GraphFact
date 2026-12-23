@@ -1,0 +1,22 @@
+{
+  "status": "APPLIED",
+  "new_edges": 2,
+  "base_relationship_counts_unchanged": true,
+  "counts": {
+    "HAS_SENTENCE": 45952,
+    "MENTIONED_IN": 111499,
+    "HAS_FORM": 81925,
+    "RESOLVES_TO": 71789,
+    "HAS_SOURCE_ENTITY": 71789,
+    "REFERENCES": 168693,
+    "HAS_MEMBER": 107092,
+    "EVIDENCED_BY": 103170,
+    "HAS_FINDING": 48275,
+    "HAS_SUBJECT": 48275,
+    "HAS_OBJECT": 48275,
+    "HAS_CANDIDATE": 16157,
+    "TRANSITION_FROM": 1,
+    "TRANSITION_TO": 1
+  },
+  "dataset": "scifact_v1_2dad77882e_transition_v2"
+}

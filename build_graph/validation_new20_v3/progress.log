@@ -1,0 +1,26 @@
+2026-12-23T12:07:10.0293455+08:00 CREATED [....................] 0/20 0% phase=INITIALIZING; model_api_calls=0
+2026-12-23T12:07:13+08:00 STARTED [....................] 0/20 0% {"phase": "INITIALIZING", "model_api_calls": 0}
+2026-12-23T12:07:14+08:00 SOURCES_FROZEN [....................] 0/20 0% {"phase": "freeze unchanged v3 sources and indices", "seed": 2026122301, "claims": 20}
+2026-12-23T12:07:17+08:00 PROGRESS [#...................] 1/20 5% {"phase": "blind retrieval; query text only", "claim_id": 53, "status": "SUCCESS", "seconds": 3.422}
+2026-12-23T12:07:20+08:00 PROGRESS [##..................] 2/20 10% {"phase": "blind retrieval; query text only", "claim_id": 133, "status": "SUCCESS", "seconds": 2.594}
+2026-12-23T12:07:22+08:00 PROGRESS [###.................] 3/20 15% {"phase": "blind retrieval; query text only", "claim_id": 141, "status": "SUCCESS", "seconds": 1.937}
+2026-12-23T12:07:24+08:00 PROGRESS [####................] 4/20 20% {"phase": "blind retrieval; query text only", "claim_id": 163, "status": "SUCCESS", "seconds": 2.109}
+2026-12-23T12:07:27+08:00 PROGRESS [#####...............] 5/20 25% {"phase": "blind retrieval; query text only", "claim_id": 185, "status": "SUCCESS", "seconds": 3.219}
+2026-12-23T12:07:30+08:00 PROGRESS [######..............] 6/20 30% {"phase": "blind retrieval; query text only", "claim_id": 233, "status": "SUCCESS", "seconds": 3.328}
+2026-12-23T12:07:33+08:00 PROGRESS [#######.............] 7/20 35% {"phase": "blind retrieval; query text only", "claim_id": 249, "status": "SUCCESS", "seconds": 2.437}
+2026-12-23T12:07:36+08:00 PROGRESS [########............] 8/20 40% {"phase": "blind retrieval; query text only", "claim_id": 513, "status": "SUCCESS", "seconds": 3.063}
+2026-12-23T12:07:39+08:00 PROGRESS [#########...........] 9/20 45% {"phase": "blind retrieval; query text only", "claim_id": 589, "status": "SUCCESS", "seconds": 3.609}
+2026-12-23T12:07:41+08:00 PROGRESS [##########..........] 10/20 50% {"phase": "blind retrieval; query text only", "claim_id": 718, "status": "SUCCESS", "seconds": 1.532}
+2026-12-23T12:07:44+08:00 PROGRESS [###########.........] 11/20 55% {"phase": "blind retrieval; query text only", "claim_id": 784, "status": "SUCCESS", "seconds": 2.859}
+2026-12-23T12:07:45+08:00 PROGRESS [############........] 12/20 60% {"phase": "blind retrieval; query text only", "claim_id": 823, "status": "SUCCESS", "seconds": 1.641}
+2026-12-23T12:07:47+08:00 PROGRESS [#############.......] 13/20 65% {"phase": "blind retrieval; query text only", "claim_id": 845, "status": "SUCCESS", "seconds": 1.296}
+2026-12-23T12:07:50+08:00 PROGRESS [##############......] 14/20 70% {"phase": "blind retrieval; query text only", "claim_id": 904, "status": "SUCCESS", "seconds": 3.688}
+2026-12-23T12:07:53+08:00 PROGRESS [###############.....] 15/20 75% {"phase": "blind retrieval; query text only", "claim_id": 922, "status": "SUCCESS", "seconds": 2.078}
+2026-12-23T12:07:54+08:00 PROGRESS [################....] 16/20 80% {"phase": "blind retrieval; query text only", "claim_id": 1024, "status": "SUCCESS", "seconds": 1.937}
+2026-12-23T12:07:57+08:00 PROGRESS [#################...] 17/20 85% {"phase": "blind retrieval; query text only", "claim_id": 1274, "status": "SUCCESS", "seconds": 2.344}
+2026-12-23T12:07:58+08:00 HEARTBEAT [#################...] 17/20 85% {"phase": "blind retrieval; query text only", "elapsed_seconds": 45.0, "model_api_calls": 0}
+2026-12-23T12:08:00+08:00 PROGRESS [##################..] 18/20 90% {"phase": "blind retrieval; query text only", "claim_id": 1290, "status": "SUCCESS", "seconds": 2.734}
+2026-12-23T12:08:02+08:00 PROGRESS [###################.] 19/20 95% {"phase": "blind retrieval; query text only", "claim_id": 1352, "status": "SUCCESS", "seconds": 1.969}
+2026-12-23T12:08:03+08:00 PROGRESS [####################] 20/20 100% {"phase": "blind retrieval; query text only", "claim_id": 1382, "status": "SUCCESS", "seconds": 1.89}
+2026-12-23T12:08:04+08:00 SCORING_STARTED [####################] 20/20 100% {"phase": "post-freeze coverage and provenance validation"}
+2026-12-23T12:08:16+08:00 FINISHED [####################] 20/20 100% {"phase": "COMPLETED", "exit_code": 0, "summary": {"gold_sentence_count": 42, "paper_hit_at_1": 14, "paper_hit_at_5": 18, "paper_hit_at_10": 20, "candidate_any": 20, "candidate_complete": 20, "candidate_gold_sentence_hits": 42, "final_any": 20, "final_complete": 20, "final_gold_sentence_hits": 42, "claims": 20, "retrieval_failures": 0, "model_api_calls": 0, "final_any_rate": 1.0, "final_complete_rate": 1.0, "final_sentence_recall": 1.0, "elapsed_seconds": 63.84}}

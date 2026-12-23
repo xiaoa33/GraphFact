@@ -1,0 +1,23 @@
+{
+  "java_home": "C:\\Users\\xiamu\\Documents\\Codex\\scifact-neo4j-local\\java\\zulu21.54.201-ca-jdk21.0.13.1-win_x64",
+  "neo4j_home": "C:\\Users\\xiamu\\Documents\\Codex\\scifact-neo4j-local\\neo4j\\neo4j-community-5.26.35",
+  "bolt_uri": "bolt://127.0.0.1:7687",
+  "http_url": "http://127.0.0.1:7474",
+  "database": "neo4j",
+  "user": "neo4j",
+  "packages": [
+    {
+      "name": "java",
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jdk21.0.13.1-win_x64.zip",
+      "sha256": "14e7a0395df4f09b508d50aa65a858650d59eb8d2221df57b4742d0830f3a3a0",
+      "bytes": 211168365
+    },
+    {
+      "name": "neo4j",
+      "url": "https://dist.neo4j.org/neo4j-community-5.26.35-windows.zip",
+      "sha256": "7ccdce8ea5ff70e424afc33f9595180d4d6853c54dd1d38ff11e4479a114d867",
+      "bytes": 140213903
+    }
+  ],
+  "ascii_junction": "C:\\Users\\xiamu\\Documents\\Codex\\scifact-neo4j-local"
+}

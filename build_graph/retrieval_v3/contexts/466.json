@@ -1,0 +1,1879 @@
+{
+  "claim": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.",
+  "papers": [
+    {
+      "doc_id": 22544171,
+      "title": "Reversal of the cellular phenotype in the premature aging disease Hutchinson-Gilford progeria syndrome",
+      "rank": 1
+    },
+    {
+      "doc_id": 15692098,
+      "title": "Hutchinson-Gilford progeria syndrome: review of the phenotype",
+      "rank": 2
+    },
+    {
+      "doc_id": 834336,
+      "title": "Compound heterozygous ZMPSTE24 mutations reduce prelamin A processing and result in a severe progeroid phenotype.",
+      "rank": 3
+    },
+    {
+      "doc_id": 34747208,
+      "title": "Lamin A-dependent nuclear defects in human aging.",
+      "rank": 4
+    },
+    {
+      "doc_id": 14178995,
+      "title": "Summary",
+      "rank": 5
+    },
+    {
+      "doc_id": 7468449,
+      "title": "A beginning of the end: new insights into the functional organization of telomeres",
+      "rank": 6
+    },
+    {
+      "doc_id": 4313478,
+      "title": "Translational control of intron splicing in eukaryotes",
+      "rank": 7
+    },
+    {
+      "doc_id": 10039688,
+      "title": "Extensive diversity of Ig-superfamily proteins in the immune system of insects.",
+      "rank": 8
+    },
+    {
+      "doc_id": 13384318,
+      "title": "Combinatorial control of exon recognition.",
+      "rank": 9
+    },
+    {
+      "doc_id": 14174055,
+      "title": "Electroporation enables the efficient mRNA delivery into the mouse zygotes and facilitates CRISPR/Cas9-based genome editing",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "22544171:0": {
+      "node_id": "scifact_v1_2dad77882e:S:22544171:0",
+      "doc_id": 22544171,
+      "sentence_id": 0,
+      "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22544171:1": {
+      "node_id": "scifact_v1_2dad77882e:S:22544171:1",
+      "doc_id": 22544171,
+      "sentence_id": 1,
+      "text": "The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope structure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22544171:2": {
+      "node_id": "scifact_v1_2dad77882e:S:22544171:2",
+      "doc_id": 22544171,
+      "sentence_id": 2,
+      "text": "Here we show that the cellular disease phenotype is reversible in cells from individuals with HGPS.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22544171/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:0": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:0",
+      "doc_id": 15692098,
+      "sentence_id": 0,
+      "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a rare but well known entity characterized by extreme short stature, low body weight, early loss of hair, lipodystrophy, scleroderma, decreased joint mobility, osteolysis, and facial features that resemble aged persons.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:1": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:1",
+      "doc_id": 15692098,
+      "sentence_id": 1,
+      "text": "Cardiovascular compromise leads to early demise.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:2": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:2",
+      "doc_id": 15692098,
+      "sentence_id": 2,
+      "text": "Cognitive development is normal.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "834336:0": {
+      "node_id": "scifact_v1_2dad77882e:S:834336:0",
+      "doc_id": 834336,
+      "sentence_id": 0,
+      "text": "Hutchinson–Gilford progeria syndrome (HGPS; OMIM 176670) is an extremely rare but devastating disorder that mimics premature aging.1–3 Affected children appear normal at birth but typically develop failure to thrive in the first two years.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "834336/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "834336:1": {
+      "node_id": "scifact_v1_2dad77882e:S:834336:1",
+      "doc_id": 834336,
+      "sentence_id": 1,
+      "text": "Other features include alopecia, micrognathia, loss of subcutaneous fat with prominent veins, abnormal dentition, sclerodermatous skin changes, and osteolysis of the clavicles and distal phalanges.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "834336:2": {
+      "node_id": "scifact_v1_2dad77882e:S:834336:2",
+      "doc_id": 834336,
+      "sentence_id": 2,
+      "text": "The mean age of death is at age 13 years, most commonly due to atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34747208:0": {
+      "node_id": "scifact_v1_2dad77882e:S:34747208:0",
+      "doc_id": 34747208,
+      "sentence_id": 0,
+      "text": "Mutations in the nuclear structural protein lamin A cause the premature aging syndrome Hutchinson-Gilford progeria (HGPS).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "34747208/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34747208:1": {
+      "node_id": "scifact_v1_2dad77882e:S:34747208:1",
+      "doc_id": 34747208,
+      "sentence_id": 1,
+      "text": "Whether lamin A plays any role in normal aging is unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34747208:2": {
+      "node_id": "scifact_v1_2dad77882e:S:34747208:2",
+      "doc_id": 34747208,
+      "sentence_id": 2,
+      "text": "We show that the same molecular mechanism responsible for HGPS is active in healthy cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:0",
+      "doc_id": 14178995,
+      "sentence_id": 0,
+      "text": "The genetic diseases Hutchinson-Gilford progeria syndrome (HGPS) and restrictive dermopathy (RD) arise from accumulation of farnesylated prelamin A because of defects in the lamin A maturation pathway.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14178995/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "14178995:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:1",
+      "doc_id": 14178995,
+      "sentence_id": 1,
+      "text": "Both of these diseases exhibit symptoms that can be viewed as accelerated aging.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:2",
+      "doc_id": 14178995,
+      "sentence_id": 2,
+      "text": "The mechanism by which accumulation of farnesylated prelamin A leads to these accelerated aging phenotypes is not understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7468449:4": {
+      "node_id": "scifact_v1_2dad77882e:S:7468449:4",
+      "doc_id": 7468449,
+      "sentence_id": 4,
+      "text": "In particular, we have recently described that t-loops form in a TRF2-dependent manner at interstitial telomere repeat sequences, which we termed interstitial telomere loops (ITLs).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7468449/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7468449:5": {
+      "node_id": "scifact_v1_2dad77882e:S:7468449:5",
+      "doc_id": 7468449,
+      "sentence_id": 5,
+      "text": "These structures are also dependent on association of lamin A/C, a canonical component of the nucleoskeleton that is mutated in myriad human diseases, including human segmental progeroid syndromes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7468449/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7468449:6": {
+      "node_id": "scifact_v1_2dad77882e:S:7468449:6",
+      "doc_id": 7468449,
+      "sentence_id": 6,
+      "text": "Since ITLs are associated with telomere stability and require functional lamin A/C, our study suggests a mechanistic link between cellular aging (replicative senescence induced by telomere shortening) and organismal aging (modeled by Hutchinson Gilford Progeria Syndrome).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7468449/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7468449:7": {
+      "node_id": "scifact_v1_2dad77882e:S:7468449:7",
+      "doc_id": 7468449,
+      "sentence_id": 7,
+      "text": "Here we speculate on other potential ramifications of ITL formation, from gene expression to genome stability to chromosome structure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4313478:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4313478:5",
+      "doc_id": 4313478,
+      "sentence_id": 5,
+      "text": "Here we show that the tiny introns of the ciliate Paramecium tetraurelia are under strong selective pressure to cause premature termination of mRNA translation in the event of intron retention, and that the same bias is observed among the short introns of plants, fungi and animals.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4313478/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4313478:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4313478:6",
+      "doc_id": 4313478,
+      "sentence_id": 6,
+      "text": "By knocking down the two P. tetraurelia genes encoding UPF1, a protein that is crucial in NMD, we show that the intrinsic efficiency of splicing varies widely among introns and that NMD activity can significantly reduce the fraction of unspliced mRNAs.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4313478/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4313478:7": {
+      "node_id": "scifact_v1_2dad77882e:S:4313478:7",
+      "doc_id": 4313478,
+      "sentence_id": 7,
+      "text": "The results suggest that, independently of alternative splicing, species with large intron numbers universally rely on NMD to compensate for suboptimal splicing efficiency and accuracy.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4313478/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10039688:2": {
+      "node_id": "scifact_v1_2dad77882e:S:10039688:2",
+      "doc_id": 10039688,
+      "sentence_id": 2,
+      "text": "We present evidence that Drosophila immune-competent cells have the potential to express more than 18,000 isoforms of the immunoglobulin (Ig)-superfamily receptor Down syndrome cell adhesion molecule (Dscam).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10039688:3": {
+      "node_id": "scifact_v1_2dad77882e:S:10039688:3",
+      "doc_id": 10039688,
+      "sentence_id": 3,
+      "text": "Secreted protein isoforms of Dscam were detected in the hemolymph, and hemocyte-specific loss of Dscam impaired the efficiency of phagocytic uptake of bacteria, possibly due to reduced bacterial binding.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10039688:4": {
+      "node_id": "scifact_v1_2dad77882e:S:10039688:4",
+      "doc_id": 10039688,
+      "sentence_id": 4,
+      "text": "Importantly, the molecular diversity of Dscam transcripts generated through a mechanism of alternative splicing is highly conserved across major insect orders, suggesting an unsuspected molecular complexity of the innate immune system of insects.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10039688/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13384318:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13384318:3",
+      "doc_id": 13384318,
+      "sentence_id": 3,
+      "text": "Introns ranging in size from <100 up to 100,000 bases are removed efficiently.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13384318:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13384318:4",
+      "doc_id": 13384318,
+      "sentence_id": 4,
+      "text": "At the same time, a large number of alternative splicing events are observed between different cell types, during development, or during other biological processes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13384318/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13384318:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13384318:5",
+      "doc_id": 13384318,
+      "sentence_id": 5,
+      "text": "This extensive alternative splicing implies a significant flexibility of the spliceosome to identify and process exons within a given pre-mRNA.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13384318:6": {
+      "node_id": "scifact_v1_2dad77882e:S:13384318:6",
+      "doc_id": 13384318,
+      "sentence_id": 6,
+      "text": "To reach this flexibility, splice site selection in higher eukaryotes has evolved to depend on multiple parameters such as splice site strength, the presence or absence of splicing regulators, RNA secondary structures, the exon/intron architecture, and the process of pre-mRNA synthesis itself.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13384318:7": {
+      "node_id": "scifact_v1_2dad77882e:S:13384318:7",
+      "doc_id": 13384318,
+      "sentence_id": 7,
+      "text": "The relative contributions of each of these parameters control how efficiently splice sites are recognized and flanking introns are removed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14174055:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14174055:0",
+      "doc_id": 14174055,
+      "sentence_id": 0,
+      "text": "Recent use of the CRISPR/Cas9 system has dramatically reduced the time required to produce mutant mice, but the involvement of a time-consuming microinjection step still hampers its application for high-throughput genetic analysis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14174055:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14174055:1",
+      "doc_id": 14174055,
+      "sentence_id": 1,
+      "text": "Here we developed a simple, highly efficient, and large-scale genome editing method, in which the RNAs for the CRISPR/Cas9 system are electroporated into zygotes rather than microinjected.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14174055/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14174055:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14174055:2",
+      "doc_id": 14174055,
+      "sentence_id": 2,
+      "text": "We used this method to perform single-stranded oligodeoxynucleotide (ssODN)-mediated knock-in in mouse embryos.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14174055/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14174055:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14174055:3",
+      "doc_id": 14174055,
+      "sentence_id": 3,
+      "text": "This method facilitates large-scale genetic analysis in the mouse.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22544171:3": {
+      "node_id": "scifact_v1_2dad77882e:S:22544171:3",
+      "doc_id": 22544171,
+      "sentence_id": 3,
+      "text": "Introduction of wild-type lamin A protein does not rescue the cellular disease symptoms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22544171:4": {
+      "node_id": "scifact_v1_2dad77882e:S:22544171:4",
+      "doc_id": 22544171,
+      "sentence_id": 4,
+      "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22544171/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22544171:5": {
+      "node_id": "scifact_v1_2dad77882e:S:22544171:5",
+      "doc_id": 22544171,
+      "sentence_id": 5,
+      "text": "Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22544171:6": {
+      "node_id": "scifact_v1_2dad77882e:S:22544171:6",
+      "doc_id": 22544171,
+      "sentence_id": 6,
+      "text": "Our results establish proof of principle for the correction of the premature aging phenotype in individuals with HGPS.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:18": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:18",
+      "doc_id": 15692098,
+      "sentence_id": 18,
+      "text": "Pattern of inheritance of non-classical progeria is most probably autosomal recessive.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:19": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:19",
+      "doc_id": 15692098,
+      "sentence_id": 19,
+      "text": "The cause of HGPS is an abnormally formed Lamin A, either directly by a mutated LMNA gene, or through abnormal posttranslational processing (ZMPSTE24 gene mutations).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15692098/f29": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:20": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:20",
+      "doc_id": 15692098,
+      "sentence_id": 20,
+      "text": "Of 34 LMNA mutations found in progeria patients, there were 26 classical p.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:21": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:21",
+      "doc_id": 15692098,
+      "sentence_id": 21,
+      "text": "G608G mutations (76%).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:22": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:22",
+      "doc_id": 15692098,
+      "sentence_id": 22,
+      "text": "Pathogenesis is most likely to follow several different pathways.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:17": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:17",
+      "doc_id": 15692098,
+      "sentence_id": 17,
+      "text": "Patients can be subdivided in patients with classical HGPS, which follows an autosomal dominant pattern of inheritance, (almost) all cases representing spontaneous mutations, and in non-classical progeria, in whom growth can be less retarded, scalp hair remains present for a longer time, lipodystrophy is more slowly progressive, osteolysis is more expressed except in the face, and survival well into adulthood is not uncommon.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "834336:3": {
+      "node_id": "scifact_v1_2dad77882e:S:834336:3",
+      "doc_id": 834336,
+      "sentence_id": 3,
+      "text": "HGPS is mainly sporadic in occurrence, but a genetic cause has now been implicated following the identification of de novo heterozygous mutations in the LMNA gene in the majority of HGPS patients.4,5 A single family showing autosomal recessive inheritance of homozygous LMNA mutations has also been reported.6  LMNA encodes lamins A and C, components of the nuclear lamina, a meshwork underlying the nuclear envelope that serves as a structural support and is also thought to contribute to chromatin organisation and the regulation of gene expression.7,8 Interestingly, mutations in LMNA have recently been associated with at least eight inherited disorders, known as laminopathies, with differential dystrophic effects on a variety of tissues including muscle, neurones, skin, bone, and adipose tissue (reviewed in Mounkes et al 9).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "834336:4": {
+      "node_id": "scifact_v1_2dad77882e:S:834336:4",
+      "doc_id": 834336,
+      "sentence_id": 4,
+      "text": "However, the realisation that these disorders share common genetic defects has led to clinical re-evaluation, with emerging evidence of significant phenotypic overlap.10 Hence the laminopathies might reasonably be considered as a spectrum of related diseases.  ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "834336:5": {
+      "node_id": "scifact_v1_2dad77882e:S:834336:5",
+      "doc_id": 834336,
+      "sentence_id": 5,
+      "text": "HGPS has phenotypic similarities to several other laminopathies, in particular the atypical Werner’s syndrome11 and mandibuloacral dysplasia (MAD; OMIM 248370 and 608612).12 These diseases are associated with lipodystrophy,3,13 which is the most prominent feature of another laminopathy, familial partial lipodystrophy of the Dunnigan variety (OMIM 151660).14 MAD has been further classified as two …",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34747208:3": {
+      "node_id": "scifact_v1_2dad77882e:S:34747208:3",
+      "doc_id": 34747208,
+      "sentence_id": 3,
+      "text": "Cell nuclei from old individuals acquire defects similar to those of HGPS patient cells, including changes in histone modifications and increased DNA damage.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34747208:4": {
+      "node_id": "scifact_v1_2dad77882e:S:34747208:4",
+      "doc_id": 34747208,
+      "sentence_id": 4,
+      "text": "Age-related nuclear defects are caused by sporadic use, in healthy individuals, of the same cryptic splice site in lamin A whose constitutive activation causes HGPS.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "34747208/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34747208:5": {
+      "node_id": "scifact_v1_2dad77882e:S:34747208:5",
+      "doc_id": 34747208,
+      "sentence_id": 5,
+      "text": "Inhibition of this splice site reverses the nuclear defects associated with aging.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34747208:6": {
+      "node_id": "scifact_v1_2dad77882e:S:34747208:6",
+      "doc_id": 34747208,
+      "sentence_id": 6,
+      "text": "These observations implicate lamin A in physiological aging.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:3",
+      "doc_id": 14178995,
+      "sentence_id": 3,
+      "text": "Here we present evidence that in HGPS and RD fibroblasts, DNA damage checkpoints are persistently activated because of the compromise in genomic integrity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:4",
+      "doc_id": 14178995,
+      "sentence_id": 4,
+      "text": "Inactivation of checkpoint kinases Ataxia-telangiectasia-mutated (ATM) and ATR (ATM- and Rad3-related) in these patient cells can partially overcome their early replication arrest.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:5",
+      "doc_id": 14178995,
+      "sentence_id": 5,
+      "text": "Treatment of patient cells with a protein farnesyltransferase inhibitor (FTI) did not result in reduction of DNA double-strand breaks and damage checkpoint signaling, although the treatment significantly reversed the aberrant shape of their nuclei.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4313478:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4313478:0",
+      "doc_id": 4313478,
+      "sentence_id": 0,
+      "text": "Most eukaryotic genes are interrupted by non-coding introns that must be accurately removed from pre-messenger RNAs to produce translatable mRNAs.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4313478:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4313478:1",
+      "doc_id": 4313478,
+      "sentence_id": 1,
+      "text": "Splicing is guided locally by short conserved sequences, but genes typically contain many potential splice sites, and the mechanisms specifying the correct sites remain poorly understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4313478:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4313478:2",
+      "doc_id": 4313478,
+      "sentence_id": 2,
+      "text": "In most organisms, short introns recognized by the intron definition mechanism cannot be efficiently predicted solely on the basis of sequence motifs.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4313478:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4313478:3",
+      "doc_id": 4313478,
+      "sentence_id": 3,
+      "text": "In multicellular eukaryotes, long introns are recognized through exon definition and most genes produce multiple mRNA variants through alternative splicing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:6",
+      "doc_id": 14178995,
+      "sentence_id": 6,
+      "text": "This suggests that DNA damage accumulation and aberrant nuclear morphology are independent phenotypes arising from prelamin A accumulation in these progeroid syndromes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14178995:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14178995:7",
+      "doc_id": 14178995,
+      "sentence_id": 7,
+      "text": "Since DNA damage accumulation is an important contributor to the symptoms of HGPS, our results call into question the possibility of treatment of HGPS with FTIs alone.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13384318:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13384318:2",
+      "doc_id": 13384318,
+      "sentence_id": 2,
+      "text": "Given the complexity of higher eukaryotic genes and the relatively low level of splice site conservation, the precision of the splicing machinery in recognizing and pairing splice sites is impressive.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4313478:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4313478:4",
+      "doc_id": 4313478,
+      "sentence_id": 4,
+      "text": "The nonsense-mediated mRNA decay (NMD) pathway may further shape the observed sets of variants by selectively degrading those containing premature termination codons, which are frequently produced in mammals.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:16": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:16",
+      "doc_id": 15692098,
+      "sentence_id": 16,
+      "text": "Mean age of demise was 12.6 years.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7468449:3": {
+      "node_id": "scifact_v1_2dad77882e:S:7468449:3",
+      "doc_id": 7468449,
+      "sentence_id": 3,
+      "text": "Recent studies have uncovered novel forms of chromosome end-structure that may implicate telomere organization in cellular processes beyond its essential role in telomere protection and homeostasis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10039688:0": {
+      "node_id": "scifact_v1_2dad77882e:S:10039688:0",
+      "doc_id": 10039688,
+      "sentence_id": 0,
+      "text": "The extensive somatic diversification of immune receptors is a hallmark of higher vertebrates.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10039688:1": {
+      "node_id": "scifact_v1_2dad77882e:S:10039688:1",
+      "doc_id": 10039688,
+      "sentence_id": 1,
+      "text": "However, whether molecular diversity contributes to immune protection in invertebrates is unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7468449:2": {
+      "node_id": "scifact_v1_2dad77882e:S:7468449:2",
+      "doc_id": 7468449,
+      "sentence_id": 2,
+      "text": "Deriving their name from D-loops, t-loops are generated by the insertion of the 3' overhang into telomeric repeats facilitated by the binding of TRF2.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13384318:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13384318:0",
+      "doc_id": 13384318,
+      "sentence_id": 0,
+      "text": "Pre-mRNA splicing is a fundamental process required for the expression of most metazoan genes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13384318:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13384318:1",
+      "doc_id": 13384318,
+      "sentence_id": 1,
+      "text": "It is carried out by the spliceosome, which catalyzes the removal of noncoding intronic sequences to assemble exons into mature mRNAs prior to export and translation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:3": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:3",
+      "doc_id": 15692098,
+      "sentence_id": 3,
+      "text": "Data on 10 of our own cases and 132 cases from literature are presented.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:4": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:4",
+      "doc_id": 15692098,
+      "sentence_id": 4,
+      "text": "The incidence in the last century in the Netherlands was 1:4,000,000.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:5": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:5",
+      "doc_id": 15692098,
+      "sentence_id": 5,
+      "text": "Sex ratio was 1.2:1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:6": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:6",
+      "doc_id": 15692098,
+      "sentence_id": 6,
+      "text": "Main first symptoms were failure to thrive (55%), hair loss (40%), skin problems (28%), and lipodystrophy (20%).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15692098:23": {
+      "node_id": "scifact_v1_2dad77882e:S:15692098:23",
+      "doc_id": 15692098,
+      "sentence_id": 23,
+      "text": "Potential therapeutic strategies are developed along these lines and include RNA interference techniques and inhibition of the dominant-negative influence of abnormally formed Lamin A on polymerization with normally formed Lamin A.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7468449:0": {
+      "node_id": "scifact_v1_2dad77882e:S:7468449:0",
+      "doc_id": 7468449,
+      "sentence_id": 0,
+      "text": "Ever since the first demonstration of their repetitive sequence and unique replication pathway, telomeres have beguiled researchers with how they function in protecting chromosome ends.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "7468449:1": {
+      "node_id": "scifact_v1_2dad77882e:S:7468449:1",
+      "doc_id": 7468449,
+      "sentence_id": 1,
+      "text": "Of course much has been learned over the years, and we now appreciate that telomeres are comprised of the multimeric protein/DNA shelterin complex and that the formation of t-loops provides protection from DNA damage machinery.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "22544171/f7": {
+      "doc_id": 22544171,
+      "statement": "Correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site can efficiently eliminate mutant LMNA mRNA in cells from individuals with HGPS.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Oligonucleotide-mediated correction of the aberrant splicing event",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": null,
+            "state_text": "correction using a modified oligonucleotide targeted to the activated cryptic splice site"
+          }
+        ]
+      },
+      "object": {
+        "text": "mutant LMNA mRNA",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "elimination",
+            "state_text": "mutant"
+          }
+        ]
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_a8202b538acfbb8dae698f9e",
+        "entity_ee70da0ea8c5e9d77407caad",
+        "entity_f67fce3e1c73d52f0c673230",
+        "entity_f3956ecb0dfaebd6c3afc091"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "22544171:4",
+        "22544171:2"
+      ]
+    },
+    "15692098/f29": {
+      "doc_id": 15692098,
+      "statement": "HGPS is caused by abnormally formed Lamin A, arising either directly from a mutated LMNA gene or through abnormal posttranslational processing associated with ZMPSTE24 gene mutations.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "abnormally formed Lamin A",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "abnormally formed"
+          }
+        ]
+      },
+      "object": {
+        "text": "HGPS",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_008b0a91d5ac6f6d6b1bd39c",
+        "entity_d0e0d03f79c3b00fc54419ce",
+        "entity_862ccbe3f82b06a0f6e87d2f",
+        "entity_a8202b538acfbb8dae698f9e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "15692098:19"
+      ]
+    },
+    "834336/f1": {
+      "doc_id": 834336,
+      "statement": "Hutchinson–Gilford progeria syndrome is an extremely rare but devastating disorder that mimics premature aging.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Hutchinson–Gilford progeria syndrome",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "premature aging",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_7fa67f481c9f9ae22ab6900e",
+        "entity_b982356c7e425ff96a00eac6"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "834336:0"
+      ]
+    },
+    "34747208/f1": {
+      "doc_id": 34747208,
+      "statement": "Mutations in the nuclear structural protein lamin A cause the premature aging syndrome Hutchinson-Gilford progeria (HGPS).",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Mutations in lamin A",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "MUTATION",
+            "aspect": null,
+            "state_text": "Mutations in the nuclear structural protein lamin A"
+          }
+        ]
+      },
+      "object": {
+        "text": "Hutchinson-Gilford progeria (HGPS)",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "premature aging syndrome"
+          }
+        ]
+      },
+      "condition_ref": "B14",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_53eda8d4e1b74cbd6d86f3a9",
+        "entity_fd1ec3980a8cd3b2cba10374"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "34747208:0"
+      ]
+    },
+    "14178995/f1": {
+      "doc_id": 14178995,
+      "statement": "Hutchinson-Gilford progeria syndrome arises from accumulation of farnesylated prelamin A because of defects in the lamin A maturation pathway.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Accumulation of farnesylated prelamin A",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "accumulation",
+            "state_text": "accumulation of farnesylated prelamin A"
+          }
+        ]
+      },
+      "object": {
+        "text": "Hutchinson-Gilford progeria syndrome",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B18",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_a8202b538acfbb8dae698f9e",
+        "entity_066914e596d6c9ace09cf1e7",
+        "entity_7826e4c6a263105187362b2d"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14178995:0"
+      ]
+    },
+    "7468449/f9": {
+      "doc_id": 7468449,
+      "statement": "The association of ITLs with telomere stability and their requirement for functional lamin A/C suggest a mechanistic link between cellular aging, described as replicative senescence induced by telomere shortening, and organismal aging modeled by Hutchinson Gilford Progeria Syndrome.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "cellular aging through replicative senescence induced by telomere shortening",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "replicative senescence induced by telomere shortening"
+          }
+        ]
+      },
+      "object": {
+        "text": "organismal aging modeled by Hutchinson Gilford Progeria Syndrome",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "modeled by Hutchinson Gilford Progeria Syndrome"
+          }
+        ]
+      },
+      "condition_ref": "B22",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_b4e15d79735507dde61df490",
+        "entity_dd679b70ddf648e07286a43c",
+        "entity_4aebf5bf9d4f434ead32e03a",
+        "entity_00cc96c8d825cea376c8e6f2",
+        "entity_a25c2bb0c3bafb5933d6e0eb",
+        "entity_01d18baca07f56f16c3b510d"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "7468449:5",
+        "7468449:6",
+        "7468449:4"
+      ]
+    },
+    "4313478/f7": {
+      "doc_id": 4313478,
+      "statement": "The results suggest that species with large intron numbers universally rely on NMD to compensate for suboptimal splicing efficiency and accuracy, independently of alternative splicing.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "species with large intron numbers",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "with large intron numbers"
+          }
+        ]
+      },
+      "object": {
+        "text": "NMD to compensate for suboptimal splicing efficiency and accuracy",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B26",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_3388c273eaec79c318e23733",
+        "entity_a70a2a664d63bc81cce6a011",
+        "entity_04a797d0dddc76ada667557c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4313478:5",
+        "4313478:7",
+        "4313478:6"
+      ]
+    },
+    "10039688/f6": {
+      "doc_id": 10039688,
+      "statement": "The molecular diversity of Dscam transcripts is generated through a mechanism of alternative splicing.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "alternative splicing",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "molecular diversity of Dscam transcripts",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B29",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_c4926d7d070326bd4bb6c68e",
+        "entity_754870fd49a595628f235a64"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "10039688:4"
+      ]
+    },
+    "13384318/f4": {
+      "doc_id": 13384318,
+      "statement": "A large number of alternative splicing events are observed between different cell types, during development, or during other biological processes.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "alternative splicing events",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "a large number"
+          }
+        ]
+      },
+      "object": {
+        "text": "occurrence of a large number of alternative splicing events",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "occurrence",
+            "state_text": "a large number of alternative splicing events"
+          }
+        ]
+      },
+      "condition_ref": "B34",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_c4926d7d070326bd4bb6c68e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13384318:4"
+      ]
+    },
+    "14174055/f4": {
+      "doc_id": 14174055,
+      "statement": "The developed genome editing method was used to perform single-stranded oligodeoxynucleotide (ssODN)-mediated knock-in in mouse embryos.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "the developed genome editing method",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "single-stranded oligodeoxynucleotide (ssODN)-mediated knock-in",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "single-stranded oligodeoxynucleotide (ssODN)-mediated"
+          }
+        ]
+      },
+      "condition_ref": "B39",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_94fc00c56bed5ef27340129f",
+        "entity_32a14358ba7543f81bae6d55",
+        "entity_9499530090bc0ec2fb430577",
+        "entity_8a76f051b293d331901a3d02",
+        "entity_894148e4833b420fe9aaa1da",
+        "entity_0ac71a801cc55f34af1cd72b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14174055:2",
+        "14174055:1"
+      ]
+    },
+    "34747208/f6": {
+      "doc_id": 34747208,
+      "statement": "Constitutive activation of the cryptic splice site in lamin A causes HGPS.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Constitutive activation of the cryptic splice site in lamin A",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "activation",
+            "state_text": "constitutive activation"
+          }
+        ]
+      },
+      "object": {
+        "text": "HGPS",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B14",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_fd1ec3980a8cd3b2cba10374",
+        "entity_8a2858e8932473dee6d42d4e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "34747208:4"
+      ]
+    }
+  },
+  "entities": {
+    "entity_a8202b538acfbb8dae698f9e": {
+      "name": "Hutchinson-Gilford progeria syndrome",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_ee70da0ea8c5e9d77407caad": {
+      "name": "modified oligonucleotide targeted to the activated cryptic splice site",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_f67fce3e1c73d52f0c673230": {
+      "name": "mutant LMNA mRNA",
+      "type": "RNA",
+      "taxon": null
+    },
+    "entity_f3956ecb0dfaebd6c3afc091": {
+      "name": "correction of the aberrant splicing event",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_008b0a91d5ac6f6d6b1bd39c": {
+      "name": "Lamin A",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_d0e0d03f79c3b00fc54419ce": {
+      "name": "ZMPSTE24",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_862ccbe3f82b06a0f6e87d2f": {
+      "name": "LMNA",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_7fa67f481c9f9ae22ab6900e": {
+      "name": "Hutchinson–Gilford progeria syndrome",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_b982356c7e425ff96a00eac6": {
+      "name": "premature aging",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_53eda8d4e1b74cbd6d86f3a9": {
+      "name": "lamin A",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_fd1ec3980a8cd3b2cba10374": {
+      "name": "Hutchinson-Gilford progeria",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_066914e596d6c9ace09cf1e7": {
+      "name": "farnesylated prelamin A",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_7826e4c6a263105187362b2d": {
+      "name": "lamin A maturation pathway",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b4e15d79735507dde61df490": {
+      "name": "lamin A/C",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_dd679b70ddf648e07286a43c": {
+      "name": "Hutchinson Gilford Progeria Syndrome",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_4aebf5bf9d4f434ead32e03a": {
+      "name": "cellular aging",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_00cc96c8d825cea376c8e6f2": {
+      "name": "telomere stability",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_a25c2bb0c3bafb5933d6e0eb": {
+      "name": "interstitial telomere loops",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_01d18baca07f56f16c3b510d": {
+      "name": "organismal aging",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_3388c273eaec79c318e23733": {
+      "name": "nonsense-mediated mRNA decay (NMD) pathway",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_a70a2a664d63bc81cce6a011": {
+      "name": "species with large intron numbers",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_04a797d0dddc76ada667557c": {
+      "name": "suboptimal splicing efficiency and accuracy",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_c4926d7d070326bd4bb6c68e": {
+      "name": "alternative splicing",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_754870fd49a595628f235a64": {
+      "name": "Dscam transcripts",
+      "type": "RNA",
+      "taxon": null
+    },
+    "entity_94fc00c56bed5ef27340129f": {
+      "name": "genome editing method",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_32a14358ba7543f81bae6d55": {
+      "name": "zygotes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_9499530090bc0ec2fb430577": {
+      "name": "RNAs for the CRISPR/Cas9 system",
+      "type": "RNA",
+      "taxon": null
+    },
+    "entity_8a76f051b293d331901a3d02": {
+      "name": "single-stranded oligodeoxynucleotide",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_894148e4833b420fe9aaa1da": {
+      "name": "knock-in",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_0ac71a801cc55f34af1cd72b": {
+      "name": "mouse embryos",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_8a2858e8932473dee6d42d4e": {
+      "name": "cryptic splice site in lamin A",
+      "type": "OTHER",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 22544171,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "modified oligonucleotide targeted to the activated cryptic splice site"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Hutchinson-Gilford progeria syndrome"
+            ],
+            "text": "HGPS"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "text": "cells from individuals with HGPS"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B5": {
+      "doc_id": 15692098,
+      "value": {}
+    },
+    "B9": {
+      "doc_id": 834336,
+      "value": {}
+    },
+    "B14": {
+      "doc_id": 34747208,
+      "value": {}
+    },
+    "B18": {
+      "doc_id": 14178995,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "lamin A maturation pathway"
+            ],
+            "text": "defects in the lamin A maturation pathway"
+          }
+        ]
+      }
+    },
+    "B22": {
+      "doc_id": 7468449,
+      "value": {
+        "other": [
+          {
+            "entity_names": [
+              "cellular aging"
+            ],
+            "text": "replicative senescence induced by telomere shortening"
+          },
+          {
+            "entity_names": [
+              "organismal aging",
+              "Hutchinson Gilford Progeria Syndrome"
+            ],
+            "text": "organismal aging (modeled by Hutchinson Gilford Progeria Syndrome)"
+          }
+        ]
+      }
+    },
+    "B26": {
+      "doc_id": 4313478,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "suboptimal splicing efficiency and accuracy"
+            ],
+            "text": "suboptimal splicing efficiency and accuracy"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "species with large intron numbers"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "species with large intron numbers"
+          }
+        ]
+      }
+    },
+    "B29": {
+      "doc_id": 10039688,
+      "value": {}
+    },
+    "B34": {
+      "doc_id": 13384318,
+      "value": {
+        "other": [
+          {
+            "text": "between different cell types, during development, or during other biological processes"
+          }
+        ]
+      }
+    },
+    "B39": {
+      "doc_id": 14174055,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "single-stranded oligodeoxynucleotide"
+            ],
+            "text": "single-stranded oligodeoxynucleotide (ssODN)-mediated"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mouse embryos"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mouse"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "genome editing method",
+              "RNAs for the CRISPR/Cas9 system",
+              "zygotes"
+            ],
+            "text": "the RNAs for the CRISPR/Cas9 system are electroporated into zygotes rather than microinjected"
+          }
+        ],
+        "timing": [
+          {
+            "kind": "AGE_OR_STAGE",
+            "text": "embryos"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 22544171,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 15692098,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 834336,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 34747208,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 14178995,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 7468449,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 4313478,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 10039688,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 13384318,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 14174055,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

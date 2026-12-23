@@ -1,0 +1,71 @@
+{"time": "2026-12-23T10:13:50+08:00", "event": "STARTED", "total": 20, "api_calls": 0, "phase": "fixed sample and Neo4j indexes"}
+{"time": "2026-12-23T10:13:52+08:00", "event": "FAILED", "exit_code": 1, "error": "Couldn't connect to 127.0.0.1:7687 (resolved to ('127.0.0.1:7687',)):\nFailed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] 由于目标计算机积极拒绝，无法连接。)"}
+{"time": "2026-12-23T10:14:41+08:00", "event": "STARTED", "total": 20, "api_calls": 0, "phase": "fixed sample and Neo4j indexes"}
+{"time": "2026-12-23T10:14:45+08:00", "event": "DATABASE_INITIALIZING", "elapsed_seconds": 0}
+{"time": "2026-12-23T10:15:26+08:00", "event": "HEARTBEAT", "phase": "database/index initialization or claim validation"}
+{"time": "2026-12-23T10:15:36+08:00", "event": "INDEXES_READY"}
+{"time": "2026-12-23T10:15:43+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 1, "total": 20, "percent": 5, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:44+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 2, "total": 20, "percent": 10, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:44+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 3, "total": 20, "percent": 15, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:45+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 4, "total": 20, "percent": 20, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:46+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 5, "total": 20, "percent": 25, "paper_hit_at_10": null, "finding_evidence_hit": null}
+{"time": "2026-12-23T10:15:47+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 6, "total": 20, "percent": 30, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:47+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 7, "total": 20, "percent": 35, "paper_hit_at_10": null, "finding_evidence_hit": null}
+{"time": "2026-12-23T10:15:48+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 8, "total": 20, "percent": 40, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:48+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 9, "total": 20, "percent": 45, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:49+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 10, "total": 20, "percent": 50, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:50+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 11, "total": 20, "percent": 55, "paper_hit_at_10": false, "finding_evidence_hit": false}
+{"time": "2026-12-23T10:15:50+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 12, "total": 20, "percent": 60, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:51+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 13, "total": 20, "percent": 65, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:51+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 14, "total": 20, "percent": 70, "paper_hit_at_10": null, "finding_evidence_hit": null}
+{"time": "2026-12-23T10:15:52+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 15, "total": 20, "percent": 75, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:53+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 16, "total": 20, "percent": 80, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:53+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 17, "total": 20, "percent": 85, "paper_hit_at_10": null, "finding_evidence_hit": null}
+{"time": "2026-12-23T10:15:54+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 18, "total": 20, "percent": 90, "paper_hit_at_10": false, "finding_evidence_hit": false}
+{"time": "2026-12-23T10:15:54+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 19, "total": 20, "percent": 95, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:55+08:00", "event": "PROGRESS", "phase": "blind graph retrieval and gold scoring", "completed": 20, "total": 20, "percent": 100, "paper_hit_at_10": true, "finding_evidence_hit": true}
+{"time": "2026-12-23T10:15:58+08:00", "event": "FINISHED", "exit_code": 0, "total_claims": 20, "evidence_claims": 16, "noinfo_claims": 4, "paper_hit_at_1": 8, "paper_hit_at_5": 13, "paper_hit_at_10": 14, "finding_evidence_claim_hits": 14, "finding_evidence_complete_claims": 12, "gold_sentence_count": 31, "finding_gold_sentences_hit": 23, "api_calls": 0}
+{"time": "2026-12-23T10:21:23+08:00", "event": "STARTED", "phase": "post-retrieval qualitative review", "completed": 0, "total": 20, "percent": 0, "api_calls": 0}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 1, "total": 20, "percent": 5, "claim_id": 109}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 2, "total": 20, "percent": 10, "claim_id": 119}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 3, "total": 20, "percent": 15, "claim_id": 159}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 4, "total": 20, "percent": 20, "claim_id": 164}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 5, "total": 20, "percent": 25, "claim_id": 224}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 6, "total": 20, "percent": 30, "claim_id": 286}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 7, "total": 20, "percent": 35, "claim_id": 326}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 8, "total": 20, "percent": 40, "claim_id": 413}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 9, "total": 20, "percent": 45, "claim_id": 466}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 10, "total": 20, "percent": 50, "claim_id": 547}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 11, "total": 20, "percent": 55, "claim_id": 548}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 12, "total": 20, "percent": 60, "claim_id": 563}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 13, "total": 20, "percent": 65, "claim_id": 992}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 14, "total": 20, "percent": 70, "claim_id": 1025}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 15, "total": 20, "percent": 75, "claim_id": 1042}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 16, "total": 20, "percent": 80, "claim_id": 1087}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 17, "total": 20, "percent": 85, "claim_id": 1212}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 18, "total": 20, "percent": 90, "claim_id": 1220}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 19, "total": 20, "percent": 95, "claim_id": 1347}
+{"time": "2026-12-23T10:21:23+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 20, "total": 20, "percent": 100, "claim_id": 1373}
+{"time": "2026-12-23T10:21:23+08:00", "event": "FINISHED", "phase": "post-retrieval qualitative review", "exit_code": 0, "completed": 20, "total": 20, "percent": 100, "api_calls": 0}
+{"time": "2026-12-23T10:23:32+08:00", "event": "STARTED", "phase": "post-retrieval qualitative review", "completed": 0, "total": 20, "percent": 0, "api_calls": 0}
+{"time": "2026-12-23T10:23:32+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 1, "total": 20, "percent": 5, "claim_id": 109}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 2, "total": 20, "percent": 10, "claim_id": 119}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 3, "total": 20, "percent": 15, "claim_id": 159}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 4, "total": 20, "percent": 20, "claim_id": 164}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 5, "total": 20, "percent": 25, "claim_id": 224}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 6, "total": 20, "percent": 30, "claim_id": 286}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 7, "total": 20, "percent": 35, "claim_id": 326}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 8, "total": 20, "percent": 40, "claim_id": 413}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 9, "total": 20, "percent": 45, "claim_id": 466}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 10, "total": 20, "percent": 50, "claim_id": 547}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 11, "total": 20, "percent": 55, "claim_id": 548}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 12, "total": 20, "percent": 60, "claim_id": 563}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 13, "total": 20, "percent": 65, "claim_id": 992}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 14, "total": 20, "percent": 70, "claim_id": 1025}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 15, "total": 20, "percent": 75, "claim_id": 1042}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 16, "total": 20, "percent": 80, "claim_id": 1087}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 17, "total": 20, "percent": 85, "claim_id": 1212}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 18, "total": 20, "percent": 90, "claim_id": 1220}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 19, "total": 20, "percent": 95, "claim_id": 1347}
+{"time": "2026-12-23T10:23:33+08:00", "event": "PROGRESS", "phase": "post-retrieval qualitative review", "completed": 20, "total": 20, "percent": 100, "claim_id": 1373}
+{"time": "2026-12-23T10:23:33+08:00", "event": "FINISHED", "phase": "post-retrieval qualitative review", "exit_code": 0, "completed": 20, "total": 20, "percent": 100, "api_calls": 0}

@@ -1,0 +1,64 @@
+{
+  "id": 109,
+  "claim": "An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.",
+  "answer": {
+    "label": "SUPPORT",
+    "explanation_zh": "小鼠冷暴露可迅速促进脂肪组织巨噬细胞的替代激活（M2样），并分泌儿茶酚胺作用于棕色脂肪；该结论在小鼠模型中成立。",
+    "citations": [
+      {
+        "finding_id": "4319174/f2",
+        "doc_id": 4319174,
+        "sentence_ids": [
+          5
+        ],
+        "reason_zh": "冷暴露迅速促进小鼠脂肪组织巨噬细胞替代激活。"
+      },
+      {
+        "finding_id": "4319174/f4",
+        "doc_id": 4319174,
+        "sentence_ids": [
+          5
+        ],
+        "reason_zh": "替代激活巨噬细胞分泌儿茶酚胺诱导棕色脂肪产热基因。"
+      },
+      {
+        "finding_id": "4319174/f6",
+        "doc_id": 4319174,
+        "sentence_ids": [
+          6
+        ],
+        "reason_zh": "缺失替代激活巨噬细胞损害小鼠冷适应代谢。"
+      }
+    ],
+    "limitations_zh": [
+      "证据来自小鼠模型，未涵盖人类或其他物种。",
+      "文中以替代激活表述，未直接贴M2标签；体外确证有限。"
+    ]
+  },
+  "model_requested": "deepseek-flash",
+  "model_returned": "deepseek-flash",
+  "thinking": "disabled",
+  "request_sha256": "8868839d5dece2982d7ed31d123549528c3a63a5b47c260ca7043c64df9ecd78",
+  "attempt": 1,
+  "elapsed_seconds": 12.531,
+  "usage": {
+    "prompt_tokens": 8923,
+    "completion_tokens": 213,
+    "total_tokens": 9136,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 8923
+  },
+  "citation_validation": "PASSED",
+  "input_findings": 30,
+  "input_sentences": 22,
+  "input_entities": 55,
+  "gold_in_request": false,
+  "response_file": "responses/109_attempt1.json"
+}

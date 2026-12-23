@@ -1,0 +1,261 @@
+{
+  "status": "PASSED",
+  "requests_audited": 20,
+  "source_retrieval_hash_unchanged": true,
+  "records": [
+    {
+      "claim_id": 109,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 119,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 159,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 164,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 224,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 286,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 326,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 413,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 466,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 547,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 548,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 563,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 992,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 1025,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0,
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 1042,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 1087,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0,
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 1212,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 1220,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 1347,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    },
+    {
+      "claim_id": 1373,
+      "request_matches_blind_context": true,
+      "no_gold_fields": true,
+      "no_web_tools": true,
+      "nonthinking": true,
+      "response_reasoning_content_lengths": [
+        0
+      ],
+      "final_citation_references_valid": true
+    }
+  ],
+  "received_responses": 22,
+  "api_request_attempts": 23,
+  "invalid_reference_attempts": [
+    {
+      "claim_id": 1025,
+      "response_file": "1025_attempt1.json",
+      "problems": [
+        "finding_id absent"
+      ]
+    },
+    {
+      "claim_id": 1087,
+      "response_file": "1087_attempt1.json",
+      "problems": [
+        "cited sentence not linked to that Finding"
+      ]
+    }
+  ],
+  "network_failures_without_usage": 1,
+  "additional_api_calls": 0,
+  "semantic_review": {
+    "159": "语义引用不足：引用句16讨论NMD突变与风险差异，未直接证明突变位置的影响。模型把类型差异推进成位置差异；即使标签与原标签一致，也不能算证据充分。",
+    "164": "模型拒绝从泛癌症无关联推出结直肠癌风险升高，与已发现的原标签/证据疑似错配对应。",
+    "224": "原数据无标准证据，但模型从图谱找到952111/句0对CAF为肿瘤微环境组成部分的明确描述，不能仅因原标签NOINFO就算模型幻觉。",
+    "286": "命中图谱4709641/f5与句3，判断支持并保留人iPSC神经元体外模型限制；“预防”与“挽救”措辞仍有区别。ApoE3转换状态在文本中，f5未单独引用ApoE3实体。",
+    "326": "图谱存在ATR删除后组织细胞急性丢失的证据，模型判支持并限制成年小鼠。与源NOINFO不同，需独立核对，而非自动判错。",
+    "413": "模型区分生育期在APOE4携带者内的比较与APOE4携带/非携带比较，保守给出信息不足。",
+    "466": "原证据不直接覆盖progerin-only敲入等位基因模型，模型给出信息不足。",
+    "548": "原论文未被盲检召回，模型未用常识补成支持，指出IL-18证据不可替代IL-6。",
+    "1042": "模型指出表达关联不等于抑制干预作用，给出信息不足。",
+    "1220": "原论文未被召回，模型没有把其他ROS研究强行拼成白血病癌基因机制，给出信息不足。"
+  }
+}

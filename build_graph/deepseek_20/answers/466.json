@@ -1,0 +1,57 @@
+{
+  "id": 466,
+  "claim": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.",
+  "answer": {
+    "label": "NOINFO",
+    "explanation_zh": "证据仅说明HGPS突变激活LMNA前体mRNA的隐蔽剪接位点并导致截短lamin A，未涉及“progerinonly”等位基因的敲入模型，也无剪接相关基因组序列丰度的比较。",
+    "citations": [
+      {
+        "finding_id": "22544171/f2",
+        "doc_id": 22544171,
+        "sentence_ids": [
+          0,
+          1
+        ],
+        "reason_zh": "HGPS突变激活LMNA隐蔽剪接位点，支持剪接机制但未涉及等位基因模型。"
+      },
+      {
+        "finding_id": "34747208/f6",
+        "doc_id": 34747208,
+        "sentence_ids": [
+          4
+        ],
+        "reason_zh": "组成性激活隐蔽剪接位点导致HGPS，无敲入等位基因序列丰度信息。"
+      }
+    ],
+    "limitations_zh": [
+      "无progerinonly等位基因敲入模型的证据",
+      "无基因组序列或等位基因丰度的定量比较"
+    ]
+  },
+  "model_requested": "deepseek-flash",
+  "model_returned": "deepseek-flash",
+  "thinking": "disabled",
+  "request_sha256": "4ad8282ca8c9aec3485a6ef9dbefbea37a08c221bce400e6fef4592f7bba9282",
+  "attempt": 1,
+  "elapsed_seconds": 1.89,
+  "usage": {
+    "prompt_tokens": 10359,
+    "completion_tokens": 205,
+    "total_tokens": 10564,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 10231
+  },
+  "citation_validation": "PASSED",
+  "input_findings": 33,
+  "input_sentences": 28,
+  "input_entities": 61,
+  "gold_in_request": false,
+  "response_file": "responses/466_attempt1.json"
+}

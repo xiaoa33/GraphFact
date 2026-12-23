@@ -1,0 +1,32 @@
+{
+  "id": "d14cb141-11ae-4112-b52e-f2e53779840f",
+  "object": "chat.completion",
+  "created": 1797995114,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"CONTRADICT\",\"explanation_zh\":\"证据显示，在英国男性中，Y染色体单倍群I携带者的冠状动脉疾病风险升高（BHF-FHS OR 1.75，WOSCOPS OR 1.45，联合OR 1.56），与“降低风险”方向相反。\",\"citations\":[{\"finding_id\":\"2867345/f4\",\"doc_id\":2867345,\"sentence_ids\":[7],\"reason_zh\":\"WOSCOPS中单倍群I携带者CAD风险升高（OR 1.45）。\"},{\"finding_id\":\"2867345/f3\",\"doc_id\":2867345,\"sentence_ids\":[7],\"reason_zh\":\"BHF-FHS中单倍群I携带者CAD风险升高（OR 1.75）。\"},{\"finding_id\":\"2867345/f5\",\"doc_id\":2867345,\"sentence_ids\":[7],\"reason_zh\":\"两队列联合分析风险升高约50%（OR 1.56）。\"}],\"limitations_zh\":[\"证据针对的是冠状动脉疾病，而非所有心血管疾病；且为观察性关联，未涉及干预效应。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 12106,
+    "completion_tokens": 244,
+    "total_tokens": 12350,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 11978
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

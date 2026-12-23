@@ -1,0 +1,1997 @@
+{
+  "claim": "Cancer-associated fibroblasts (CAFs) are constituents of tumor microenvironments",
+  "papers": [
+    {
+      "doc_id": 10812605,
+      "title": "Fibroblast heterogeneity in the cancer wound",
+      "rank": 1
+    },
+    {
+      "doc_id": 952111,
+      "title": "Cancer associated fibroblasts (CAFs) in tumor microenvironment.",
+      "rank": 2
+    },
+    {
+      "doc_id": 32742683,
+      "title": "Alteration of the Antitumor Immune Response by Cancer-Associated Fibroblasts",
+      "rank": 3
+    },
+    {
+      "doc_id": 8702697,
+      "title": "miR-205 hinders the malignant interplay between prostate cancer cells and associated fibroblasts.",
+      "rank": 4
+    },
+    {
+      "doc_id": 35993767,
+      "title": "Cancer-associated fibroblasts promote hepatocellular carcinoma metastasis through chemokine-activated hedgehog and TGF-β pathways.",
+      "rank": 5
+    },
+    {
+      "doc_id": 9648896,
+      "title": "mir-1-mediated paracrine effect of cancer-associated fibroblasts on lung cancer cell proliferation and chemoresistance.",
+      "rank": 6
+    },
+    {
+      "doc_id": 3727986,
+      "title": "A mechanically active heterotypic E-cadherin/N-cadherin adhesion enables fibroblasts to drive cancer cell invasion",
+      "rank": 7
+    },
+    {
+      "doc_id": 1727493,
+      "title": "Exosomal transfer of stroma-derived miR21 confers paclitaxel resistance in ovarian cancer cells through targeting APAF1",
+      "rank": 8
+    },
+    {
+      "doc_id": 27647593,
+      "title": "Stromal-epithelial metabolic coupling in cancer: integrating autophagy and metabolism in the tumor microenvironment.",
+      "rank": 9
+    },
+    {
+      "doc_id": 15832146,
+      "title": "Stromal Fibroblasts Present in Invasive Human Breast Carcinomas Promote Tumor Growth and Angiogenesis through Elevated SDF-1/CXCL12 Secretion",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "10812605:0": {
+      "node_id": "scifact_v1_2dad77882e:S:10812605:0",
+      "doc_id": 10812605,
+      "sentence_id": 0,
+      "text": "Fibroblasts regulate the structure and function of healthy tissues, participate transiently in tissue repair after acute inflammation, and assume an aberrant stimulatory role during chronic inflammatory states including cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10812605:1": {
+      "node_id": "scifact_v1_2dad77882e:S:10812605:1",
+      "doc_id": 10812605,
+      "sentence_id": 1,
+      "text": "Such cancer-associated fibroblasts (CAFs) modulate the tumor microenvironment and influence the behavior of neoplastic cells in either a tumor-promoting or tumor-inhibiting manner.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10812605/f5": [
+          "result_sentence_ids"
+        ],
+        "10812605/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10812605:2": {
+      "node_id": "scifact_v1_2dad77882e:S:10812605:2",
+      "doc_id": 10812605,
+      "sentence_id": 2,
+      "text": "These pleiotropic functions highlight the inherent plasticity of fibroblasts and may provide new avenues to understand and therapeutically intervene in malignancies.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10812605:3": {
+      "node_id": "scifact_v1_2dad77882e:S:10812605:3",
+      "doc_id": 10812605,
+      "sentence_id": 3,
+      "text": "We discuss the emerging themes of CAF biology in the context of tumorigenesis and therapy.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "952111:0": {
+      "node_id": "scifact_v1_2dad77882e:S:952111:0",
+      "doc_id": 952111,
+      "sentence_id": 0,
+      "text": "Cancer associated fibroblasts (CAFs) is one of the most crucial components of the tumor microenvironment which promotes the growth and invasion of cancer cells by various mechanisms.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "952111/f1": [
+          "result_sentence_ids"
+        ],
+        "952111/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "952111:1": {
+      "node_id": "scifact_v1_2dad77882e:S:952111:1",
+      "doc_id": 952111,
+      "sentence_id": 1,
+      "text": "CAFs demonstrate a high degree of heterogeneity due to their various origins; however, many distinct morphological features and physiological functions of CAFs have been identified.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "952111:2": {
+      "node_id": "scifact_v1_2dad77882e:S:952111:2",
+      "doc_id": 952111,
+      "sentence_id": 2,
+      "text": "It is becoming clear that the crosstalk between the cancer cells and the CAFs plays a key role in the progression of cancer, and understanding this mutual relationship would eventually enable us to treat cancer patients by targeting CAFs.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32742683:0": {
+      "node_id": "scifact_v1_2dad77882e:S:32742683:0",
+      "doc_id": 32742683,
+      "sentence_id": 0,
+      "text": "Among cells present in the tumor microenvironment, activated fibroblasts termed cancer-associated fibroblasts (CAFs), play a critical role in the complex process of tumor-stroma interaction.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32742683/f1": [
+          "result_sentence_ids"
+        ],
+        "32742683/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32742683:1": {
+      "node_id": "scifact_v1_2dad77882e:S:32742683:1",
+      "doc_id": 32742683,
+      "sentence_id": 1,
+      "text": "CAFs, one of the prominent stromal cell populations in most types of human carcinomas, have been involved in tumor growth, angiogenesis, cancer stemness, extracellular matrix remodeling, tissue invasion, metastasis, and even chemoresistance.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32742683/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32742683:2": {
+      "node_id": "scifact_v1_2dad77882e:S:32742683:2",
+      "doc_id": 32742683,
+      "sentence_id": 2,
+      "text": "During the past decade, these activated tumor-associated fibroblasts have also been involved in the modulation of the anti-tumor immune response on various levels.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8702697:0": {
+      "node_id": "scifact_v1_2dad77882e:S:8702697:0",
+      "doc_id": 8702697,
+      "sentence_id": 0,
+      "text": "AIMS Tumor microenvironment is a strong determinant for the acquisition of metastatic potential of cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8702697:1": {
+      "node_id": "scifact_v1_2dad77882e:S:8702697:1",
+      "doc_id": 8702697,
+      "sentence_id": 1,
+      "text": "We have recently demonstrated that cancer-associated fibroblasts (CAFs) elicit a redox-dependent epithelial-mesenchymal transition (EMT) in prostate cancer (PCa) cells, driven by cycloxygenase-2/hypoxia-inducible factor-1 (HIF-1)/nuclear factor-κB pathway and enhancing tumor aggressiveness.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "8702697/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8702697:2": {
+      "node_id": "scifact_v1_2dad77882e:S:8702697:2",
+      "doc_id": 8702697,
+      "sentence_id": 2,
+      "text": "Here, we investigated the involvement of microRNAs (miRNAs) in tumor-stroma interplay to identify possible tools to counteract oxidative stress and metastasis dissemination.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8702697:3": {
+      "node_id": "scifact_v1_2dad77882e:S:8702697:3",
+      "doc_id": 8702697,
+      "sentence_id": 3,
+      "text": "RESULTS We found that miR-205 is the most downmodulated miRNA in PCa cells upon CAF stimulation, due to direct transcriptional repression by HIF-1, a known redox-sensitive transcription factor.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35993767:1": {
+      "node_id": "scifact_v1_2dad77882e:S:35993767:1",
+      "doc_id": 35993767,
+      "sentence_id": 1,
+      "text": "However, the role of cancer-associated fibroblasts (CAFs) in HCC metastasis remains obscure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35993767:2": {
+      "node_id": "scifact_v1_2dad77882e:S:35993767:2",
+      "doc_id": 35993767,
+      "sentence_id": 2,
+      "text": "Here, we reported that CAFs promote the migration and invasion of HCC cells in vitro and facilitate the HCC metastasis to the bone, brain and lung in NOD/SCID mice.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "35993767/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35993767:3": {
+      "node_id": "scifact_v1_2dad77882e:S:35993767:3",
+      "doc_id": 35993767,
+      "sentence_id": 3,
+      "text": "The RayBio human chemokine antibody array revealed that CAFs secret higher levels of CCL2, CCL5, CCL7 and CXCL16 than peri-tumor fibroblasts.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "35993767/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35993767:4": {
+      "node_id": "scifact_v1_2dad77882e:S:35993767:4",
+      "doc_id": 35993767,
+      "sentence_id": 4,
+      "text": "CCL2 and CCL5 increase the migration but not the invasion of HCC cells, while CCL7 and CXCL16 promote both migration and invasion of HCC cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35993767:5": {
+      "node_id": "scifact_v1_2dad77882e:S:35993767:5",
+      "doc_id": 35993767,
+      "sentence_id": 5,
+      "text": "Moreover, CCL2 and CCL5 stimulate the activation of the hedgehog (Hh) pathway, while CCL7 and CXCL16 enhance the activity of the transforming growth factor-β (TGF-β) pathway in HCC cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:1": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:1",
+      "doc_id": 9648896,
+      "sentence_id": 1,
+      "text": "Moreover, the overall 5-year survival rate is only 15%.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:2": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:2",
+      "doc_id": 9648896,
+      "sentence_id": 2,
+      "text": "Pathologically almost 80% of all lung cancer cases are non-small cell lung cancer (NSCLC).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:3": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:3",
+      "doc_id": 9648896,
+      "sentence_id": 3,
+      "text": "Cancer-associated fibroblasts (CAFs) have been found to exist in a large number of NSCLCs.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:4": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:4",
+      "doc_id": 9648896,
+      "sentence_id": 4,
+      "text": "CAFs have been proven to promote tumor progression, metastasis and resistance to therapy through paracrine effects in most solid tumors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:5": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:5",
+      "doc_id": 9648896,
+      "sentence_id": 5,
+      "text": "In the present study, firstly we isolated CAFs from patient tissues and demonstrated that they promoted cell proliferation and chemoresistance to cisplatin in the lung cancer cell lines A549 and 95D in a paracrine manner.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:0": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:0",
+      "doc_id": 3727986,
+      "sentence_id": 0,
+      "text": "Cancer-associated fibroblasts (CAFs) promote tumour invasion and metastasis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3727986/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:1": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:1",
+      "doc_id": 3727986,
+      "sentence_id": 1,
+      "text": "We show that CAFs exert a physical force on cancer cells that enables their collective invasion.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:2": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:2",
+      "doc_id": 3727986,
+      "sentence_id": 2,
+      "text": "Force transmission is mediated by a heterophilic adhesion involving N-cadherin at the CAF membrane and E-cadherin at the cancer cell membrane.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1727493:0": {
+      "node_id": "scifact_v1_2dad77882e:S:1727493:0",
+      "doc_id": 1727493,
+      "sentence_id": 0,
+      "text": "Advanced ovarian cancer usually spreads to the visceral adipose tissue of the omentum.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1727493:1": {
+      "node_id": "scifact_v1_2dad77882e:S:1727493:1",
+      "doc_id": 1727493,
+      "sentence_id": 1,
+      "text": "However, the omental stromal cell-derived molecular determinants that modulate ovarian cancer growth have not been characterized.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1727493:2": {
+      "node_id": "scifact_v1_2dad77882e:S:1727493:2",
+      "doc_id": 1727493,
+      "sentence_id": 2,
+      "text": "Here, using next-generation sequencing technology, we identify significantly higher levels of microRNA-21 (miR21) isomiRNAs in exosomes and tissue lysates isolated from cancer-associated adipocytes (CAAs) and fibroblasts (CAFs) than in those from ovarian cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1727493/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1727493:3": {
+      "node_id": "scifact_v1_2dad77882e:S:1727493:3",
+      "doc_id": 1727493,
+      "sentence_id": 3,
+      "text": "Functional studies reveal that miR21 is transferred from CAAs or CAFs to the cancer cells, where it suppresses ovarian cancer apoptosis and confers chemoresistance by binding to its direct novel target, APAF1.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1727493/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1727493:4": {
+      "node_id": "scifact_v1_2dad77882e:S:1727493:4",
+      "doc_id": 1727493,
+      "sentence_id": 4,
+      "text": "These data suggest that the malignant phenotype of metastatic ovarian cancer cells can be altered by miR21 delivered by exosomes derived from neighbouring stromal cells in the omental tumour microenvironment, and that inhibiting the transfer of stromal-derived miR21 is an alternative modality in the treatment of metastatic and recurrent ovarian cancer.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1727493/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:1": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:1",
+      "doc_id": 27647593,
+      "sentence_id": 1,
+      "text": "Instead they are embedded in \"cancer cell nests\" that are surrounded by stromal cells, especially cancer associated fibroblasts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:2": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:2",
+      "doc_id": 27647593,
+      "sentence_id": 2,
+      "text": "Thus, it is not unreasonable to suspect that stromal fibroblasts could influence the metabolism of adjacent cancer cells, and visa versa.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:3": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:3",
+      "doc_id": 27647593,
+      "sentence_id": 3,
+      "text": "In accordance with this idea, we have recently proposed that the Warburg effect in cancer cells may be due to culturing cancer cells by themselves, out of their normal stromal context or tumor microenvironment.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27647593/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:4": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:4",
+      "doc_id": 27647593,
+      "sentence_id": 4,
+      "text": "In fact, when cancer cells are co-cultured with fibroblasts, then cancer cells increase their mitochondrial mass, while fibroblasts lose their mitochondria.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:5": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:5",
+      "doc_id": 27647593,
+      "sentence_id": 5,
+      "text": "An in depth analysis of this phenomenon reveals that aggressive cancer cells are \"parasites\" that use oxidative stress as a \"weapon\" to extract nutrients from surrounding stromal cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15832146:0": {
+      "node_id": "scifact_v1_2dad77882e:S:15832146:0",
+      "doc_id": 15832146,
+      "sentence_id": 0,
+      "text": "Fibroblasts often constitute the majority of the stromal cells within a breast carcinoma, yet the functional contributions of these cells to tumorigenesis are poorly understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15832146:1": {
+      "node_id": "scifact_v1_2dad77882e:S:15832146:1",
+      "doc_id": 15832146,
+      "sentence_id": 1,
+      "text": "Using a coimplantation tumor xenograft model, we demonstrate that carcinoma-associated fibroblasts (CAFs) extracted from human breast carcinomas promote the growth of admixed breast carcinoma cells significantly more than do normal mammary fibroblasts derived from the same patients.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15832146/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15832146:2": {
+      "node_id": "scifact_v1_2dad77882e:S:15832146:2",
+      "doc_id": 15832146,
+      "sentence_id": 2,
+      "text": "The CAFs, which exhibit the traits of myofibroblasts, play a central role in promoting the growth of tumor cells through their ability to secrete stromal cell-derived factor 1 (SDF-1); CAFs promote angiogenesis by recruiting endothelial progenitor cells (EPCs) into carcinomas, an effect mediated in part by SDF-1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15832146:3": {
+      "node_id": "scifact_v1_2dad77882e:S:15832146:3",
+      "doc_id": 15832146,
+      "sentence_id": 3,
+      "text": "CAF-secreted SDF-1 also stimulates tumor growth directly, acting through the cognate receptor, CXCR4, which is expressed by carcinoma cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35993767:0": {
+      "node_id": "scifact_v1_2dad77882e:S:35993767:0",
+      "doc_id": 35993767,
+      "sentence_id": 0,
+      "text": "Fibroblasts are rich in the surrounding microenvironment of hepatocellular carcinoma (HCC) because most HCCs occur in fibrotic or cirrhotic livers.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "952111:3": {
+      "node_id": "scifact_v1_2dad77882e:S:952111:3",
+      "doc_id": 952111,
+      "sentence_id": 3,
+      "text": "In this review, we will discuss the latest findings on the role of CAFs in tumorigenesis and metastasis as well as potential therapeutic implication of CAFs.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:4": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:4",
+      "doc_id": 3727986,
+      "sentence_id": 4,
+      "text": "Impairment of E-cadherin/N-cadherin adhesion abrogates the ability of CAFs to guide collective cell migration and blocks cancer cell invasion.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:5": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:5",
+      "doc_id": 3727986,
+      "sentence_id": 5,
+      "text": "N-cadherin also mediates repolarization of the CAFs away from the cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:6": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:6",
+      "doc_id": 3727986,
+      "sentence_id": 6,
+      "text": "In parallel, nectins and afadin are recruited to the cancer cell/CAF interface and CAF repolarization is afadin dependent.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:7": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:7",
+      "doc_id": 3727986,
+      "sentence_id": 7,
+      "text": "Heterotypic junctions between CAFs and cancer cells are observed in patient-derived material.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:8": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:8",
+      "doc_id": 3727986,
+      "sentence_id": 8,
+      "text": "Together, our findings show that a mechanically active heterophilic adhesion between CAFs and cancer cells enables cooperative tumour invasion.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:7": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:7",
+      "doc_id": 9648896,
+      "sentence_id": 7,
+      "text": "Thirdly, we detected that SDF-1 facilitated lung cancer cell proliferation and drug resistance via the CXCR4-mediated signaling pathway which involved NF-κB and Bcl-xL. Moreover, we also confirmed that the expression level of SDF-1 in the CAFs was negatively regulated by microRNA mir-1 through microRNA overexpression and quantitative PCR.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:8": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:8",
+      "doc_id": 9648896,
+      "sentence_id": 8,
+      "text": "Overall, our data provide one explanation for the effects of CAFs on lung cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:9": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:9",
+      "doc_id": 9648896,
+      "sentence_id": 9,
+      "text": "Meanwhile, our results also suggest CAFs as a potential therapeutic target in tumor treatment.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "9648896/f14": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9648896:6": {
+      "node_id": "scifact_v1_2dad77882e:S:9648896:6",
+      "doc_id": 9648896,
+      "sentence_id": 6,
+      "text": "Secondly, using ELISA and quantative PCR, we found that a higher amount of stromal cell-derived factor 1 (SDF-1) existed in the CAFs rather than that observed in the normal fibroblasts (NFs).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32742683:3": {
+      "node_id": "scifact_v1_2dad77882e:S:32742683:3",
+      "doc_id": 32742683,
+      "sentence_id": 3,
+      "text": "In this review, we describe our current understanding of how CAFs accomplish this task as well as their potential therapeutic implications.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3727986:3": {
+      "node_id": "scifact_v1_2dad77882e:S:3727986:3",
+      "doc_id": 3727986,
+      "sentence_id": 3,
+      "text": "This adhesion is mechanically active; when subjected to force it triggers β-catenin recruitment and adhesion reinforcement dependent on α-catenin/vinculin interaction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:6": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:6",
+      "doc_id": 27647593,
+      "sentence_id": 6,
+      "text": "Oxidative stress in fibroblasts induces the autophagic destruction of mitochondria, by mitophagy.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:0": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:0",
+      "doc_id": 27647593,
+      "sentence_id": 0,
+      "text": "Cancer cells do not exist as pure homogeneous populations in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15832146:4": {
+      "node_id": "scifact_v1_2dad77882e:S:15832146:4",
+      "doc_id": 15832146,
+      "sentence_id": 4,
+      "text": "Our findings indicate that fibroblasts within invasive breast carcinomas contribute to tumor promotion in large part through the secretion of SDF-1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8702697:4": {
+      "node_id": "scifact_v1_2dad77882e:S:8702697:4",
+      "doc_id": 8702697,
+      "sentence_id": 4,
+      "text": "Rescue experiments demonstrated that ectopic miR-205 overexpression in PCa cells counteracts CAF-induced EMT, thus impairing enhancement of cell invasion, acquisition of stem cell traits, tumorigenicity, and metastatic dissemination.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "8702697/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8702697:5": {
+      "node_id": "scifact_v1_2dad77882e:S:8702697:5",
+      "doc_id": 8702697,
+      "sentence_id": 5,
+      "text": "In addition, miR-205 blocks tumor-driven activation of surrounding fibroblasts by reducing pro-inflammatory cytokine secretion.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8702697:6": {
+      "node_id": "scifact_v1_2dad77882e:S:8702697:6",
+      "doc_id": 8702697,
+      "sentence_id": 6,
+      "text": "INNOVATION Overall, such findings suggest miR-205 as a brake against PCa metastasis by blocking both the afferent and efferent arms of the circuit between tumor cells and associated fibroblasts, thus interrupting the pro-oxidant and pro-inflammatory circuitries engaged by reactive stroma.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8702697:7": {
+      "node_id": "scifact_v1_2dad77882e:S:8702697:7",
+      "doc_id": 8702697,
+      "sentence_id": 7,
+      "text": "CONCLUSION The evidence that miR-205 replacement in PCa cells is able not only to prevent but also to revert the oxidative/pro-inflammatory axis leading to EMT induced by CAFs sets the rationale for developing miRNA-based approaches to prevent and treat metastatic disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35993767:6": {
+      "node_id": "scifact_v1_2dad77882e:S:35993767:6",
+      "doc_id": 35993767,
+      "sentence_id": 6,
+      "text": "The neutralizing antibodies of chemokines notably attenuate the effect of CAFs on HCC metastasis and compromised the activation of Hh and TGF-β pathways in HCC cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "35993767:7": {
+      "node_id": "scifact_v1_2dad77882e:S:35993767:7",
+      "doc_id": 35993767,
+      "sentence_id": 7,
+      "text": "In summary, CAF-secreted CCL2, CCL5, CCL7 and CXCL16 promote HCC metastasis through the coordinate activation of Hh and TGF-β pathways in HCC cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:7": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:7",
+      "doc_id": 27647593,
+      "sentence_id": 7,
+      "text": "Then, stromal cells are forced to undergo aerobic glycolysis, and produce energy-rich nutrients (such as lactate and ketones) to \"feed\" cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:8": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:8",
+      "doc_id": 27647593,
+      "sentence_id": 8,
+      "text": "This mechanism would allow cancer cells to seed anywhere, without blood vessels as a food source, as they could simply induce oxidative stress wherever they go, explaining how cancer cells survive during metastasis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:9": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:9",
+      "doc_id": 27647593,
+      "sentence_id": 9,
+      "text": "We suggest that stromal catabolism, via autophagy and mitophagy, fuels the anabolic growth of tumor cells, promoting tumor progression and metastasis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27647593:10": {
+      "node_id": "scifact_v1_2dad77882e:S:27647593:10",
+      "doc_id": 27647593,
+      "sentence_id": 10,
+      "text": "We have previously termed this new paradigm \"The Autophagic Tumor Stroma Model of Cancer Metabolism\", or the \"Reverse Warburg Effect\".",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "10812605/f5": {
+      "doc_id": 10812605,
+      "statement": "Cancer-associated fibroblasts (CAFs) modulate the tumor microenvironment.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "cancer-associated fibroblasts (CAFs)",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "tumor microenvironment",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_a61037858033dde632f5aeeb",
+        "entity_d9ab7ecac6a79624275a1649"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "10812605:1"
+      ]
+    },
+    "952111/f1": {
+      "doc_id": 952111,
+      "statement": "Cancer associated fibroblasts (CAFs) are described as one of the most crucial components of the tumor microenvironment.",
+      "relation_category": "COMPOSITION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Cancer associated fibroblasts (CAFs)",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "tumor microenvironment",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_9d495a13f058b15317fd6e73",
+        "entity_dc1896966b3afad324a012f3"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "952111:0"
+      ]
+    },
+    "32742683/f1": {
+      "doc_id": 32742683,
+      "statement": "Cancer-associated fibroblasts are activated fibroblasts in the tumor microenvironment that play a critical role in tumor-stroma interaction.",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "cancer-associated fibroblasts",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "activated fibroblasts"
+          }
+        ]
+      },
+      "object": {
+        "text": "tumor-stroma interaction",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_4dc5bf12b6e90ea36d8bc0d6",
+        "entity_3938715f30d12fd21ac3b7ed",
+        "entity_ddb2bb1b21d4727fc63d1c2a"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "32742683:0"
+      ]
+    },
+    "8702697/f1": {
+      "doc_id": 8702697,
+      "statement": "Prior work demonstrated that cancer-associated fibroblasts elicit redox-dependent EMT in PCa cells, driven by the cycloxygenase-2/HIF-1/nuclear factor-κB pathway and enhancing tumor aggressiveness.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "cancer-associated fibroblasts",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "redox-dependent epithelial-mesenchymal transition in PCa cells",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "redox-dependent"
+          }
+        ]
+      },
+      "condition_ref": "B7",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_9dad3849b696d7611d42e584",
+        "entity_76fec24d51b912ef1295155f",
+        "entity_726920c686e5a1275e92a77d",
+        "entity_1485f5a000bc7f9a8444d774"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "8702697:1"
+      ]
+    },
+    "35993767/f3": {
+      "doc_id": 35993767,
+      "statement": "The RayBio human chemokine antibody array revealed that CAFs secrete higher levels of CCL2, CCL5, CCL7 and CXCL16 than peri-tumor fibroblasts.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "CAFs",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "secreted levels of CCL2, CCL5, CCL7 and CXCL16",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_86c3c968db9b47c6bba08b61",
+        "entity_a9faf22d4d65c4a34759e304",
+        "entity_43e9a2cdedad1f7164595f9f",
+        "entity_92307cd3651176b48c206946",
+        "entity_1cbb83947bdfe446c480f4a3",
+        "entity_0f3aeb29df88776910213fc4",
+        "entity_e5bacbd9c76f6d4ae1c1fbc6"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "35993767:3"
+      ]
+    },
+    "9648896/f14": {
+      "doc_id": 9648896,
+      "statement": "The results suggest CAFs as a potential therapeutic target in tumor treatment.",
+      "relation_category": "CLASSIFICATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "CAFs",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "a potential therapeutic target in tumor treatment",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "potential"
+          }
+        ]
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_9a218763f1da47de3b03ee3f",
+        "entity_dad86c3cf529fe0e02b21fcf"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "9648896:9"
+      ]
+    },
+    "3727986/f1": {
+      "doc_id": 3727986,
+      "statement": "Cancer-associated fibroblasts (CAFs) promote tumour invasion and metastasis.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "Cancer-associated fibroblasts (CAFs)",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "tumour invasion and metastasis",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B19",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_e646369a0417fabb93549671",
+        "entity_c77f811ffa8b3724ecb2099f",
+        "entity_4b2a02f9b9a58eba05b068d7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "3727986:0"
+      ]
+    },
+    "1727493/f7": {
+      "doc_id": 1727493,
+      "statement": "The data suggest that miR21 delivered by exosomes derived from neighbouring stromal cells in the omental tumour microenvironment can alter the malignant phenotype of metastatic ovarian cancer cells.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "miR21 delivered by exosomes from neighbouring stromal cells",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "delivered by exosomes derived from neighbouring stromal cells in the omental tumour microenvironment"
+          }
+        ]
+      },
+      "object": {
+        "text": "malignant phenotype of metastatic ovarian cancer cells",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "of metastatic ovarian cancer cells"
+          }
+        ]
+      },
+      "condition_ref": "B24",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_3d73ff1a136fa9399111778f",
+        "entity_7dac4949ce4631d74a2733c3",
+        "entity_f74a9093e7cfefc551899275",
+        "entity_60b227de5c195e58f45ff5b9",
+        "entity_2b1355e0e3d8e91168b66ec0",
+        "entity_7e8fe7a580116fb95fbec549"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "1727493:3",
+        "1727493:4",
+        "1727493:2"
+      ]
+    },
+    "27647593/f2": {
+      "doc_id": 27647593,
+      "statement": "The authors previously proposed that the Warburg effect in cancer cells may be due to culturing cancer cells by themselves, outside their normal stromal context or tumor microenvironment.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "culturing cancer cells by themselves",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": "culture context",
+            "state_text": "culturing cancer cells by themselves"
+          }
+        ]
+      },
+      "object": {
+        "text": "the Warburg effect in cancer cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B27",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_dbe729336999cb9d4775afbf",
+        "entity_6d9c045a90e4bbd10b369475"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "27647593:3"
+      ]
+    },
+    "15832146/f2": {
+      "doc_id": 15832146,
+      "statement": "In a coimplantation tumor xenograft model, carcinoma-associated fibroblasts extracted from human breast carcinomas promote the growth of admixed breast carcinoma cells significantly more than normal mammary fibroblasts derived from the same patients.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "coimplanted carcinoma-associated fibroblasts",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "TRANSPLANTATION",
+            "aspect": null,
+            "state_text": "extracted from human breast carcinomas"
+          }
+        ]
+      },
+      "object": {
+        "text": "growth of admixed breast carcinoma cells",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "growth",
+            "state_text": "admixed"
+          }
+        ]
+      },
+      "condition_ref": "B31",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_af6fc8af2a794aafdb09192b",
+        "entity_f2dc92eaa65808a9d38857ee",
+        "entity_f0b3b8cb269a25ba40f07d63"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "15832146:1"
+      ]
+    },
+    "10812605/f6": {
+      "doc_id": 10812605,
+      "statement": "Cancer-associated fibroblasts (CAFs) influence the behavior of neoplastic cells in either a tumor-promoting or tumor-inhibiting manner.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "cancer-associated fibroblasts (CAFs)",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "behavior of neoplastic cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_a61037858033dde632f5aeeb",
+        "entity_ef1ec29ccf3a67b8979412a7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "10812605:1"
+      ]
+    },
+    "952111/f2": {
+      "doc_id": 952111,
+      "statement": "Sentence 0 describes promotion of cancer-cell growth by various mechanisms, with an ambiguous antecedent between CAFs and the tumor microenvironment.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "CAFs or the tumor microenvironment, with the antecedent of 'which' unresolved",
+        "combination": "UNRESOLVED",
+        "states": []
+      },
+      "object": {
+        "text": "growth of cancer cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_9d495a13f058b15317fd6e73",
+        "entity_dc1896966b3afad324a012f3",
+        "entity_7311113328e71632fc980ca6"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "952111:0"
+      ]
+    },
+    "32742683/f5": {
+      "doc_id": 32742683,
+      "statement": "CAFs have been involved in cancer stemness.",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "CAFs",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "cancer stemness",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_8377cdf6418e7e4d37359dc3",
+        "entity_dc076e454d1c4588d6553cb5",
+        "entity_ddb2bb1b21d4727fc63d1c2a"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "32742683:0",
+        "32742683:1"
+      ]
+    },
+    "8702697/f4": {
+      "doc_id": 8702697,
+      "statement": "Rescue experiments demonstrated that ectopic miR-205 overexpression in PCa cells counteracts CAF-induced EMT.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "ectopic miR-205 overexpression in PCa cells",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OVEREXPRESSION",
+            "aspect": "expression",
+            "state_text": "ectopic miR-205 overexpression in PCa cells"
+          }
+        ]
+      },
+      "object": {
+        "text": "CAF-induced EMT",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "CAF-induced"
+          }
+        ]
+      },
+      "condition_ref": "B8",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_3b5855442f1064835fc054d2",
+        "entity_9dad3849b696d7611d42e584",
+        "entity_1485f5a000bc7f9a8444d774",
+        "entity_726920c686e5a1275e92a77d"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "8702697:4"
+      ]
+    },
+    "35993767/f1": {
+      "doc_id": 35993767,
+      "statement": "CAFs promote the migration and invasion of HCC cells in vitro.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "CAFs",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "migration and invasion of HCC cells",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B12",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_ef6572f26c45245dd3997652",
+        "entity_897f913a33e81c6d1df56b1f",
+        "entity_f38819ed0b9677b400954dc4",
+        "entity_92307cd3651176b48c206946"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "35993767:2"
+      ]
+    }
+  },
+  "entities": {
+    "entity_a61037858033dde632f5aeeb": {
+      "name": "cancer-associated fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_d9ab7ecac6a79624275a1649": {
+      "name": "tumor microenvironment",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_9d495a13f058b15317fd6e73": {
+      "name": "Cancer associated fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_dc1896966b3afad324a012f3": {
+      "name": "tumor microenvironment",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_4dc5bf12b6e90ea36d8bc0d6": {
+      "name": "tumor-stroma interaction",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_3938715f30d12fd21ac3b7ed": {
+      "name": "tumor microenvironment",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_ddb2bb1b21d4727fc63d1c2a": {
+      "name": "cancer-associated fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_9dad3849b696d7611d42e584": {
+      "name": "prostate cancer (PCa) cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_76fec24d51b912ef1295155f": {
+      "name": "cycloxygenase-2/hypoxia-inducible factor-1 (HIF-1)/nuclear factor-κB pathway",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_726920c686e5a1275e92a77d": {
+      "name": "epithelial-mesenchymal transition",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_1485f5a000bc7f9a8444d774": {
+      "name": "cancer-associated fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_86c3c968db9b47c6bba08b61": {
+      "name": "CCL5",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_a9faf22d4d65c4a34759e304": {
+      "name": "CCL7",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_43e9a2cdedad1f7164595f9f": {
+      "name": "CXCL16",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_92307cd3651176b48c206946": {
+      "name": "cancer-associated fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_1cbb83947bdfe446c480f4a3": {
+      "name": "RayBio human chemokine antibody array",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_0f3aeb29df88776910213fc4": {
+      "name": "CCL2",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_e5bacbd9c76f6d4ae1c1fbc6": {
+      "name": "peri-tumor fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_9a218763f1da47de3b03ee3f": {
+      "name": "therapeutic target",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_dad86c3cf529fe0e02b21fcf": {
+      "name": "Cancer-associated fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_e646369a0417fabb93549671": {
+      "name": "metastasis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_c77f811ffa8b3724ecb2099f": {
+      "name": "tumour invasion",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_4b2a02f9b9a58eba05b068d7": {
+      "name": "Cancer-associated fibroblasts",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_3d73ff1a136fa9399111778f": {
+      "name": "malignant phenotype",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_7dac4949ce4631d74a2733c3": {
+      "name": "omental tumour microenvironment",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_f74a9093e7cfefc551899275": {
+      "name": "neighbouring stromal cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_60b227de5c195e58f45ff5b9": {
+      "name": "ovarian cancer cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_2b1355e0e3d8e91168b66ec0": {
+      "name": "microRNA-21",
+      "type": "RNA",
+      "taxon": null
+    },
+    "entity_7e8fe7a580116fb95fbec549": {
+      "name": "exosomes",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_dbe729336999cb9d4775afbf": {
+      "name": "cancer cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_6d9c045a90e4bbd10b369475": {
+      "name": "Warburg effect",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_af6fc8af2a794aafdb09192b": {
+      "name": "carcinoma-associated fibroblasts",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_f2dc92eaa65808a9d38857ee": {
+      "name": "normal mammary fibroblasts",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_f0b3b8cb269a25ba40f07d63": {
+      "name": "breast carcinoma cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_ef1ec29ccf3a67b8979412a7": {
+      "name": "neoplastic cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_7311113328e71632fc980ca6": {
+      "name": "cancer cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_8377cdf6418e7e4d37359dc3": {
+      "name": "cancer stemness",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_dc076e454d1c4588d6553cb5": {
+      "name": "human carcinomas",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_3b5855442f1064835fc054d2": {
+      "name": "miR-205",
+      "type": "RNA",
+      "taxon": null
+    },
+    "entity_ef6572f26c45245dd3997652": {
+      "name": "HCC cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_897f913a33e81c6d1df56b1f": {
+      "name": "migration",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_f38819ed0b9677b400954dc4": {
+      "name": "invasion",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 10812605,
+      "value": {}
+    },
+    "B3": {
+      "doc_id": 952111,
+      "value": {}
+    },
+    "B5": {
+      "doc_id": 32742683,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "tumor microenvironment"
+            ],
+            "text": "tumor microenvironment"
+          }
+        ]
+      }
+    },
+    "B7": {
+      "doc_id": 8702697,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "prostate cancer (PCa) cells"
+            ],
+            "text": "prostate cancer (PCa) cells"
+          }
+        ]
+      }
+    },
+    "B11": {
+      "doc_id": 35993767,
+      "value": {
+        "methods": [
+          {
+            "entity_names": [
+              "RayBio human chemokine antibody array"
+            ],
+            "text": "RayBio human chemokine antibody array"
+          }
+        ]
+      }
+    },
+    "B16": {
+      "doc_id": 9648896,
+      "value": {
+        "other": [
+          {
+            "text": "in tumor treatment"
+          }
+        ]
+      }
+    },
+    "B19": {
+      "doc_id": 3727986,
+      "value": {}
+    },
+    "B24": {
+      "doc_id": 1727493,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "omental tumour microenvironment"
+            ],
+            "text": "omental tumour microenvironment"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "ovarian cancer cells"
+            ],
+            "text": "metastatic ovarian cancer cells"
+          },
+          {
+            "entity_names": [
+              "neighbouring stromal cells"
+            ],
+            "text": "neighbouring stromal cells"
+          }
+        ]
+      }
+    },
+    "B27": {
+      "doc_id": 27647593,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "cancer cells"
+            ],
+            "text": "cancer cells"
+          }
+        ],
+        "environment": [
+          {
+            "text": "out of their normal stromal context or tumor microenvironment"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B31": {
+      "doc_id": 15832146,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "carcinoma-associated fibroblasts",
+              "normal mammary fibroblasts"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "breast carcinoma cells"
+            ],
+            "text": "admixed breast carcinoma cells"
+          }
+        ],
+        "methods": [
+          {
+            "text": "coimplantation tumor xenograft model"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "carcinoma-associated fibroblasts"
+            ],
+            "text": "extracted from human breast carcinomas"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B6": {
+      "doc_id": 32742683,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "human carcinomas"
+            ],
+            "text": "most types of human carcinomas"
+          }
+        ]
+      }
+    },
+    "B8": {
+      "doc_id": 8702697,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "cancer-associated fibroblasts"
+            ],
+            "text": "CAF-induced EMT"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "prostate cancer (PCa) cells"
+            ],
+            "text": "PCa cells"
+          }
+        ],
+        "methods": [
+          {
+            "text": "Rescue experiments"
+          }
+        ]
+      }
+    },
+    "B12": {
+      "doc_id": 35993767,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "HCC cells"
+            ],
+            "text": "HCC cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 10812605,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 952111,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 32742683,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 8702697,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 35993767,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "peri-tumor fibroblasts"
+        ],
+        "reference_text": "peri-tumor fibroblasts"
+      }
+    },
+    "C7": {
+      "doc_id": 9648896,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 3727986,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 1727493,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 27647593,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 15832146,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "normal mammary fibroblasts"
+        ],
+        "reference_text": "normal mammary fibroblasts derived from the same patients"
+      }
+    },
+    "C6": {
+      "doc_id": 35993767,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

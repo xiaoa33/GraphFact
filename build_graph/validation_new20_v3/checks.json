@@ -1,0 +1,15 @@
+{
+  "status": "PASSED",
+  "sample_size": 20,
+  "v3_code_and_indices_unchanged": true,
+  "old_claims_and_standard_papers_excluded": true,
+  "new_batch_standard_papers_disjoint": true,
+  "retrieval_frozen_before_scoring": true,
+  "candidate_and_final_sentence_provenance_checked": true,
+  "unique_original_sentences_checked": 1732,
+  "final_sentence_citations_checked": true,
+  "no_gold_fields_in_context": true,
+  "within_48000_character_budget": true,
+  "failed_cases_retained": true,
+  "model_api_calls": 0
+}

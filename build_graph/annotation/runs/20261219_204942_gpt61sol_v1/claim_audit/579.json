@@ -1,0 +1,66 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 579,
+  "model_review": {
+    "claim_id": 579,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准第13句的核心证据：在有症状的收缩性心力衰竭儿童和青少年中，卡维地洛未显著改善临床心衰结局。虽然没有单独提取第13句，f3已实质保留该结论，明确干预、安慰剂对照、研究人群及复合心衰终点无统计学显著差异；f4保留了恶化结局的效应量、置信区间和P值。f9还保留了事件率低于预期、试验可能效能不足的限制，f5至f7保留了心室形态相关的差异及其仅为趋势的性质。原摘要并未将研究人群整体明确限定为先天性心脏缺陷患者，标注也未作此扩大。因此，本判定表示相关证据得到完整保留，而非认可训练主张。",
+    "finding_refs": [
+      {
+        "doc_id": 34139429,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 34139429,
+        "finding_id": "f4"
+      },
+      {
+        "doc_id": 34139429,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 34139429,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 34139429,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 34139429,
+        "finding_id": "f9"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究对象为有症状的收缩性心力衰竭儿童和青少年；在常规心衰治疗基础上比较卡维地洛与安慰剂。",
+      "合并低剂量和高剂量卡维地洛组与安慰剂组的复合心衰终点无统计学显著差异，两组改善比例均为56%。",
+      "恶化结局的比值比为0.79，95%置信区间为0.36–1.59，P=0.47。",
+      "治疗与心室形态存在显著交互作用（P=0.02）；体循环心室为左心室者呈获益趋势，非左心室者呈无获益趋势，未被表述为已证实的显著疗效。",
+      "事件率低于预期，试验可能统计效能不足。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 34139429,
+      "gold_groups": [
+        [
+          13
+        ]
+      ],
+      "any_complete_result_group": false,
+      "any_complete_result_or_context_group": false,
+      "overlapping_findings": []
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 8730,
+    "completion_tokens": 588,
+    "total_tokens": 9318
+  },
+  "api_seconds": 8.266,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

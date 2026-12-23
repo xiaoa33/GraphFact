@@ -1,0 +1,3520 @@
+{
+  "id": 119,
+  "claim": "Antidepressants increase the severity of migraines.",
+  "gold_label": "CONTRADICT",
+  "gold_evidence": {
+    "14606752": [
+      {
+        "sentences": [
+          6
+        ],
+        "label": "CONTRADICT"
+      },
+      {
+        "sentences": [
+          8
+        ],
+        "label": "CONTRADICT"
+      },
+      {
+        "sentences": [
+          10
+        ],
+        "label": "CONTRADICT"
+      }
+    ]
+  },
+  "paper_hit_at_1": false,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": false,
+  "gold_sentence_count": 3,
+  "finding_gold_sentences_hit": 2,
+  "direct_sentence_gold_hits": 1,
+  "retrieval": {
+    "query_text": "Antidepressants increase the severity of migraines.",
+    "lucene_query": "\"Antidepressants\" OR \"increase\" OR \"severity\" OR \"migraines\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 5691302,
+        "score": 2.0,
+        "title": "Antidepressant use and risk of adverse outcomes in older people: population based cohort study"
+      },
+      {
+        "rank": 2,
+        "doc_id": 14566771,
+        "score": 1.7078771449041559,
+        "title": "Stroke and migraine--the spectrum of cause and effect."
+      },
+      {
+        "rank": 3,
+        "doc_id": 15984735,
+        "score": 1.5705926022348147,
+        "title": "Migraine and cardiovascular disease: systematic review and meta-analysis."
+      },
+      {
+        "rank": 4,
+        "doc_id": 14606752,
+        "score": 1.467815867889802,
+        "title": "Tricyclic antidepressants and headaches: systematic review and meta-analysis"
+      },
+      {
+        "rank": 5,
+        "doc_id": 43647194,
+        "score": 1.3605540243814886,
+        "title": "Validation of a migraine-specific questionnaire for use in family studies."
+      },
+      {
+        "rank": 6,
+        "doc_id": 24770122,
+        "score": 1.338575802739208,
+        "title": "Chronic daily headache. A clinical and psychological profile before and after treatment."
+      },
+      {
+        "rank": 7,
+        "doc_id": 6083952,
+        "score": 1.3186519106154095,
+        "title": "Antidepressant fluoxetine enhances glucocorticoid receptor function in vitro by modulating membrane steroid transporters."
+      },
+      {
+        "rank": 8,
+        "doc_id": 4423401,
+        "score": 1.3050362616324445,
+        "title": "Succinate is an inflammatory signal that induces IL-1β through HIF-1α"
+      },
+      {
+        "rank": 9,
+        "doc_id": 39970500,
+        "score": 1.2977299141752598,
+        "title": "How safe are psychiatric medications after a voluntary overdose?"
+      },
+      {
+        "rank": 10,
+        "doc_id": 17930286,
+        "score": 1.2947586184285096,
+        "title": "Headache, migraine, and structural brain lesions and function: population based Epidemiology of Vascular Ageing-MRI study"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f19",
+        "doc_id": 5691302,
+        "finding_id": "f19",
+        "statement": "The authors concluded that drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants, while noting susceptibility to confounding by indication, channelling bias, and residual confounding.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 16,
+            "text": "As this is an observational study, it is susceptible to confounding by indication, channelling bias, and residual confounding, so differences in characteristics between patients prescribed different antidepressant drugs that could account for some of the associations between the drugs and the adverse outcomes may remain.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 14,
+            "text": "CONCLUSIONS Selective serotonin reuptake inhibitors and drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adverse outcomes",
+            "taxon": null,
+            "entity_id": "entity_76848576a293f6603765f69a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14566771:f3",
+        "doc_id": 14566771,
+        "finding_id": "f3",
+        "statement": "Migraine may possibly confer an increased risk of stroke in men who have migraine with aura.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 14566771,
+            "sentence_id": 1,
+            "text": "Stroke may be coincidental with migraine but migraine may confer an increased risk of stroke in women under 45 years of age and possibly in men who have migraine with aura.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_7de4f391bf8341e4212b7242",
+            "type": "POPULATION"
+          },
+          {
+            "name": "stroke",
+            "taxon": null,
+            "entity_id": "entity_fc776ba8e45ffd6a1117fc5f",
+            "type": "DISEASE"
+          },
+          {
+            "name": "migraine with aura",
+            "taxon": null,
+            "entity_id": "entity_075f04fb10e5355c29a44be7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15984735:f5",
+        "doc_id": 15984735,
+        "finding_id": "f5",
+        "statement": "Among people with migraine, smoking further increased ischaemic stroke risk.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15984735,
+            "sentence_id": 17,
+            "text": "Our results also suggest a higher risk among women and risk was further magnified for people with migraine who were aged less than 45, smokers, and women who used oral contraceptives.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 1,
+            "text": "DESIGN Systematic review and meta-analysis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 10,
+            "text": "Nine studies investigated the association between any migraine and ischaemic stroke (pooled relative risk 1.73, 95% confidence interval 1.31 to 2.29).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 3,
+            "text": "Selection criteria Case-control and cohort studies investigating the association between any migraine or specific migraine subtypes and cardiovascular disease.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 13,
+            "text": "Age less than 45 years, smoking, and oral contraceptive use further increased the risk.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 16,
+            "text": "CONCLUSION Migraine is associated with a twofold increased risk of ischaemic stroke, which is only apparent among people who have migraine with aura.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ischaemic stroke",
+            "taxon": null,
+            "entity_id": "entity_b5d2049dd578b23d145141cc",
+            "type": "DISEASE"
+          },
+          {
+            "name": "smoking",
+            "taxon": null,
+            "entity_id": "entity_aeebd9566049eb963bdb9c15",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15984735:f11",
+        "doc_id": 15984735,
+        "finding_id": "f11",
+        "statement": "The authors concluded that migraine is associated with a twofold increased risk of ischaemic stroke, with the association only apparent among people who have migraine with aura.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15984735,
+            "sentence_id": 11,
+            "text": "Additional analyses indicated a significantly higher risk among people who had migraine with aura (2.16, 1.53 to 3.03) compared with people who had migraine without aura (1.23, 0.90 to 1.69; meta-regression for aura status P=0.02).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 16,
+            "text": "CONCLUSION Migraine is associated with a twofold increased risk of ischaemic stroke, which is only apparent among people who have migraine with aura.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 10,
+            "text": "Nine studies investigated the association between any migraine and ischaemic stroke (pooled relative risk 1.73, 95% confidence interval 1.31 to 2.29).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "migraine with aura",
+            "taxon": null,
+            "entity_id": "entity_075f04fb10e5355c29a44be7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ischaemic stroke",
+            "taxon": null,
+            "entity_id": "entity_b5d2049dd578b23d145141cc",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f18",
+        "doc_id": 5691302,
+        "finding_id": "f18",
+        "statement": "The authors concluded that selective serotonin reuptake inhibitors were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants, while noting susceptibility to confounding by indication, channelling bias, and residual confounding.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 14,
+            "text": "CONCLUSIONS Selective serotonin reuptake inhibitors and drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 16,
+            "text": "As this is an observational study, it is susceptible to confounding by indication, channelling bias, and residual confounding, so differences in characteristics between patients prescribed different antidepressant drugs that could account for some of the associations between the drugs and the adverse outcomes may remain.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "selective serotonin reuptake inhibitors",
+            "taxon": null,
+            "entity_id": "entity_f0ad35bd06c19fabd67eede4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "adverse outcomes",
+            "taxon": null,
+            "entity_id": "entity_76848576a293f6603765f69a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6083952:f4",
+        "doc_id": 6083952,
+        "finding_id": "f4",
+        "statement": "Antidepressants increase dexamethasone or cortisol intracellular concentrations by inhibiting the LMCAT cell membrane steroid transporter.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6083952,
+            "sentence_id": 1,
+            "text": "Incubation of LMCAT fibroblast cells with antidepressants potentiates glucocorticoid receptor (GR)-mediated gene transcription in the presence of dexamethasone and cortisol, but not of corticosterone.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6083952,
+            "sentence_id": 2,
+            "text": "We have shown that antidepressants do so by inhibiting the LMCAT cell membrane steroid transporter (which is virtually identical to the multidrug resistance P-glycoprotein) and thus by increasing dexamethasone or cortisol intracellular concentrations.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "LMCAT cell membrane steroid transporter",
+            "taxon": null,
+            "entity_id": "entity_33107a30029876b13972da3c",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "LMCAT fibroblast cells",
+            "taxon": null,
+            "entity_id": "entity_1e2b76dc8144b075743448ff",
+            "type": "CELL"
+          },
+          {
+            "name": "dexamethasone",
+            "taxon": null,
+            "entity_id": "entity_3cfd6f933b5bbaf4f9723e88",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cortisol",
+            "taxon": null,
+            "entity_id": "entity_f7decc029b18c8a8bcb1c525",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14566771:f2",
+        "doc_id": 14566771,
+        "finding_id": "f2",
+        "statement": "Migraine may confer an increased risk of stroke in women under 45 years of age.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 14566771,
+            "sentence_id": 1,
+            "text": "Stroke may be coincidental with migraine but migraine may confer an increased risk of stroke in women under 45 years of age and possibly in men who have migraine with aura.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_be0fa0f64585dd8dba28aa48",
+            "type": "POPULATION"
+          },
+          {
+            "name": "stroke",
+            "taxon": null,
+            "entity_id": "entity_fc776ba8e45ffd6a1117fc5f",
+            "type": "DISEASE"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15984735:f6",
+        "doc_id": 15984735,
+        "finding_id": "f6",
+        "statement": "Among women with migraine, oral contraceptive use further increased ischaemic stroke risk.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15984735,
+            "sentence_id": 13,
+            "text": "Age less than 45 years, smoking, and oral contraceptive use further increased the risk.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 16,
+            "text": "CONCLUSION Migraine is associated with a twofold increased risk of ischaemic stroke, which is only apparent among people who have migraine with aura.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 10,
+            "text": "Nine studies investigated the association between any migraine and ischaemic stroke (pooled relative risk 1.73, 95% confidence interval 1.31 to 2.29).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 3,
+            "text": "Selection criteria Case-control and cohort studies investigating the association between any migraine or specific migraine subtypes and cardiovascular disease.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 1,
+            "text": "DESIGN Systematic review and meta-analysis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 17,
+            "text": "Our results also suggest a higher risk among women and risk was further magnified for people with migraine who were aged less than 45, smokers, and women who used oral contraceptives.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ischaemic stroke",
+            "taxon": null,
+            "entity_id": "entity_b5d2049dd578b23d145141cc",
+            "type": "DISEASE"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "oral contraceptive use",
+            "taxon": null,
+            "entity_id": "entity_f02a93a3debee95f587b0134",
+            "type": "OTHER"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_09e98c0244ab399266c7a33e",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39970500:f6",
+        "doc_id": 39970500,
+        "finding_id": "f6",
+        "statement": "An overdose with any of new antidepressants, tricyclic antidepressants, or antipsychotics was significantly more frequent in patients prescribed those medications.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 39970500,
+            "sentence_id": 4,
+            "text": "RESULTS Benzodiazepines were the drugs most often used in self-poisoning (65% of overdoses), followed by new antidepressants (11%), tricyclic antidepressants (TCAs) (10%), and antipsychotics (8%).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 5,
+            "text": "An overdose with any of the three latter psychiatric medications was significantly more frequent in patients prescribed those medications.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 1,
+            "text": "MATERIALS AND METHODS During 1996-98, 563 suicide attempts were studied in a general hospital in Madrid (Spain).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "new antidepressants",
+            "taxon": null,
+            "entity_id": "entity_6b06a3570bfc71b4447b5e91",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "antipsychotics",
+            "taxon": null,
+            "entity_id": "entity_4538725ed0966f0f7a46a419",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15984735:f4",
+        "doc_id": 15984735,
+        "finding_id": "f4",
+        "statement": "Among people with migraine, age less than 45 years further increased ischaemic stroke risk.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15984735,
+            "sentence_id": 17,
+            "text": "Our results also suggest a higher risk among women and risk was further magnified for people with migraine who were aged less than 45, smokers, and women who used oral contraceptives.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 3,
+            "text": "Selection criteria Case-control and cohort studies investigating the association between any migraine or specific migraine subtypes and cardiovascular disease.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 1,
+            "text": "DESIGN Systematic review and meta-analysis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 13,
+            "text": "Age less than 45 years, smoking, and oral contraceptive use further increased the risk.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 16,
+            "text": "CONCLUSION Migraine is associated with a twofold increased risk of ischaemic stroke, which is only apparent among people who have migraine with aura.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 10,
+            "text": "Nine studies investigated the association between any migraine and ischaemic stroke (pooled relative risk 1.73, 95% confidence interval 1.31 to 2.29).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Age less than 45 years",
+            "taxon": null,
+            "entity_id": "entity_f33ce1c8dd3e6e7df2a865ac",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ischaemic stroke",
+            "taxon": null,
+            "entity_id": "entity_b5d2049dd578b23d145141cc",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f12",
+        "doc_id": 5691302,
+        "finding_id": "f12",
+        "statement": "Significantly different associations existed between individual antidepressant drugs for the same seven outcomes that differed between antidepressant classes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 8,
+            "text": "The associations with the adverse outcomes differed significantly between the antidepressant classes for seven outcomes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 12,
+            "text": "Significantly different associations also existed between the individual drugs for the same seven outcomes; trazodone (tricyclic antidepressant), mirtazapine, and venlafaxine (both in the group of other antidepressants) were associated with the highest rates for some of these outcomes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adverse outcomes",
+            "taxon": null,
+            "entity_id": "entity_76848576a293f6603765f69a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "individual drugs",
+            "taxon": null,
+            "entity_id": "entity_0382f0878de24ae13bfadbc3",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43647194:f6",
+        "doc_id": 43647194,
+        "finding_id": "f6",
+        "statement": "The authors conclude that use of the Finnish Migraine-Specific Questionnaire in research into migraine genetics is justified.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 43647194,
+            "sentence_id": 9,
+            "text": "Therefore, use of the Finnish Migraine-Specific Questionnaire in research into migraine genetics is justified.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 8,
+            "text": "A value for Cohen's kappa > 0.75 indicates good agreement.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 7,
+            "text": "It also proved possible to differentiate between migraine with and without aura on the basis of responses to the Finnish Migraine-Specific Questionnaire: chance-corrected agreement (Cohen's kappa) was 0.804 in relation to diagnoses reached on the basis of responses to the Finnish Migraine-Specific Questionnaire and clinically was 0.858 in relation to diagnoses reached on the basis of responses to the Finnish Migraine-Specific Questionnaire combined with the results of the telephone interviews.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 6,
+            "text": "The sensitivity of the questionnaire for migraine was 0.99 (167 out of 168; validation stages 1 and 2 combined) and specificity was 0.96 (25 out of 26 cases; validation stage 2).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Finnish Migraine-Specific Questionnaire",
+            "taxon": null,
+            "entity_id": "entity_b522415a2891b0c4e26b7fff",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "research into migraine genetics",
+            "taxon": null,
+            "entity_id": "entity_d006af271f8fed1edfd63c1c",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4423401:f13",
+        "doc_id": 4423401,
+        "finding_id": "f13",
+        "statement": "Lipopolysaccharide increases succinylation of several proteins.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4423401,
+            "sentence_id": 6,
+            "text": "Lipopolysaccharide also increases succinylation of several proteins.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lipopolysaccharide",
+            "taxon": null,
+            "entity_id": "entity_4173a2c0bf493ca39da8c1ed",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "several proteins",
+            "taxon": null,
+            "entity_id": "entity_20005285c810132e2b7c4bd5",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f2",
+        "doc_id": 5691302,
+        "finding_id": "f2",
+        "statement": "A total of 1,398,359 antidepressant prescriptions were issued, distributed as 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for other antidepressants.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 7,
+            "text": "A total of 1,398,359 antidepressant prescriptions were issued: 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for the group of other antidepressants.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "monoamine oxidase inhibitors",
+            "taxon": null,
+            "entity_id": "entity_50f7885ae0d9bbdefda5a131",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "selective serotonin reuptake inhibitors",
+            "taxon": null,
+            "entity_id": "entity_f0ad35bd06c19fabd67eede4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15984735:f9",
+        "doc_id": 15984735,
+        "finding_id": "f9",
+        "statement": "Only one included study investigated women with migraine with aura and myocardial infarction, reporting a twofold increased risk.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15984735,
+            "sentence_id": 15,
+            "text": "Only one study investigated the association between women who had migraine with aura and myocardial infarction and death due to cardiovascular disease, showing a twofold increased risk.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 3,
+            "text": "Selection criteria Case-control and cohort studies investigating the association between any migraine or specific migraine subtypes and cardiovascular disease.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "migraine with aura",
+            "taxon": null,
+            "entity_id": "entity_075f04fb10e5355c29a44be7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_09e98c0244ab399266c7a33e",
+            "type": "POPULATION"
+          },
+          {
+            "name": "myocardial infarction",
+            "taxon": null,
+            "entity_id": "entity_2691ef52ceb9e1bdd8faf5f6",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14566771:f4",
+        "doc_id": 14566771,
+        "finding_id": "f4",
+        "statement": "Stroke may mimic migraine.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 14566771,
+            "sentence_id": 2,
+            "text": "Stroke may mimic migraine but migraine syndromes may be symptomatic of underlying cerebrovascular disorders.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "stroke",
+            "taxon": null,
+            "entity_id": "entity_fc776ba8e45ffd6a1117fc5f",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14566771:f1",
+        "doc_id": 14566771,
+        "finding_id": "f1",
+        "statement": "Stroke may be coincidental with migraine.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 14566771,
+            "sentence_id": 1,
+            "text": "Stroke may be coincidental with migraine but migraine may confer an increased risk of stroke in women under 45 years of age and possibly in men who have migraine with aura.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "stroke",
+            "taxon": null,
+            "entity_id": "entity_fc776ba8e45ffd6a1117fc5f",
+            "type": "DISEASE"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f9",
+        "doc_id": 5691302,
+        "finding_id": "f9",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for fracture, 1.64 (interval 1.46 to 1.84), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "fracture",
+            "taxon": null,
+            "entity_id": "entity_7cda2c6073cb7fd3ed83a17c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14566771:f6",
+        "doc_id": 14566771,
+        "finding_id": "f6",
+        "statement": "True migraine-induced stroke is rare.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 14566771,
+            "sentence_id": 3,
+            "text": "True migraine-induced stroke is rare.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "migraine-induced stroke",
+            "taxon": null,
+            "entity_id": "entity_1eac4233dd8b1aed964ccdad",
+            "type": "DISEASE"
+          },
+          {
+            "name": "rare",
+            "taxon": null,
+            "entity_id": "entity_87ea749781b4f9b3cfe472c4",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15984735:f10",
+        "doc_id": 15984735,
+        "finding_id": "f10",
+        "statement": "Only one included study investigated women with migraine with aura and death due to cardiovascular disease, reporting a twofold increased risk.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15984735,
+            "sentence_id": 3,
+            "text": "Selection criteria Case-control and cohort studies investigating the association between any migraine or specific migraine subtypes and cardiovascular disease.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 15,
+            "text": "Only one study investigated the association between women who had migraine with aura and myocardial infarction and death due to cardiovascular disease, showing a twofold increased risk.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "death due to cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_e88e7fa49b6013733d94cbbf",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_09e98c0244ab399266c7a33e",
+            "type": "POPULATION"
+          },
+          {
+            "name": "migraine with aura",
+            "taxon": null,
+            "entity_id": "entity_075f04fb10e5355c29a44be7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43647194:f2",
+        "doc_id": 43647194,
+        "finding_id": "f2",
+        "statement": "The Finnish Migraine-Specific Questionnaire had a specificity of 0.96 for migraine (25 out of 26 cases) in validation stage 2.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 43647194,
+            "sentence_id": 6,
+            "text": "The sensitivity of the questionnaire for migraine was 0.99 (167 out of 168; validation stages 1 and 2 combined) and specificity was 0.96 (25 out of 26 cases; validation stage 2).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 1,
+            "text": "The Finnish Migraine-Specific Questionnaire has been validated in two stages.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 4,
+            "text": "In the second stage, responses to 100 questionnaires returned consecutively in a family study in progress were analysed, and respondents were contacted by telephone for interview and diagnosis of migraine.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 5,
+            "text": "Contact proved impossible in six cases.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Finnish Migraine-Specific Questionnaire",
+            "taxon": null,
+            "entity_id": "entity_b522415a2891b0c4e26b7fff",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f10",
+        "doc_id": 5691302,
+        "finding_id": "f10",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for epilepsy/seizures, 2.24 (interval 1.60 to 3.15), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "epilepsy/seizures",
+            "taxon": null,
+            "entity_id": "entity_3224c23b110d656a6c64e277",
+            "type": "DISEASE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f6",
+        "doc_id": 5691302,
+        "finding_id": "f6",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for all cause mortality, 1.66 (interval 1.56 to 1.77), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "all cause mortality",
+            "taxon": null,
+            "entity_id": "entity_2c8915f75237342a1c8b18db",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17930286:f2",
+        "doc_id": 17930286,
+        "finding_id": "f2",
+        "statement": "In the study sample, 116 participants had migraine.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 17930286,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 780 participants (mean age 69, 58.5% women) with detailed headache assessment.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17930286,
+            "sentence_id": 2,
+            "text": "SETTING Epidemiology of Vascular Ageing study, Nantes, France.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17930286,
+            "sentence_id": 6,
+            "text": "RESULTS 163 (20.9%) participants reported a history of severe headache and 116 had migraine, of whom 17 (14.7%) reported aura symptoms.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17930286,
+            "sentence_id": 1,
+            "text": "DESIGN Population based, cross sectional study.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "participants",
+            "taxon": null,
+            "entity_id": "entity_b2971defefa440b15d65feaf",
+            "type": "POPULATION"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43647194:f1",
+        "doc_id": 43647194,
+        "finding_id": "f1",
+        "statement": "The Finnish Migraine-Specific Questionnaire had a sensitivity of 0.99 for migraine (167 out of 168) across validation stages 1 and 2 combined.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 43647194,
+            "sentence_id": 2,
+            "text": "In the first, a clinical diagnosis of migraine was reached, using International Headache Society criteria, in 100 consecutive patients.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 5,
+            "text": "Contact proved impossible in six cases.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 3,
+            "text": "Migraine was then diagnosed independently on the basis of responses to the Finnish Migraine-Specific Questionnaire.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 4,
+            "text": "In the second stage, responses to 100 questionnaires returned consecutively in a family study in progress were analysed, and respondents were contacted by telephone for interview and diagnosis of migraine.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 1,
+            "text": "The Finnish Migraine-Specific Questionnaire has been validated in two stages.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43647194,
+            "sentence_id": 6,
+            "text": "The sensitivity of the questionnaire for migraine was 0.99 (167 out of 168; validation stages 1 and 2 combined) and specificity was 0.96 (25 out of 26 cases; validation stage 2).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Finnish Migraine-Specific Questionnaire",
+            "taxon": null,
+            "entity_id": "entity_b522415a2891b0c4e26b7fff",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "International Headache Society criteria",
+            "taxon": null,
+            "entity_id": "entity_a68f5f9d7019b5ab181844d4",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f7",
+        "doc_id": 5691302,
+        "finding_id": "f7",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for attempted suicide/self harm, 5.16 (interval 3.90 to 6.83), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "attempted suicide/self harm",
+            "taxon": null,
+            "entity_id": "entity_76633bb8e3b8a37f9535b7e9",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f8",
+        "doc_id": 5691302,
+        "finding_id": "f8",
+        "statement": "Other antidepressants were associated with the highest adjusted hazard ratio for stroke/transient ischaemic attack, 1.37 (interval 1.22 to 1.55), compared with when antidepressants were not being used.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 10,
+            "text": "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "stroke/transient ischaemic attack",
+            "taxon": null,
+            "entity_id": "entity_1be6afc6814cb6cadb3343b7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14566771:f5",
+        "doc_id": 14566771,
+        "finding_id": "f5",
+        "statement": "Migraine syndromes may be symptomatic of underlying cerebrovascular disorders.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 14566771,
+            "sentence_id": 2,
+            "text": "Stroke may mimic migraine but migraine syndromes may be symptomatic of underlying cerebrovascular disorders.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "migraine syndromes",
+            "taxon": null,
+            "entity_id": "entity_63f98ea81bfdc314cfa105f8",
+            "type": "DISEASE"
+          },
+          {
+            "name": "cerebrovascular disorders",
+            "taxon": null,
+            "entity_id": "entity_3333558f5f675e80825bbde7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39970500:f3",
+        "doc_id": 39970500,
+        "finding_id": "f3",
+        "statement": "New antidepressants were used in 11% of overdoses in the study's self-poisoning sample.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 39970500,
+            "sentence_id": 4,
+            "text": "RESULTS Benzodiazepines were the drugs most often used in self-poisoning (65% of overdoses), followed by new antidepressants (11%), tricyclic antidepressants (TCAs) (10%), and antipsychotics (8%).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 1,
+            "text": "MATERIALS AND METHODS During 1996-98, 563 suicide attempts were studied in a general hospital in Madrid (Spain).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "new antidepressants",
+            "taxon": null,
+            "entity_id": "entity_6b06a3570bfc71b4447b5e91",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "self-poisoning",
+            "taxon": null,
+            "entity_id": "entity_160595aef74af365a389a526",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f3",
+        "doc_id": 5691302,
+        "finding_id": "f3",
+        "statement": "Associations with adverse outcomes differed significantly between antidepressant classes for seven outcomes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 8,
+            "text": "The associations with the adverse outcomes differed significantly between the antidepressant classes for seven outcomes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "selective serotonin reuptake inhibitors",
+            "taxon": null,
+            "entity_id": "entity_f0ad35bd06c19fabd67eede4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "adverse outcomes",
+            "taxon": null,
+            "entity_id": "entity_76848576a293f6603765f69a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6083952:f12",
+        "doc_id": 6083952,
+        "finding_id": "f12",
+        "statement": "The authors conclude that fluoxetine, like other antidepressants, inhibits membrane steroid transporters.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6083952,
+            "sentence_id": 12,
+            "text": "Moreover, fluoxetine (10 micro M) induces approximately 30% inhibition of PGP activity in Caco-2 cells.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6083952,
+            "sentence_id": 14,
+            "text": "Our results show that fluoxetine, like other antidepressants, inhibits membrane steroid transporters.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6083952,
+            "sentence_id": 11,
+            "text": "We now find that fluoxetine (1-10 micro M) enhances GR-mediated gene transcription in the presence of dexamethasone and cortisol (+140-170%), but not of corticosterone, and increases the intracellular accumulation of (3)H-cortisol (+5-15%), but not of (3)H-corticosterone.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "fluoxetine",
+            "taxon": null,
+            "entity_id": "entity_bf9e34569cd302f4b0f976d2",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "membrane steroid transporters",
+            "taxon": null,
+            "entity_id": "entity_8a32cb0aefca9c51a515dfd3",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f11",
+        "doc_id": 5691302,
+        "finding_id": "f11",
+        "statement": "Tricyclic antidepressants did not have the highest hazard ratio for any of the assessed outcomes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 11,
+            "text": "Tricyclic antidepressants did not have the highest hazard ratio for any of the outcomes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 5,
+            "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "adverse outcomes",
+            "taxon": null,
+            "entity_id": "entity_76848576a293f6603765f69a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "selective serotonin reuptake inhibitors",
+            "taxon": null,
+            "entity_id": "entity_f0ad35bd06c19fabd67eede4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15984735:f3",
+        "doc_id": 15984735,
+        "finding_id": "f3",
+        "statement": "Results suggested greater ischaemic stroke risk among women with migraine than among men with migraine; the respective pooled relative risks were 2.08 and 1.37.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15984735,
+            "sentence_id": 8,
+            "text": "Pooled relative risks and 95% confidence intervals were calculated.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 12,
+            "text": "Furthermore, results suggested a greater risk among women (2.08, 1.13 to 3.84) compared with men (1.37, 0.89 to 2.11).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 10,
+            "text": "Nine studies investigated the association between any migraine and ischaemic stroke (pooled relative risk 1.73, 95% confidence interval 1.31 to 2.29).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 3,
+            "text": "Selection criteria Case-control and cohort studies investigating the association between any migraine or specific migraine subtypes and cardiovascular disease.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 17,
+            "text": "Our results also suggest a higher risk among women and risk was further magnified for people with migraine who were aged less than 45, smokers, and women who used oral contraceptives.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15984735,
+            "sentence_id": 1,
+            "text": "DESIGN Systematic review and meta-analysis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_110f2f4b4ca0c3a40a9ad32e",
+            "type": "POPULATION"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_09e98c0244ab399266c7a33e",
+            "type": "POPULATION"
+          },
+          {
+            "name": "ischaemic stroke",
+            "taxon": null,
+            "entity_id": "entity_b5d2049dd578b23d145141cc",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17930286:f3",
+        "doc_id": 17930286,
+        "finding_id": "f3",
+        "statement": "Of the 116 participants with migraine, 17 (14.7%) reported aura symptoms.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 17930286,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 780 participants (mean age 69, 58.5% women) with detailed headache assessment.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17930286,
+            "sentence_id": 2,
+            "text": "SETTING Epidemiology of Vascular Ageing study, Nantes, France.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17930286,
+            "sentence_id": 1,
+            "text": "DESIGN Population based, cross sectional study.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17930286,
+            "sentence_id": 6,
+            "text": "RESULTS 163 (20.9%) participants reported a history of severe headache and 116 had migraine, of whom 17 (14.7%) reported aura symptoms.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "participants",
+            "taxon": null,
+            "entity_id": "entity_b2971defefa440b15d65feaf",
+            "type": "POPULATION"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "aura symptoms",
+            "taxon": null,
+            "entity_id": "entity_607cab26a2ce58eb6975e616",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39970500:f4",
+        "doc_id": 39970500,
+        "finding_id": "f4",
+        "statement": "Tricyclic antidepressants (TCAs) were used in 10% of overdoses in the study's self-poisoning sample.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 39970500,
+            "sentence_id": 4,
+            "text": "RESULTS Benzodiazepines were the drugs most often used in self-poisoning (65% of overdoses), followed by new antidepressants (11%), tricyclic antidepressants (TCAs) (10%), and antipsychotics (8%).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 1,
+            "text": "MATERIALS AND METHODS During 1996-98, 563 suicide attempts were studied in a general hospital in Madrid (Spain).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "self-poisoning",
+            "taxon": null,
+            "entity_id": "entity_160595aef74af365a389a526",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f1",
+        "doc_id": 5691302,
+        "finding_id": "f1",
+        "statement": "During follow-up, 54,038 (89.0%) patients received at least one prescription for an antidepressant.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 6,
+            "text": "RESULTS 54,038 (89.0%) patients received at least one prescription for an antidepressant during follow-up.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43647194:f3",
+        "doc_id": 43647194,
+        "finding_id": "f3",
+        "statement": "For differentiation between migraine with and without aura, a Cohen's kappa of 0.804 was reported in relation to diagnoses reached from Finnish Migraine-Specific Questionnaire responses and clinically; the comparison wording is ambiguous.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 43647194,
+            "sentence_id": 7,
+            "text": "It also proved possible to differentiate between migraine with and without aura on the basis of responses to the Finnish Migraine-Specific Questionnaire: chance-corrected agreement (Cohen's kappa) was 0.804 in relation to diagnoses reached on the basis of responses to the Finnish Migraine-Specific Questionnaire and clinically was 0.858 in relation to diagnoses reached on the basis of responses to the Finnish Migraine-Specific Questionnaire combined with the results of the telephone interviews.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "migraine with and without aura",
+            "taxon": null,
+            "entity_id": "entity_a295fe6c538343a16d8144c0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Finnish Migraine-Specific Questionnaire",
+            "taxon": null,
+            "entity_id": "entity_b522415a2891b0c4e26b7fff",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "Cohen's kappa",
+            "taxon": null,
+            "entity_id": "entity_216a7b68588e907bbba06cfe",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24770122:f11",
+        "doc_id": 24770122,
+        "finding_id": "f11",
+        "statement": "The authors concluded that chronic daily headache was transformed migraine in most cases.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 24770122,
+            "sentence_id": 0,
+            "text": "To assess the clinical and personality characteristics of patients with chronic daily headache before and after treatment, 20 patients were examined and the Minnesota Multiphasic Personality Inventory (MMPI [Italian 356-item abbreviated version]) and the Strait and Trait Anxiety Index 1,2 (STAI) administered.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24770122,
+            "sentence_id": 8,
+            "text": "It is concluded that chronic daily headache was transformed migraine in most cases and was accompanied by anxiety levels in all patients and hysteric traits in some.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "chronic daily headache",
+            "taxon": null,
+            "entity_id": "entity_006fee0d4a813f3561811e8a",
+            "type": "DISEASE"
+          },
+          {
+            "name": "patients with chronic daily headache",
+            "taxon": null,
+            "entity_id": "entity_c303a2e5bb22dd27323b3852",
+            "type": "POPULATION"
+          },
+          {
+            "name": "transformed migraine",
+            "taxon": null,
+            "entity_id": "entity_4ccba1bcda927cc0ed75b4b6",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6083952:f3",
+        "doc_id": 6083952,
+        "finding_id": "f3",
+        "statement": "Antidepressants potentiate GR-mediated gene transcription by inhibiting the LMCAT cell membrane steroid transporter.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6083952,
+            "sentence_id": 2,
+            "text": "We have shown that antidepressants do so by inhibiting the LMCAT cell membrane steroid transporter (which is virtually identical to the multidrug resistance P-glycoprotein) and thus by increasing dexamethasone or cortisol intracellular concentrations.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6083952,
+            "sentence_id": 1,
+            "text": "Incubation of LMCAT fibroblast cells with antidepressants potentiates glucocorticoid receptor (GR)-mediated gene transcription in the presence of dexamethasone and cortisol, but not of corticosterone.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "LMCAT fibroblast cells",
+            "taxon": null,
+            "entity_id": "entity_1e2b76dc8144b075743448ff",
+            "type": "CELL"
+          },
+          {
+            "name": "LMCAT cell membrane steroid transporter",
+            "taxon": null,
+            "entity_id": "entity_33107a30029876b13972da3c",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14606752:f2",
+        "doc_id": 14606752,
+        "finding_id": "f2",
+        "statement": "Tricyclics significantly reduced the number of headache attacks from migraine compared with placebo.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 14606752,
+            "sentence_id": 3,
+            "text": "Studies reviewed Randomised trials of adults receiving tricyclics as only treatment for a minimum of four weeks.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 14606752,
+            "sentence_id": 1,
+            "text": "DESIGN Meta-analysis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 14606752,
+            "sentence_id": 6,
+            "text": "Tricyclics significantly reduced the number of days with tension-type headache and number of headache attacks from migraine than placebo (average standardised mean difference -1.29, 95% confidence interval -2.18 to -0.39 and -0.70, -0.93 to -0.48) but not compared with selective serotonin reuptake inhibitors (-0.80, -2.63 to 0.02 and -0.20, -0.60 to 0.19).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "placebo",
+            "taxon": null,
+            "entity_id": "entity_64db5bdba8a1274810d2d0c0",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "number of headache attacks from migraine",
+            "taxon": null,
+            "entity_id": "entity_0066291ff4f035146d659cfb",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f15",
+        "doc_id": 5691302,
+        "finding_id": "f15",
+        "statement": "The absolute risk of all cause mortality over 1 year was 8.12% for patients taking tricyclic antidepressants.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 13,
+            "text": "Absolute risks over 1 year for all cause mortality were 7.04% for patients while not taking antidepressants, 8.12% for those taking tricyclic antidepressants, 10.61% for selective serotonin reuptake inhibitors, and 11.43% for other antidepressants.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "all cause mortality",
+            "taxon": null,
+            "entity_id": "entity_2c8915f75237342a1c8b18db",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f17",
+        "doc_id": 5691302,
+        "finding_id": "f17",
+        "statement": "The absolute risk of all cause mortality over 1 year was 11.43% for patients taking other antidepressants.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 13,
+            "text": "Absolute risks over 1 year for all cause mortality were 7.04% for patients while not taking antidepressants, 8.12% for those taking tricyclic antidepressants, 10.61% for selective serotonin reuptake inhibitors, and 11.43% for other antidepressants.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "all cause mortality",
+            "taxon": null,
+            "entity_id": "entity_2c8915f75237342a1c8b18db",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "other antidepressants",
+            "taxon": null,
+            "entity_id": "entity_69713ed6b015dda25b6486ce",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5691302:f14",
+        "doc_id": 5691302,
+        "finding_id": "f14",
+        "statement": "The absolute risk of all cause mortality over 1 year was 7.04% for patients while not taking antidepressants.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 5691302,
+            "sentence_id": 1,
+            "text": "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 13,
+            "text": "Absolute risks over 1 year for all cause mortality were 7.04% for patients while not taking antidepressants, 8.12% for those taking tricyclic antidepressants, 10.61% for selective serotonin reuptake inhibitors, and 11.43% for other antidepressants.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 3,
+            "text": "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5691302,
+            "sentence_id": 2,
+            "text": "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "antidepressant treatment",
+            "taxon": null,
+            "entity_id": "entity_13d5923836104de505bd10e4",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_1ae1462bf191cd7f760ea080",
+            "type": "POPULATION"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "all cause mortality",
+            "taxon": null,
+            "entity_id": "entity_2c8915f75237342a1c8b18db",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6083952:f2",
+        "doc_id": 6083952,
+        "finding_id": "f2",
+        "statement": "Incubation of LMCAT fibroblast cells with antidepressants does not potentiate GR-mediated gene transcription in the presence of corticosterone.",
+        "direction": "INCREASE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6083952,
+            "sentence_id": 1,
+            "text": "Incubation of LMCAT fibroblast cells with antidepressants potentiates glucocorticoid receptor (GR)-mediated gene transcription in the presence of dexamethasone and cortisol, but not of corticosterone.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "corticosterone",
+            "taxon": null,
+            "entity_id": "entity_6a432439a8364035f879c970",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "LMCAT fibroblast cells",
+            "taxon": null,
+            "entity_id": "entity_1e2b76dc8144b075743448ff",
+            "type": "CELL"
+          },
+          {
+            "name": "GR-mediated gene transcription",
+            "taxon": null,
+            "entity_id": "entity_388b9da2a6edf69dc8137431",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6083952:f1",
+        "doc_id": 6083952,
+        "finding_id": "f1",
+        "statement": "Incubation of LMCAT fibroblast cells with antidepressants potentiates GR-mediated gene transcription in the presence of dexamethasone and cortisol.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6083952,
+            "sentence_id": 1,
+            "text": "Incubation of LMCAT fibroblast cells with antidepressants potentiates glucocorticoid receptor (GR)-mediated gene transcription in the presence of dexamethasone and cortisol, but not of corticosterone.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fd0bfb0b7d8cf7f8e0fd3b90",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "LMCAT fibroblast cells",
+            "taxon": null,
+            "entity_id": "entity_1e2b76dc8144b075743448ff",
+            "type": "CELL"
+          },
+          {
+            "name": "GR-mediated gene transcription",
+            "taxon": null,
+            "entity_id": "entity_388b9da2a6edf69dc8137431",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "dexamethasone",
+            "taxon": null,
+            "entity_id": "entity_3cfd6f933b5bbaf4f9723e88",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cortisol",
+            "taxon": null,
+            "entity_id": "entity_f7decc029b18c8a8bcb1c525",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43647194:f4",
+        "doc_id": 43647194,
+        "finding_id": "f4",
+        "statement": "For differentiation between migraine with and without aura, Cohen's kappa was 0.858 in relation to diagnoses based on Finnish Migraine-Specific Questionnaire responses combined with telephone interview results; the other side of the agreement comparison is not unambiguously specified.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 43647194,
+            "sentence_id": 7,
+            "text": "It also proved possible to differentiate between migraine with and without aura on the basis of responses to the Finnish Migraine-Specific Questionnaire: chance-corrected agreement (Cohen's kappa) was 0.804 in relation to diagnoses reached on the basis of responses to the Finnish Migraine-Specific Questionnaire and clinically was 0.858 in relation to diagnoses reached on the basis of responses to the Finnish Migraine-Specific Questionnaire combined with the results of the telephone interviews.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Finnish Migraine-Specific Questionnaire",
+            "taxon": null,
+            "entity_id": "entity_b522415a2891b0c4e26b7fff",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "migraine with and without aura",
+            "taxon": null,
+            "entity_id": "entity_a295fe6c538343a16d8144c0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Cohen's kappa",
+            "taxon": null,
+            "entity_id": "entity_216a7b68588e907bbba06cfe",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "telephone interviews",
+            "taxon": null,
+            "entity_id": "entity_f8b0dd88045844fd4f46ce4a",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24770122:f6",
+        "doc_id": 24770122,
+        "finding_id": "f6",
+        "statement": "Some migraine features were present in almost all patients with chronic daily headache.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 24770122,
+            "sentence_id": 0,
+            "text": "To assess the clinical and personality characteristics of patients with chronic daily headache before and after treatment, 20 patients were examined and the Minnesota Multiphasic Personality Inventory (MMPI [Italian 356-item abbreviated version]) and the Strait and Trait Anxiety Index 1,2 (STAI) administered.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24770122,
+            "sentence_id": 4,
+            "text": "Several psychosomatic symptoms and some migraine features were present in almost all patients.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "chronic daily headache",
+            "taxon": null,
+            "entity_id": "entity_006fee0d4a813f3561811e8a",
+            "type": "DISEASE"
+          },
+          {
+            "name": "migraine features",
+            "taxon": null,
+            "entity_id": "entity_5742f63a62642c92acb8d90e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "patients with chronic daily headache",
+            "taxon": null,
+            "entity_id": "entity_c303a2e5bb22dd27323b3852",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14606752:f7",
+        "doc_id": 14606752,
+        "finding_id": "f7",
+        "statement": "Tricyclics were more likely than placebo to reduce migraine headache intensity by at least 50%.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 14606752,
+            "sentence_id": 1,
+            "text": "DESIGN Meta-analysis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 14606752,
+            "sentence_id": 3,
+            "text": "Studies reviewed Randomised trials of adults receiving tricyclics as only treatment for a minimum of four weeks.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 14606752,
+            "sentence_id": 8,
+            "text": "Tricyclics were also more likely to reduce the intensity of headaches by at least 50% than either placebo (tension-type: relative risk 1.41, 95% confidence interval 1.02 to 1.89; migraine: 1.80, 1.24 to 2.62) or selective serotonin reuptake inhibitors (1.73, 1.34 to 2.22 and 1.72, 1.15 to 2.55).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tricyclic antidepressants",
+            "taxon": null,
+            "entity_id": "entity_fcc600e776f97e50b38c5ef9",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "migraine",
+            "taxon": null,
+            "entity_id": "entity_8ac55f596391afddd8ab94c7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "intensity of headaches",
+            "taxon": null,
+            "entity_id": "entity_333b72381a3bc2f2cf115702",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "placebo",
+            "taxon": null,
+            "entity_id": "entity_64db5bdba8a1274810d2d0c0",
+            "type": "MATERIAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:39970500:f9",
+        "doc_id": 39970500,
+        "finding_id": "f9",
+        "statement": "The study suggests that psychiatric medications, particularly benzodiazepines, new antidepressants and antipsychotics, are relatively safe when used for self-poisoning.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 39970500,
+            "sentence_id": 7,
+            "text": "However, all patients who overdosed on psychiatric medications recovered well and were discharged without any sequelae.   ",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 1,
+            "text": "MATERIALS AND METHODS During 1996-98, 563 suicide attempts were studied in a general hospital in Madrid (Spain).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 39970500,
+            "sentence_id": 8,
+            "text": "DISCUSSION This study suggests that psychiatric medications, particularly benzodiazepines, new antidepressants and antipsychotics, are relatively safe when they are used for self-poisoning.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "antipsychotics",
+            "taxon": null,
+            "entity_id": "entity_4538725ed0966f0f7a46a419",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "psychiatric medications",
+            "taxon": null,
+            "entity_id": "entity_7b35227b132fb0127bf2e0b7",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Benzodiazepines",
+            "taxon": null,
+            "entity_id": "entity_38e6b5f95ca048951e54b5e5",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "self-poisoning",
+            "taxon": null,
+            "entity_id": "entity_160595aef74af365a389a526",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "new antidepressants",
+            "taxon": null,
+            "entity_id": "entity_6b06a3570bfc71b4447b5e91",
+            "type": "CHEMICAL"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:14",
+        "sentence_id": 14,
+        "text": "CONCLUSIONS Selective serotonin reuptake inhibitors and drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.057072162628174
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14606752:0",
+        "sentence_id": 0,
+        "text": "OBJECTIVE To evaluate the efficacy and relative adverse effects of tricyclic antidepressants in the treatment of migraine, tension-type, and mixed headaches.   \n",
+        "doc_id": 14606752,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.4460039138793945
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14606752:10",
+        "sentence_id": 10,
+        "text": "CONCLUSIONS Tricyclic antidepressants are effective in preventing migraine and tension-type headaches and are more effective than selective serotonin reuptake inhibitors, although with greater adverse effects.",
+        "doc_id": 14606752,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.589133262634277
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:0",
+        "sentence_id": 0,
+        "text": "OBJECTIVES To investigate the association between antidepressant treatment and risk of several potential adverse outcomes in older people with depression and to examine risks by class of antidepressant, duration of use, and dose.   \n",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.583644866943359
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14566771:1",
+        "sentence_id": 1,
+        "text": "Stroke may be coincidental with migraine but migraine may confer an increased risk of stroke in women under 45 years of age and possibly in men who have migraine with aura.",
+        "doc_id": 14566771,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.523477077484131
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24770122:4",
+        "sentence_id": 4,
+        "text": "Several psychosomatic symptoms and some migraine features were present in almost all patients.",
+        "doc_id": 24770122,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.400842189788818
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:16",
+        "sentence_id": 16,
+        "text": "CONCLUSION Migraine is associated with a twofold increased risk of ischaemic stroke, which is only apparent among people who have migraine with aura.",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.293941497802734
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17930286:6",
+        "sentence_id": 6,
+        "text": "RESULTS 163 (20.9%) participants reported a history of severe headache and 116 had migraine, of whom 17 (14.7%) reported aura symptoms.",
+        "doc_id": 17930286,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.6317901611328125
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:5",
+        "sentence_id": 5,
+        "text": "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.5668206214904785
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43647194:3",
+        "sentence_id": 3,
+        "text": "Migraine was then diagnosed independently on the basis of responses to the Finnish Migraine-Specific Questionnaire.",
+        "doc_id": 43647194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.550056457519531
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43647194:9",
+        "sentence_id": 9,
+        "text": "Therefore, use of the Finnish Migraine-Specific Questionnaire in research into migraine genetics is justified.",
+        "doc_id": 43647194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.466526508331299
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14566771:2",
+        "sentence_id": 2,
+        "text": "Stroke may mimic migraine but migraine syndromes may be symptomatic of underlying cerebrovascular disorders.",
+        "doc_id": 14566771,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.386007785797119
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:7",
+        "sentence_id": 7,
+        "text": "A total of 1,398,359 antidepressant prescriptions were issued: 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for the group of other antidepressants.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.363415718078613
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:13",
+        "sentence_id": 13,
+        "text": "Absolute risks over 1 year for all cause mortality were 7.04% for patients while not taking antidepressants, 8.12% for those taking tricyclic antidepressants, 10.61% for selective serotonin reuptake inhibitors, and 11.43% for other antidepressants.   \n",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.315364837646484
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43647194:0",
+        "sentence_id": 0,
+        "text": "The availability of valid migraine-specific questionnaires is important when large numbers of migraine patients have to be analysed.",
+        "doc_id": 43647194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.233376502990723
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14566771:0",
+        "sentence_id": 0,
+        "text": "The relationship of migraine and stroke is complex.",
+        "doc_id": 14566771,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.17520809173584
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4423401:6",
+        "sentence_id": 6,
+        "text": "Lipopolysaccharide also increases succinylation of several proteins.",
+        "doc_id": 4423401,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.169142246246338
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14566771:3",
+        "sentence_id": 3,
+        "text": "True migraine-induced stroke is rare.",
+        "doc_id": 14566771,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.036664009094238
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:3",
+        "sentence_id": 3,
+        "text": "Selection criteria Case-control and cohort studies investigating the association between any migraine or specific migraine subtypes and cardiovascular disease.",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.023360252380371
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39970500:4",
+        "sentence_id": 4,
+        "text": "RESULTS Benzodiazepines were the drugs most often used in self-poisoning (65% of overdoses), followed by new antidepressants (11%), tricyclic antidepressants (TCAs) (10%), and antipsychotics (8%).",
+        "doc_id": 39970500,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.990185499191284
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:15",
+        "sentence_id": 15,
+        "text": "Only one study investigated the association between women who had migraine with aura and myocardial infarction and death due to cardiovascular disease, showing a twofold increased risk.   \n",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.856955051422119
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43647194:7",
+        "sentence_id": 7,
+        "text": "It also proved possible to differentiate between migraine with and without aura on the basis of responses to the Finnish Migraine-Specific Questionnaire: chance-corrected agreement (Cohen's kappa) was 0.804 in relation to diagnoses reached on the basis of responses to the Finnish Migraine-Specific Questionnaire and clinically was 0.858 in relation to diagnoses reached on the basis of responses to the Finnish Migraine-Specific Questionnaire combined with the results of the telephone interviews.",
+        "doc_id": 43647194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.8271877765655518
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:11",
+        "sentence_id": 11,
+        "text": "Tricyclic antidepressants did not have the highest hazard ratio for any of the outcomes.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.8264997005462646
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6083952:2",
+        "sentence_id": 2,
+        "text": "We have shown that antidepressants do so by inhibiting the LMCAT cell membrane steroid transporter (which is virtually identical to the multidrug resistance P-glycoprotein) and thus by increasing dexamethasone or cortisol intracellular concentrations.",
+        "doc_id": 6083952,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.7281980514526367
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:8",
+        "sentence_id": 8,
+        "text": "The associations with the adverse outcomes differed significantly between the antidepressant classes for seven outcomes.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.717595100402832
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:14",
+        "sentence_id": 14,
+        "text": "Eight studies investigated the association between migraine and myocardial infarction (1.12, 0.95 to 1.32) and five between migraine and death due to cardiovascular disease (1.03, 0.79 to 1.34).",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.716102123260498
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:12",
+        "sentence_id": 12,
+        "text": "Significantly different associations also existed between the individual drugs for the same seven outcomes; trazodone (tricyclic antidepressant), mirtazapine, and venlafaxine (both in the group of other antidepressants) were associated with the highest rates for some of these outcomes.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.7070813179016113
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17930286:14",
+        "sentence_id": 14,
+        "text": "Migraine with aura was the only headache type associated with brain infarcts.",
+        "doc_id": 17930286,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.6712048053741455
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6083952:14",
+        "sentence_id": 14,
+        "text": "Our results show that fluoxetine, like other antidepressants, inhibits membrane steroid transporters.",
+        "doc_id": 6083952,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.614718198776245
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:6",
+        "sentence_id": 6,
+        "text": "Studies were grouped according to a priori categories on migraine and cardiovascular disease.   \n",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.56365966796875
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43647194:1",
+        "sentence_id": 1,
+        "text": "The Finnish Migraine-Specific Questionnaire has been validated in two stages.",
+        "doc_id": 43647194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.56365966796875
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:6",
+        "sentence_id": 6,
+        "text": "RESULTS 54,038 (89.0%) patients received at least one prescription for an antidepressant during follow-up.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.5173821449279785
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17930286:7",
+        "sentence_id": 7,
+        "text": "An association was found between any history of severe headache and increasing volume of white matter hyperintensities.",
+        "doc_id": 17930286,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.4955482482910156
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17930286:13",
+        "sentence_id": 13,
+        "text": "CONCLUSIONS In this population based study, any history of severe headache was associated with an increased volume of white matter hyperintensities.",
+        "doc_id": 17930286,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.316913366317749
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:19",
+        "sentence_id": 19,
+        "text": "Too few studies are available to reliably evaluate the impact of modifying factors, such as migraine aura, on these associations.",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.27577543258667
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6083952:3",
+        "sentence_id": 3,
+        "text": "However, previous experiments with the antidepressant fluoxetine in the presence of dexamethasone have produced negative results (Pariante et al. (2001).",
+        "doc_id": 6083952,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.254474639892578
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:11",
+        "sentence_id": 11,
+        "text": "Additional analyses indicated a significantly higher risk among people who had migraine with aura (2.16, 1.53 to 3.03) compared with people who had migraine without aura (1.23, 0.90 to 1.69; meta-regression for aura status P=0.02).",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.2237210273742676
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43647194:2",
+        "sentence_id": 2,
+        "text": "In the first, a clinical diagnosis of migraine was reached, using International Headache Society criteria, in 100 consecutive patients.",
+        "doc_id": 43647194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.189878463745117
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:39970500:8",
+        "sentence_id": 8,
+        "text": "DISCUSSION This study suggests that psychiatric medications, particularly benzodiazepines, new antidepressants and antipsychotics, are relatively safe when they are used for self-poisoning.",
+        "doc_id": 39970500,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.1753602027893066
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6083952:1",
+        "sentence_id": 1,
+        "text": "Incubation of LMCAT fibroblast cells with antidepressants potentiates glucocorticoid receptor (GR)-mediated gene transcription in the presence of dexamethasone and cortisol, but not of corticosterone.",
+        "doc_id": 6083952,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.1753602027893066
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:18",
+        "sentence_id": 18,
+        "text": "We did not find an overall association between any migraine and myocardial infarction or death due to cardiovascular disease.",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.1083719730377197
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5691302:17",
+        "sentence_id": 17,
+        "text": "Further research is needed to confirm these findings, but the risks and benefits of different antidepressants should be carefully evaluated when these drugs are prescribed to older people.",
+        "doc_id": 5691302,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.100001096725464
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15984735:0",
+        "sentence_id": 0,
+        "text": "OBJECTIVE To evaluate the association between migraine and cardiovascular disease, including stroke, myocardial infarction, and death due to cardiovascular disease.   \n",
+        "doc_id": 15984735,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.0309267044067383
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

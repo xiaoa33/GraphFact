@@ -1,0 +1,1877 @@
+{
+  "claim": "aPKCz causes tumour enhancement by affecting glutamine metabolism.",
+  "papers": [
+    {
+      "doc_id": 25513319,
+      "title": "Coactivator SRC-2-dependent metabolic reprogramming mediates prostate cancer survival and metastasis.",
+      "rank": 1
+    },
+    {
+      "doc_id": 3831884,
+      "title": "Glutamine supports pancreatic cancer growth through a Kras-regulated metabolic pathway",
+      "rank": 2
+    },
+    {
+      "doc_id": 4138659,
+      "title": "Macropinocytosis of protein is an amino acid supply route in Ras-transformed cells",
+      "rank": 3
+    },
+    {
+      "doc_id": 4423401,
+      "title": "Succinate is an inflammatory signal that induces IL-1β through HIF-1α",
+      "rank": 4
+    },
+    {
+      "doc_id": 1344498,
+      "title": "Glutaminolysis activates Rag-mTORC1 signaling.",
+      "rank": 5
+    },
+    {
+      "doc_id": 17755060,
+      "title": "Control of Nutrient Stress-Induced Metabolic Reprogramming by PKCζ in Tumorigenesis",
+      "rank": 6
+    },
+    {
+      "doc_id": 14782049,
+      "title": "In vivo effect of chronic hypoxia on the neurochemical profile of the developing rat hippocampus.",
+      "rank": 7
+    },
+    {
+      "doc_id": 22914228,
+      "title": "Proteomic analysis reveals Warburg effect and anomalous metabolism of glutamine in pancreatic cancer cells.",
+      "rank": 8
+    },
+    {
+      "doc_id": 5256564,
+      "title": "Pharmacological Blockade of ASCT2-dependent Glutamine Transport Leads To Anti-tumor Efficacy in Preclinical Models",
+      "rank": 9
+    },
+    {
+      "doc_id": 28334217,
+      "title": "Targeted inhibition of tumor-specific glutaminase diminishes cell-autonomous tumorigenesis.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "25513319:2": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:2",
+      "doc_id": 25513319,
+      "sentence_id": 2,
+      "text": "Here, we determined that upregulation of the oncogenic transcriptional coregulator steroid receptor coactivator 2 (SRC-2), also known as NCOA2, drives glutamine-dependent de novo lipogenesis, which supports tumor cell survival and eventual metastasis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25513319:3": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:3",
+      "doc_id": 25513319,
+      "sentence_id": 3,
+      "text": "SRC-2 was highly elevated in a variety of tumors, especially in prostate cancer, in which SRC-2 was amplified and overexpressed in 37% of the metastatic tumors evaluated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25513319:4": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:4",
+      "doc_id": 25513319,
+      "sentence_id": 4,
+      "text": "In prostate cancer cells, SRC-2 stimulated reductive carboxylation of α-ketoglutarate to generate citrate via retrograde TCA cycling, promoting lipogenesis and reprogramming of glutamine metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "25513319/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25513319:5": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:5",
+      "doc_id": 25513319,
+      "sentence_id": 5,
+      "text": "Glutamine-mediated nutrient signaling activated SRC-2 via mTORC1-dependent phosphorylation, which then triggered downstream transcriptional responses by coactivating SREBP-1, which subsequently enhanced lipogenic enzyme expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25513319:6": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:6",
+      "doc_id": 25513319,
+      "sentence_id": 6,
+      "text": "Metabolic profiling of human prostate tumors identified a massive increase in the SRC-2-driven metabolic signature in metastatic tumors compared with that seen in localized tumors, further implicating SRC-2 as a prominent metabolic coordinator of cancer metastasis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:0": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:0",
+      "doc_id": 3831884,
+      "sentence_id": 0,
+      "text": "Cancer cells have metabolic dependencies that distinguish them from their normal counterparts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:1": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:1",
+      "doc_id": 3831884,
+      "sentence_id": 1,
+      "text": "Among these dependencies is an increased use of the amino acid glutamine to fuel anabolic processes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:2": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:2",
+      "doc_id": 3831884,
+      "sentence_id": 2,
+      "text": "Indeed, the spectrum of glutamine-dependent tumours and the mechanisms whereby glutamine supports cancer metabolism remain areas of active investigation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:3": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:3",
+      "doc_id": 3831884,
+      "sentence_id": 3,
+      "text": "Here we report the identification of a non-canonical pathway of glutamine use in human pancreatic ductal adenocarcinoma (PDAC) cells that is required for tumour growth.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3831884/f13": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:4": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:4",
+      "doc_id": 3831884,
+      "sentence_id": 4,
+      "text": "Whereas most cells use glutamate dehydrogenase (GLUD1) to convert glutamine-derived glutamate into α-ketoglutarate in the mitochondria to fuel the tricarboxylic acid cycle, PDAC relies on a distinct pathway in which glutamine-derived aspartate is transported into the cytoplasm where it can be converted into oxaloacetate by aspartate transaminase (GOT1).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3831884/f13": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4138659:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4138659:1",
+      "doc_id": 4138659,
+      "sentence_id": 1,
+      "text": "Oncogenic Ras proteins have been shown to stimulate macropinocytosis but the functional contribution of this uptake mechanism to the transformed phenotype remains unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4138659:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4138659:2",
+      "doc_id": 4138659,
+      "sentence_id": 2,
+      "text": "Here we show that Ras-transformed cells use macropinocytosis to transport extracellular protein into the cell.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4138659/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4138659:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4138659:3",
+      "doc_id": 4138659,
+      "sentence_id": 3,
+      "text": "The internalized protein undergoes proteolytic degradation, yielding amino acids including glutamine that can enter central carbon metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4138659/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4138659:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4138659:4",
+      "doc_id": 4138659,
+      "sentence_id": 4,
+      "text": "Accordingly, the dependence of Ras-transformed cells on free extracellular glutamine for growth can be suppressed by the macropinocytic uptake of protein.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4138659:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4138659:5",
+      "doc_id": 4138659,
+      "sentence_id": 5,
+      "text": "Consistent with macropinocytosis representing an important route of nutrient uptake in tumours, its pharmacological inhibition compromises the growth of Ras-transformed pancreatic tumour xenografts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4423401:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4423401:2",
+      "doc_id": 4423401,
+      "sentence_id": 2,
+      "text": "A comprehensive metabolic map of lipopolysaccharide-activated macrophages shows upregulation of glycolytic and downregulation of mitochondrial genes, which correlates directly with the expression profiles of altered metabolites.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4423401:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4423401:3",
+      "doc_id": 4423401,
+      "sentence_id": 3,
+      "text": "Lipopolysaccharide strongly increases the levels of the tricarboxylic-acid cycle intermediate succinate.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4423401:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4423401:4",
+      "doc_id": 4423401,
+      "sentence_id": 4,
+      "text": "Glutamine-dependent anerplerosis is the principal source of succinate, although the ‘GABA (γ-aminobutyric acid) shunt’ pathway also has a role.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4423401/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4423401:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4423401:5",
+      "doc_id": 4423401,
+      "sentence_id": 5,
+      "text": "Lipopolysaccharide-induced succinate stabilizes hypoxia-inducible factor-1α, an effect that is inhibited by 2-deoxyglucose, with interleukin-1β as an important target.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4423401:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4423401:6",
+      "doc_id": 4423401,
+      "sentence_id": 6,
+      "text": "Lipopolysaccharide also increases succinylation of several proteins.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:1": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:1",
+      "doc_id": 1344498,
+      "sentence_id": 1,
+      "text": "Glutamine is a particularly important amino acid in cell growth control and metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:2": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:2",
+      "doc_id": 1344498,
+      "sentence_id": 2,
+      "text": "However, the role of glutamine in TORC1 activation remains poorly defined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:3": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:3",
+      "doc_id": 1344498,
+      "sentence_id": 3,
+      "text": "Glutamine is metabolized through glutaminolysis to produce α-ketoglutarate.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1344498/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:4": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:4",
+      "doc_id": 1344498,
+      "sentence_id": 4,
+      "text": "We demonstrate that glutamine in combination with leucine activates mammalian TORC1 (mTORC1) by enhancing glutaminolysis and α-ketoglutarate production.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:5": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:5",
+      "doc_id": 1344498,
+      "sentence_id": 5,
+      "text": "Inhibition of glutaminolysis prevented GTP loading of RagB and lysosomal translocation and subsequent activation of mTORC1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17755060:0": {
+      "node_id": "scifact_v1_2dad77882e:S:17755060:0",
+      "doc_id": 17755060,
+      "sentence_id": 0,
+      "text": "Tumor cells have high-energetic and anabolic needs and are known to adapt their metabolism to be able to survive and keep proliferating under conditions of nutrient stress.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17755060:1": {
+      "node_id": "scifact_v1_2dad77882e:S:17755060:1",
+      "doc_id": 17755060,
+      "sentence_id": 1,
+      "text": "We show that PKCζ deficiency promotes the plasticity necessary for cancer cells to reprogram their metabolism to utilize glutamine through the serine biosynthetic pathway in the absence of glucose.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17755060/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17755060:2": {
+      "node_id": "scifact_v1_2dad77882e:S:17755060:2",
+      "doc_id": 17755060,
+      "sentence_id": 2,
+      "text": "PKCζ represses the expression of two key enzymes of the pathway, PHGDH and PSAT1, and phosphorylates PHGDH at key residues to inhibit its enzymatic activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17755060:3": {
+      "node_id": "scifact_v1_2dad77882e:S:17755060:3",
+      "doc_id": 17755060,
+      "sentence_id": 3,
+      "text": "Interestingly, the loss of PKCζ in mice results in enhanced intestinal tumorigenesis and increased levels of these two metabolic enzymes, whereas patients with low levels of PKCζ have a poor prognosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:3",
+      "doc_id": 14782049,
+      "sentence_id": 3,
+      "text": "Fifteen metabolites were quantified from a volume of 9-11 microl centered on the left hippocampus on P14, P21, and P28 and were compared with normoxic controls (n = 14).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14782049/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:4",
+      "doc_id": 14782049,
+      "sentence_id": 4,
+      "text": "The developmental trajectory of neurochemicals in chronic hypoxia was similar to that seen in normoxia.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:5",
+      "doc_id": 14782049,
+      "sentence_id": 5,
+      "text": "However, chronic hypoxia had an effect on the concentrations of the following neurochemicals: aspartate, creatine, phosphocreatine, GABA, glutamate, glutamine, glutathione, myoinositol, N-acetylaspartate (NAA), phosphorylethanolamine, and phosphocreatine/creatine (PCr/Cr) and glutamate/glutamine (Glu/Gln) ratios (P < 0.001 each, except glutamate, P = 0.04).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14782049/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:6",
+      "doc_id": 14782049,
+      "sentence_id": 6,
+      "text": "The increased PCr/Cr ratio is consistent with decreased brain energy consumption.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:7",
+      "doc_id": 14782049,
+      "sentence_id": 7,
+      "text": "Given the well-established link between excitatory neurotransmission and brain energy metabolism, we postulate that elevated glutamate, Glu/Gln ratio, and GABA indicate suppressed excitatory neurotransmission in an energy-limited environment.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22914228:1": {
+      "node_id": "scifact_v1_2dad77882e:S:22914228:1",
+      "doc_id": 22914228,
+      "sentence_id": 1,
+      "text": "On the basis of the spectra count label-free quantification approach, we identified a large number of differentially expressed metabolic enzymes and proteins involved in cytoskeleton, cell adhesion, transport, transcription, translation, and cell proliferation as well.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22914228:2": {
+      "node_id": "scifact_v1_2dad77882e:S:22914228:2",
+      "doc_id": 22914228,
+      "sentence_id": 2,
+      "text": "The data demonstrated that metabolic pathways were altered in PANC-1, consistent with the Warburg effect.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22914228:3": {
+      "node_id": "scifact_v1_2dad77882e:S:22914228:3",
+      "doc_id": 22914228,
+      "sentence_id": 3,
+      "text": "In addition, the comparative MS analysis unveiled anomalous metabolism of glutamine, suggesting that glutamine was largely consumed as a nitrogen donor in nucleotide and amino acid biosynthesis in PANC-1.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22914228/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22914228:4": {
+      "node_id": "scifact_v1_2dad77882e:S:22914228:4",
+      "doc_id": 22914228,
+      "sentence_id": 4,
+      "text": "Our analysis provides a potentially comprehensive picture of metabolism in PANC-1, which may serve as the basis of new diagnostics and treatment of PDAC.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5256564:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5256564:0",
+      "doc_id": 5256564,
+      "sentence_id": 0,
+      "text": "The unique metabolic demands of cancer cells underscore potentially fruitful opportunities for drug discovery in the era of precision medicine.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5256564:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5256564:1",
+      "doc_id": 5256564,
+      "sentence_id": 1,
+      "text": "However, therapeutic targeting of cancer metabolism has led to surprisingly few new drugs to date.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5256564:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5256564:2",
+      "doc_id": 5256564,
+      "sentence_id": 2,
+      "text": "The neutral amino acid glutamine serves as a key intermediate in numerous metabolic processes leveraged by cancer cells, including biosynthesis, cell signaling, and oxidative protection.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5256564/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5256564:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5256564:3",
+      "doc_id": 5256564,
+      "sentence_id": 3,
+      "text": "Herein we report the preclinical development of V-9302, a competitive small molecule antagonist of transmembrane glutamine flux that selectively and potently targets the amino acid transporter ASCT2.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5256564:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5256564:4",
+      "doc_id": 5256564,
+      "sentence_id": 4,
+      "text": "Pharmacological blockade of ASCT2 with V-9302 resulted in attenuated cancer cell growth and proliferation, increased cell death, and increased oxidative stress, which collectively contributed to antitumor responses in vitro and in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:0": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:0",
+      "doc_id": 28334217,
+      "sentence_id": 0,
+      "text": "Glutaminase (GLS), which converts glutamine to glutamate, plays a key role in cancer cell metabolism, growth, and proliferation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:1": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:1",
+      "doc_id": 28334217,
+      "sentence_id": 1,
+      "text": "GLS is being explored as a cancer therapeutic target, but whether GLS inhibitors affect cancer cell-autonomous growth or the host microenvironment or have off-target effects is unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:2": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:2",
+      "doc_id": 28334217,
+      "sentence_id": 2,
+      "text": "Here, we report that loss of one copy of Gls blunted tumor progression in an immune-competent MYC-mediated mouse model of hepatocellular carcinoma.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25513319:7": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:7",
+      "doc_id": 25513319,
+      "sentence_id": 7,
+      "text": "Moreover, SRC-2 inhibition in murine models severely attenuated the survival, growth, and metastasis of prostate cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:5": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:5",
+      "doc_id": 3831884,
+      "sentence_id": 5,
+      "text": "Subsequently, this oxaloacetate is converted into malate and then pyruvate, ostensibly increasing the NADPH/NADP(+) ratio which can potentially maintain the cellular redox state.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3831884/f13": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:6": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:6",
+      "doc_id": 3831884,
+      "sentence_id": 6,
+      "text": "Importantly, PDAC cells are strongly dependent on this series of reactions, as glutamine deprivation or genetic inhibition of any enzyme in this pathway leads to an increase in reactive oxygen species and a reduction in reduced glutathione.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:7": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:7",
+      "doc_id": 3831884,
+      "sentence_id": 7,
+      "text": "Moreover, knockdown of any component enzyme in this series of reactions also results in a pronounced suppression of PDAC growth in vitro and in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:8": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:8",
+      "doc_id": 3831884,
+      "sentence_id": 8,
+      "text": "Furthermore, we establish that the reprogramming of glutamine metabolism is mediated by oncogenic KRAS, the signature genetic alteration in PDAC, through the transcriptional upregulation and repression of key metabolic enzymes in this pathway.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "3831884/f13": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "3831884:9": {
+      "node_id": "scifact_v1_2dad77882e:S:3831884:9",
+      "doc_id": 3831884,
+      "sentence_id": 9,
+      "text": "The essentiality of this pathway in PDAC and the fact that it is dispensable in normal cells may provide novel therapeutic approaches to treat these refractory tumours.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:6": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:6",
+      "doc_id": 1344498,
+      "sentence_id": 6,
+      "text": "Constitutively active Rag heterodimer activated mTORC1 in the absence of glutaminolysis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:0": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:0",
+      "doc_id": 1344498,
+      "sentence_id": 0,
+      "text": "Amino acids control cell growth via activation of the highly conserved kinase TORC1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:8": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:8",
+      "doc_id": 1344498,
+      "sentence_id": 8,
+      "text": "Finally, cell growth and autophagy, two processes controlled by mTORC1, were regulated by glutaminolysis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:9": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:9",
+      "doc_id": 1344498,
+      "sentence_id": 9,
+      "text": "Thus, mTORC1 senses and is activated by glutamine and leucine via glutaminolysis and α-ketoglutarate production upstream of Rag.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:10": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:10",
+      "doc_id": 1344498,
+      "sentence_id": 10,
+      "text": "This may provide an explanation for glutamine addiction in cancer cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4138659:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4138659:6",
+      "doc_id": 4138659,
+      "sentence_id": 6,
+      "text": "These results identify macropinocytosis as a mechanism by which cancer cells support their unique metabolic needs and point to the possible exploitation of this process in the design of anticancer therapies.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1344498:7": {
+      "node_id": "scifact_v1_2dad77882e:S:1344498:7",
+      "doc_id": 1344498,
+      "sentence_id": 7,
+      "text": "Conversely, enhanced glutaminolysis or a cell-permeable α-ketoglutarate analog stimulated lysosomal translocation and activation of mTORC1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17755060:4": {
+      "node_id": "scifact_v1_2dad77882e:S:17755060:4",
+      "doc_id": 17755060,
+      "sentence_id": 4,
+      "text": "Furthermore, PKCζ and caspase-3 activities are correlated with PHGDH levels in human intestinal tumors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17755060:5": {
+      "node_id": "scifact_v1_2dad77882e:S:17755060:5",
+      "doc_id": 17755060,
+      "sentence_id": 5,
+      "text": "Taken together, this demonstrates that PKCζ is a critical metabolic tumor suppressor in mouse and human cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5256564:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5256564:5",
+      "doc_id": 5256564,
+      "sentence_id": 5,
+      "text": "This is the first study, to our knowledge, to demonstrate the utility of a pharmacological inhibitor of glutamine transport in oncology, representing a new class of targeted therapy and laying a framework for paradigm-shifting therapies targeting cancer cell metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25513319:0": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:0",
+      "doc_id": 25513319,
+      "sentence_id": 0,
+      "text": "Metabolic pathway reprogramming is a hallmark of cancer cell growth and survival and supports the anabolic and energetic demands of these rapidly dividing cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25513319:1": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:1",
+      "doc_id": 25513319,
+      "sentence_id": 1,
+      "text": "The underlying regulators of the tumor metabolic program are not completely understood; however, these factors have potential as cancer therapy targets.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25513319:8": {
+      "node_id": "scifact_v1_2dad77882e:S:25513319:8",
+      "doc_id": 25513319,
+      "sentence_id": 8,
+      "text": "Together, these results suggest that the SRC-2 pathway has potential as a therapeutic target for prostate cancer.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4423401:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4423401:0",
+      "doc_id": 4423401,
+      "sentence_id": 0,
+      "text": "Macrophages activated by the Gram-negative bacterial product lipopolysaccharide switch their core metabolism from oxidative phosphorylation to glycolysis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4423401:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4423401:1",
+      "doc_id": 4423401,
+      "sentence_id": 1,
+      "text": "Here we show that inhibition of glycolysis with 2-deoxyglucose suppresses lipopolysaccharide-induced interleukin-1β but not tumour-necrosis factor-α in mouse macrophages.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:8": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:8",
+      "doc_id": 14782049,
+      "sentence_id": 8,
+      "text": "Decreased NAA and phosphorylethanolamine suggest reduced neuronal integrity and phospholipid metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:9": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:9",
+      "doc_id": 14782049,
+      "sentence_id": 9,
+      "text": "The altered hippocampal neurochemistry during its development may underlie some of the cognitive deficits present in human infants at risk of chronic hypoxia.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22914228:0": {
+      "node_id": "scifact_v1_2dad77882e:S:22914228:0",
+      "doc_id": 22914228,
+      "sentence_id": 0,
+      "text": "In this present work, we characterized the proteomes of pancreatic ductal adenocarcinoma (PDAC) cell line PANC-1 and normal pancreatic duct cells by mass spectrometry using LTQ-Orbitrap and identified more than 1700 proteins from each sample.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22914228/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:4": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:4",
+      "doc_id": 28334217,
+      "sentence_id": 4,
+      "text": "BPTES also inhibited growth of a MYC-dependent human B cell lymphoma cell line (P493) by blocking DNA replication, leading to cell death and fragmentation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:5": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:5",
+      "doc_id": 28334217,
+      "sentence_id": 5,
+      "text": "In mice harboring P493 tumor xenografts, BPTES treatment inhibited tumor cell growth; however, P493 xenografts expressing a BPTES-resistant GLS mutant (GLS-K325A) or overexpressing GLS were not affected by BPTES treatment.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:6": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:6",
+      "doc_id": 28334217,
+      "sentence_id": 6,
+      "text": "Moreover, a customized Vivo-Morpholino that targets human GLS mRNA markedly inhibited P493 xenograft growth without affecting mouse Gls expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:7": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:7",
+      "doc_id": 28334217,
+      "sentence_id": 7,
+      "text": "Conversely, a Vivo-Morpholino directed at mouse Gls had no antitumor activity in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:8": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:8",
+      "doc_id": 28334217,
+      "sentence_id": 8,
+      "text": "Collectively, our studies demonstrate that GLS is required for tumorigenesis and support small molecule and genetic inhibition of GLS as potential approaches for targeting the tumor cell-autonomous dependence on GLS for cancer therapy.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28334217:3": {
+      "node_id": "scifact_v1_2dad77882e:S:28334217:3",
+      "doc_id": 28334217,
+      "sentence_id": 3,
+      "text": "Compared with results in untreated animals with MYC-induced hepatocellular carcinoma, administration of the GLS-specific inhibitor bis-2-(5-phenylacetamido-1,3,4-thiadiazol-2-yl)ethyl sulfide (BPTES) prolonged survival without any apparent toxicities.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4423401:7": {
+      "node_id": "scifact_v1_2dad77882e:S:4423401:7",
+      "doc_id": 4423401,
+      "sentence_id": 7,
+      "text": "We therefore identify succinate as a metabolite in innate immune signalling, which enhances interleukin-1β production during inflammation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "4138659:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4138659:0",
+      "doc_id": 4138659,
+      "sentence_id": 0,
+      "text": "Macropinocytosis is a highly conserved endocytic process by which extracellular fluid and its contents are internalized into cells through large, heterogeneous vesicles known as macropinosomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:0",
+      "doc_id": 14782049,
+      "sentence_id": 0,
+      "text": "The cognitive deficits observed in children with cyanotic congenital heart disease suggest involvement of the developing hippocampus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:1",
+      "doc_id": 14782049,
+      "sentence_id": 1,
+      "text": "Chronic postnatal hypoxia present during infancy in these children may play a role in these impairments.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14782049:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14782049:2",
+      "doc_id": 14782049,
+      "sentence_id": 2,
+      "text": "To understand the biochemical mechanisms of hippocampal injury in chronic hypoxia, a neurochemical profile consisting of 15 metabolite concentrations and 2 metabolite ratios in the hippocampus was evaluated in a rat model of chronic postnatal hypoxia using in vivo 1H NMR spectroscopy at 9.4 T. Chronic hypoxia was induced by continuously exposing rats (n = 23) to 10% O2 from postnatal day (P) 3 to P28.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14782049/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "25513319/f8": {
+      "doc_id": 25513319,
+      "statement": "In prostate cancer cells, SRC-2 promoted reprogramming of glutamine metabolism through stimulation of reductive carboxylation of α-ketoglutarate to generate citrate via retrograde TCA cycling.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "SRC-2",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "reprogramming of glutamine metabolism",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_682e2bacd853de8d2e8aa1d2",
+        "entity_41e660468ae1012e18519b1f",
+        "entity_935dd87bf5d898d72db544c0",
+        "entity_c1574badc40d23684628d3d7",
+        "entity_6ef2f998fa3f1cea6937265c",
+        "entity_2e21f4bc9d54b9c3a910bcab"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "25513319:4"
+      ]
+    },
+    "3831884/f13": {
+      "doc_id": 3831884,
+      "statement": "Oncogenic KRAS mediates reprogramming of glutamine metabolism in PDAC through transcriptional upregulation and repression of key metabolic enzymes in the pathway.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "oncogenic KRAS",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "oncogenic"
+          }
+        ]
+      },
+      "object": {
+        "text": "reprogramming of glutamine metabolism",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_b2f97e54294201f0cf235ff0",
+        "entity_4a91de8b8f0be5ec0a527870",
+        "entity_d0604060f00a28067d512726"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "3831884:5",
+        "3831884:4",
+        "3831884:3",
+        "3831884:8"
+      ]
+    },
+    "4138659/f5": {
+      "doc_id": 4138659,
+      "statement": "Amino acids including glutamine yielded by proteolytic degradation of internalized protein in Ras-transformed cells can enter central carbon metabolism.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "protein-derived amino acids including glutamine",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "including glutamine, yielded by proteolytic degradation of internalized protein"
+          }
+        ]
+      },
+      "object": {
+        "text": "central carbon metabolism",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_c0644a84c4501fec8aa8f80b",
+        "entity_192551f906270995e784ced6",
+        "entity_936f1a4f3f4087eb09fce7fd",
+        "entity_81e7ae9f78a254bc63c3c937"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4138659:3",
+        "4138659:2"
+      ]
+    },
+    "4423401/f8": {
+      "doc_id": 4423401,
+      "statement": "Glutamine-dependent anerplerosis is the principal source of succinate.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "Glutamine-dependent anerplerosis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "succinate",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_847fead686021532b2d36433",
+        "entity_a95eabb19e6b609cf3d4c42a"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4423401:4"
+      ]
+    },
+    "1344498/f2": {
+      "doc_id": 1344498,
+      "statement": "Glutamine is metabolized through glutaminolysis to produce α-ketoglutarate.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Glutamine",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "α-ketoglutarate",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B15",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_41e660468ae1012e18519b1f",
+        "entity_114c7467e48af47e5d17be91",
+        "entity_79f9ed8f892c5d06f9243776"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "1344498:3"
+      ]
+    },
+    "17755060/f1": {
+      "doc_id": 17755060,
+      "statement": "PKCζ deficiency promotes the plasticity necessary for cancer cells to reprogram their metabolism to utilize glutamine through the serine biosynthetic pathway in the absence of glucose.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "PKCζ deficiency",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "DEFICIENCY",
+            "aspect": null,
+            "state_text": "PKCζ deficiency"
+          }
+        ]
+      },
+      "object": {
+        "text": "plasticity necessary for cancer cells to reprogram their metabolism to utilize glutamine through the serine biosynthetic pathway",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "metabolic reprogramming to utilize glutamine through the serine biosynthetic pathway",
+            "state_text": "plasticity necessary for cancer cells to reprogram their metabolism"
+          }
+        ]
+      },
+      "condition_ref": "B17",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_76af20935937f0a30840cad4",
+        "entity_7814008d21efaaa920486000",
+        "entity_4ec85bdb59c9dede4711b156",
+        "entity_cbb3b68926750a46f3ba07fa",
+        "entity_d1664c58dd032c95a5d60011",
+        "entity_fe6c9b1055c9b890f7ec6519"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "17755060:1"
+      ]
+    },
+    "14782049/f7": {
+      "doc_id": 14782049,
+      "statement": "Chronic postnatal hypoxia affected hippocampal glutamine concentration in rats compared with normoxic controls.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "chronic postnatal hypoxia",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "continuous exposure to 10% O2 from P3 to P28"
+          }
+        ]
+      },
+      "object": {
+        "text": "hippocampal glutamine concentration",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B21",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_b3f39fb562feecbda9dec53d",
+        "entity_ba48290831eef0c69a6e779a",
+        "entity_63e4ba555f24f2b4ec4a546f",
+        "entity_4ec85bdb59c9dede4711b156",
+        "entity_a04feb6c4b8a1bb56f9f5024"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14782049:2",
+        "14782049:3",
+        "14782049:5"
+      ]
+    },
+    "22914228/f4": {
+      "doc_id": 22914228,
+      "statement": "Comparative MS analysis unveiled anomalous glutamine metabolism in PANC-1.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "PANC-1",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "glutamine metabolism",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "metabolism",
+            "state_text": "anomalous metabolism"
+          }
+        ]
+      },
+      "condition_ref": "B23",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_4ec85bdb59c9dede4711b156",
+        "entity_14c52b1f23c9e4d388198bdd",
+        "entity_2fdfe9e2d5f15d90c8b2d115",
+        "entity_f635ae9a03e48d7a6607e789"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "22914228:0",
+        "22914228:3"
+      ]
+    },
+    "5256564/f1": {
+      "doc_id": 5256564,
+      "statement": "Glutamine serves as a key intermediate in numerous metabolic processes leveraged by cancer cells, including biosynthesis, cell signaling, and oxidative protection.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "glutamine",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "numerous metabolic processes leveraged by cancer cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B28",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_c44ec052c19184d60b14cf13",
+        "entity_a844bb3c5553a6256c252b9f",
+        "entity_4ec85bdb59c9dede4711b156"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5256564:2"
+      ]
+    }
+  },
+  "entities": {
+    "entity_682e2bacd853de8d2e8aa1d2": {
+      "name": "steroid receptor coactivator 2",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_41e660468ae1012e18519b1f": {
+      "name": "α-ketoglutarate",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_935dd87bf5d898d72db544c0": {
+      "name": "prostate cancer cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_c1574badc40d23684628d3d7": {
+      "name": "reductive carboxylation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_6ef2f998fa3f1cea6937265c": {
+      "name": "citrate",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_2e21f4bc9d54b9c3a910bcab": {
+      "name": "glutamine metabolism",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b2f97e54294201f0cf235ff0": {
+      "name": "oncogenic KRAS",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_4a91de8b8f0be5ec0a527870": {
+      "name": "reprogramming of glutamine metabolism",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_d0604060f00a28067d512726": {
+      "name": "Pancreatic ductal adenocarcinoma",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_c0644a84c4501fec8aa8f80b": {
+      "name": "central carbon metabolism",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_192551f906270995e784ced6": {
+      "name": "extracellular protein",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_936f1a4f3f4087eb09fce7fd": {
+      "name": "Ras-transformed cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_81e7ae9f78a254bc63c3c937": {
+      "name": "amino acids",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_847fead686021532b2d36433": {
+      "name": "Glutamine-dependent anerplerosis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_a95eabb19e6b609cf3d4c42a": {
+      "name": "succinate",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_114c7467e48af47e5d17be91": {
+      "name": "glutaminolysis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_79f9ed8f892c5d06f9243776": {
+      "name": "Glutamine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_76af20935937f0a30840cad4": {
+      "name": "cancer cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_7814008d21efaaa920486000": {
+      "name": "plasticity",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_4ec85bdb59c9dede4711b156": {
+      "name": "glutamine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_cbb3b68926750a46f3ba07fa": {
+      "name": "PKCζ",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_d1664c58dd032c95a5d60011": {
+      "name": "glucose",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_fe6c9b1055c9b890f7ec6519": {
+      "name": "serine biosynthetic pathway",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b3f39fb562feecbda9dec53d": {
+      "name": "chronic postnatal hypoxia",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_ba48290831eef0c69a6e779a": {
+      "name": "rats",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_63e4ba555f24f2b4ec4a546f": {
+      "name": "hippocampus",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_a04feb6c4b8a1bb56f9f5024": {
+      "name": "in vivo 1H NMR spectroscopy at 9.4 T",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_14c52b1f23c9e4d388198bdd": {
+      "name": "PANC-1",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_2fdfe9e2d5f15d90c8b2d115": {
+      "name": "normal pancreatic duct cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_f635ae9a03e48d7a6607e789": {
+      "name": "mass spectrometry using LTQ-Orbitrap",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_c44ec052c19184d60b14cf13": {
+      "name": "metabolic processes",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_a844bb3c5553a6256c252b9f": {
+      "name": "cancer cells",
+      "type": "CELL",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 25513319,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "prostate cancer cells"
+            ],
+            "text": "prostate cancer cells"
+          }
+        ]
+      }
+    },
+    "B3": {
+      "doc_id": 3831884,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "pancreatic ductal adenocarcinoma"
+            ],
+            "text": "PDAC"
+          }
+        ]
+      }
+    },
+    "B6": {
+      "doc_id": 4138659,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "Ras-transformed cells"
+            ],
+            "text": "Ras-transformed cells"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "extracellular protein",
+              "amino acids"
+            ],
+            "text": "The internalized protein undergoes proteolytic degradation, yielding amino acids including glutamine"
+          }
+        ]
+      }
+    },
+    "B11": {
+      "doc_id": 4423401,
+      "value": {}
+    },
+    "B15": {
+      "doc_id": 1344498,
+      "value": {}
+    },
+    "B17": {
+      "doc_id": 17755060,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "cancer cells"
+            ],
+            "text": "cancer cells"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "glucose"
+            ],
+            "text": "in the absence of glucose"
+          }
+        ]
+      }
+    },
+    "B21": {
+      "doc_id": 14782049,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "hippocampus"
+            ],
+            "text": "left hippocampus"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "rats"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "rats"
+          }
+        ],
+        "environment": [
+          {
+            "text": "10% O2"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "in vivo 1H NMR spectroscopy at 9.4 T"
+            ],
+            "text": "in vivo 1H NMR spectroscopy at 9.4 T"
+          }
+        ],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "kind": "EXPOSURE_DURATION",
+            "text": "from postnatal day (P) 3 to P28"
+          },
+          {
+            "kind": "AGE_OR_STAGE",
+            "text": "P14, P21, and P28"
+          }
+        ]
+      }
+    },
+    "B23": {
+      "doc_id": 22914228,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "PANC-1"
+            ],
+            "text": "PANC-1"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "mass spectrometry using LTQ-Orbitrap"
+            ],
+            "text": "mass spectrometry using LTQ-Orbitrap"
+          },
+          {
+            "text": "comparative MS analysis"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B28": {
+      "doc_id": 5256564,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "cancer cells"
+            ],
+            "text": "cancer cells"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 25513319,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 3831884,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 4138659,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 4423401,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 1344498,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 17755060,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 14782049,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_text": "normoxic controls"
+      }
+    },
+    "C10": {
+      "doc_id": 22914228,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "normal pancreatic duct cells"
+        ],
+        "reference_text": "normal pancreatic duct cells"
+      }
+    },
+    "C12": {
+      "doc_id": 5256564,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

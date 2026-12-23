@@ -1,0 +1,70 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 515,
+  "model_review": {
+    "claim_id": 515,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与主张相关的原始证据。f2–f4准确记录了随访首年不同升高标志物数量对应的频繁急性加重优势比、置信区间、事件率及参照组，并保留了稳定期测量和升高阈值。f13直接保留了另一组金标准证据：COPD患者的CRP、纤维蛋白原和白细胞计数同时升高与急性加重风险增加相关，该关联也见于较轻COPD及既往无急性加重者。标注正确使用观察性关联表述，没有将联合标志物结果歪曲为CRP单独升高的因果效应；因此覆盖完整不意味着原文证明了主张中的因果措辞。",
+    "finding_refs": [
+      {
+        "doc_id": 29564505,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 29564505,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 29564505,
+        "finding_id": "f4"
+      },
+      {
+        "doc_id": 29564505,
+        "finding_id": "f13"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究对象为COPD患者，基线炎症标志物在没有急性加重症状时测量；CRP升高的划分阈值为3 mg/L。",
+      "随访首年，与无标志物升高者相比，1、2、3项标志物升高者频繁急性加重的多变量调整优势比分别为1.2（95% CI 0.7–2.2）、1.7（0.9–3.2）和3.7（1.9–7.4）。",
+      "上述各组事件率分别为17、32和81事件/1000人年，参照组为9事件/1000人年；趋势检验P=2×10^-5。",
+      "CRP、纤维蛋白原和白细胞计数同时升高与急性加重风险增加相关，包括较轻COPD患者和既往无急性加重者。",
+      "证据属于前瞻性观察性关联，联合标志物升高未被表述为CRP单独升高导致急性加重。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 29564505,
+      "gold_groups": [
+        [
+          8
+        ],
+        [
+          13
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f7",
+        "f9",
+        "f13"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 15835,
+    "completion_tokens": 568,
+    "total_tokens": 16403
+  },
+  "api_seconds": 7.36,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

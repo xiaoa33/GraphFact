@@ -1,0 +1,727 @@
+{
+  "status": "COMPLETED",
+  "metrics": [
+    {
+      "name": "标准论文命中@1",
+      "before": "8/16",
+      "after": "12/16"
+    },
+    {
+      "name": "标准论文命中@5",
+      "before": "13/16",
+      "after": "14/16"
+    },
+    {
+      "name": "标准论文命中@10",
+      "before": "14/16",
+      "after": "16/16"
+    },
+    {
+      "name": "研究发现关联证据命中",
+      "before": "14/16",
+      "after": "16/16"
+    },
+    {
+      "name": "全部标准句覆盖的命题",
+      "before": "12/16",
+      "after": "12/16"
+    },
+    {
+      "name": "被发现证据覆盖的标准句",
+      "before": "23/31",
+      "after": "26/31"
+    },
+    {
+      "name": "模型引用命中标准句",
+      "before": "14/16",
+      "after": "16/16"
+    },
+    {
+      "name": "与原标签一致（非无争议准确率）",
+      "before": "12/20",
+      "after": "13/20"
+    },
+    {
+      "name": "最终引用编号合法",
+      "before": "20/20",
+      "after": "20/20"
+    },
+    {
+      "name": "因引用错误重试",
+      "before": 2,
+      "after": 0
+    },
+    {
+      "name": "HTTP请求尝试",
+      "before": 23,
+      "after": 20
+    },
+    {
+      "name": "输入tokens（含收到响应的重试）",
+      "before": 228221,
+      "after": 428216
+    },
+    {
+      "name": "高峰费率估算费用（元）",
+      "before": 0.445625,
+      "after": 0.885124
+    }
+  ],
+  "cases": [
+    {
+      "id": 109,
+      "claim": "An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.",
+      "title": "冷暴露与M2样巨噬细胞",
+      "gold_label": "SUPPORT",
+      "before_label": "SUPPORT",
+      "after_label": "NOINFO",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "模型改为要求明确的棕色脂肪组织内定位；原句未明确定位，标签回退但需人工裁定。",
+      "after_citations": [
+        {
+          "finding_id": "4319174/f2",
+          "doc_id": 4319174,
+          "sentence_ids": [
+            4,
+            5
+          ],
+          "reason_zh": "冷暴露快速促进脂肪组织巨噬细胞替代性激活，但未限定为棕色脂肪组织。"
+        },
+        {
+          "finding_id": "4319174/f4",
+          "doc_id": 4319174,
+          "sentence_ids": [
+            5
+          ],
+          "reason_zh": "M2样巨噬细胞分泌儿茶酚胺诱导BAT产热基因表达，但未说明BAT内M2巨噬细胞被诱导。"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "claim": "Antidepressants increase the severity of migraines.",
+      "title": "抗抑郁药与偏头痛",
+      "gold_label": "CONTRADICT",
+      "before_label": "CONTRADICT",
+      "after_label": "CONTRADICT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "仍引用发作减少和强度改善的直接结果；结论句未单独连边不影响主要事实。",
+      "after_citations": [
+        {
+          "finding_id": "14606752/f2",
+          "doc_id": 14606752,
+          "sentence_ids": [
+            6
+          ],
+          "reason_zh": "三环类较安慰剂显著减少偏头痛发作次数。"
+        },
+        {
+          "finding_id": "14606752/f7",
+          "doc_id": 14606752,
+          "sentence_ids": [
+            8
+          ],
+          "reason_zh": "三环类较安慰剂更可能使偏头痛强度降低≥50%。"
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "claim": "BRCA 1 mutation carriers' risk of breast and ovarian cancer depends on where the mutation is located.",
+      "title": "BRCA1突变位置与癌症",
+      "gold_label": "SUPPORT",
+      "before_label": "SUPPORT",
+      "after_label": "SUPPORT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "标签未变，引用从类型差异转为9394119/f3位置区域及句11，证据质量改善。",
+      "after_citations": [
+        {
+          "finding_id": "9394119/f3",
+          "doc_id": 9394119,
+          "sentence_ids": [
+            11,
+            6
+          ],
+          "reason_zh": "BRCA1 c.179-c.505为乳腺癌聚集区，RHR=1.46，提示位置特异的相对风险。"
+        },
+        {
+          "finding_id": "9394119/f12",
+          "doc_id": 9394119,
+          "sentence_ids": [
+            16
+          ],
+          "reason_zh": "无义介导降解突变与BRCA1/2携带者的乳腺癌或卵巢癌差异风险相关。"
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "claim": "Bariatric surgery increases rates of colorectal cancer.",
+      "title": "减重手术与结直肠癌",
+      "gold_label": "SUPPORT",
+      "before_label": "NOINFO",
+      "after_label": "NOINFO",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "仍拒绝把泛癌症无关联当成结直肠癌风险升高；保留原标签疑似错配。",
+      "after_citations": [
+        {
+          "finding_id": "5824985/f13",
+          "doc_id": 5824985,
+          "sentence_ids": [
+            11
+          ],
+          "reason_zh": "匹配队列中未检出减重手术与癌症的关联，未特指结直肠癌。"
+        },
+        {
+          "finding_id": "5824985/f11",
+          "doc_id": 5824985,
+          "sentence_ids": [
+            10
+          ],
+          "reason_zh": "显示的是高血压缓解的关联，与结直肠癌无关。"
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "claim": "Cancer-associated fibroblasts (CAFs) are constituents of tumor microenvironments",
+      "title": "CAF与肿瘤微环境",
+      "gold_label": "NOINFO",
+      "before_label": "SUPPORT",
+      "after_label": "SUPPORT",
+      "before_paper_hit_at_10": null,
+      "after_paper_hit_at_10": null,
+      "note": "仍找到明确组成性证据；与源NOINFO的差异不等于模型幻觉。",
+      "after_citations": [
+        {
+          "finding_id": "952111/f1",
+          "doc_id": 952111,
+          "sentence_ids": [
+            0
+          ],
+          "reason_zh": "明确称CAFs是肿瘤微环境最关键成分之一，属组成关系。"
+        },
+        {
+          "finding_id": "32742683/f1",
+          "doc_id": 32742683,
+          "sentence_ids": [
+            0
+          ],
+          "reason_zh": "指出CAFs是肿瘤微环境中的活化成纤维细胞。"
+        },
+        {
+          "finding_id": "27647593/f1",
+          "doc_id": 27647593,
+          "sentence_ids": [
+            0,
+            1
+          ],
+          "reason_zh": "说明体内癌细胞被基质细胞（尤其CAFs）包围。"
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "claim": "Converting apoE4 to apoE3 by gene editing prevents the pathology associated with apoE4 in human iPSCderived neurons.",
+      "title": "ApoE4转为ApoE3",
+      "gold_label": "SUPPORT",
+      "before_label": "SUPPORT",
+      "after_label": "SUPPORT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "原图补入1组转换来源/目标关系，ApoE3成为该发现显式关联实体；回答仍支持。",
+      "after_citations": [
+        {
+          "finding_id": "4709641/f5",
+          "doc_id": 4709641,
+          "sentence_ids": [
+            1,
+            3
+          ],
+          "reason_zh": "基因编辑将ApoE4转为ApoE3可挽救tau磷酸化、Aβ生成及GABA能神经元退化表型。"
+        }
+      ]
+    },
+    {
+      "id": 326,
+      "claim": "Deletion of ATM and Rad3 related protein leads to acute tissue loss.",
+      "title": "ATR删除与组织丢失",
+      "gold_label": "NOINFO",
+      "before_label": "SUPPORT",
+      "after_label": "SUPPORT",
+      "before_paper_hit_at_10": null,
+      "after_paper_hit_at_10": null,
+      "note": "仍依据ATR删除的急性细胞丢失证据，保留成年小鼠及组织限制。",
+      "after_citations": [
+        {
+          "finding_id": "40349336/f8",
+          "doc_id": 40349336,
+          "sentence_ids": [
+            3
+          ],
+          "reason_zh": "ATR缺失在依赖持续增殖的组织中引起急性细胞丢失。"
+        }
+      ]
+    },
+    {
+      "id": 413,
+      "claim": "Female carriers of the Apolipoprotein E4 (APOE4) allele have decreased risk for dementia.",
+      "title": "女性APOE4携带与痴呆",
+      "gold_label": "CONTRADICT",
+      "before_label": "NOINFO",
+      "after_label": "CONTRADICT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "新上下文包含51386222/f9对男女APOE ε4风险的荟萃分析陈述，模型改为反驳；AD与痴呆、性别效应仍需区分。",
+      "after_citations": [
+        {
+          "finding_id": "51386222/f9",
+          "doc_id": 51386222,
+          "sentence_ids": [
+            10
+          ],
+          "reason_zh": "结论：APOE ε4是各年龄、男女两性AD的主要风险因素，与“降低风险”相反。"
+        },
+        {
+          "finding_id": "6309659/f9",
+          "doc_id": 6309659,
+          "sentence_ids": [
+            12
+          ],
+          "reason_zh": "绝经后女性中，APOE ε4携带者较长生育期与痴呆风险升高相关(RR 4.20)，提示ε4携带者风险更高。"
+        },
+        {
+          "finding_id": "20937018/f6",
+          "doc_id": 20937018,
+          "sentence_ids": [
+            4
+          ],
+          "reason_zh": "APOE ε4等位基因与晚发性家族性AD显著相关，关联方向为风险增加。"
+        }
+      ]
+    },
+    {
+      "id": 466,
+      "claim": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.",
+      "title": "progerin-only剪接序列",
+      "gold_label": "CONTRADICT",
+      "before_label": "NOINFO",
+      "after_label": "NOINFO",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "仍缺少指定敲入等位基因序列丰度证据，保留信息不足。",
+      "after_citations": [
+        {
+          "finding_id": "22544171/f7",
+          "doc_id": 22544171,
+          "sentence_ids": [
+            4
+          ],
+          "reason_zh": "说明寡核苷酸校正异常剪接可消除突变LMNA mRNA，未提及敲入等位基因序列丰度。"
+        },
+        {
+          "finding_id": "34747208/f6",
+          "doc_id": 34747208,
+          "sentence_ids": [
+            4
+          ],
+          "reason_zh": "说明层连蛋白A隐蔽剪接位点组成性激活导致HGPS，未涉及progerinonly等位基因。"
+        }
+      ]
+    },
+    {
+      "id": 547,
+      "claim": "IL-10 production by monocytes inhibits CD4 + T cell response.",
+      "title": "单核细胞IL-10与T细胞",
+      "gold_label": "SUPPORT",
+      "before_label": "SUPPORT",
+      "after_label": "NOINFO",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "模型要求IL-10阻断/缺失的中介证据，改为信息不足；可能过度保守，是本轮标签回退。",
+      "after_citations": [
+        {
+          "finding_id": "10648422/f10",
+          "doc_id": 10648422,
+          "sentence_ids": [
+            4
+          ],
+          "reason_zh": "PD-1触发使单核细胞产IL-10并致CD4+ T细胞功能障碍，但为并列描述。"
+        },
+        {
+          "finding_id": "10648422/f12",
+          "doc_id": 10648422,
+          "sentence_ids": [
+            5
+          ],
+          "reason_zh": "作者解释微生物产物通过上调PD-1和IL-10抑制T细胞，属综合解释非单独IL-10实验。"
+        }
+      ]
+    },
+    {
+      "id": 548,
+      "claim": "IL-6 signaling plays a major role in atherosclerotic cardiovascular disease.",
+      "title": "IL-6与心血管病",
+      "gold_label": "SUPPORT",
+      "before_label": "NOINFO",
+      "after_label": "SUPPORT",
+      "before_paper_hit_at_10": false,
+      "after_paper_hit_at_10": true,
+      "note": "18199839及IL6R通路发现f15成功进入上下文，回答由信息不足改为支持，并保留疾病范围。",
+      "after_citations": [
+        {
+          "finding_id": "18199839/f15",
+          "doc_id": 18199839,
+          "sentence_ids": [
+            11
+          ],
+          "reason_zh": "大规模遗传与生物标志物数据支持IL6R通路与冠心病的因果关联。"
+        },
+        {
+          "finding_id": "18199839/f9",
+          "doc_id": 18199839,
+          "sentence_ids": [
+            8
+          ],
+          "reason_zh": "每继承一个358Ala拷贝，IL-6浓度升高14.6%，显示IL6R变异与IL-6水平相关。"
+        },
+        {
+          "finding_id": "33118292/f6",
+          "doc_id": 33118292,
+          "sentence_ids": [
+            5,
+            6
+          ],
+          "reason_zh": "抑制IL-6信号（如Tocilizumab）可能降低患者心血管风险。"
+        }
+      ]
+    },
+    {
+      "id": 563,
+      "claim": "In British Men, haplogroup I decreases risk of cardiovascular disease.",
+      "title": "单倍群I与心血管病",
+      "gold_label": "CONTRADICT",
+      "before_label": "CONTRADICT",
+      "after_label": "CONTRADICT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "风险升高及效应量继续正确返回，回答保持反驳。",
+      "after_citations": [
+        {
+          "finding_id": "2867345/f5",
+          "doc_id": 2867345,
+          "sentence_ids": [
+            7
+          ],
+          "reason_zh": "联合分析示单倍群I携带者冠心病风险升高（OR 1.56）。"
+        },
+        {
+          "finding_id": "2867345/f3",
+          "doc_id": 2867345,
+          "sentence_ids": [
+            7
+          ],
+          "reason_zh": "BHF-FHS中单倍群I携带者冠心病风险升高（OR 1.75）。"
+        },
+        {
+          "finding_id": "2867345/f6",
+          "doc_id": 2867345,
+          "sentence_ids": [
+            8
+          ],
+          "reason_zh": "该风险升高独立于传统心血管及社会经济因素。"
+        }
+      ]
+    },
+    {
+      "id": 992,
+      "claim": "Pyridostatin deregulates G2/M progression.",
+      "title": "Pyridostatin与G2/M",
+      "gold_label": "SUPPORT",
+      "before_label": "SUPPORT",
+      "after_label": "SUPPORT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "继续使用直接结果，保留HR缺陷细胞限定。",
+      "after_citations": [
+        {
+          "finding_id": "16472469/f11",
+          "doc_id": 16472469,
+          "sentence_ids": [
+            5
+          ],
+          "reason_zh": "该句直接声明PDS处理诱导HR缺陷细胞G2/M进程失控。"
+        },
+        {
+          "finding_id": "16472469/f8",
+          "doc_id": 16472469,
+          "sentence_ids": [
+            5
+          ],
+          "reason_zh": "同一句将失控G2/M进程列为PDS降低HR缺陷细胞增殖的机制。"
+        }
+      ]
+    },
+    {
+      "id": 1025,
+      "claim": "Reduced levels of lipolysis leads to higher P38 phosphorylation in adipose tissue.",
+      "title": "脂解减少与p38",
+      "gold_label": "NOINFO",
+      "before_label": "NOINFO",
+      "after_label": "NOINFO",
+      "before_paper_hit_at_10": null,
+      "after_paper_hit_at_10": null,
+      "note": "仍区分因果方向，信息不足；此次引用首轮即通过。",
+      "after_citations": [
+        {
+          "finding_id": "32408470/f12",
+          "doc_id": 32408470,
+          "sentence_ids": [
+            3,
+            4
+          ],
+          "reason_zh": "尼古丁下调MKP1引发p38/JNK激活和IRS1磷酸化，继而抑制脂解抑制、增加脂解，方向与主张相反。"
+        },
+        {
+          "finding_id": "32408470/f13",
+          "doc_id": 32408470,
+          "sentence_ids": [
+            5
+          ],
+          "reason_zh": "显示尼古丁增加脂解，未评估降低脂解对p38磷酸化的影响。"
+        }
+      ]
+    },
+    {
+      "id": 1042,
+      "claim": "Repressing IL-18 has negative effects on atherosclerotic lesion composition and progression.",
+      "title": "抑制IL-18与斑块",
+      "gold_label": "CONTRADICT",
+      "before_label": "NOINFO",
+      "after_label": "NOINFO",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "已读到24384587/f1“中断IL18减轻动脉粥样硬化”（既往工作）等遗漏发现；因组成终点不足仍答信息不足，说明检索改善不保证标签改善。",
+      "after_citations": [
+        {
+          "finding_id": "24384587/f1",
+          "doc_id": 24384587,
+          "sentence_ids": [
+            1
+          ],
+          "reason_zh": "中断IL18作用减少小鼠动脉粥样硬化，方向与claim相反但为总体负荷终点。"
+        },
+        {
+          "finding_id": "17421851/f7",
+          "doc_id": 17421851,
+          "sentence_ids": [
+            7
+          ],
+          "reason_zh": "观察性结果提示IL-18与斑块不稳定相关，非干预性组成证据。"
+        },
+        {
+          "finding_id": "24384587/f2",
+          "doc_id": 24384587,
+          "sentence_ids": [
+            2
+          ],
+          "reason_zh": "单独缺失IL18r不影响Apoe-/-小鼠动脉粥样硬化，提示通路冗余。"
+        }
+      ]
+    },
+    {
+      "id": 1087,
+      "claim": "Sildenafil worsens erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+      "title": "Sildenafil与性功能",
+      "gold_label": "CONTRADICT",
+      "before_label": "CONTRADICT",
+      "after_label": "CONTRADICT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "继续依据随机试验改善结果反驳；此次引用首轮通过。",
+      "after_citations": [
+        {
+          "finding_id": "39281140/f5",
+          "doc_id": 39281140,
+          "sentence_ids": [
+            7,
+            2
+          ],
+          "reason_zh": "该RCT在SRI相关勃起功能障碍男性中显示西地那非显著改善勃起功能，与“加重”矛盾。"
+        },
+        {
+          "finding_id": "39281140/f11",
+          "doc_id": 39281140,
+          "sentence_ids": [
+            9,
+            10
+          ],
+          "reason_zh": "作者结论称西地那非有效改善与SRI抗抑郁药相关的性功能障碍。"
+        }
+      ]
+    },
+    {
+      "id": 1212,
+      "claim": "The deregulated and prolonged activation of monocytes has deleterious effects in chronic infectious conditions.",
+      "title": "单核细胞持续激活与慢性感染",
+      "gold_label": "NOINFO",
+      "before_label": "NOINFO",
+      "after_label": "NOINFO",
+      "before_paper_hit_at_10": null,
+      "after_paper_hit_at_10": null,
+      "note": "候选更聚焦单核细胞，但有害结局证据仍不足。",
+      "after_citations": [
+        {
+          "finding_id": "5752492/f6",
+          "doc_id": 5752492,
+          "sentence_ids": [
+            4
+          ],
+          "reason_zh": "慢性HIV感染者单核细胞PD-1H过表达与免疫激活相关。"
+        },
+        {
+          "finding_id": "10648422/f8",
+          "doc_id": 10648422,
+          "sentence_ids": [
+            3
+          ],
+          "reason_zh": "HIV感染者单核细胞PD-1上调与高IL-10相关。"
+        },
+        {
+          "finding_id": "4427060/f11",
+          "doc_id": 4427060,
+          "sentence_ids": [
+            5
+          ],
+          "reason_zh": "NOD2可能通过单核细胞NF-kB过度活化促克罗恩病易感。"
+        }
+      ]
+    },
+    {
+      "id": 1220,
+      "claim": "The generation of reactive oxygen species by activated oncogenes contributes to the increased genomic instability of leukaemia cells.",
+      "title": "癌基因—ROS—基因组不稳定",
+      "gold_label": "SUPPORT",
+      "before_label": "NOINFO",
+      "after_label": "SUPPORT",
+      "before_paper_hit_at_10": false,
+      "after_paper_hit_at_10": true,
+      "note": "13023410/f9机制链成功进入上下文，由信息不足改为支持，保留作者推断限定；原文句0本轮未覆盖。",
+      "after_citations": [
+        {
+          "finding_id": "13023410/f9",
+          "doc_id": 13023410,
+          "sentence_ids": [
+            5
+          ],
+          "reason_zh": "作者提出BCR/ABL→ROS→DSB→不忠实修复促进Ph阳性白血病基因组不稳定。"
+        },
+        {
+          "finding_id": "13023410/f2",
+          "doc_id": 13023410,
+          "sentence_ids": [
+            1
+          ],
+          "reason_zh": "实验显示BCR/ABL诱导ROS并造成慢性氧化性DNA损伤。"
+        },
+        {
+          "finding_id": "13023410/f3",
+          "doc_id": 13023410,
+          "sentence_ids": [
+            1
+          ],
+          "reason_zh": "BCR/ABL诱导的ROS导致慢性氧化性DNA损伤与双链断裂。"
+        }
+      ]
+    },
+    {
+      "id": 1347,
+      "claim": "Upon viral challenge, influenza-specific memory CD4+ T cells greatly diminish the early production of inflammatory chemokines in the lung.",
+      "title": "记忆CD4与肺内趋化因子",
+      "gold_label": "CONTRADICT",
+      "before_label": "CONTRADICT",
+      "after_label": "CONTRADICT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "增强产生的相反证据继续返回，回答稳定。",
+      "after_citations": [
+        {
+          "finding_id": "19005293/f2",
+          "doc_id": 19005293,
+          "sentence_ids": [
+            2
+          ],
+          "reason_zh": "记忆CD4+ T细胞增强肺部多种先天炎症细胞因子和趋化因子产生，而非降低。"
+        },
+        {
+          "finding_id": "19005293/f3",
+          "doc_id": 19005293,
+          "sentence_ids": [
+            2
+          ],
+          "reason_zh": "该增强在流感感染中导致早期病毒控制，与“减少趋化因子”方向相反。"
+        }
+      ]
+    },
+    {
+      "id": 1373,
+      "claim": "Walking in traffic areas in London improves lung function in elderly adults.",
+      "title": "交通区步行与肺功能",
+      "gold_label": "CONTRADICT",
+      "before_label": "CONTRADICT",
+      "after_label": "CONTRADICT",
+      "before_paper_hit_at_10": true,
+      "after_paper_hit_at_10": true,
+      "note": "继续保留交通街道/公园比较，回答稳定；但标准句10、12未进入此次上下文，标准句覆盖从完整变为部分。",
+      "after_citations": [
+        {
+          "finding_id": "21003930/f18",
+          "doc_id": 21003930,
+          "sentence_ids": [
+            15
+          ],
+          "reason_zh": "作者解释：短期交通污染暴露阻止步行带来的有益心肺效应。"
+        },
+        {
+          "finding_id": "21003930/f6",
+          "doc_id": 21003930,
+          "sentence_ids": [
+            11
+          ],
+          "reason_zh": "FEV1改善见于Hyde Park步行，而非交通区域。"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "status": "PASSED",
+    "requests": 20,
+    "system_prompt_identical": true,
+    "model_and_generation_settings_identical": true,
+    "same_claims": true,
+    "baseline_report_unchanged": true,
+    "retrieval_frozen_before_paid_requests": true,
+    "citation_references_valid": 20,
+    "no_web_tools": true,
+    "no_response_reasoning_tokens": true,
+    "no_gold_fields_in_request_context": true,
+    "paper_limit": 10,
+    "finding_limit": 50
+  },
+  "limitations": [
+    "These20 training claims were previously inspected and serve as development regression cases, not an independent held-out test.",
+    "Model sampling remains stochastic; there is only one completed answer per condition.",
+    "Context composition and structured metadata changed; this is a combined pipeline comparison, not an isolated causal graph-structure ablation.",
+    "Original gold has suspected scope/label mismatches; raw agreement is not unambiguous factual accuracy.",
+    "Cost is estimated from returned token usage; requests without usage may incur unreported charges."
+  ],
+  "new_api_calls": 20,
+  "original_node_count": 386883,
+  "original_relationship_count": 922891,
+  "new_overlay_edges": 2,
+  "current_relationship_count": 922893
+}

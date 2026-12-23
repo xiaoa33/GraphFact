@@ -1,0 +1,55 @@
+{
+  "id": 119,
+  "claim": "Antidepressants increase the severity of migraines.",
+  "answer": {
+    "label": "CONTRADICT",
+    "explanation_zh": "证据显示三环类抗抑郁药可减少偏头痛发作次数并降低头痛强度，与“加重偏头痛”相反。",
+    "citations": [
+      {
+        "finding_id": "14606752/f2",
+        "doc_id": 14606752,
+        "sentence_ids": [
+          6
+        ],
+        "reason_zh": "三环类抗抑郁药较安慰剂显著减少偏头痛发作次数。"
+      },
+      {
+        "finding_id": "14606752/f7",
+        "doc_id": 14606752,
+        "sentence_ids": [
+          8
+        ],
+        "reason_zh": "三环类抗抑郁药较安慰剂更可能使头痛强度降低至少50%。"
+      }
+    ],
+    "limitations_zh": [
+      "仅涉及三环类抗抑郁药作为治疗干预的随机试验汇总，未涵盖其他类别抗抑郁药或偏头痛严重度直接结局。"
+    ]
+  },
+  "model_requested": "deepseek-flash",
+  "model_returned": "deepseek-flash",
+  "thinking": "disabled",
+  "request_sha256": "a501a782e806ede093a7a87092d94f4fc51d30c5989ea10fbc16baf9dad43b88",
+  "attempt": 2,
+  "elapsed_seconds": 2.125,
+  "usage": {
+    "prompt_tokens": 16518,
+    "completion_tokens": 173,
+    "total_tokens": 16691,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 16390
+  },
+  "citation_validation": "PASSED",
+  "input_findings": 49,
+  "input_sentences": 58,
+  "input_entities": 62,
+  "gold_in_request": false,
+  "response_file": "responses/119_attempt2.json"
+}

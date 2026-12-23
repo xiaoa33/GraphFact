@@ -1,0 +1,32 @@
+{
+  "id": "7152f384-ddd8-4e3c-8c73-1e34065e80f5",
+  "object": "chat.completion",
+  "created": 1797996612,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"NOINFO\",\"explanation_zh\":\"上下文说明单核细胞PD-1触发后产生IL-10并伴CD4+ T细胞功能障碍，但未直接检验IL-10本身（阻断/缺失）是否介导该抑制，故缺少因果中介证据。\",\"citations\":[{\"finding_id\":\"10648422/f10\",\"doc_id\":10648422,\"sentence_ids\":[4],\"reason_zh\":\"PD-1触发使单核细胞产IL-10并致CD4+ T细胞功能障碍，但为并列描述。\"},{\"finding_id\":\"10648422/f12\",\"doc_id\":10648422,\"sentence_ids\":[5],\"reason_zh\":\"作者解释微生物产物通过上调PD-1和IL-10抑制T细胞，属综合解释非单独IL-10实验。\"}],\"limitations_zh\":[\"未见IL-10阻断或缺失条件下CD4+ T细胞反应恢复的直接实验\",\"关联与通路描述不能确立IL-10作为因果中介\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 22610,
+    "completion_tokens": 210,
+    "total_tokens": 22820,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 22482
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

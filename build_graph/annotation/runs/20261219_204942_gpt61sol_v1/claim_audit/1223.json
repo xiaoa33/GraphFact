@@ -1,0 +1,52 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1223,
+  "model_review": {
+    "claim_id": 1223,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句中的证据。f5明确记录：在啮齿动物疟疾数据分析中，先天免疫反应限制寄生虫初期生长的能力随寄生虫剂量增加而趋于饱和；f6还保留了实验增强的先天免疫可通过资源耗竭间接影响寄生虫密度的结果。原文并未直接断言先天免疫难以清除少量寄生虫，标注也没有将剂量依赖的生长限制歪曲成该断言。证据覆盖完整不等于该训练主张获得支持。",
+    "finding_refs": [
+      {
+        "doc_id": 5289038,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 5289038,
+        "finding_id": "f6"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究基于啮齿动物疟疾数据分析。",
+      "先天免疫反应限制寄生虫初期生长的能力随寄生虫剂量增加而趋于饱和。",
+      "实验增强的先天免疫可通过资源耗竭间接影响寄生虫密度，原文未明确该影响的方向。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 5289038,
+      "gold_groups": [
+        [
+          3
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f5",
+        "f6",
+        "f7"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 4632,
+    "completion_tokens": 337,
+    "total_tokens": 4969
+  },
+  "api_seconds": 5.984,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

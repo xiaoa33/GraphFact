@@ -1,0 +1,373 @@
+{
+  "status": "PASSED",
+  "cases": 40,
+  "model_api_calls": 0,
+  "backends_checked": [
+    "sqlite"
+  ],
+  "rules_equivalent_to_frozen_v3": true,
+  "candidate_and_final_sentence_sets_equal": true,
+  "elapsed_seconds": 84.48,
+  "records": [
+    {
+      "batch": "retrieval_v3",
+      "id": 109,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47939,
+      "seconds": 3.875
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 119,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47773,
+      "seconds": 3.0
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 159,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47714,
+      "seconds": 3.343
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 164,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47984,
+      "seconds": 2.594
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 224,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47868,
+      "seconds": 2.094
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 286,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47922,
+      "seconds": 3.187
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 326,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47986,
+      "seconds": 2.86
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 413,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47910,
+      "seconds": 2.063
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 466,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47872,
+      "seconds": 2.39
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 547,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47097,
+      "seconds": 2.766
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 548,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47966,
+      "seconds": 1.953
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 563,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47866,
+      "seconds": 2.094
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 992,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47907,
+      "seconds": 0.953
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 1025,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47877,
+      "seconds": 1.797
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 1042,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47867,
+      "seconds": 1.39
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 1087,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47994,
+      "seconds": 3.5
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 1212,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47416,
+      "seconds": 2.578
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 1220,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47749,
+      "seconds": 9.156
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 1347,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47636,
+      "seconds": 3.922
+    },
+    {
+      "batch": "retrieval_v3",
+      "id": 1373,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47909,
+      "seconds": 2.594
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 53,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47980,
+      "seconds": 1.953
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 133,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47526,
+      "seconds": 2.031
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 141,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47853,
+      "seconds": 1.547
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 163,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47788,
+      "seconds": 1.391
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 185,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47962,
+      "seconds": 2.281
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 233,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47972,
+      "seconds": 1.484
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 249,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47960,
+      "seconds": 0.906
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 513,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47911,
+      "seconds": 1.266
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 589,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47691,
+      "seconds": 1.656
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 718,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47904,
+      "seconds": 0.812
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 784,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47084,
+      "seconds": 1.391
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 823,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47900,
+      "seconds": 0.891
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 845,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47921,
+      "seconds": 0.64
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 904,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47568,
+      "seconds": 1.828
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 922,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47503,
+      "seconds": 0.954
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 1024,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47502,
+      "seconds": 0.953
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 1274,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47724,
+      "seconds": 1.188
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 1290,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47972,
+      "seconds": 1.219
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 1352,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47830,
+      "seconds": 0.734
+    },
+    {
+      "batch": "validation_new20_v3",
+      "id": 1382,
+      "ranked_papers_equal": true,
+      "candidate_sentence_keys_equal": true,
+      "final_sentence_keys_equal": true,
+      "final_characters": 47206,
+      "seconds": 0.766
+    }
+  ]
+}

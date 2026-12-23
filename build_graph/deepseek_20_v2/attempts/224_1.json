@@ -1,0 +1,21 @@
+{
+  "claim_id": 224,
+  "attempt": 1,
+  "started": "2026-12-23T11:30:07.755621+08:00",
+  "http_response_received": true,
+  "usage": {
+    "prompt_tokens": 18895,
+    "completion_tokens": 179,
+    "total_tokens": 19074,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 18767
+  },
+  "status": "SUCCESS"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ee92bc28-0587-42ba-a2ef-ab8ba44efcae",
+  "object": "chat.completion",
+  "created": 1797995122,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"NOINFO\",\"explanation_zh\":\"证据中p38磷酸化由尼古丁经MKP1降解而上调，并进而增加脂肪分解（lipolysis上调），与“脂肪分解降低→p38磷酸化升高”方向相反且缺少该干预比较，故无法支持。\",\"citations\":[{\"finding_id\":\"32408470/f9\",\"doc_id\":32408470,\"sentence_ids\":[2,3],\"reason_zh\":\"尼古丁下调MKP1致p38/JNK激活并增加IRS1磷酸化，未涉及脂肪分解降低。\"},{\"finding_id\":\"32408470/f13\",\"doc_id\":32408470,\"sentence_ids\":[4,5],\"reason_zh\":\"该通路导致胰岛素抑制脂肪分解丧失、lipolysis升高，方向与假设相反。\"}],\"limitations_zh\":[\"未提供降低lipolysis后检测p38磷酸化的直接实验或比较数据。\",\"现有证据来自尼古丁/AMPKα2通路，与所问干预不同。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9455,
+    "completion_tokens": 213,
+    "total_tokens": 9668,
+    "prompt_tokens_details": {
+      "cached_tokens": 9216
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 9216,
+    "prompt_cache_miss_tokens": 239
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

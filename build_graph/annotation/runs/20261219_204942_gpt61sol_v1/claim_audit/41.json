@@ -1,0 +1,62 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 41,
+  "model_review": {
+    "claim_id": 41,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关的核心证据。f9直接保留金标准句10的结论：α(+)-地中海贫血纯合子儿童的红细胞计数增加和小细胞性改变可能显著有助于防止重度疟疾性贫血，并保留了“可能”的不确定性及疟疾性贫血这一结局限定。另一组金标准证据也由f2与f8共同覆盖，既保留纯合子的血液学特征，也保留急性疟疾期间相对于正常基因型儿童的风险估计及其置信区间、P值。因此，标注没有将原文扩大为对所有重度贫血的确定性保护作用。",
+    "finding_refs": [
+      {
+        "doc_id": 18174210,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 18174210,
+        "finding_id": "f8"
+      },
+      {
+        "doc_id": 18174210,
+        "finding_id": "f9"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "α(+)-地中海贫血纯合子具有小细胞性改变和增加的红细胞计数。",
+      "纯合子儿童的红细胞计数增加和小细胞性改变可能显著有助于保护其免于重度疟疾性贫血。",
+      "急性疟疾期间，纯合子儿童的血液学特征相对于正常基因型儿童对应较低的重度疟疾性贫血风险估计：相对风险0.52，95%置信区间0.24–1.12，P=0.09。",
+      "保留了儿童、纯合子基因型和疟疾相关结局的适用范围，以及保护作用结论的不确定性。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 18174210,
+      "gold_groups": [
+        [
+          1,
+          9
+        ],
+        [
+          10
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f2",
+        "f8",
+        "f9",
+        "f13"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 9970,
+    "completion_tokens": 454,
+    "total_tokens": 10424
+  },
+  "api_seconds": 5.61,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

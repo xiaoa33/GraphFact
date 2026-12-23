@@ -1,0 +1,1899 @@
+{
+  "claim": "Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.",
+  "papers": [
+    {
+      "doc_id": 12885341,
+      "title": "A C-Type Lectin Collaborates with a CD45 Phosphatase Homolog to Facilitate West Nile Virus Infection of Mosquitoes",
+      "rank": 1
+    },
+    {
+      "doc_id": 38376189,
+      "title": "A Live Attenuated Chimeric West Nile Virus Vaccine, rWN/DEN4&Dgr;30, Is Well Tolerated and Immunogenic in Flavivirus-Naive Older Adult Volunteers",
+      "rank": 2
+    },
+    {
+      "doc_id": 10559501,
+      "title": "Beta interferon controls West Nile virus infection and pathogenesis in mice.",
+      "rank": 3
+    },
+    {
+      "doc_id": 34287602,
+      "title": "Genetic variation in West Nile virus from naturally infected mosquitoes and birds suggests quasispecies structure and strong purifying selection.",
+      "rank": 4
+    },
+    {
+      "doc_id": 11016410,
+      "title": "Experimental Evolution of an RNA Virus in Wild Birds: Evidence for Host-Dependent Impacts on Population Structure and Competitive Fitness",
+      "rank": 5
+    },
+    {
+      "doc_id": 28644298,
+      "title": "Role of NF-kappa B in cell survival and transcription of latent membrane protein 1-expressing or Epstein-Barr virus latency III-infected cells.",
+      "rank": 6
+    },
+    {
+      "doc_id": 26873988,
+      "title": "Viral interleukin-10 expressed by human cytomegalovirus during the latent phase of infection modulates latently infected myeloid cell differentiation.",
+      "rank": 7
+    },
+    {
+      "doc_id": 26071782,
+      "title": "Latent membrane protein 1 of Epstein–Barr virus coordinately regulates proliferation with control of apoptosis",
+      "rank": 8
+    },
+    {
+      "doc_id": 10359591,
+      "title": "Interleukin-2 and inflammation induce distinct transcriptional programs that promote the differentiation of effector cytolytic T cells.",
+      "rank": 9
+    },
+    {
+      "doc_id": 29134911,
+      "title": "Isolation and partial characterization of an unusual human immunodeficiency retrovirus from two persons of west-central African origin.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "12885341:0": {
+      "node_id": "scifact_v1_2dad77882e:S:12885341:0",
+      "doc_id": 12885341,
+      "sentence_id": 0,
+      "text": "West Nile virus (WNV) is the most common arthropod-borne flavivirus in the United States; however, the vector ligand(s) that participate in infection are not known.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12885341:1": {
+      "node_id": "scifact_v1_2dad77882e:S:12885341:1",
+      "doc_id": 12885341,
+      "sentence_id": 1,
+      "text": "We now show that an Aedes aegypti C-type lectin, mosGCTL-1, is induced by WNV, interacts with WNV in a calcium-dependent manner, and facilitates infection in vivo and in vitro.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12885341/f4": [
+          "result_sentence_ids"
+        ],
+        "12885341/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12885341:2": {
+      "node_id": "scifact_v1_2dad77882e:S:12885341:2",
+      "doc_id": 12885341,
+      "sentence_id": 2,
+      "text": "A mosquito homolog of human CD45 in A. aegypti, designated mosPTP-1, recruits mosGCTL-1 to enable viral attachment to cells and to enhance viral entry.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38376189:0": {
+      "node_id": "scifact_v1_2dad77882e:S:38376189:0",
+      "doc_id": 38376189,
+      "sentence_id": 0,
+      "text": "West Nile virus (WNV) is a major cause of mosquito-borne illness in the United States.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "38376189/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38376189:1": {
+      "node_id": "scifact_v1_2dad77882e:S:38376189:1",
+      "doc_id": 38376189,
+      "sentence_id": 1,
+      "text": "Human disease ranges from mild febrile illness to severe fatal neurologic infection.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "38376189/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38376189:2": {
+      "node_id": "scifact_v1_2dad77882e:S:38376189:2",
+      "doc_id": 38376189,
+      "sentence_id": 2,
+      "text": "Adults aged >60 years are more susceptible to neuroinvasive disease accompanied by a high mortality rate or long-lasting neurologic sequelae.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10559501:0": {
+      "node_id": "scifact_v1_2dad77882e:S:10559501:0",
+      "doc_id": 10559501,
+      "sentence_id": 0,
+      "text": "Studies with mice lacking the common plasma membrane receptor for type I interferon (IFN-αβR(-)(/)(-)) have revealed that IFN signaling restricts tropism, dissemination, and lethality after infection with West Nile virus (WNV) or several other pathogenic viruses.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10559501/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10559501:1": {
+      "node_id": "scifact_v1_2dad77882e:S:10559501:1",
+      "doc_id": 10559501,
+      "sentence_id": 1,
+      "text": "However, the specific functions of individual IFN subtypes remain uncertain.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10559501:2": {
+      "node_id": "scifact_v1_2dad77882e:S:10559501:2",
+      "doc_id": 10559501,
+      "sentence_id": 2,
+      "text": "Here, using IFN-β(-)(/)(-) mice, we defined the antiviral and immunomodulatory function of this IFN subtype in restricting viral infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:0": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:0",
+      "doc_id": 34287602,
+      "sentence_id": 0,
+      "text": "Intrahost genetic diversity was analysed in naturally infected mosquitoes and birds to determine whether West Nile virus (WNV) exists in nature as a quasispecies and to quantify selective pressures within and between hosts.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "34287602/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:1": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:1",
+      "doc_id": 34287602,
+      "sentence_id": 1,
+      "text": "WNV was sampled from ten infected birds and ten infected mosquito pools collected on Long Island, NY, USA, during the peak of the 2003 WNV transmission season.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:2": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:2",
+      "doc_id": 34287602,
+      "sentence_id": 2,
+      "text": "A 1938 nt fragment comprising the 3' 1159 nt of the WNV envelope (E) coding region and the 5' 779 nt of the non-structural protein 1 (NS1) coding region was amplified and cloned and 20 clones per specimen were sequenced.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:1": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:1",
+      "doc_id": 11016410,
+      "sentence_id": 1,
+      "text": "Heterogeneity in RNA virus genomes arises due to error-prone replication and is reduced by stochastic and selective mechanisms that are incompletely understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:2": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:2",
+      "doc_id": 11016410,
+      "sentence_id": 2,
+      "text": "Defining how natural selection shapes RNA virus populations is critical because it can inform treatment paradigms and enhance control efforts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:3": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:3",
+      "doc_id": 11016410,
+      "sentence_id": 3,
+      "text": "We allowed West Nile virus (WNV) to replicate in wild-caught American crows, house sparrows and American robins to assess how natural selection shapes RNA virus populations in ecologically relevant hosts that differ in susceptibility to virus-induced mortality.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11016410/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:4": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:4",
+      "doc_id": 11016410,
+      "sentence_id": 4,
+      "text": "After five sequential passages in each bird species, we examined the phenotype and population diversity of WNV through fitness competition assays and next generation sequencing.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11016410/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:5": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:5",
+      "doc_id": 11016410,
+      "sentence_id": 5,
+      "text": "We demonstrate that fitness gains occur in a species-specific manner, with the greatest replicative fitness gains in robin-passaged WNV and the least in WNV passaged in crows.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:4": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:4",
+      "doc_id": 28644298,
+      "sentence_id": 4,
+      "text": "More than 80% of array elements that decreased with Delta N-I kappa B alpha expression decreased with BAY11 treatment.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:5": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:5",
+      "doc_id": 28644298,
+      "sentence_id": 5,
+      "text": "Newly identified NF-kappa B-induced, LMP1-induced, and EBV-induced genes included pleckstrin, Jun-B, c-FLIP, CIP4, and I kappa B epsilon.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:6": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:6",
+      "doc_id": 28644298,
+      "sentence_id": 6,
+      "text": "Of 776 significantly changed array elements, 134 were fourfold upregulated in EBV latency III, and 74 were fourfold upregulated with LMP1 expression alone, whereas only 28 were more than fourfold downregulated by EBV latency III.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:7": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:7",
+      "doc_id": 28644298,
+      "sentence_id": 7,
+      "text": "EBV latency III-regulated gene products mediate cell migration (EBI2, CCR7, RGS1, RANTES, MIP1 alpha, MIP1 beta, CXCR5, and RGS13), antigen presentation (major histocompatibility complex proteins and JAW1), mitogen-activated protein kinase pathway (DUSP5 and p62Dok), and interferon (IFN) signaling (IFN-gamma R alpha, IRF-4, and STAT1).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:8": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:8",
+      "doc_id": 28644298,
+      "sentence_id": 8,
+      "text": "Comparison of EBV latency III LCL gene expression to immunoglobulin M (IgM)-stimulated B cells, germinal-center B cells, and germinal-center-derived lymphomas clustered LCLs with IgM-stimulated B cells separately from germinal-center cells or germinal-center lymphoma cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26873988:0": {
+      "node_id": "scifact_v1_2dad77882e:S:26873988:0",
+      "doc_id": 26873988,
+      "sentence_id": 0,
+      "text": "The human cytomegalovirus UL111A gene is expressed during latent and productive infections, and it codes for homologs of interleukin-10 (IL-10).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "26873988/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26873988:1": {
+      "node_id": "scifact_v1_2dad77882e:S:26873988:1",
+      "doc_id": 26873988,
+      "sentence_id": 1,
+      "text": "We examined whether viral IL-10 expressed during latency altered differentiation of latently infected myeloid progenitors.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "26873988/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26873988:2": {
+      "node_id": "scifact_v1_2dad77882e:S:26873988:2",
+      "doc_id": 26873988,
+      "sentence_id": 2,
+      "text": "In comparison to infection with parental virus or mock infection, latent infection with a virus in which the gene encoding viral IL-10 has been deleted upregulated cytokines associated with dendritic cell (DC) formation and increased the proportion of myeloid DCs.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "26873988/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26873988:3": {
+      "node_id": "scifact_v1_2dad77882e:S:26873988:3",
+      "doc_id": 26873988,
+      "sentence_id": 3,
+      "text": "These data demonstrate that viral IL-10 restricts the ability of latently infected myeloid progenitors to differentiate into DCs and identifies an immunomodulatory role for viral IL-10 which may limit the host's ability to clear latent virus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26071782:2": {
+      "node_id": "scifact_v1_2dad77882e:S:26071782:2",
+      "doc_id": 26071782,
+      "sentence_id": 2,
+      "text": "It, in part, mimics signaling by the CD40 receptor and has been implicated in regulating proliferation, survival, or both properties of EBV-infected cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26071782:3": {
+      "node_id": "scifact_v1_2dad77882e:S:26071782:3",
+      "doc_id": 26071782,
+      "sentence_id": 3,
+      "text": "We established a conditional LMP1 allele in the context of the intact EBV genome to define the immediate-early cellular target genes regulated by LMP1 in order to assess its contributions to infected human B cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "26071782/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26071782:4": {
+      "node_id": "scifact_v1_2dad77882e:S:26071782:4",
+      "doc_id": 26071782,
+      "sentence_id": 4,
+      "text": "The functional analysis of this conditional system indicated that LMP1 specifically induces mitogenic B-cell activation through c-myc and Jun/AP1 family members and confirms its direct role in upregulating expression of multiple genes with opposing activities involved in cell survival.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "26071782/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26071782:5": {
+      "node_id": "scifact_v1_2dad77882e:S:26071782:5",
+      "doc_id": 26071782,
+      "sentence_id": 5,
+      "text": "LMP1's signals were found to be essential for the G1/S transition in human B cells; cells lacking LMP1's signals are cell cycle arrested and survive quiescently.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26071782:6": {
+      "node_id": "scifact_v1_2dad77882e:S:26071782:6",
+      "doc_id": 26071782,
+      "sentence_id": 6,
+      "text": "LMP1's activities are therefore not required to maintain survival in nonproliferating cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10359591:3": {
+      "node_id": "scifact_v1_2dad77882e:S:10359591:3",
+      "doc_id": 10359591,
+      "sentence_id": 3,
+      "text": "Binding of Eomes and STAT5 to Prf1 cis-regulatory regions correlated with transcriptional initiation (increased recruitment of RNA polymerase II to the Prf1 promoter).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10359591:4": {
+      "node_id": "scifact_v1_2dad77882e:S:10359591:4",
+      "doc_id": 10359591,
+      "sentence_id": 4,
+      "text": "Inflammation (CpG, IL-12) enhanced expression of IL-2Ralpha and the transcription factor T-bet, but countered late Eomes and perforin induction while preventing IL-7Ralpha repression by IL-2.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10359591:5": {
+      "node_id": "scifact_v1_2dad77882e:S:10359591:5",
+      "doc_id": 10359591,
+      "sentence_id": 5,
+      "text": "After infection of mice with lymphocytic choriomeningitis virus, IL-2Ralpha-deficient effector CD8(+) T cells expressed more Bcl6 but less perforin and granzyme B, formed fewer KLRG-1(+) and T-bet-expressing CTL, and killed poorly.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "10359591:6": {
+      "node_id": "scifact_v1_2dad77882e:S:10359591:6",
+      "doc_id": 10359591,
+      "sentence_id": 6,
+      "text": "Thus, inflammation influences both effector and memory CTL differentiation, whereas persistent IL-2 stimulation promotes effector at the expense of memory CTL development.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29134911:0": {
+      "node_id": "scifact_v1_2dad77882e:S:29134911:0",
+      "doc_id": 29134911,
+      "sentence_id": 0,
+      "text": "An unusual human retrovirus was isolated from two patients with persistent generalized lymphadenopathy who originate from West-Central Africa and are currently residing in Belgium.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29134911:1": {
+      "node_id": "scifact_v1_2dad77882e:S:29134911:1",
+      "doc_id": 29134911,
+      "sentence_id": 1,
+      "text": "Although the virus shared a number of the same biological and morphological properties as human immunodeficiency retrovirus type 1 (HIV-1) and HIV-2, significant antigenic differences could be demonstrated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29134911:2": {
+      "node_id": "scifact_v1_2dad77882e:S:29134911:2",
+      "doc_id": 29134911,
+      "sentence_id": 2,
+      "text": "Several of the viral proteins also differed in molecular weight from the corresponding HIV-1 and HIV-2 proteins.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38376189:3": {
+      "node_id": "scifact_v1_2dad77882e:S:38376189:3",
+      "doc_id": 38376189,
+      "sentence_id": 3,
+      "text": "A chimeric live attenuated West Nile virus vaccine, rWN/DEN4&Dgr;30, was shown to be safe and immunogenic in healthy adults aged 18–50 years.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38376189:4": {
+      "node_id": "scifact_v1_2dad77882e:S:38376189:4",
+      "doc_id": 38376189,
+      "sentence_id": 4,
+      "text": "This study evaluated rWN/DEN4&Dgr;30 in flavivirus-naive adults aged 50–65 years and found it to be safe and immunogenic.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "38376189:5": {
+      "node_id": "scifact_v1_2dad77882e:S:38376189:5",
+      "doc_id": 38376189,
+      "sentence_id": 5,
+      "text": "Outbreaks of WNV infection tend to be unpredictable, and a safe and effective vaccine will be an important public health tool.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12885341:3": {
+      "node_id": "scifact_v1_2dad77882e:S:12885341:3",
+      "doc_id": 12885341,
+      "sentence_id": 3,
+      "text": "In vivo experiments show that mosGCTL-1 and mosPTP-1 function as part of the same pathway and are critical for WNV infection of mosquitoes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12885341:4": {
+      "node_id": "scifact_v1_2dad77882e:S:12885341:4",
+      "doc_id": 12885341,
+      "sentence_id": 4,
+      "text": "A similar phenomenon was also observed in Culex quinquefasciatus, a natural vector of WNV, further demonstrating that these genes participate in WNV infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12885341:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12885341:5",
+      "doc_id": 12885341,
+      "sentence_id": 5,
+      "text": "During the mosquito blood-feeding process, WNV infection was blocked in vivo with mosGCTL-1 antibodies.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12885341:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12885341:6",
+      "doc_id": 12885341,
+      "sentence_id": 6,
+      "text": "A molecular understanding of flaviviral-arthropod interactions may lead to strategies to control viral dissemination in nature.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:0": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:0",
+      "doc_id": 28644298,
+      "sentence_id": 0,
+      "text": "Epstein-Barr virus (EBV) latency III infection converts B lymphocytes into lymphoblastoid cell lines (LCLs) by expressing EBV nuclear and membrane proteins, EBNAs, and latent membrane proteins (LMPs), which regulate transcription through Notch and tumor necrosis factor receptor pathways.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "28644298/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:1": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:1",
+      "doc_id": 28644298,
+      "sentence_id": 1,
+      "text": "The role of NF-kappa B in LMP1 and overall EBV latency III transcriptional effects was investigated by treating LCLs with BAY11-7082 (BAY11).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:2": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:2",
+      "doc_id": 28644298,
+      "sentence_id": 2,
+      "text": "BAY11 rapidly and irreversibly inhibited NF-kappa B, decreased mitochondrial membrane potential, induced apoptosis, and altered LCL gene expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10359591:0": {
+      "node_id": "scifact_v1_2dad77882e:S:10359591:0",
+      "doc_id": 10359591,
+      "sentence_id": 0,
+      "text": "Interleukin(IL)-2 and inflammation regulate effector and memory cytolytic T-lymphocyte (CTL) generation during infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10359591:1": {
+      "node_id": "scifact_v1_2dad77882e:S:10359591:1",
+      "doc_id": 10359591,
+      "sentence_id": 1,
+      "text": "We demonstrate a complex interplay between IL-2 and inflammatory signals during CTL differentiation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10359591:2": {
+      "node_id": "scifact_v1_2dad77882e:S:10359591:2",
+      "doc_id": 10359591,
+      "sentence_id": 2,
+      "text": "IL-2 stimulation induced the transcription factor eomesodermin (Eomes), upregulated perforin (Prf1) transcription, and repressed re-expression of memory CTL markers Bcl6 and IL-7Ralpha.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29134911:3": {
+      "node_id": "scifact_v1_2dad77882e:S:29134911:3",
+      "doc_id": 29134911,
+      "sentence_id": 3,
+      "text": "Partial chemical cleavage of the most highly conserved viral proteins resulted in patterns which differed from those of HIV-1 and HIV-2.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29134911:4": {
+      "node_id": "scifact_v1_2dad77882e:S:29134911:4",
+      "doc_id": 29134911,
+      "sentence_id": 4,
+      "text": "Furthermore, nucleic acid hybridization experiments were capable of discriminating between the virus types.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29134911:5": {
+      "node_id": "scifact_v1_2dad77882e:S:29134911:5",
+      "doc_id": 29134911,
+      "sentence_id": 5,
+      "text": "Sequence analysis of the viral U3 region revealed a unique enhancer organization not found in other immunodeficiency viruses.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29134911:6": {
+      "node_id": "scifact_v1_2dad77882e:S:29134911:6",
+      "doc_id": 29134911,
+      "sentence_id": 6,
+      "text": "The data indicated that the new isolate is more closely related to HIV-1 than to HIV-2 but clearly differs in a number of important respects.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:3": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:3",
+      "doc_id": 34287602,
+      "sentence_id": 3,
+      "text": "Results from this analysis demonstrate that WNV infections are derived from a genetically diverse population of genomes in nature.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:4": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:4",
+      "doc_id": 34287602,
+      "sentence_id": 4,
+      "text": "The mean nucleotide diversity was 0.016 % within individual specimens and the mean percentage of clones that differed from the consensus sequence was 19.5 %.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:5": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:5",
+      "doc_id": 34287602,
+      "sentence_id": 5,
+      "text": "WNV sequences in mosquitoes were significantly more genetically diverse than WNV in birds.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "28644298:3": {
+      "node_id": "scifact_v1_2dad77882e:S:28644298:3",
+      "doc_id": 28644298,
+      "sentence_id": 3,
+      "text": "BAY11 effects were similar to those of an NF-kappa B inhibitor, Delta N-I kappa B alpha, in effecting decreased JNK1 expression and in microarray analyses.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26071782:0": {
+      "node_id": "scifact_v1_2dad77882e:S:26071782:0",
+      "doc_id": 26071782,
+      "sentence_id": 0,
+      "text": "Latent membrane protein 1 (LMP1), an oncoprotein encoded by Epstein–Barr virus (EBV), is an integral membrane protein, which acts like a constitutively active receptor.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26071782:1": {
+      "node_id": "scifact_v1_2dad77882e:S:26071782:1",
+      "doc_id": 26071782,
+      "sentence_id": 1,
+      "text": "LMP1 is critical for some facet of EBV's induction and maintenance of proliferation of infected B cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10559501:3": {
+      "node_id": "scifact_v1_2dad77882e:S:10559501:3",
+      "doc_id": 10559501,
+      "sentence_id": 3,
+      "text": "IFN-β(-)(/)(-) mice were more vulnerable to WNV infection than wild-type mice, succumbing more quickly and with greater overall mortality, although the phenotype was less severe than that of IFN-αβR(-)(/)(-) mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10559501:4": {
+      "node_id": "scifact_v1_2dad77882e:S:10559501:4",
+      "doc_id": 10559501,
+      "sentence_id": 4,
+      "text": "The increased susceptibility of IFN-β(-)(/)(-) mice was accompanied by enhanced viral replication in different tissues.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10559501:5": {
+      "node_id": "scifact_v1_2dad77882e:S:10559501:5",
+      "doc_id": 10559501,
+      "sentence_id": 5,
+      "text": "Consistent with a direct role for IFN-β in control of WNV replication, viral titers in ex vivo cultures of macrophages, dendritic cells, fibroblasts, and cerebellar granule cell neurons, but not cortical neurons, from IFN-β(-)(/)(-) mice were greater than in wild-type cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10559501:6": {
+      "node_id": "scifact_v1_2dad77882e:S:10559501:6",
+      "doc_id": 10559501,
+      "sentence_id": 6,
+      "text": "Although detailed immunological analysis revealed no major deficits in the quality or quantity of WNV-specific antibodies or CD8(+) T cells, we observed an altered CD4(+) CD25(+) FoxP3(+) regulatory T cell response, with greater numbers after infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10559501:7": {
+      "node_id": "scifact_v1_2dad77882e:S:10559501:7",
+      "doc_id": 10559501,
+      "sentence_id": 7,
+      "text": "Collectively, these results suggest that IFN-β controls WNV pathogenesis by restricting infection in key cell types and by modulating T cell regulatory networks.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:6": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:6",
+      "doc_id": 34287602,
+      "sentence_id": 6,
+      "text": "No host-dependent bias for particular types of mutations was observed and estimates of genetic diversity did not differ significantly between E and NS1 coding sequences.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:7": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:7",
+      "doc_id": 34287602,
+      "sentence_id": 7,
+      "text": "Non-consensus clones obtained from two avian specimens had highly similar genetic signatures, providing preliminary evidence that WNV genetic diversity may be maintained throughout the enzootic transmission cycle, rather than arising independently during each infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:8": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:8",
+      "doc_id": 34287602,
+      "sentence_id": 8,
+      "text": "Evidence of purifying selection was obtained from both intra- and interhost WNV populations.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "34287602/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "34287602:9": {
+      "node_id": "scifact_v1_2dad77882e:S:34287602:9",
+      "doc_id": 34287602,
+      "sentence_id": 9,
+      "text": "Combined, these data support the observation that WNV populations may be structured as a quasispecies and document strong purifying natural selection in WNV populations.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "34287602/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:8": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:8",
+      "doc_id": 11016410,
+      "sentence_id": 8,
+      "text": "Specifically, crow-passaged WNV populations contained the most unique mutations (~1.7× more than sparrows, ~3.4× more than robins) and defective genomes (~1.4× greater than sparrows, ~2.7× greater than robins), but the lowest average mutation frequency (about equal to sparrows, ~2.6× lower than robins).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:9": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:9",
+      "doc_id": 11016410,
+      "sentence_id": 9,
+      "text": "Therefore, our data suggest that WNV replication in the most disease-susceptible bird species is positively associated with virus mutational tolerance, likely via complementation, and negatively associated with the strength of selection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:10": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:10",
+      "doc_id": 11016410,
+      "sentence_id": 10,
+      "text": "These differences in genetic composition most likely have distinct phenotypic consequences for the virus populations.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:11": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:11",
+      "doc_id": 11016410,
+      "sentence_id": 11,
+      "text": "Taken together, these results reveal important insights into how different hosts may contribute to the emergence of RNA viruses.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26071782:7": {
+      "node_id": "scifact_v1_2dad77882e:S:26071782:7",
+      "doc_id": 26071782,
+      "sentence_id": 7,
+      "text": "LMP1 does induce both pro- and antiapoptotic genes whose balance seems to permit survival during LMP1's induction and maintenance of proliferation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "26071782/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:0": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:0",
+      "doc_id": 11016410,
+      "sentence_id": 0,
+      "text": "Within hosts, RNA viruses form populations that are genetically and phenotypically complex.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:6": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:6",
+      "doc_id": 11016410,
+      "sentence_id": 6,
+      "text": "Sequencing data revealed that intrahost WNV populations were strongly influenced by purifying selection and the overall complexity of the viral populations was similar among passaged hosts.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11016410/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11016410:7": {
+      "node_id": "scifact_v1_2dad77882e:S:11016410:7",
+      "doc_id": 11016410,
+      "sentence_id": 7,
+      "text": "However, the selective pressures that control WNV populations seem to be bird species-dependent.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "12885341/f4": {
+      "doc_id": 12885341,
+      "statement": "The Aedes aegypti C-type lectin mosGCTL-1 facilitates WNV infection in vivo.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "mosGCTL-1",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "WNV infection",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_01eac35891c6b0969ac294f3",
+        "entity_69b2eabf1999628bda0495e5",
+        "entity_b0ea4e7b847f546d3d8b871b",
+        "entity_ceebccc856e707d14e0a5cd2"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12885341:1"
+      ]
+    },
+    "38376189/f2": {
+      "doc_id": 38376189,
+      "statement": "Human disease due to West Nile virus ranges from mild febrile illness to severe fatal neurologic infection.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Human disease due to West Nile virus",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "a spectrum from mild febrile illness to severe fatal neurologic infection",
+        "combination": "UNRESOLVED",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_01eac35891c6b0969ac294f3",
+        "entity_efe24bd7d148ffeb145e2e4d",
+        "entity_eb40dab987b312d6db72ad86",
+        "entity_c4ae7adfe6c06aac9d01c0b7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "38376189:1",
+        "38376189:0"
+      ]
+    },
+    "10559501/f1": {
+      "doc_id": 10559501,
+      "statement": "Prior studies with mice lacking the common plasma membrane receptor for type I interferon revealed that IFN signaling restricts tropism, dissemination, and lethality after infection with WNV or several other pathogenic viruses.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "IFN signaling",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "tropism, dissemination, and lethality after viral infection",
+        "combination": "COMPOSITE",
+        "states": []
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_6d95e72ba217231afe5463cb",
+        "entity_9c27a8f3cf394124c131379b",
+        "entity_01eac35891c6b0969ac294f3",
+        "entity_0ad5937702c3b1cd4ef4a599",
+        "entity_de516b11011045b5116eaa10",
+        "entity_abf614fdd9a265007bf9bc2d"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "10559501:0"
+      ]
+    },
+    "34287602/f12": {
+      "doc_id": 34287602,
+      "statement": "The combined data document strong purifying natural selection in WNV populations.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "WNV populations",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "strong purifying natural selection",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "strong"
+          }
+        ]
+      },
+      "condition_ref": "B14",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_01eac35891c6b0969ac294f3",
+        "entity_a7400d3285e0980d44e4645a",
+        "entity_b82e8f9dbacb59a9a54a73ae",
+        "entity_47ffb58a7eea9ff104ed665f"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "34287602:9",
+        "34287602:0",
+        "34287602:8"
+      ]
+    },
+    "11016410/f2": {
+      "doc_id": 11016410,
+      "statement": "Sequencing after five sequential passages in each bird species revealed that intrahost WNV populations were strongly influenced by purifying selection.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "purifying selection",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "intrahost WNV populations",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B18",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_47ffb58a7eea9ff104ed665f",
+        "entity_236bc71a6016d856361c4f4a",
+        "entity_fd902a651080ad66dac90a25",
+        "entity_01eac35891c6b0969ac294f3",
+        "entity_f67d340b45e8a8972f6034dc"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "11016410:3",
+        "11016410:4",
+        "11016410:6"
+      ]
+    },
+    "28644298/f1": {
+      "doc_id": 28644298,
+      "statement": "Epstein-Barr virus latency III infection converts B lymphocytes into lymphoblastoid cell lines by expressing EBV nuclear and membrane proteins, EBNAs, and latent membrane proteins, which regulate transcription through Notch and tumor necrosis factor receptor pathways.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Epstein-Barr virus latency III infection",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "infection",
+            "state_text": "latency III infection"
+          }
+        ]
+      },
+      "object": {
+        "text": "lymphoblastoid cell lines",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B23",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_f3d4defbed7d47ffefa0dc8a",
+        "entity_2dd41c6127ff70458db01928",
+        "entity_8d63f2350288062f8515c087",
+        "entity_ce6d53acfd2c7928eeae9794"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "28644298:0"
+      ]
+    },
+    "26873988/f3": {
+      "doc_id": 26873988,
+      "statement": "Compared with infection with parental virus or mock infection, latent infection with a virus lacking the gene encoding viral IL-10 upregulated cytokines associated with dendritic cell formation in the studied myeloid progenitor system.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "latent infection with a virus in which the gene encoding viral IL-10 has been deleted",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKOUT",
+            "aspect": null,
+            "state_text": "the gene encoding viral IL-10 has been deleted"
+          }
+        ]
+      },
+      "object": {
+        "text": "cytokines associated with dendritic cell (DC) formation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B26",
+      "comparison_ref": "C13",
+      "entity_ids": [
+        "entity_a53fcdca428baee32989e780",
+        "entity_e1e124f00ebfb4df178a6ad9",
+        "entity_983c3ec1721e43cdc21efcf2",
+        "entity_2f01bd82c7e647948a0890d3"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "26873988:2",
+        "26873988:0",
+        "26873988:1"
+      ]
+    },
+    "26071782/f5": {
+      "doc_id": 26071782,
+      "statement": "LMP1 directly upregulates expression of multiple genes with opposing activities involved in cell survival and induces both pro- and antiapoptotic genes.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "LMP1",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "multiple genes with opposing activities involved in cell survival, including both pro- and antiapoptotic genes",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "both pro- and antiapoptotic genes"
+          }
+        ]
+      },
+      "condition_ref": "B30",
+      "comparison_ref": "C15",
+      "entity_ids": [
+        "entity_0be7f340959f63aa1af09511",
+        "entity_5e7c28681923d0992195b15a",
+        "entity_a009fbf653b0ea2f41ffb75c",
+        "entity_440dcfd19108f310d654abc5",
+        "entity_ad65d6a6686a23fba6a0022a"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "26071782:4",
+        "26071782:3",
+        "26071782:7"
+      ]
+    },
+    "12885341/f5": {
+      "doc_id": 12885341,
+      "statement": "The Aedes aegypti C-type lectin mosGCTL-1 facilitates WNV infection in vitro.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "mosGCTL-1",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "WNV infection",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_01eac35891c6b0969ac294f3",
+        "entity_69b2eabf1999628bda0495e5",
+        "entity_b0ea4e7b847f546d3d8b871b",
+        "entity_ceebccc856e707d14e0a5cd2"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12885341:1"
+      ]
+    }
+  },
+  "entities": {
+    "entity_01eac35891c6b0969ac294f3": {
+      "name": "West Nile virus",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_69b2eabf1999628bda0495e5": {
+      "name": "mosGCTL-1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": "aedes aegypti"
+    },
+    "entity_b0ea4e7b847f546d3d8b871b": {
+      "name": "WNV infection",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_ceebccc856e707d14e0a5cd2": {
+      "name": "Aedes aegypti",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_efe24bd7d148ffeb145e2e4d": {
+      "name": "severe fatal neurologic infection",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_eb40dab987b312d6db72ad86": {
+      "name": "mild febrile illness",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_c4ae7adfe6c06aac9d01c0b7": {
+      "name": "Human disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_6d95e72ba217231afe5463cb": {
+      "name": "lethality",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_9c27a8f3cf394124c131379b": {
+      "name": "tropism",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_0ad5937702c3b1cd4ef4a599": {
+      "name": "dissemination",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_de516b11011045b5116eaa10": {
+      "name": "several other pathogenic viruses",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_abf614fdd9a265007bf9bc2d": {
+      "name": "IFN signaling",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_a7400d3285e0980d44e4645a": {
+      "name": "mosquitoes",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_b82e8f9dbacb59a9a54a73ae": {
+      "name": "birds",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_47ffb58a7eea9ff104ed665f": {
+      "name": "purifying selection",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_236bc71a6016d856361c4f4a": {
+      "name": "American crows",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_fd902a651080ad66dac90a25": {
+      "name": "American robins",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_f67d340b45e8a8972f6034dc": {
+      "name": "house sparrows",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_f3d4defbed7d47ffefa0dc8a": {
+      "name": "lymphoblastoid cell lines",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_2dd41c6127ff70458db01928": {
+      "name": "EBV latency III",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_8d63f2350288062f8515c087": {
+      "name": "Epstein-Barr virus",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_ce6d53acfd2c7928eeae9794": {
+      "name": "B lymphocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_a53fcdca428baee32989e780": {
+      "name": "UL111A gene",
+      "type": "GENE",
+      "taxon": "human cytomegalovirus"
+    },
+    "entity_e1e124f00ebfb4df178a6ad9": {
+      "name": "cytokines associated with dendritic cell (DC) formation",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_983c3ec1721e43cdc21efcf2": {
+      "name": "myeloid progenitors",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_2f01bd82c7e647948a0890d3": {
+      "name": "Human cytomegalovirus",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_0be7f340959f63aa1af09511": {
+      "name": "B cells",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_5e7c28681923d0992195b15a": {
+      "name": "Latent membrane protein 1",
+      "type": "PROTEIN",
+      "taxon": "epstein–barr virus"
+    },
+    "entity_a009fbf653b0ea2f41ffb75c": {
+      "name": "multiple genes with opposing activities involved in cell survival",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_440dcfd19108f310d654abc5": {
+      "name": "Epstein–Barr virus",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_ad65d6a6686a23fba6a0022a": {
+      "name": "conditional LMP1 allele",
+      "type": "METHOD_OR_TOOL",
+      "taxon": "ebv"
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 12885341,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "West Nile virus"
+            ],
+            "role": "PATHOGEN",
+            "species_text": "WNV"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "mosGCTL-1",
+              "Aedes aegypti"
+            ],
+            "text": "an Aedes aegypti C-type lectin, mosGCTL-1"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B5": {
+      "doc_id": 38376189,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "West Nile virus"
+            ],
+            "text": "West Nile virus (WNV)"
+          }
+        ],
+        "biological_systems": [
+          {
+            "role": "HOST",
+            "species_text": "Human"
+          }
+        ]
+      }
+    },
+    "B9": {
+      "doc_id": 10559501,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "West Nile virus",
+              "several other pathogenic viruses"
+            ],
+            "text": "after infection with West Nile virus (WNV) or several other pathogenic viruses"
+          }
+        ],
+        "biological_systems": [
+          {
+            "role": "HOST",
+            "species_text": "mice",
+            "strain_or_genotype_text": "lacking the common plasma membrane receptor for type I interferon (IFN-αβR(-)(/)(-))"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B14": {
+      "doc_id": 34287602,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "West Nile virus"
+            ],
+            "text": "naturally infected mosquitoes and birds"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mosquitoes"
+            ],
+            "role": "HOST",
+            "species_text": "mosquitoes"
+          },
+          {
+            "entity_names": [
+              "birds"
+            ],
+            "role": "HOST",
+            "species_text": "birds"
+          }
+        ]
+      }
+    },
+    "B18": {
+      "doc_id": 11016410,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "American crows",
+              "house sparrows",
+              "American robins"
+            ],
+            "role": "HOST",
+            "species_text": "American crows, house sparrows and American robins"
+          },
+          {
+            "entity_names": [
+              "West Nile virus"
+            ],
+            "role": "PATHOGEN",
+            "species_text": "West Nile virus"
+          }
+        ],
+        "methods": [
+          {
+            "text": "next generation sequencing"
+          }
+        ],
+        "other": [
+          {
+            "text": "wild-caught"
+          }
+        ],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "kind": "OTHER",
+            "text": "After five sequential passages in each bird species"
+          }
+        ]
+      }
+    },
+    "B23": {
+      "doc_id": 28644298,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "Epstein-Barr virus"
+            ],
+            "role": "PATHOGEN",
+            "species_text": "Epstein-Barr virus"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "B lymphocytes"
+            ],
+            "text": "B lymphocytes"
+          }
+        ]
+      }
+    },
+    "B26": {
+      "doc_id": 26873988,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "human cytomegalovirus"
+            ],
+            "text": "latent infection"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "myeloid progenitors"
+            ],
+            "text": "latently infected myeloid progenitors"
+          }
+        ]
+      }
+    },
+    "B30": {
+      "doc_id": 26071782,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Epstein–Barr virus"
+            ],
+            "text": "infected human B cells"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "B cells"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "B cells"
+            ],
+            "text": "infected human B cells"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "conditional LMP1 allele"
+            ],
+            "text": "a conditional LMP1 allele in the context of the intact EBV genome"
+          }
+        ]
+      }
+    },
+    "B2": {
+      "doc_id": 12885341,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "West Nile virus"
+            ],
+            "role": "PATHOGEN",
+            "species_text": "WNV"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "mosGCTL-1",
+              "Aedes aegypti"
+            ],
+            "text": "an Aedes aegypti C-type lectin, mosGCTL-1"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 12885341,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 38376189,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 10559501,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 34287602,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 11016410,
+      "value": {}
+    },
+    "C12": {
+      "doc_id": 28644298,
+      "value": {}
+    },
+    "C13": {
+      "doc_id": 26873988,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "human cytomegalovirus"
+        ],
+        "reference_text": "infection with parental virus or mock infection"
+      }
+    },
+    "C15": {
+      "doc_id": 26071782,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

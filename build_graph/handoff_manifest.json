@@ -1,0 +1,158 @@
+{
+  "status": "READY_FOR_HANDOFF",
+  "created": "2026-12-23T21:24:43.248704+08:00",
+  "entrypoint": "retrieve_evidence.py",
+  "method_version": "v3-final",
+  "default_backend": "sqlite",
+  "optional_backend": "neo4j",
+  "model_api_calls_this_task": 0,
+  "graph": {
+    "nodes": 386883,
+    "base_relationships": 922891,
+    "audited_overlay_relationships": 2,
+    "logical_relationships": 922893,
+    "namespace": "scifact_v1_2dad77882e"
+  },
+  "checks": {
+    "frozen_v3_regression_cases": 40,
+    "regression_status": "PASSED",
+    "sqlite_neo4j_parity_cases": 3,
+    "backend_parity_status": "PASSED",
+    "post_cleanup_status": "PASSED"
+  },
+  "cleanup": {
+    "manifest": "build_graph/maintenance/cleanup_manifest.json",
+    "trace_files_verified": 28006,
+    "net_cleanup_saved_bytes": 1659099527,
+    "net_cleanup_saved_GiB": 1.55
+  },
+  "assets": [
+    {
+      "path": "retrieve_evidence.py",
+      "bytes": 2856,
+      "sha256": "f8af5a2dfd64bf49b198426629e14f2f5c905348a9f12a40e42a36b8895a67f8"
+    },
+    {
+      "path": "build_graph/retrieval/__init__.py",
+      "bytes": 88,
+      "sha256": "a936ca719553d6f527f7b4880a5bbf1f33c1f4b3632b29bb117579e31edece02"
+    },
+    {
+      "path": "build_graph/retrieval/apply_overlay.py",
+      "bytes": 1955,
+      "sha256": "8dda64129e10311b19629d78e7885f9bb7958c8994e4005c52f47e0f27d13808"
+    },
+    {
+      "path": "build_graph/retrieval/check_release.py",
+      "bytes": 2651,
+      "sha256": "f3d09c53667ee1d20f5dec2c5bac3a269d90923283ac6200320971f83e88e8a6"
+    },
+    {
+      "path": "build_graph/retrieval/citations.py",
+      "bytes": 4757,
+      "sha256": "deb0d59c92403f763c0b7e9546cc4a81ac3902fbee0da6471070fbf939dbc0f9"
+    },
+    {
+      "path": "build_graph/retrieval/engine.py",
+      "bytes": 16195,
+      "sha256": "62594f533498266e6a2b5a995b40e04196dac8ca7336ee740d29aefdfcb3b176"
+    },
+    {
+      "path": "build_graph/retrieval/service.py",
+      "bytes": 6723,
+      "sha256": "87915b8ef8da0484eaefe9f4001234c6e784dfb8642f1acdd8020487e32dc294"
+    },
+    {
+      "path": "build_graph/retrieval/store.py",
+      "bytes": 9592,
+      "sha256": "01ef665176ceccfce392c071d98626fb57347c78ac3ddb9a330cab17152e61e7"
+    },
+    {
+      "path": "build_graph/maintenance/cleanup_handoff.py",
+      "bytes": 9429,
+      "sha256": "38106b88b88acbb2be6166fb5878abb8babc4784e97ea2326766f3e5a24c2ff3"
+    },
+    {
+      "path": "build_graph/neo4j_local/graph_service.py",
+      "bytes": 7323,
+      "sha256": "5a5f8ea9e8cb9168181cba9abc466f34816ce79de09944388b551fea2f82083d"
+    },
+    {
+      "path": "build_graph/kg_ready/export_neo4j_csv.py",
+      "bytes": 2698,
+      "sha256": "9be34ba6c905e305728ca4765d2fb1a48d1400a7e8e5c30a95b78840fa1dbbe1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1970,
+      "sha256": "1fa9cbc8bbf3ed4351fa1879afb43f7595ec2f524a60ee9888fe049ab68e64ca"
+    },
+    {
+      "path": "文档/数据与知识图谱构建_工作报告.md",
+      "bytes": 10137,
+      "sha256": "ba094520f34bdee887f13fd4a67ba4b2b4e9766b896932762f9d766c26e100dc"
+    },
+    {
+      "path": "文档/交接说明.md",
+      "bytes": 9881,
+      "sha256": "028d30d148d19c58f11cfc17669135f8f13aa44be3726a0b6b9c7a9acf5bd33b"
+    },
+    {
+      "path": "build_graph/kg_ready/bundle/graph.sqlite",
+      "bytes": 645050368,
+      "sha256": "8268bc8bbb4e4fb5bdefde5b1d0b6d3b55d352fc35620ff9228a3fa55bc4941b"
+    },
+    {
+      "path": "build_graph/kg_ready/bundle/manifest.json",
+      "bytes": 2479,
+      "sha256": "e43f39ec09d5eab21a6f4eb99c1546a931a8239ba61f219d69afb57d85b2174b"
+    },
+    {
+      "path": "build_graph/retrieval_v2/search.sqlite",
+      "bytes": 207818752,
+      "sha256": "e1ebe71193815eb08f829f2616c7ef740ea7000a065cbb04556ab5862b63cc2d"
+    },
+    {
+      "path": "build_graph/retrieval_v2/transition_edges.json",
+      "bytes": 1047,
+      "sha256": "3bcbb510afda224c0ccaf7f36b7e721d08f2bf96c96b9fcc00a7bad1ab7cb077"
+    },
+    {
+      "path": "build_graph/retrieval_v3/sentence_index.sqlite",
+      "bytes": 29900800,
+      "sha256": "f778ecee0c72cafd548447aef40693c7cf272f95a6d0de13fc74284089f8daca"
+    },
+    {
+      "path": "build_graph/retrieval/graph_access.sqlite",
+      "bytes": 22953984,
+      "sha256": "8b6127b5bcb2bab980cd46d0c49d209889bbf6c756b70f0f40f831baf3817301"
+    },
+    {
+      "path": "build_graph/retrieval/answer.schema.json",
+      "bytes": 2862,
+      "sha256": "6d4767bca56595757fcd22f892cf367fba675fe6d308e3d2cf2194fde302a34c"
+    },
+    {
+      "path": "build_graph/entity/final/entities.jsonl",
+      "bytes": 26703433,
+      "sha256": "b3ded8c767851308ff889c2918ea56cbe29d7a2406b64f25c3b0ffed36d8cd70"
+    },
+    {
+      "path": "build_graph/entity/final/entity_mapping.csv",
+      "bytes": 6945139,
+      "sha256": "f2cc9c93a64c6d139b0716e08483cf7fe5e89888261e517765a296162b11f147"
+    },
+    {
+      "path": "build_graph/annotation/runs/20261219_204942_gpt61sol_v1/annotations.jsonl",
+      "bytes": 104934832,
+      "sha256": "2dad77882e149781c4c93eee8fa1df2fcd8acb99d3ed6b116c3952d56770e32b"
+    }
+  ],
+  "notes": [
+    "Hashes describe this frozen handoff; recompute after intentional changes.",
+    "Source CSV/SQLite contain base edges; API overlays two audited conversion edges.",
+    "Original export manifest is preserved; this file records current handoff readiness.",
+    "Credentials, native Neo4j database and runtime are excluded from the asset list.",
+    "SQLite graph and FTS indices must be rebuilt together after corpus updates."
+  ]
+}

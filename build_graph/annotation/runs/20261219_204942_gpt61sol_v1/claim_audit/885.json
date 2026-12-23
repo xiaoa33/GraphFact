@@ -1,0 +1,52 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 885,
+  "model_review": {
+    "claim_id": 885,
+    "coverage": "COMPLETE",
+    "explanation": "原文第10句报告395项符合纳入标准的外科随机对照试验中，81项（21%）提前终止，第17句将其概括为约五分之一。f1在陈述和测量字段中准确保留了试验类型、提前终止这一结局及21%（81/395）的数值，并保留了注册时间、数据库来源和观察性研究设计等背景。因此，支持该主张的核心证据已被完整保留，而非仅引用相关句号。",
+    "finding_refs": [
+      {
+        "doc_id": 6477536,
+        "finding_id": "f1"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究对象为符合纳入标准的395项外科随机对照试验。",
+      "其中81项试验提前终止，占21%，对应原文结论中的约五分之一。",
+      "提前终止指试验完成前终止。",
+      "该结果来自对ClinicalTrials.gov中2008年1月至2009年12月注册试验的横断面观察性研究。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 6477536,
+      "gold_groups": [
+        [
+          10
+        ],
+        [
+          17
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f1",
+        "f2",
+        "f4"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 11440,
+    "completion_tokens": 290,
+    "total_tokens": 11730
+  },
+  "api_seconds": 6.015,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,3783 @@
+{
+  "id": 784,
+  "claim": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
+    "ranked_papers": [
+      {
+        "doc_id": 2356950,
+        "score": 1.3161761921333563,
+        "lexical_score": 29.31917721105963,
+        "entity_match_score": 8.869185187450588,
+        "title": "Epigenetic regulation of miR-184 by MBD1 governs neural stem cell proliferation and differentiation.",
+        "rank": 1
+      },
+      {
+        "doc_id": 23535770,
+        "score": 1.1136112038070376,
+        "lexical_score": 23.380138421564062,
+        "entity_match_score": 8.869185187450588,
+        "title": "Potential role of NF-kappaB in adult neural stem cells: the underrated steersman?",
+        "rank": 2
+      },
+      {
+        "doc_id": 16660256,
+        "score": 1.0845332396331844,
+        "lexical_score": 20.06995135966608,
+        "entity_match_score": 11.220560444614065,
+        "title": "Sprouty1 Regulates Reversible Quiescence of a Self-Renewing Adult Muscle Stem Cell Pool during Regeneration",
+        "rank": 3
+      },
+      {
+        "doc_id": 16999023,
+        "score": 0.9943773233844894,
+        "lexical_score": 29.154324958968992,
+        "entity_match_score": 0.0,
+        "title": "Cell Stem Cell Article In Vivo Fate Analysis Reveals the Multipotent and Self-Renewal Capacities of Sox2 + Neural Stem Cells in the Adult Hippocampus",
+        "rank": 4
+      },
+      {
+        "doc_id": 1630949,
+        "score": 0.9645161044016646,
+        "lexical_score": 28.278818587873293,
+        "entity_match_score": 0.0,
+        "title": "Oct4-Induced Pluripotency in Adult Neural Stem Cells",
+        "rank": 5
+      },
+      {
+        "doc_id": 33677323,
+        "score": 0.9638174199171545,
+        "lexical_score": 18.988307926581413,
+        "entity_match_score": 8.869185187450588,
+        "title": "The oncogenic microRNA miR-22 targets the TET2 tumor suppressor to promote hematopoietic stem cell self-renewal and transformation.",
+        "rank": 6
+      },
+      {
+        "doc_id": 39465575,
+        "score": 0.9242385466943825,
+        "lexical_score": 27.09791373582481,
+        "entity_match_score": 0.0,
+        "title": "Direct reprogramming of fibroblasts into neural stem cells by defined factors.",
+        "rank": 7
+      },
+      {
+        "doc_id": 2547636,
+        "score": 0.9136311425483233,
+        "lexical_score": 20.02043679698319,
+        "entity_match_score": 6.473890696352274,
+        "title": "Human epidermal stem cell function is regulated by circadian oscillations.",
+        "rank": 8
+      },
+      {
+        "doc_id": 38919140,
+        "score": 0.9040933118140981,
+        "lexical_score": 17.23724621733542,
+        "entity_match_score": 8.869185187450588,
+        "title": "Snail coordinately regulates downstream pathways to control multiple aspects of mammalian neural precursor development.",
+        "rank": 9
+      },
+      {
+        "doc_id": 19489351,
+        "score": 0.8778747252988611,
+        "lexical_score": 25.7385646401476,
+        "entity_match_score": 0.0,
+        "title": "Adult Neurogenesis Is Sustained by Symmetric Self-Renewal and Differentiation.",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "1630949:0": {
+        "node_id": "scifact_v1_2dad77882e:S:1630949:0",
+        "doc_id": 1630949,
+        "sentence_id": 0,
+        "text": "The four transcription factors Oct4, Sox2, Klf4, and c-Myc can induce pluripotency in mouse and human fibroblasts.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1630949:1",
+          "1630949:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1630949:1": {
+        "node_id": "scifact_v1_2dad77882e:S:1630949:1",
+        "doc_id": 1630949,
+        "sentence_id": 1,
+        "text": "We previously described direct reprogramming of adult mouse neural stem cells (NSCs) by Oct4 and either Klf4 or c-Myc.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1630949/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1630949:2",
+          "1630949:3"
+        ],
+        "score": 1.0652514982445251,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1630949:2": {
+        "node_id": "scifact_v1_2dad77882e:S:1630949:2",
+        "doc_id": 1630949,
+        "sentence_id": 2,
+        "text": "NSCs endogenously express Sox2, c-Myc, and Klf4 as well as several intermediate reprogramming markers.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1630949:1",
+          "1630949:3",
+          "1630949:4"
+        ],
+        "score": 0.45954636959800244,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1630949:3": {
+        "node_id": "scifact_v1_2dad77882e:S:1630949:3",
+        "doc_id": 1630949,
+        "sentence_id": 3,
+        "text": "Here we report that exogenous expression of the germline-specific transcription factor Oct4 is sufficient to generate pluripotent stem cells from adult mouse NSCs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1630949/f6": [
+            "context_sentence_ids"
+          ],
+          "1630949/f7": [
+            "context_sentence_ids"
+          ],
+          "1630949/f8": [
+            "context_sentence_ids"
+          ],
+          "1630949/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1630949:1",
+          "1630949:2",
+          "1630949:4",
+          "1630949:5"
+        ],
+        "score": 0.6573867724838592,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1630949:4": {
+        "node_id": "scifact_v1_2dad77882e:S:1630949:4",
+        "doc_id": 1630949,
+        "sentence_id": 4,
+        "text": "These one-factor induced pluripotent stem cells (1F iPS) are similar to embryonic stem cells in vitro and in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1630949/f6": [
+            "context_sentence_ids"
+          ],
+          "1630949/f7": [
+            "context_sentence_ids"
+          ],
+          "1630949/f8": [
+            "context_sentence_ids"
+          ],
+          "1630949/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1630949:2",
+          "1630949:3",
+          "1630949:5"
+        ],
+        "score": 0.41115395686790335,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1630949:5": {
+        "node_id": "scifact_v1_2dad77882e:S:1630949:5",
+        "doc_id": 1630949,
+        "sentence_id": 5,
+        "text": "Not only can these cells can be efficiently differentiated into NSCs, cardiomyocytes, and germ cells in vitro, but they are also capable of teratoma formation and germline transmission in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1630949/f6": [
+            "result_sentence_ids"
+          ],
+          "1630949/f7": [
+            "result_sentence_ids"
+          ],
+          "1630949/f8": [
+            "result_sentence_ids"
+          ],
+          "1630949/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1630949:3",
+          "1630949:4"
+        ],
+        "score": 0.7201013176504195,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1630949:6": {
+        "node_id": "scifact_v1_2dad77882e:S:1630949:6",
+        "doc_id": 1630949,
+        "sentence_id": 6,
+        "text": "Our results demonstrate that Oct4 is required and sufficient to directly reprogram NSCs to pluripotency.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1630949:4",
+          "1630949:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2356950:0": {
+        "node_id": "scifact_v1_2dad77882e:S:2356950:0",
+        "doc_id": 2356950,
+        "sentence_id": 0,
+        "text": "Methyl-CpG binding protein 1 (MBD1) regulates gene expression via a DNA methylation-mediated epigenetic mechanism.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2356950:1",
+          "2356950:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2356950:1": {
+        "node_id": "scifact_v1_2dad77882e:S:2356950:1",
+        "doc_id": 2356950,
+        "sentence_id": 1,
+        "text": "We have previously demonstrated that MBD1 deficiency impairs adult neural stem/progenitor cell (aNSC) differentiation and neurogenesis, but the underlying mechanism was unclear.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2356950:2",
+          "2356950:3"
+        ],
+        "score": 0.8496118094606454,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2356950:2": {
+        "node_id": "scifact_v1_2dad77882e:S:2356950:2",
+        "doc_id": 2356950,
+        "sentence_id": 2,
+        "text": "Here, we show that MBD1 regulates the expression of several microRNAs in aNSCs and, specifically, that miR-184 is directly repressed by MBD1.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2356950/f4": [
+            "result_sentence_ids"
+          ],
+          "2356950/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2356950:1",
+          "2356950:3"
+        ],
+        "score": 0.6762791231707148,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2356950:3": {
+        "node_id": "scifact_v1_2dad77882e:S:2356950:3",
+        "doc_id": 2356950,
+        "sentence_id": 3,
+        "text": "High levels of miR-184 promoted proliferation but inhibited differentiation of aNSCs, whereas inhibition of miR-184 rescued the phenotypes associated with MBD1 deficiency.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2356950/f6": [
+            "result_sentence_ids"
+          ],
+          "2356950/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2356950:1",
+          "2356950:2"
+        ],
+        "score": 0.639537901050764,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2356950:4": {
+        "node_id": "scifact_v1_2dad77882e:S:2356950:4",
+        "doc_id": 2356950,
+        "sentence_id": 4,
+        "text": "We further found that miR-184 regulates the expression of Numblike (Numbl), a known regulator of brain development, by binding to the 3'-UTR of Numbl mRNA and affecting its translation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2356950:2",
+          "2356950:3",
+          "2356950:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2356950:5": {
+        "node_id": "scifact_v1_2dad77882e:S:2356950:5",
+        "doc_id": 2356950,
+        "sentence_id": 5,
+        "text": "Expression of exogenous Numbl could rescue the aNSC defects that result from either miR-184 overexpression or MBD1 deficiency.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2356950:3",
+          "2356950:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2356950:6": {
+        "node_id": "scifact_v1_2dad77882e:S:2356950:6",
+        "doc_id": 2356950,
+        "sentence_id": 6,
+        "text": "Therefore, MBD1, miR-184, and Numbl form a regulatory network that helps control the balance between proliferation and differentiation of aNSCs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2356950/f13": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.6606062209079901,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2547636:0": {
+        "node_id": "scifact_v1_2dad77882e:S:2547636:0",
+        "doc_id": 2547636,
+        "sentence_id": 0,
+        "text": "Human skin copes with harmful environmental factors that are circadian in nature, yet how circadian rhythms modulate the function of human epidermal stem cells is mostly unknown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2547636:1",
+          "2547636:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2547636:1": {
+        "node_id": "scifact_v1_2dad77882e:S:2547636:1",
+        "doc_id": 2547636,
+        "sentence_id": 1,
+        "text": "Here we show that in human epidermal stem cells and their differentiated counterparts, core clock genes peak in a successive and phased manner, establishing distinct temporal intervals during the 24 hr day period.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2547636/f5": [
+            "context_sentence_ids"
+          ],
+          "2547636/f2": [
+            "context_sentence_ids"
+          ],
+          "2547636/f6": [
+            "context_sentence_ids"
+          ],
+          "2547636/f7": [
+            "context_sentence_ids"
+          ],
+          "2547636/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2547636:2",
+          "2547636:3"
+        ],
+        "score": 0.5033184080918626,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2547636:2": {
+        "node_id": "scifact_v1_2dad77882e:S:2547636:2",
+        "doc_id": 2547636,
+        "sentence_id": 2,
+        "text": "Each of these successive clock waves is associated with a peak in the expression of subsets of transcripts that temporally segregate the predisposition of epidermal stem cells to respond to cues that regulate their proliferation or differentiation, such as TGFβ and calcium.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2547636/f5": [
+            "context_sentence_ids"
+          ],
+          "2547636/f2": [
+            "result_sentence_ids"
+          ],
+          "2547636/f6": [
+            "context_sentence_ids"
+          ],
+          "2547636/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2547636:1",
+          "2547636:3",
+          "2547636:4"
+        ],
+        "score": 0.7326792231948192,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2547636:3": {
+        "node_id": "scifact_v1_2dad77882e:S:2547636:3",
+        "doc_id": 2547636,
+        "sentence_id": 3,
+        "text": "Accordingly, circadian arrhythmia profoundly affects stem cell function in culture and in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2547636:1",
+          "2547636:2",
+          "2547636:4"
+        ],
+        "score": 0.343880052661435,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2547636:4": {
+        "node_id": "scifact_v1_2dad77882e:S:2547636:4",
+        "doc_id": 2547636,
+        "sentence_id": 4,
+        "text": "We hypothesize that this intricate mechanism ensures homeostasis by providing epidermal stem cells with environmentally relevant temporal functional cues during the course of the day and that its perturbation may contribute to aging and carcinogenesis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2547636/f5": [
+            "result_sentence_ids"
+          ],
+          "2547636/f6": [
+            "result_sentence_ids"
+          ],
+          "2547636/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2547636:2",
+          "2547636:3"
+        ],
+        "score": 0.5554285557683988,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16660256:0": {
+        "node_id": "scifact_v1_2dad77882e:S:16660256:0",
+        "doc_id": 16660256,
+        "sentence_id": 0,
+        "text": "Satellite cells are skeletal muscle stem cells capable of self-renewal and differentiation after transplantation, but whether they contribute to endogenous muscle fiber repair has been unclear.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16660256/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.6007533957907294,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16660256:1": {
+        "node_id": "scifact_v1_2dad77882e:S:16660256:1",
+        "doc_id": 16660256,
+        "sentence_id": 1,
+        "text": "The transcription factor Pax7 marks satellite cells and is critical for establishing the adult satellite cell pool.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16660256:0",
+          "16660256:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "16660256:2": {
+        "node_id": "scifact_v1_2dad77882e:S:16660256:2",
+        "doc_id": 16660256,
+        "sentence_id": 2,
+        "text": "By using a lineage tracing approach, we show that after injury, quiescent adult Pax7(+) cells enter the cell cycle; a subpopulation returns to quiescence to replenish the satellite cell compartment, while others contribute to muscle fiber formation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16660256:0",
+          "16660256:3",
+          "16660256:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "16660256:3": {
+        "node_id": "scifact_v1_2dad77882e:S:16660256:3",
+        "doc_id": 16660256,
+        "sentence_id": 3,
+        "text": "We demonstrate that Sprouty1 (Spry1), a receptor tyrosine kinase signaling inhibitor, is expressed in quiescent Pax7(+) satellite cells in uninjured muscle, downregulated in proliferating myogenic cells after injury, and reinduced as Pax7(+) cells re-enter quiescence.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16660256/f8": [
+            "result_sentence_ids"
+          ],
+          "16660256/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16660256:4",
+          "16660256:5"
+        ],
+        "score": 0.4316849449819993,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16660256:4": {
+        "node_id": "scifact_v1_2dad77882e:S:16660256:4",
+        "doc_id": 16660256,
+        "sentence_id": 4,
+        "text": "We show that Spry1 is required for the return to quiescence and homeostasis of the satellite cell pool during repair.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16660256/f11": [
+            "result_sentence_ids"
+          ],
+          "16660256/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16660256:3",
+          "16660256:5"
+        ],
+        "score": 0.5049622517917465,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16660256:5": {
+        "node_id": "scifact_v1_2dad77882e:S:16660256:5",
+        "doc_id": 16660256,
+        "sentence_id": 5,
+        "text": "Our results therefore define a role for Spry1 in adult muscle stem cell biology and tissue repair.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16660256:3",
+          "16660256:4"
+        ],
+        "score": 0.34986144219629467,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16999023:0": {
+        "node_id": "scifact_v1_2dad77882e:S:16999023:0",
+        "doc_id": 16999023,
+        "sentence_id": 0,
+        "text": "To characterize the properties of adult neural stem cells (NSCs), we generated and analyzed Sox2-GFP transgenic mice.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16999023/f6": [
+            "context_sentence_ids"
+          ],
+          "16999023/f2": [
+            "context_sentence_ids"
+          ],
+          "16999023/f1": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16999023:1"
+        ],
+        "score": 1.008401981066183,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16999023:1": {
+        "node_id": "scifact_v1_2dad77882e:S:16999023:1",
+        "doc_id": 16999023,
+        "sentence_id": 1,
+        "text": "Sox2-GFP cells in the subgranular zone (SGZ) express markers specific for progenitors, but they represent two morphologically distinct populations that differ in proliferation levels.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16999023/f2": [
+            "result_sentence_ids"
+          ],
+          "16999023/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16999023:0",
+          "16999023:3"
+        ],
+        "score": 0.4182363903511621,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16999023:2": {
+        "node_id": "scifact_v1_2dad77882e:S:16999023:2",
+        "doc_id": 16999023,
+        "sentence_id": 2,
+        "text": "Lentivirus- and retrovirus-mediated fate-tracing studies showed that Sox2+ cells in the SGZ have potential to give rise to neurons and astrocytes, revealing their multipotency at the population as well as at a single-cell level.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16999023:0",
+          "16999023:1",
+          "16999023:3",
+          "16999023:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "16999023:3": {
+        "node_id": "scifact_v1_2dad77882e:S:16999023:3",
+        "doc_id": 16999023,
+        "sentence_id": 3,
+        "text": "A subpopulation of Sox2+ cells gives rise to cells that retain Sox2, highlighting Sox2+ cells as a primary source for adult NSCs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16999023/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16999023:1",
+          "16999023:4",
+          "16999023:5"
+        ],
+        "score": 0.6352313269741118,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16999023:4": {
+        "node_id": "scifact_v1_2dad77882e:S:16999023:4",
+        "doc_id": 16999023,
+        "sentence_id": 4,
+        "text": "In response to mitotic signals, increased proliferation of Sox2+ cells is coupled with the generation of Sox2+ NSCs as well as neuronal precursors.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16999023/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16999023:3",
+          "16999023:5"
+        ],
+        "score": 0.7977565306051093,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16999023:5": {
+        "node_id": "scifact_v1_2dad77882e:S:16999023:5",
+        "doc_id": 16999023,
+        "sentence_id": 5,
+        "text": "An asymmetric contribution of Sox2+ NSCs may play an important role in maintaining the constant size of the NSC pool and producing newly born neurons during adult neurogenesis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16999023/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16999023:3",
+          "16999023:4"
+        ],
+        "score": 0.6150985088238003,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19489351:0": {
+        "node_id": "scifact_v1_2dad77882e:S:19489351:0",
+        "doc_id": 19489351,
+        "sentence_id": 0,
+        "text": "Somatic stem cells have been identified in multiple adult tissues.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19489351:1",
+          "19489351:2"
+        ],
+        "score": 0.3620647962865967,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19489351:1": {
+        "node_id": "scifact_v1_2dad77882e:S:19489351:1",
+        "doc_id": 19489351,
+        "sentence_id": 1,
+        "text": "Whether self-renewal occurs symmetrically or asymmetrically is key to understanding long-term stem cell maintenance and generation of progeny for cell replacement.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19489351:0",
+          "19489351:2"
+        ],
+        "score": 0.31198044341572573,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19489351:2": {
+        "node_id": "scifact_v1_2dad77882e:S:19489351:2",
+        "doc_id": 19489351,
+        "sentence_id": 2,
+        "text": "In the adult mouse brain, neural stem cells (NSCs) (B1 cells) are retained in the walls of the lateral ventricles (ventricular-subventricular zone [V-SVZ]).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19489351/f2": [
+            "result_sentence_ids"
+          ],
+          "19489351/f9": [
+            "context_sentence_ids"
+          ],
+          "19489351/f3": [
+            "context_sentence_ids"
+          ],
+          "19489351/f5": [
+            "context_sentence_ids"
+          ],
+          "19489351/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19489351:0",
+          "19489351:1",
+          "19489351:4"
+        ],
+        "score": 1.0001814300451861,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19489351:3": {
+        "node_id": "scifact_v1_2dad77882e:S:19489351:3",
+        "doc_id": 19489351,
+        "sentence_id": 3,
+        "text": "The mechanism of B1 cell retention into adulthood for lifelong neurogenesis is unknown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19489351:1",
+          "19489351:2",
+          "19489351:4",
+          "19489351:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "19489351:4": {
+        "node_id": "scifact_v1_2dad77882e:S:19489351:4",
+        "doc_id": 19489351,
+        "sentence_id": 4,
+        "text": "Using multiple clonal labeling techniques, we show that the vast majority of B1 cells divide symmetrically.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19489351/f9": [
+            "context_sentence_ids"
+          ],
+          "19489351/f3": [
+            "result_sentence_ids"
+          ],
+          "19489351/f5": [
+            "context_sentence_ids"
+          ],
+          "19489351/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19489351:2",
+          "19489351:5"
+        ],
+        "score": 0.20282085344453288,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19489351:5": {
+        "node_id": "scifact_v1_2dad77882e:S:19489351:5",
+        "doc_id": 19489351,
+        "sentence_id": 5,
+        "text": "Whereas 20%-30% symmetrically self-renew and can remain in the niche for several months before generating neurons, 70%-80% undergo consuming divisions generating progeny, resulting in the depletion of B1 cells over time.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19489351/f9": [
+            "context_sentence_ids"
+          ],
+          "19489351/f5": [
+            "result_sentence_ids"
+          ],
+          "19489351/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19489351:4",
+          "19489351:7"
+        ],
+        "score": 0.17973299349602323,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19489351:6": {
+        "node_id": "scifact_v1_2dad77882e:S:19489351:6",
+        "doc_id": 19489351,
+        "sentence_id": 6,
+        "text": "This cellular mechanism decouples self-renewal from the generation of progeny.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19489351:4",
+          "19489351:5",
+          "19489351:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "19489351:7": {
+        "node_id": "scifact_v1_2dad77882e:S:19489351:7",
+        "doc_id": 19489351,
+        "sentence_id": 7,
+        "text": "Limited rounds of symmetric self-renewal and consuming symmetric differentiation divisions can explain the levels of neurogenesis observed throughout life.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19489351/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19489351:5"
+        ],
+        "score": 0.3080089686859817,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23535770:0": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:0",
+        "doc_id": 23535770,
+        "sentence_id": 0,
+        "text": "Neural stem cells are precursors of neurons and glial cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23535770/f4": [
+            "context_sentence_ids"
+          ],
+          "23535770/f2": [
+            "context_sentence_ids"
+          ],
+          "23535770/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:1",
+          "23535770:2"
+        ],
+        "score": 0.8679382498362764,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23535770:1": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:1",
+        "doc_id": 23535770,
+        "sentence_id": 1,
+        "text": "During brain development, these cells proliferate, migrate and differentiate into specific lineages.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23535770/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:0",
+          "23535770:2",
+          "23535770:3"
+        ],
+        "score": 0.7605140023150062,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23535770:2": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:2",
+        "doc_id": 23535770,
+        "sentence_id": 2,
+        "text": "Recently neural stem cells within the adult central nervous system were identified.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23535770/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:0",
+          "23535770:1",
+          "23535770:3",
+          "23535770:4"
+        ],
+        "score": 0.7139881903970063,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23535770:3": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:3",
+        "doc_id": 23535770,
+        "sentence_id": 3,
+        "text": "Informations are now emerging about regulation of stem cell proliferation, migration and differentiation by numerous soluble factors such as chemokines and cytokines.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23535770/f4": [
+            "result_sentence_ids"
+          ],
+          "23535770/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:1",
+          "23535770:2",
+          "23535770:4",
+          "23535770:5"
+        ],
+        "score": 1.0063731618910887,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23535770:4": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:4",
+        "doc_id": 23535770,
+        "sentence_id": 4,
+        "text": "However, the signal transduction mechanisms downstream of these factors are less clear.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23535770/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:2",
+          "23535770:3",
+          "23535770:5"
+        ],
+        "score": 0.075,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23535770:5": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:5",
+        "doc_id": 23535770,
+        "sentence_id": 5,
+        "text": "Here, we review potential evidences for a novel central role of the transcription factor nuclear factor kappa B (NF-kappaB) in these crucial signal transduction processes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23535770/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:3",
+          "23535770:4"
+        ],
+        "score": 0.175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23535770:6": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:6",
+        "doc_id": 23535770,
+        "sentence_id": 6,
+        "text": "NF-kappaB is an inducible transcription factor detected in neurons, glia and neural stem cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:4",
+          "23535770:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23535770:7": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:7",
+        "doc_id": 23535770,
+        "sentence_id": 7,
+        "text": "NF-kappaB was discovered by David Baltimore's laboratory as a transcription factor in lymphocytes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23535770:9": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:9",
+        "doc_id": 23535770,
+        "sentence_id": 9,
+        "text": "It has been recently shown that members of the NF-kappaB family are widely expressed by neurons, glia and neural stem cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:11"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23535770:10": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:10",
+        "doc_id": 23535770,
+        "sentence_id": 10,
+        "text": "In the nervous system, NF-kappaB plays a crucial role in neuronal plasticity, learning, memory consolidation, neuroprotection and neurodegeneration.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:11"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23535770:11": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:11",
+        "doc_id": 23535770,
+        "sentence_id": 11,
+        "text": "Recent data suggest an important role of NF-kappaB on proliferation, migration and differentiation of neural stem cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23535770/f12": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 1.175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23535770:12": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:12",
+        "doc_id": 23535770,
+        "sentence_id": 12,
+        "text": "NF-kappaB is composed of three subunits: two DNA-binding and one inhibitory subunit.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:11"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23535770:13": {
+        "node_id": "scifact_v1_2dad77882e:S:23535770:13",
+        "doc_id": 23535770,
+        "sentence_id": 13,
+        "text": "Activation of NF-kappaB takes place in the cytoplasm and results in degradation of the inhibitory subunit, thus enabling the nuclear import of the DNA-binding subunits.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23535770:11"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "33677323:0": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:0",
+        "doc_id": 33677323,
+        "sentence_id": 0,
+        "text": "MicroRNAs are frequently deregulated in cancer.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:2"
+        ],
+        "score": 0.41444892081266194,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "33677323:1": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:1",
+        "doc_id": 33677323,
+        "sentence_id": 1,
+        "text": "Here we show that miR-22 is upregulated in myelodysplastic syndrome (MDS) and leukemia and its aberrant expression correlates with poor survival.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:0",
+          "33677323:2",
+          "33677323:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "33677323:2": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:2",
+        "doc_id": 33677323,
+        "sentence_id": 2,
+        "text": "To explore its role in hematopoietic stem cell function and malignancy, we generated transgenic mice conditionally expressing miR-22 in the hematopoietic compartment.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "33677323/f5": [
+            "context_sentence_ids"
+          ],
+          "33677323/f4": [
+            "context_sentence_ids"
+          ],
+          "33677323/f3": [
+            "context_sentence_ids"
+          ],
+          "33677323/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:0",
+          "33677323:3",
+          "33677323:4"
+        ],
+        "score": 0.29355402949509857,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "33677323:3": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:3",
+        "doc_id": 33677323,
+        "sentence_id": 3,
+        "text": "These mice displayed reduced levels of global 5-hydroxymethylcytosine (5-hmC) and increased hematopoietic stem cell self-renewal accompanied by defective differentiation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "33677323/f5": [
+            "result_sentence_ids"
+          ],
+          "33677323/f4": [
+            "result_sentence_ids"
+          ],
+          "33677323/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:2",
+          "33677323:4"
+        ],
+        "score": 0.5844828060499349,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "33677323:4": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:4",
+        "doc_id": 33677323,
+        "sentence_id": 4,
+        "text": "Conversely, miR-22 inhibition blocked proliferation in both mouse and human leukemic cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "33677323/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:2",
+          "33677323:3",
+          "33677323:6"
+        ],
+        "score": 0.47670735386566454,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "33677323:5": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:5",
+        "doc_id": 33677323,
+        "sentence_id": 5,
+        "text": "Over time, miR-22 transgenic mice developed MDS and hematological malignancies.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:3",
+          "33677323:4",
+          "33677323:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "33677323:6": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:6",
+        "doc_id": 33677323,
+        "sentence_id": 6,
+        "text": "We also identify TET2 as a key target of miR-22 in this context.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "33677323/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:4"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "33677323:7": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:7",
+        "doc_id": 33677323,
+        "sentence_id": 7,
+        "text": "Ectopic expression of TET2 suppressed the miR-22-induced phenotypes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "33677323:8": {
+        "node_id": "scifact_v1_2dad77882e:S:33677323:8",
+        "doc_id": 33677323,
+        "sentence_id": 8,
+        "text": "Downregulation of TET2 protein also correlated with poor clinical outcomes and miR-22 overexpression in MDS patients.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "33677323:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "38919140:0": {
+        "node_id": "scifact_v1_2dad77882e:S:38919140:0",
+        "doc_id": 38919140,
+        "sentence_id": 0,
+        "text": "The Snail transcription factor plays a key role in regulating diverse developmental processes but is not thought to play a role in mammalian neural precursors.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "38919140:1"
+        ],
+        "score": 0.4033691994144232,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "38919140:1": {
+        "node_id": "scifact_v1_2dad77882e:S:38919140:1",
+        "doc_id": 38919140,
+        "sentence_id": 1,
+        "text": "Here, we have examined radial glial precursor cells of the embryonic murine cortex and demonstrate that Snail regulates their survival, self-renewal, and differentiation into intermediate progenitors and neurons via two distinct and separable target pathways.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "38919140/f7": [
+            "context_sentence_ids"
+          ],
+          "38919140/f8": [
+            "context_sentence_ids"
+          ],
+          "38919140/f6": [
+            "context_sentence_ids"
+          ],
+          "38919140/f3": [
+            "result_sentence_ids"
+          ],
+          "38919140/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "38919140:0",
+          "38919140:3"
+        ],
+        "score": 0.4527362079644912,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "38919140:2": {
+        "node_id": "scifact_v1_2dad77882e:S:38919140:2",
+        "doc_id": 38919140,
+        "sentence_id": 2,
+        "text": "First, Snail promotes cell survival by antagonizing a p53-dependent death pathway because coincident p53 knockdown rescues survival deficits caused by Snail knockdown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "38919140:0",
+          "38919140:1",
+          "38919140:3",
+          "38919140:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "38919140:3": {
+        "node_id": "scifact_v1_2dad77882e:S:38919140:3",
+        "doc_id": 38919140,
+        "sentence_id": 3,
+        "text": "Second, we show that the cell cycle phosphatase Cdc25b is regulated by Snail in radial precursors and that Cdc25b coexpression is sufficient to rescue the decreased radial precursor proliferation and differentiation observed upon Snail knockdown.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "38919140/f7": [
+            "result_sentence_ids"
+          ],
+          "38919140/f8": [
+            "result_sentence_ids"
+          ],
+          "38919140/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "38919140:1",
+          "38919140:4"
+        ],
+        "score": 0.634096780495189,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "38919140:4": {
+        "node_id": "scifact_v1_2dad77882e:S:38919140:4",
+        "doc_id": 38919140,
+        "sentence_id": 4,
+        "text": "Thus, Snail acts via p53 and Cdc25b to coordinately regulate multiple aspects of mammalian embryonic neural precursor biology.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "38919140:3"
+        ],
+        "score": 0.4549611638148252,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39465575:0": {
+        "node_id": "scifact_v1_2dad77882e:S:39465575:0",
+        "doc_id": 39465575,
+        "sentence_id": 0,
+        "text": "Recent studies have shown that defined sets of transcription factors can directly reprogram differentiated somatic cells to a different differentiated cell type without passing through a pluripotent state, but the restricted proliferative and lineage potential of the resulting cells limits the scope of their potential applications.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39465575/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39465575:1",
+          "39465575:2"
+        ],
+        "score": 0.4175649332047249,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39465575:1": {
+        "node_id": "scifact_v1_2dad77882e:S:39465575:1",
+        "doc_id": 39465575,
+        "sentence_id": 1,
+        "text": "Here we show that a combination of transcription factors (Brn4/Pou3f4, Sox2, Klf4, c-Myc, plus E47/Tcf3) induces mouse fibroblasts to directly acquire a neural stem cell identity-which we term as induced neural stem cells (iNSCs).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39465575/f5": [
+            "context_sentence_ids"
+          ],
+          "39465575/f6": [
+            "context_sentence_ids"
+          ],
+          "39465575/f3": [
+            "result_sentence_ids"
+          ],
+          "39465575/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39465575:0",
+          "39465575:2",
+          "39465575:3"
+        ],
+        "score": 0.7213867362308811,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39465575:2": {
+        "node_id": "scifact_v1_2dad77882e:S:39465575:2",
+        "doc_id": 39465575,
+        "sentence_id": 2,
+        "text": "Direct reprogramming of fibroblasts into iNSCs is a gradual process in which the donor transcriptional program is silenced over time.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39465575/f6": [
+            "context_sentence_ids"
+          ],
+          "39465575/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39465575:0",
+          "39465575:1",
+          "39465575:3",
+          "39465575:4"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39465575:3": {
+        "node_id": "scifact_v1_2dad77882e:S:39465575:3",
+        "doc_id": 39465575,
+        "sentence_id": 3,
+        "text": "iNSCs exhibit cell morphology, gene expression, epigenetic features, differentiation potential, and self-renewing capacity, as well as in vitro and in vivo functionality similar to those of wild-type NSCs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39465575/f5": [
+            "result_sentence_ids"
+          ],
+          "39465575/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39465575:1",
+          "39465575:2",
+          "39465575:4"
+        ],
+        "score": 0.6828501734606918,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39465575:4": {
+        "node_id": "scifact_v1_2dad77882e:S:39465575:4",
+        "doc_id": 39465575,
+        "sentence_id": 4,
+        "text": "We conclude that differentiated cells can be reprogrammed directly into specific somatic stem cell types by defined sets of specific transcription factors.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39465575/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39465575:2",
+          "39465575:3"
+        ],
+        "score": 0.6092439638616983,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      }
+    },
+    "context": {
+      "claim": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
+      "papers": [
+        {
+          "doc_id": 2356950,
+          "title": "Epigenetic regulation of miR-184 by MBD1 governs neural stem cell proliferation and differentiation.",
+          "rank": 1
+        },
+        {
+          "doc_id": 23535770,
+          "title": "Potential role of NF-kappaB in adult neural stem cells: the underrated steersman?",
+          "rank": 2
+        },
+        {
+          "doc_id": 16660256,
+          "title": "Sprouty1 Regulates Reversible Quiescence of a Self-Renewing Adult Muscle Stem Cell Pool during Regeneration",
+          "rank": 3
+        },
+        {
+          "doc_id": 16999023,
+          "title": "Cell Stem Cell Article In Vivo Fate Analysis Reveals the Multipotent and Self-Renewal Capacities of Sox2 + Neural Stem Cells in the Adult Hippocampus",
+          "rank": 4
+        },
+        {
+          "doc_id": 1630949,
+          "title": "Oct4-Induced Pluripotency in Adult Neural Stem Cells",
+          "rank": 5
+        },
+        {
+          "doc_id": 33677323,
+          "title": "The oncogenic microRNA miR-22 targets the TET2 tumor suppressor to promote hematopoietic stem cell self-renewal and transformation.",
+          "rank": 6
+        },
+        {
+          "doc_id": 39465575,
+          "title": "Direct reprogramming of fibroblasts into neural stem cells by defined factors.",
+          "rank": 7
+        },
+        {
+          "doc_id": 2547636,
+          "title": "Human epidermal stem cell function is regulated by circadian oscillations.",
+          "rank": 8
+        },
+        {
+          "doc_id": 38919140,
+          "title": "Snail coordinately regulates downstream pathways to control multiple aspects of mammalian neural precursor development.",
+          "rank": 9
+        },
+        {
+          "doc_id": 19489351,
+          "title": "Adult Neurogenesis Is Sustained by Symmetric Self-Renewal and Differentiation.",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "2356950:0": {
+          "node_id": "scifact_v1_2dad77882e:S:2356950:0",
+          "doc_id": 2356950,
+          "sentence_id": 0,
+          "text": "Methyl-CpG binding protein 1 (MBD1) regulates gene expression via a DNA methylation-mediated epigenetic mechanism.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2356950:1": {
+          "node_id": "scifact_v1_2dad77882e:S:2356950:1",
+          "doc_id": 2356950,
+          "sentence_id": 1,
+          "text": "We have previously demonstrated that MBD1 deficiency impairs adult neural stem/progenitor cell (aNSC) differentiation and neurogenesis, but the underlying mechanism was unclear.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2356950:2": {
+          "node_id": "scifact_v1_2dad77882e:S:2356950:2",
+          "doc_id": 2356950,
+          "sentence_id": 2,
+          "text": "Here, we show that MBD1 regulates the expression of several microRNAs in aNSCs and, specifically, that miR-184 is directly repressed by MBD1.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2356950/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2356950:3": {
+          "node_id": "scifact_v1_2dad77882e:S:2356950:3",
+          "doc_id": 2356950,
+          "sentence_id": 3,
+          "text": "High levels of miR-184 promoted proliferation but inhibited differentiation of aNSCs, whereas inhibition of miR-184 rescued the phenotypes associated with MBD1 deficiency.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:9": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:9",
+          "doc_id": 23535770,
+          "sentence_id": 9,
+          "text": "It has been recently shown that members of the NF-kappaB family are widely expressed by neurons, glia and neural stem cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:10": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:10",
+          "doc_id": 23535770,
+          "sentence_id": 10,
+          "text": "In the nervous system, NF-kappaB plays a crucial role in neuronal plasticity, learning, memory consolidation, neuroprotection and neurodegeneration.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:11": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:11",
+          "doc_id": 23535770,
+          "sentence_id": 11,
+          "text": "Recent data suggest an important role of NF-kappaB on proliferation, migration and differentiation of neural stem cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "23535770:12": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:12",
+          "doc_id": 23535770,
+          "sentence_id": 12,
+          "text": "NF-kappaB is composed of three subunits: two DNA-binding and one inhibitory subunit.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:13": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:13",
+          "doc_id": 23535770,
+          "sentence_id": 13,
+          "text": "Activation of NF-kappaB takes place in the cytoplasm and results in degradation of the inhibitory subunit, thus enabling the nuclear import of the DNA-binding subunits.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16660256:0": {
+          "node_id": "scifact_v1_2dad77882e:S:16660256:0",
+          "doc_id": 16660256,
+          "sentence_id": 0,
+          "text": "Satellite cells are skeletal muscle stem cells capable of self-renewal and differentiation after transplantation, but whether they contribute to endogenous muscle fiber repair has been unclear.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "16660256/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "16660256:1": {
+          "node_id": "scifact_v1_2dad77882e:S:16660256:1",
+          "doc_id": 16660256,
+          "sentence_id": 1,
+          "text": "The transcription factor Pax7 marks satellite cells and is critical for establishing the adult satellite cell pool.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16660256:2": {
+          "node_id": "scifact_v1_2dad77882e:S:16660256:2",
+          "doc_id": 16660256,
+          "sentence_id": 2,
+          "text": "By using a lineage tracing approach, we show that after injury, quiescent adult Pax7(+) cells enter the cell cycle; a subpopulation returns to quiescence to replenish the satellite cell compartment, while others contribute to muscle fiber formation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16999023:0": {
+          "node_id": "scifact_v1_2dad77882e:S:16999023:0",
+          "doc_id": 16999023,
+          "sentence_id": 0,
+          "text": "To characterize the properties of adult neural stem cells (NSCs), we generated and analyzed Sox2-GFP transgenic mice.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "16999023/f6": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16999023:1": {
+          "node_id": "scifact_v1_2dad77882e:S:16999023:1",
+          "doc_id": 16999023,
+          "sentence_id": 1,
+          "text": "Sox2-GFP cells in the subgranular zone (SGZ) express markers specific for progenitors, but they represent two morphologically distinct populations that differ in proliferation levels.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16999023:2": {
+          "node_id": "scifact_v1_2dad77882e:S:16999023:2",
+          "doc_id": 16999023,
+          "sentence_id": 2,
+          "text": "Lentivirus- and retrovirus-mediated fate-tracing studies showed that Sox2+ cells in the SGZ have potential to give rise to neurons and astrocytes, revealing their multipotency at the population as well as at a single-cell level.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1630949:0": {
+          "node_id": "scifact_v1_2dad77882e:S:1630949:0",
+          "doc_id": 1630949,
+          "sentence_id": 0,
+          "text": "The four transcription factors Oct4, Sox2, Klf4, and c-Myc can induce pluripotency in mouse and human fibroblasts.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1630949:1": {
+          "node_id": "scifact_v1_2dad77882e:S:1630949:1",
+          "doc_id": 1630949,
+          "sentence_id": 1,
+          "text": "We previously described direct reprogramming of adult mouse neural stem cells (NSCs) by Oct4 and either Klf4 or c-Myc.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1630949:2": {
+          "node_id": "scifact_v1_2dad77882e:S:1630949:2",
+          "doc_id": 1630949,
+          "sentence_id": 2,
+          "text": "NSCs endogenously express Sox2, c-Myc, and Klf4 as well as several intermediate reprogramming markers.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1630949:3": {
+          "node_id": "scifact_v1_2dad77882e:S:1630949:3",
+          "doc_id": 1630949,
+          "sentence_id": 3,
+          "text": "Here we report that exogenous expression of the germline-specific transcription factor Oct4 is sufficient to generate pluripotent stem cells from adult mouse NSCs.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1630949/f6": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:1": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:1",
+          "doc_id": 33677323,
+          "sentence_id": 1,
+          "text": "Here we show that miR-22 is upregulated in myelodysplastic syndrome (MDS) and leukemia and its aberrant expression correlates with poor survival.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:2": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:2",
+          "doc_id": 33677323,
+          "sentence_id": 2,
+          "text": "To explore its role in hematopoietic stem cell function and malignancy, we generated transgenic mice conditionally expressing miR-22 in the hematopoietic compartment.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "33677323/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:3": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:3",
+          "doc_id": 33677323,
+          "sentence_id": 3,
+          "text": "These mice displayed reduced levels of global 5-hydroxymethylcytosine (5-hmC) and increased hematopoietic stem cell self-renewal accompanied by defective differentiation.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "33677323/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:4": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:4",
+          "doc_id": 33677323,
+          "sentence_id": 4,
+          "text": "Conversely, miR-22 inhibition blocked proliferation in both mouse and human leukemic cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:5": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:5",
+          "doc_id": 33677323,
+          "sentence_id": 5,
+          "text": "Over time, miR-22 transgenic mice developed MDS and hematological malignancies.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39465575:0": {
+          "node_id": "scifact_v1_2dad77882e:S:39465575:0",
+          "doc_id": 39465575,
+          "sentence_id": 0,
+          "text": "Recent studies have shown that defined sets of transcription factors can directly reprogram differentiated somatic cells to a different differentiated cell type without passing through a pluripotent state, but the restricted proliferative and lineage potential of the resulting cells limits the scope of their potential applications.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39465575:1": {
+          "node_id": "scifact_v1_2dad77882e:S:39465575:1",
+          "doc_id": 39465575,
+          "sentence_id": 1,
+          "text": "Here we show that a combination of transcription factors (Brn4/Pou3f4, Sox2, Klf4, c-Myc, plus E47/Tcf3) induces mouse fibroblasts to directly acquire a neural stem cell identity-which we term as induced neural stem cells (iNSCs).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "39465575/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39465575:2": {
+          "node_id": "scifact_v1_2dad77882e:S:39465575:2",
+          "doc_id": 39465575,
+          "sentence_id": 2,
+          "text": "Direct reprogramming of fibroblasts into iNSCs is a gradual process in which the donor transcriptional program is silenced over time.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39465575:3": {
+          "node_id": "scifact_v1_2dad77882e:S:39465575:3",
+          "doc_id": 39465575,
+          "sentence_id": 3,
+          "text": "iNSCs exhibit cell morphology, gene expression, epigenetic features, differentiation potential, and self-renewing capacity, as well as in vitro and in vivo functionality similar to those of wild-type NSCs.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "39465575/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2547636:0": {
+          "node_id": "scifact_v1_2dad77882e:S:2547636:0",
+          "doc_id": 2547636,
+          "sentence_id": 0,
+          "text": "Human skin copes with harmful environmental factors that are circadian in nature, yet how circadian rhythms modulate the function of human epidermal stem cells is mostly unknown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2547636:1": {
+          "node_id": "scifact_v1_2dad77882e:S:2547636:1",
+          "doc_id": 2547636,
+          "sentence_id": 1,
+          "text": "Here we show that in human epidermal stem cells and their differentiated counterparts, core clock genes peak in a successive and phased manner, establishing distinct temporal intervals during the 24 hr day period.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2547636/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2547636:2": {
+          "node_id": "scifact_v1_2dad77882e:S:2547636:2",
+          "doc_id": 2547636,
+          "sentence_id": 2,
+          "text": "Each of these successive clock waves is associated with a peak in the expression of subsets of transcripts that temporally segregate the predisposition of epidermal stem cells to respond to cues that regulate their proliferation or differentiation, such as TGFβ and calcium.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2547636/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2547636:3": {
+          "node_id": "scifact_v1_2dad77882e:S:2547636:3",
+          "doc_id": 2547636,
+          "sentence_id": 3,
+          "text": "Accordingly, circadian arrhythmia profoundly affects stem cell function in culture and in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2547636:4": {
+          "node_id": "scifact_v1_2dad77882e:S:2547636:4",
+          "doc_id": 2547636,
+          "sentence_id": 4,
+          "text": "We hypothesize that this intricate mechanism ensures homeostasis by providing epidermal stem cells with environmentally relevant temporal functional cues during the course of the day and that its perturbation may contribute to aging and carcinogenesis.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2547636/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "38919140:1": {
+          "node_id": "scifact_v1_2dad77882e:S:38919140:1",
+          "doc_id": 38919140,
+          "sentence_id": 1,
+          "text": "Here, we have examined radial glial precursor cells of the embryonic murine cortex and demonstrate that Snail regulates their survival, self-renewal, and differentiation into intermediate progenitors and neurons via two distinct and separable target pathways.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "38919140/f7": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "38919140:2": {
+          "node_id": "scifact_v1_2dad77882e:S:38919140:2",
+          "doc_id": 38919140,
+          "sentence_id": 2,
+          "text": "First, Snail promotes cell survival by antagonizing a p53-dependent death pathway because coincident p53 knockdown rescues survival deficits caused by Snail knockdown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "38919140:3": {
+          "node_id": "scifact_v1_2dad77882e:S:38919140:3",
+          "doc_id": 38919140,
+          "sentence_id": 3,
+          "text": "Second, we show that the cell cycle phosphatase Cdc25b is regulated by Snail in radial precursors and that Cdc25b coexpression is sufficient to rescue the decreased radial precursor proliferation and differentiation observed upon Snail knockdown.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "38919140/f7": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "38919140:4": {
+          "node_id": "scifact_v1_2dad77882e:S:38919140:4",
+          "doc_id": 38919140,
+          "sentence_id": 4,
+          "text": "Thus, Snail acts via p53 and Cdc25b to coordinately regulate multiple aspects of mammalian embryonic neural precursor biology.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19489351:0": {
+          "node_id": "scifact_v1_2dad77882e:S:19489351:0",
+          "doc_id": 19489351,
+          "sentence_id": 0,
+          "text": "Somatic stem cells have been identified in multiple adult tissues.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19489351:1": {
+          "node_id": "scifact_v1_2dad77882e:S:19489351:1",
+          "doc_id": 19489351,
+          "sentence_id": 1,
+          "text": "Whether self-renewal occurs symmetrically or asymmetrically is key to understanding long-term stem cell maintenance and generation of progeny for cell replacement.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19489351:2": {
+          "node_id": "scifact_v1_2dad77882e:S:19489351:2",
+          "doc_id": 19489351,
+          "sentence_id": 2,
+          "text": "In the adult mouse brain, neural stem cells (NSCs) (B1 cells) are retained in the walls of the lateral ventricles (ventricular-subventricular zone [V-SVZ]).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "19489351/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19489351:3": {
+          "node_id": "scifact_v1_2dad77882e:S:19489351:3",
+          "doc_id": 19489351,
+          "sentence_id": 3,
+          "text": "The mechanism of B1 cell retention into adulthood for lifelong neurogenesis is unknown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19489351:4": {
+          "node_id": "scifact_v1_2dad77882e:S:19489351:4",
+          "doc_id": 19489351,
+          "sentence_id": 4,
+          "text": "Using multiple clonal labeling techniques, we show that the vast majority of B1 cells divide symmetrically.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:1": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:1",
+          "doc_id": 23535770,
+          "sentence_id": 1,
+          "text": "During brain development, these cells proliferate, migrate and differentiate into specific lineages.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23535770/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:2": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:2",
+          "doc_id": 23535770,
+          "sentence_id": 2,
+          "text": "Recently neural stem cells within the adult central nervous system were identified.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23535770/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:3": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:3",
+          "doc_id": 23535770,
+          "sentence_id": 3,
+          "text": "Informations are now emerging about regulation of stem cell proliferation, migration and differentiation by numerous soluble factors such as chemokines and cytokines.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23535770/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:4": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:4",
+          "doc_id": 23535770,
+          "sentence_id": 4,
+          "text": "However, the signal transduction mechanisms downstream of these factors are less clear.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:5": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:5",
+          "doc_id": 23535770,
+          "sentence_id": 5,
+          "text": "Here, we review potential evidences for a novel central role of the transcription factor nuclear factor kappa B (NF-kappaB) in these crucial signal transduction processes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:0": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:0",
+          "doc_id": 23535770,
+          "sentence_id": 0,
+          "text": "Neural stem cells are precursors of neurons and glial cells.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23535770/f4": [
+              "context_sentence_ids"
+            ],
+            "23535770/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16999023:3": {
+          "node_id": "scifact_v1_2dad77882e:S:16999023:3",
+          "doc_id": 16999023,
+          "sentence_id": 3,
+          "text": "A subpopulation of Sox2+ cells gives rise to cells that retain Sox2, highlighting Sox2+ cells as a primary source for adult NSCs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16999023:4": {
+          "node_id": "scifact_v1_2dad77882e:S:16999023:4",
+          "doc_id": 16999023,
+          "sentence_id": 4,
+          "text": "In response to mitotic signals, increased proliferation of Sox2+ cells is coupled with the generation of Sox2+ NSCs as well as neuronal precursors.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "16999023/f6": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16999023:5": {
+          "node_id": "scifact_v1_2dad77882e:S:16999023:5",
+          "doc_id": 16999023,
+          "sentence_id": 5,
+          "text": "An asymmetric contribution of Sox2+ NSCs may play an important role in maintaining the constant size of the NSC pool and producing newly born neurons during adult neurogenesis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1630949:4": {
+          "node_id": "scifact_v1_2dad77882e:S:1630949:4",
+          "doc_id": 1630949,
+          "sentence_id": 4,
+          "text": "These one-factor induced pluripotent stem cells (1F iPS) are similar to embryonic stem cells in vitro and in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1630949/f6": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1630949:5": {
+          "node_id": "scifact_v1_2dad77882e:S:1630949:5",
+          "doc_id": 1630949,
+          "sentence_id": 5,
+          "text": "Not only can these cells can be efficiently differentiated into NSCs, cardiomyocytes, and germ cells in vitro, but they are also capable of teratoma formation and germline transmission in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1630949/f6": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1630949:6": {
+          "node_id": "scifact_v1_2dad77882e:S:1630949:6",
+          "doc_id": 1630949,
+          "sentence_id": 6,
+          "text": "Our results demonstrate that Oct4 is required and sufficient to directly reprogram NSCs to pluripotency.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39465575:4": {
+          "node_id": "scifact_v1_2dad77882e:S:39465575:4",
+          "doc_id": 39465575,
+          "sentence_id": 4,
+          "text": "We conclude that differentiated cells can be reprogrammed directly into specific somatic stem cell types by defined sets of specific transcription factors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2356950:4": {
+          "node_id": "scifact_v1_2dad77882e:S:2356950:4",
+          "doc_id": 2356950,
+          "sentence_id": 4,
+          "text": "We further found that miR-184 regulates the expression of Numblike (Numbl), a known regulator of brain development, by binding to the 3'-UTR of Numbl mRNA and affecting its translation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2356950:5": {
+          "node_id": "scifact_v1_2dad77882e:S:2356950:5",
+          "doc_id": 2356950,
+          "sentence_id": 5,
+          "text": "Expression of exogenous Numbl could rescue the aNSC defects that result from either miR-184 overexpression or MBD1 deficiency.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2356950:6": {
+          "node_id": "scifact_v1_2dad77882e:S:2356950:6",
+          "doc_id": 2356950,
+          "sentence_id": 6,
+          "text": "Therefore, MBD1, miR-184, and Numbl form a regulatory network that helps control the balance between proliferation and differentiation of aNSCs.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2356950/f13": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "16660256:3": {
+          "node_id": "scifact_v1_2dad77882e:S:16660256:3",
+          "doc_id": 16660256,
+          "sentence_id": 3,
+          "text": "We demonstrate that Sprouty1 (Spry1), a receptor tyrosine kinase signaling inhibitor, is expressed in quiescent Pax7(+) satellite cells in uninjured muscle, downregulated in proliferating myogenic cells after injury, and reinduced as Pax7(+) cells re-enter quiescence.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16660256:4": {
+          "node_id": "scifact_v1_2dad77882e:S:16660256:4",
+          "doc_id": 16660256,
+          "sentence_id": 4,
+          "text": "We show that Spry1 is required for the return to quiescence and homeostasis of the satellite cell pool during repair.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16660256:5": {
+          "node_id": "scifact_v1_2dad77882e:S:16660256:5",
+          "doc_id": 16660256,
+          "sentence_id": 5,
+          "text": "Our results therefore define a role for Spry1 in adult muscle stem cell biology and tissue repair.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:6": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:6",
+          "doc_id": 33677323,
+          "sentence_id": 6,
+          "text": "We also identify TET2 as a key target of miR-22 in this context.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "38919140:0": {
+          "node_id": "scifact_v1_2dad77882e:S:38919140:0",
+          "doc_id": 38919140,
+          "sentence_id": 0,
+          "text": "The Snail transcription factor plays a key role in regulating diverse developmental processes but is not thought to play a role in mammalian neural precursors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:0": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:0",
+          "doc_id": 33677323,
+          "sentence_id": 0,
+          "text": "MicroRNAs are frequently deregulated in cancer.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19489351:5": {
+          "node_id": "scifact_v1_2dad77882e:S:19489351:5",
+          "doc_id": 19489351,
+          "sentence_id": 5,
+          "text": "Whereas 20%-30% symmetrically self-renew and can remain in the niche for several months before generating neurons, 70%-80% undergo consuming divisions generating progeny, resulting in the depletion of B1 cells over time.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19489351:6": {
+          "node_id": "scifact_v1_2dad77882e:S:19489351:6",
+          "doc_id": 19489351,
+          "sentence_id": 6,
+          "text": "This cellular mechanism decouples self-renewal from the generation of progeny.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19489351:7": {
+          "node_id": "scifact_v1_2dad77882e:S:19489351:7",
+          "doc_id": 19489351,
+          "sentence_id": 7,
+          "text": "Limited rounds of symmetric self-renewal and consuming symmetric differentiation divisions can explain the levels of neurogenesis observed throughout life.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:6": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:6",
+          "doc_id": 23535770,
+          "sentence_id": 6,
+          "text": "NF-kappaB is an inducible transcription factor detected in neurons, glia and neural stem cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23535770:7": {
+          "node_id": "scifact_v1_2dad77882e:S:23535770:7",
+          "doc_id": 23535770,
+          "sentence_id": 7,
+          "text": "NF-kappaB was discovered by David Baltimore's laboratory as a transcription factor in lymphocytes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:7": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:7",
+          "doc_id": 33677323,
+          "sentence_id": 7,
+          "text": "Ectopic expression of TET2 suppressed the miR-22-induced phenotypes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "33677323:8": {
+          "node_id": "scifact_v1_2dad77882e:S:33677323:8",
+          "doc_id": 33677323,
+          "sentence_id": 8,
+          "text": "Downregulation of TET2 protein also correlated with poor clinical outcomes and miR-22 overexpression in MDS patients.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "2356950/f4": {
+          "doc_id": 2356950,
+          "statement": "MBD1 regulates the expression of several microRNAs in aNSCs.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "MBD1",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "expression of several microRNAs",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "expression",
+                "state_text": "several microRNAs"
+              }
+            ]
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_87b3b8a0c335517b20739a58",
+            "entity_bd02fb21355103f63426201d",
+            "entity_959fcc3c3d433afca58fefe2"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "2356950:2"
+          ]
+        },
+        "23535770/f4": {
+          "doc_id": 23535770,
+          "statement": "Emerging information describes regulation of stem cell proliferation, migration and differentiation by numerous soluble factors, such as chemokines and cytokines.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "Numerous soluble factors, such as chemokines and cytokines",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "numerous"
+              }
+            ]
+          },
+          "object": {
+            "text": "stem cell proliferation, migration and differentiation",
+            "combination": "ALL_OF",
+            "states": []
+          },
+          "condition_ref": "B2",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_c8757770224779289a987391",
+            "entity_897f913a33e81c6d1df56b1f",
+            "entity_06135195beff37ed49ad3f35",
+            "entity_7204cd56b8bf3a269f131175",
+            "entity_41010ff450a3c918d0099830",
+            "entity_7650145e5736aa78fd75d056",
+            "entity_fb2c2fa33b9c087742c902dc"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "23535770:0",
+            "23535770:2",
+            "23535770:3"
+          ]
+        },
+        "16660256/f1": {
+          "doc_id": 16660256,
+          "statement": "Satellite cells are capable of self-renewal and differentiation after transplantation.",
+          "relation_category": "CAPABILITY",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "Satellite cells",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "self-renewal and differentiation",
+            "combination": "ALL_OF",
+            "states": []
+          },
+          "condition_ref": "B7",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_06135195beff37ed49ad3f35",
+            "entity_590417db8ce309b248492fae",
+            "entity_94975814ad8929609fbb0d35"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "16660256:0"
+          ]
+        },
+        "16999023/f6": {
+          "doc_id": 16999023,
+          "statement": "In response to mitotic signals, increased proliferation of Sox2+ cells is coupled with generation of Sox2+ NSCs and neuronal precursors.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "increased proliferation of Sox2+ cells",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "proliferation",
+                "state_text": "increased proliferation"
+              }
+            ]
+          },
+          "object": {
+            "text": "generation of Sox2+ NSCs as well as neuronal precursors",
+            "combination": "ALL_OF",
+            "states": []
+          },
+          "condition_ref": "B11",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_4186bf24b83bc39afb416d96",
+            "entity_274c7d97e1ce8d88e2921490",
+            "entity_ffc057429608571dcbe540de",
+            "entity_0a28e0dea4d119df63f4dc74",
+            "entity_245425c31ca3f5560559eaa6"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "16999023:4",
+            "16999023:0"
+          ]
+        },
+        "1630949/f6": {
+          "doc_id": 1630949,
+          "statement": "One-factor induced pluripotent stem cells can be efficiently differentiated into NSCs in vitro.",
+          "relation_category": "CAPABILITY",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "One-factor induced pluripotent stem cells",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "one-factor induced"
+              }
+            ]
+          },
+          "object": {
+            "text": "NSCs",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B15",
+          "comparison_ref": "C5",
+          "entity_ids": [
+            "entity_a3d1cde76144d0ff5c3a9089",
+            "entity_b504b669eb3f4a5d5fd1cc94",
+            "entity_94d301cc73307dbef292030d"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "1630949:3",
+            "1630949:5",
+            "1630949:4"
+          ]
+        },
+        "33677323/f5": {
+          "doc_id": 33677323,
+          "statement": "Transgenic mice conditionally expressing miR-22 in the hematopoietic compartment displayed defective differentiation alongside increased hematopoietic stem cell self-renewal.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "conditional transgenic expression of miR-22 in the hematopoietic compartment",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "OTHER",
+                "aspect": "expression",
+                "state_text": "conditionally expressing miR-22 in the hematopoietic compartment"
+              }
+            ]
+          },
+          "object": {
+            "text": "differentiation",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "defective differentiation"
+              }
+            ]
+          },
+          "condition_ref": "B18",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_37d4ca5ba8cd9cbd3cd4f866",
+            "entity_2f4d128f91af1c1b9d293ed6",
+            "entity_741915f6c05370c6e2da0b64",
+            "entity_7935196d8b6335f637f10e07",
+            "entity_06135195beff37ed49ad3f35"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "33677323:3",
+            "33677323:2"
+          ]
+        },
+        "39465575/f5": {
+          "doc_id": 39465575,
+          "statement": "iNSCs exhibit cell morphology, gene expression, epigenetic features, differentiation potential, self-renewing capacity, and in vitro and in vivo functionality similar to those of wild-type NSCs.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "iNSCs",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "the corresponding characteristics of wild-type NSCs",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "cell morphology, gene expression, epigenetic features, differentiation potential, self-renewing capacity, and in vitro and in vivo functionality",
+                "state_text": "wild-type"
+              }
+            ]
+          },
+          "condition_ref": "B21",
+          "comparison_ref": "C7",
+          "entity_ids": [
+            "entity_ff0ba95953e42ba6a8608619",
+            "entity_620987ba42539e211ce4ec48",
+            "entity_952bd6c2aead79835f5f3f9f"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "39465575:3",
+            "39465575:1"
+          ]
+        },
+        "2547636/f5": {
+          "doc_id": 2547636,
+          "statement": "The authors hypothesize that the described circadian temporal mechanism ensures homeostasis by providing epidermal stem cells with environmentally relevant temporal functional cues during the day.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "the described circadian temporal mechanism",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "homeostasis",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B26",
+          "comparison_ref": "C9",
+          "entity_ids": [
+            "entity_eb4b029e3efc27349890dd7c",
+            "entity_3a3c49624419f1801fca59d5",
+            "entity_17df073c5e1b021865820f56"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "2547636:4",
+            "2547636:1",
+            "2547636:2"
+          ]
+        },
+        "38919140/f7": {
+          "doc_id": 38919140,
+          "statement": "Cdc25b coexpression is sufficient to rescue decreased radial precursor proliferation observed upon Snail knockdown.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "Cdc25b coexpression",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "OTHER",
+                "aspect": "coexpression",
+                "state_text": "Cdc25b coexpression"
+              }
+            ]
+          },
+          "object": {
+            "text": "decreased radial precursor proliferation upon Snail knockdown",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "decreased radial precursor proliferation observed upon Snail knockdown"
+              }
+            ]
+          },
+          "condition_ref": "B30",
+          "comparison_ref": "C10",
+          "entity_ids": [
+            "entity_cacacd4b0325070a8336026d",
+            "entity_5929c8fa6e34fc7342005608",
+            "entity_69d599e0f20ce0b194f96cf3",
+            "entity_491e2eaf5c2e4f9603930bb7",
+            "entity_41010ff450a3c918d0099830"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "38919140:3",
+            "38919140:1"
+          ]
+        },
+        "19489351/f2": {
+          "doc_id": 19489351,
+          "statement": "In the adult mouse brain, neural stem cells (NSCs), also termed B1 cells, are retained in the walls of the lateral ventricles (V-SVZ).",
+          "relation_category": "LOCATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "neural stem cells (B1 cells)",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "walls of the lateral ventricles (ventricular-subventricular zone [V-SVZ])",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B33",
+          "comparison_ref": "C13",
+          "entity_ids": [
+            "entity_5002c8274662a9677522c2dc",
+            "entity_8abc6d27ee1654f13ad44c55"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "19489351:2"
+          ]
+        },
+        "2356950/f13": {
+          "doc_id": 2356950,
+          "statement": "MBD1, miR-184, and Numbl form a regulatory network that helps control the balance between proliferation and differentiation of aNSCs.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "regulatory network formed by MBD1, miR-184, and Numbl",
+            "combination": "ALL_OF",
+            "states": []
+          },
+          "object": {
+            "text": "balance between proliferation and differentiation of aNSCs",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_87b3b8a0c335517b20739a58",
+            "entity_f246a039350e2457094eccaa",
+            "entity_488d41c88fd616fcd00c9346",
+            "entity_8306c8e777c7592f3f83472b",
+            "entity_bd02fb21355103f63426201d"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "2356950:6"
+          ]
+        },
+        "23535770/f2": {
+          "doc_id": 23535770,
+          "statement": "During brain development, neural stem cells proliferate, migrate and differentiate into specific lineages.",
+          "relation_category": "CAPABILITY",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "Neural stem cells",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "proliferation, migration and differentiation into specific lineages",
+            "combination": "ALL_OF",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "into specific lineages"
+              }
+            ]
+          },
+          "condition_ref": "B3",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_7650145e5736aa78fd75d056",
+            "entity_06135195beff37ed49ad3f35",
+            "entity_41010ff450a3c918d0099830",
+            "entity_897f913a33e81c6d1df56b1f"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "23535770:0",
+            "23535770:1"
+          ]
+        }
+      },
+      "entities": {
+        "entity_87b3b8a0c335517b20739a58": {
+          "name": "Methyl-CpG binding protein 1",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_bd02fb21355103f63426201d": {
+          "name": "adult neural stem/progenitor cell",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_959fcc3c3d433afca58fefe2": {
+          "name": "microRNAs",
+          "type": "RNA",
+          "taxon": null
+        },
+        "entity_c8757770224779289a987391": {
+          "name": "cytokines",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_897f913a33e81c6d1df56b1f": {
+          "name": "migration",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_06135195beff37ed49ad3f35": {
+          "name": "differentiation",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_7204cd56b8bf3a269f131175": {
+          "name": "soluble factors",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_41010ff450a3c918d0099830": {
+          "name": "proliferation",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_7650145e5736aa78fd75d056": {
+          "name": "Neural stem cells",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_fb2c2fa33b9c087742c902dc": {
+          "name": "chemokines",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_590417db8ce309b248492fae": {
+          "name": "self-renewal",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_94975814ad8929609fbb0d35": {
+          "name": "Satellite cells",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_4186bf24b83bc39afb416d96": {
+          "name": "mitotic signals",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_274c7d97e1ce8d88e2921490": {
+          "name": "Sox2+ NSCs",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_ffc057429608571dcbe540de": {
+          "name": "neuronal precursors",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_0a28e0dea4d119df63f4dc74": {
+          "name": "Sox2+ cells",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_245425c31ca3f5560559eaa6": {
+          "name": "Sox2-GFP transgenic mice",
+          "type": "ORGANISM",
+          "taxon": "Mus musculus"
+        },
+        "entity_a3d1cde76144d0ff5c3a9089": {
+          "name": "NSCs",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_b504b669eb3f4a5d5fd1cc94": {
+          "name": "adult mouse neural stem cells",
+          "type": "CELL",
+          "taxon": "Mus musculus"
+        },
+        "entity_94d301cc73307dbef292030d": {
+          "name": "one-factor induced pluripotent stem cells",
+          "type": "CELL",
+          "taxon": "Mus musculus"
+        },
+        "entity_37d4ca5ba8cd9cbd3cd4f866": {
+          "name": "hematopoietic compartment",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_2f4d128f91af1c1b9d293ed6": {
+          "name": "miR-22",
+          "type": "RNA",
+          "taxon": null
+        },
+        "entity_741915f6c05370c6e2da0b64": {
+          "name": "miR-22 transgenic mice",
+          "type": "ORGANISM",
+          "taxon": "Mus musculus"
+        },
+        "entity_7935196d8b6335f637f10e07": {
+          "name": "hematopoietic stem cell self-renewal",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_ff0ba95953e42ba6a8608619": {
+          "name": "induced neural stem cells",
+          "type": "CELL",
+          "taxon": "Mus musculus"
+        },
+        "entity_620987ba42539e211ce4ec48": {
+          "name": "mouse fibroblasts",
+          "type": "CELL",
+          "taxon": "Mus musculus"
+        },
+        "entity_952bd6c2aead79835f5f3f9f": {
+          "name": "wild-type NSCs",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_eb4b029e3efc27349890dd7c": {
+          "name": "human epidermal stem cells",
+          "type": "CELL",
+          "taxon": "Homo sapiens"
+        },
+        "entity_3a3c49624419f1801fca59d5": {
+          "name": "homeostasis",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_17df073c5e1b021865820f56": {
+          "name": "this intricate mechanism",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_cacacd4b0325070a8336026d": {
+          "name": "radial glial precursor cells",
+          "type": "CELL",
+          "taxon": "Mus musculus"
+        },
+        "entity_5929c8fa6e34fc7342005608": {
+          "name": "Cdc25b",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_69d599e0f20ce0b194f96cf3": {
+          "name": "embryonic murine cortex",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": "Mus musculus"
+        },
+        "entity_491e2eaf5c2e4f9603930bb7": {
+          "name": "Snail",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_5002c8274662a9677522c2dc": {
+          "name": "walls of the lateral ventricles",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": "Mus musculus"
+        },
+        "entity_8abc6d27ee1654f13ad44c55": {
+          "name": "neural stem cells",
+          "type": "CELL",
+          "taxon": "Mus musculus"
+        },
+        "entity_f246a039350e2457094eccaa": {
+          "name": "Numblike",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_488d41c88fd616fcd00c9346": {
+          "name": "balance between proliferation and differentiation of aNSCs",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_8306c8e777c7592f3f83472b": {
+          "name": "miR-184",
+          "type": "RNA",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 2356950,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "adult neural stem/progenitor cell"
+                ],
+                "text": "aNSCs"
+              }
+            ]
+          }
+        },
+        "B2": {
+          "doc_id": 23535770,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "Neural stem cells"
+                ],
+                "text": "stem cell"
+              }
+            ]
+          }
+        },
+        "B7": {
+          "doc_id": 16660256,
+          "value": {
+            "other": [
+              {
+                "text": "after transplantation"
+              }
+            ]
+          }
+        },
+        "B11": {
+          "doc_id": 16999023,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "mitotic signals"
+                ],
+                "text": "In response to mitotic signals"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "Sox2-GFP transgenic mice"
+                ],
+                "role": "HOST",
+                "species_text": "mice",
+                "strain_or_genotype_text": "Sox2-GFP transgenic"
+              }
+            ],
+            "setting": "IN_VIVO"
+          }
+        },
+        "B15": {
+          "doc_id": 1630949,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "adult mouse neural stem cells"
+                ],
+                "role": "CELL_OR_TISSUE_SOURCE",
+                "species_text": "mouse"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "one-factor induced pluripotent stem cells"
+                ],
+                "text": "one-factor induced pluripotent stem cells (1F iPS)"
+              }
+            ],
+            "setting": "IN_VITRO"
+          }
+        },
+        "B18": {
+          "doc_id": 33677323,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "hematopoietic compartment"
+                ],
+                "text": "hematopoietic compartment"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "miR-22 transgenic mice"
+                ],
+                "role": "HOST",
+                "species_text": "mice",
+                "strain_or_genotype_text": "transgenic mice conditionally expressing miR-22 in the hematopoietic compartment"
+              }
+            ],
+            "setting": "IN_VIVO"
+          }
+        },
+        "B21": {
+          "doc_id": 39465575,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mouse fibroblasts",
+                  "induced neural stem cells"
+                ],
+                "role": "CELL_OR_TISSUE_SOURCE",
+                "species_text": "mouse"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "induced neural stem cells",
+                  "wild-type NSCs"
+                ],
+                "text": "iNSCs exhibit cell morphology, gene expression, epigenetic features, differentiation potential, and self-renewing capacity, as well as in vitro and in vivo functionality similar to those of wild-type NSCs."
+              }
+            ]
+          }
+        },
+        "B26": {
+          "doc_id": 2547636,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "human epidermal stem cells"
+                ],
+                "text": "epidermal stem cells"
+              }
+            ],
+            "timing": [
+              {
+                "kind": "OTHER",
+                "text": "during the course of the day"
+              }
+            ]
+          }
+        },
+        "B30": {
+          "doc_id": 38919140,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "embryonic murine cortex"
+                ],
+                "text": "embryonic murine cortex"
+              }
+            ],
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "Snail"
+                ],
+                "text": "Snail knockdown"
+              }
+            ],
+            "biological_systems": [
+              {
+                "role": "HOST",
+                "species_text": "murine"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "radial glial precursor cells"
+                ],
+                "text": "radial precursor"
+              }
+            ],
+            "timing": [
+              {
+                "kind": "AGE_OR_STAGE",
+                "text": "embryonic"
+              }
+            ]
+          }
+        },
+        "B33": {
+          "doc_id": 19489351,
+          "value": {
+            "anatomical_sites": [
+              {
+                "text": "adult mouse brain"
+              }
+            ],
+            "biological_systems": [
+              {
+                "role": "HOST",
+                "species_text": "mouse"
+              }
+            ],
+            "setting": "IN_VIVO",
+            "timing": [
+              {
+                "kind": "AGE_OR_STAGE",
+                "text": "adult"
+              }
+            ]
+          }
+        },
+        "B3": {
+          "doc_id": 23535770,
+          "value": {
+            "timing": [
+              {
+                "kind": "AGE_OR_STAGE",
+                "text": "During brain development"
+              }
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 2356950,
+          "value": {}
+        },
+        "C2": {
+          "doc_id": 23535770,
+          "value": {}
+        },
+        "C3": {
+          "doc_id": 16660256,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 16999023,
+          "value": {}
+        },
+        "C5": {
+          "doc_id": 1630949,
+          "value": {}
+        },
+        "C6": {
+          "doc_id": 33677323,
+          "value": {}
+        },
+        "C7": {
+          "doc_id": 39465575,
+          "value": {
+            "kind": "BETWEEN_GROUPS",
+            "reference_entity_names": [
+              "wild-type NSCs"
+            ],
+            "reference_text": "wild-type NSCs"
+          }
+        },
+        "C9": {
+          "doc_id": 2547636,
+          "value": {}
+        },
+        "C10": {
+          "doc_id": 38919140,
+          "value": {
+            "kind": "BETWEEN_GROUPS",
+            "reference_entity_names": [
+              "Snail"
+            ],
+            "reference_text": "Snail knockdown with decreased radial precursor proliferation"
+          }
+        },
+        "C13": {
+          "doc_id": 19489351,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47084,
+      "candidate_sentences": 71,
+      "final_sentences": 71,
+      "findings_in_context": 12,
+      "candidate_blocks": 49,
+      "accepted_seeds": 24,
+      "budget_rejected_blocks": 0,
+      "dropped_blocks": [],
+      "metadata_dropped": [
+        "16660256/f11",
+        "16999023/f5",
+        "1630949/f7",
+        "33677323/f4",
+        "39465575/f6",
+        "2547636/f2",
+        "38919140/f8",
+        "19489351/f9"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

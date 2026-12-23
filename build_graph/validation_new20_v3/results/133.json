@@ -1,0 +1,3749 @@
+{
+  "id": 133,
+  "claim": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+    "ranked_papers": [
+      {
+        "doc_id": 16280642,
+        "score": 1.2301561198769972,
+        "lexical_score": 30.125484873488773,
+        "entity_match_score": 11.982700496660962,
+        "title": "Sequential signals toward podosome formation in NIH-src cells",
+        "rank": 1
+      },
+      {
+        "doc_id": 5914739,
+        "score": 1.0,
+        "lexical_score": 32.55894083110479,
+        "entity_match_score": 0.0,
+        "title": "Local changes in lipid environment of TCR microclusters regulate membrane binding by the CD3ε cytoplasmic domain",
+        "rank": 2
+      },
+      {
+        "doc_id": 5270265,
+        "score": 0.9963592743035973,
+        "lexical_score": 27.98724105113433,
+        "entity_match_score": 5.375278407684165,
+        "title": "Combating trastuzumab resistance by targeting SRC, a common node downstream of multiple resistance pathways",
+        "rank": 3
+      },
+      {
+        "doc_id": 19752008,
+        "score": 0.9679604780744554,
+        "lexical_score": 31.515767932474102,
+        "entity_match_score": 0.0,
+        "title": "A specific inhibitor of phosphatidylinositol 3-kinase, 2-(4-morpholinyl)-8-phenyl-4H-1-benzopyran-4-one (LY294002).",
+        "rank": 4
+      },
+      {
+        "doc_id": 26688294,
+        "score": 0.9317330984345987,
+        "lexical_score": 25.883081214875034,
+        "entity_match_score": 5.375278407684165,
+        "title": "Schizophrenia susceptibility pathway neuregulin 1–ErbB4 suppresses Src upregulation of NMDA receptors",
+        "rank": 5
+      },
+      {
+        "doc_id": 45764440,
+        "score": 0.8842743830066303,
+        "lexical_score": 24.33787570733557,
+        "entity_match_score": 5.375278407684165,
+        "title": "Inhibition of SRC expression and activity inhibits tumor progression and metastasis of human pancreatic adenocarcinoma cells in an orthotopic nude mouse model.",
+        "rank": 6
+      },
+      {
+        "doc_id": 12785130,
+        "score": 0.8584162960252497,
+        "lexical_score": 23.49596378330324,
+        "entity_match_score": 5.375278407684165,
+        "title": "The regulation of N-methyl-D-aspartate receptors by Src kinase.",
+        "rank": 7
+      },
+      {
+        "doc_id": 4447785,
+        "score": 0.8383826193833747,
+        "lexical_score": 22.84368849089094,
+        "entity_match_score": 5.375278407684165,
+        "title": "A gp130–Src–YAP module links inflammation to epithelial regeneration",
+        "rank": 8
+      },
+      {
+        "doc_id": 4611267,
+        "score": 0.8279250150955636,
+        "lexical_score": 26.956361579087996,
+        "entity_match_score": 0.0,
+        "title": "Lateral Hypothalamic Signaling Mechanisms Underlying Feeding Stimulation: Differential Contributions of Src Family Tyrosine Kinases to Feeding Triggered Either by NMDA Injection or by Food Deprivation",
+        "rank": 9
+      },
+      {
+        "doc_id": 44408494,
+        "score": 0.8245232063419199,
+        "lexical_score": 22.392440681720373,
+        "entity_match_score": 5.375278407684165,
+        "title": "Nicotinic receptor-mediated neuroprotection in neurodegenerative disease models.",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "4447785:0": {
+        "node_id": "scifact_v1_2dad77882e:S:4447785:0",
+        "doc_id": 4447785,
+        "sentence_id": 0,
+        "text": "Inflammation promotes regeneration of injured tissues through poorly understood mechanisms, some of which involve interleukin (IL)-6 family members, the expression of which is elevated in many diseases including inflammatory bowel diseases and colorectal cancer.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4447785:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4447785:1": {
+        "node_id": "scifact_v1_2dad77882e:S:4447785:1",
+        "doc_id": 4447785,
+        "sentence_id": 1,
+        "text": "Here we show in mice and human cells that gp130, a co-receptor for IL-6 cytokines, triggers activation of YAP and Notch, transcriptional regulators that control tissue growth and regeneration, independently of the gp130 effector STAT3.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4447785:3"
+        ],
+        "score": 0.2250960434542406,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4447785:2": {
+        "node_id": "scifact_v1_2dad77882e:S:4447785:2",
+        "doc_id": 4447785,
+        "sentence_id": 2,
+        "text": "Through YAP and Notch, intestinal gp130 signalling stimulates epithelial cell proliferation, causes aberrant differentiation and confers resistance to mucosal erosion.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4447785:1",
+          "4447785:3",
+          "4447785:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4447785:3": {
+        "node_id": "scifact_v1_2dad77882e:S:4447785:3",
+        "doc_id": 4447785,
+        "sentence_id": 3,
+        "text": "gp130 associates with the related tyrosine kinases Src and Yes, which are activated on receptor engagement to phosphorylate YAP and induce its stabilization and nuclear translocation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4447785/f7": [
+            "result_sentence_ids"
+          ],
+          "4447785/f9": [
+            "result_sentence_ids"
+          ],
+          "4447785/f8": [
+            "result_sentence_ids"
+          ],
+          "4447785/f10": [
+            "result_sentence_ids"
+          ],
+          "4447785/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4447785:1",
+          "4447785:4"
+        ],
+        "score": 0.708518629474496,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4447785:4": {
+        "node_id": "scifact_v1_2dad77882e:S:4447785:4",
+        "doc_id": 4447785,
+        "sentence_id": 4,
+        "text": "This signalling module is strongly activated upon mucosal injury to promote healing and maintain barrier function.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4447785:3"
+        ],
+        "score": 0.1112297293276281,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4611267:0": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:0",
+        "doc_id": 4611267,
+        "sentence_id": 0,
+        "text": "In rats, feeding can be triggered experimentally using many approaches.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4611267/f4": [
+            "context_sentence_ids"
+          ],
+          "4611267/f6": [
+            "context_sentence_ids"
+          ],
+          "4611267/f5": [
+            "context_sentence_ids"
+          ],
+          "4611267/f9": [
+            "context_sentence_ids"
+          ],
+          "4611267/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.23870376846064756,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4611267:1": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:1",
+        "doc_id": 4611267,
+        "sentence_id": 1,
+        "text": "Included among these are (1) food deprivation and (2) acute microinjection of the neurotransmitter l-glutamate (Glu) or its receptor agonist NMDA into the lateral hypothalamic area (LHA).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:0"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4611267:2": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:2",
+        "doc_id": 4611267,
+        "sentence_id": 2,
+        "text": "Under both paradigms, the NMDA receptor (NMDA-R) within the LHA appears critically involved in transferring signals encoded by Glu to stimulate feeding.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:0",
+          "4611267:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4611267:3": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:3",
+        "doc_id": 4611267,
+        "sentence_id": 3,
+        "text": "However, the intracellular mechanisms underlying this signal transfer are unknown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:4",
+          "4611267:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4611267:4": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:4",
+        "doc_id": 4611267,
+        "sentence_id": 4,
+        "text": "Because protein-tyrosine kinases (PTKs) participate in NMDA-R signaling mechanisms, we determined PTK involvement in LHA mechanisms underlying both types of feeding stimulation through food intake and biochemical measurements.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4611267/f4": [
+            "context_sentence_ids"
+          ],
+          "4611267/f6": [
+            "context_sentence_ids"
+          ],
+          "4611267/f5": [
+            "context_sentence_ids"
+          ],
+          "4611267/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:5",
+          "4611267:6"
+        ],
+        "score": 0.3159079690541478,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4611267:5": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:5",
+        "doc_id": 4611267,
+        "sentence_id": 5,
+        "text": "LHA injections of PTK inhibitors significantly suppressed feeding elicited by LHA NMDA injection (up to 69%) but only mildly suppressed deprivation feeding (24%), suggesting that PTKs may be less critical for signals underlying this feeding behavior.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4611267/f5": [
+            "context_sentence_ids"
+          ],
+          "4611267/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:4",
+          "4611267:6",
+          "4611267:7"
+        ],
+        "score": 0.016666666666666666,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4611267:6": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:6",
+        "doc_id": 4611267,
+        "sentence_id": 6,
+        "text": "Conversely, food deprivation but not NMDA injection produced marked increases in apparent activity for Src PTKs and in the expression of Pyk2, an Src-activating PTK.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4611267/f4": [
+            "result_sentence_ids"
+          ],
+          "4611267/f6": [
+            "result_sentence_ids"
+          ],
+          "4611267/f5": [
+            "result_sentence_ids"
+          ],
+          "4611267/f9": [
+            "context_sentence_ids"
+          ],
+          "4611267/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:4",
+          "4611267:5",
+          "4611267:7",
+          "4611267:8"
+        ],
+        "score": 0.49308196968561313,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4611267:7": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:7",
+        "doc_id": 4611267,
+        "sentence_id": 7,
+        "text": "When considered together, the behavioral and biochemical results demonstrate that, although it is easier to suppress NMDA-elicited feeding by PTK inhibitors, food deprivation readily drives PTK activity in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4611267/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:5",
+          "4611267:6",
+          "4611267:8"
+        ],
+        "score": 0.08906325563549265,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4611267:8": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:8",
+        "doc_id": 4611267,
+        "sentence_id": 8,
+        "text": "The latter result may reflect greater PTK recruitment by neurotransmitter receptors, distinct from the NMDA-R, that are activated during deprivation-elicited but not NMDA-elicited feeding.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4611267/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:6",
+          "4611267:7"
+        ],
+        "score": 0.19259664560624135,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4611267:9": {
+        "node_id": "scifact_v1_2dad77882e:S:4611267:9",
+        "doc_id": 4611267,
+        "sentence_id": 9,
+        "text": "These results also demonstrate how the use of only one feeding stimulation paradigm may fail to reveal the true contributions of signaling molecules to pathways underlying feeding behavior in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4611267:7",
+          "4611267:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5270265:1": {
+        "node_id": "scifact_v1_2dad77882e:S:5270265:1",
+        "doc_id": 5270265,
+        "sentence_id": 1,
+        "text": "However, about half of individuals with ERBB2-overexpressing breast cancer do not respond to trastuzumab-based therapies, owing to various resistance mechanisms.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5270265:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5270265:2": {
+        "node_id": "scifact_v1_2dad77882e:S:5270265:2",
+        "doc_id": 5270265,
+        "sentence_id": 2,
+        "text": "Clinically applicable regimens for overcoming trastuzumab resistance of different mechanisms are not yet available.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5270265:3",
+          "5270265:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5270265:3": {
+        "node_id": "scifact_v1_2dad77882e:S:5270265:3",
+        "doc_id": 5270265,
+        "sentence_id": 3,
+        "text": "We show that the nonreceptor tyrosine kinase c-SRC (SRC) is a key modulator of trastuzumab response and a common node downstream of multiple trastuzumab resistance pathways.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5270265/f3": [
+            "result_sentence_ids"
+          ],
+          "5270265/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5270265:4",
+          "5270265:5"
+        ],
+        "score": 0.9978815364863666,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5270265:4": {
+        "node_id": "scifact_v1_2dad77882e:S:5270265:4",
+        "doc_id": 5270265,
+        "sentence_id": 4,
+        "text": "We find that SRC is activated in both acquired and de novo trastuzumab-resistant cells and uncover a novel mechanism of SRC regulation involving dephosphorylation by PTEN.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5270265/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5270265:3",
+          "5270265:5",
+          "5270265:6"
+        ],
+        "score": 0.4919707947347256,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5270265:5": {
+        "node_id": "scifact_v1_2dad77882e:S:5270265:5",
+        "doc_id": 5270265,
+        "sentence_id": 5,
+        "text": "Increased SRC activation conferred considerable trastuzumab resistance in breast cancer cells and correlated with trastuzumab resistance in patients.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5270265/f9": [
+            "result_sentence_ids"
+          ],
+          "5270265/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5270265:3",
+          "5270265:4",
+          "5270265:6"
+        ],
+        "score": 0.4620119909996373,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5270265:6": {
+        "node_id": "scifact_v1_2dad77882e:S:5270265:6",
+        "doc_id": 5270265,
+        "sentence_id": 6,
+        "text": "Targeting SRC in combination with trastuzumab sensitized multiple lines of trastuzumab-resistant cells to trastuzumab and eliminated trastuzumab-resistant tumors in vivo, suggesting the potential clinical application of this strategy to overcome trastuzumab resistance.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5270265:4",
+          "5270265:5"
+        ],
+        "score": 0.22093195731773077,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5914739:0": {
+        "node_id": "scifact_v1_2dad77882e:S:5914739:0",
+        "doc_id": 5914739,
+        "sentence_id": 0,
+        "text": "The CD3ε and ζ cytoplasmic domains of the T cell receptor bind to the inner leaflet of the plasma membrane (PM), and a previous nuclear magnetic resonance structure showed that both tyrosines of the CD3ε immunoreceptor tyrosine-based activation motif partition into the bilayer.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5914739/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.4479300458930423,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5914739:1": {
+        "node_id": "scifact_v1_2dad77882e:S:5914739:1",
+        "doc_id": 5914739,
+        "sentence_id": 1,
+        "text": "Electrostatic interactions between acidic phospholipids and clusters of basic CD3ε residues were previously shown to be essential for CD3ε and ζ membrane binding.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5914739:0",
+          "5914739:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5914739:2": {
+        "node_id": "scifact_v1_2dad77882e:S:5914739:2",
+        "doc_id": 5914739,
+        "sentence_id": 2,
+        "text": "Phosphatidylserine (PS) is the most abundant negatively charged lipid on the inner leaflet of the PM and makes a major contribution to membrane binding by the CD3ε cytoplasmic domain.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5914739:0",
+          "5914739:3",
+          "5914739:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5914739:3": {
+        "node_id": "scifact_v1_2dad77882e:S:5914739:3",
+        "doc_id": 5914739,
+        "sentence_id": 3,
+        "text": "Here, we show that TCR triggering by peptide--MHC complexes induces dissociation of the CD3ε cytoplasmic domain from the plasma membrane.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5914739/f10": [
+            "context_sentence_ids"
+          ],
+          "5914739/f7": [
+            "context_sentence_ids"
+          ],
+          "5914739/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5914739:4",
+          "5914739:5"
+        ],
+        "score": 0.2530042144937267,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5914739:4": {
+        "node_id": "scifact_v1_2dad77882e:S:5914739:4",
+        "doc_id": 5914739,
+        "sentence_id": 4,
+        "text": "Release of the CD3ε cytoplasmic domain from the membrane is accompanied by a substantial focal reduction in negative charge and available PS in TCR microclusters.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5914739/f9": [
+            "context_sentence_ids"
+          ],
+          "5914739/f10": [
+            "context_sentence_ids"
+          ],
+          "5914739/f7": [
+            "result_sentence_ids"
+          ],
+          "5914739/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5914739:3",
+          "5914739:5",
+          "5914739:6"
+        ],
+        "score": 0.3831264069739573,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5914739:5": {
+        "node_id": "scifact_v1_2dad77882e:S:5914739:5",
+        "doc_id": 5914739,
+        "sentence_id": 5,
+        "text": "These changes in the lipid composition of TCR microclusters even occur when TCR signaling is blocked with a Src kinase inhibitor.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5914739/f9": [
+            "result_sentence_ids"
+          ],
+          "5914739/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5914739:3",
+          "5914739:4",
+          "5914739:6"
+        ],
+        "score": 0.5344381452223612,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5914739:6": {
+        "node_id": "scifact_v1_2dad77882e:S:5914739:6",
+        "doc_id": 5914739,
+        "sentence_id": 6,
+        "text": "Local changes in the lipid composition of TCR microclusters thus render the CD3ε cytoplasmic domain accessible during early stages of T cell activation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5914739/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5914739:4",
+          "5914739:5"
+        ],
+        "score": 0.2562150225242452,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "12785130:0": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:0",
+        "doc_id": 12785130,
+        "sentence_id": 0,
+        "text": "Src family kinases (SFKs) play critical roles in the regulation of many cellular functions by growth factors, G-protein-coupled receptors and ligand-gated ion channels.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.35114527431328507,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "12785130:1": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:1",
+        "doc_id": 12785130,
+        "sentence_id": 1,
+        "text": "Recent data have shown that SFKs serve as a convergent point of multiple signaling pathways regulating N-methyl-d-aspartate (NMDA) receptors in the central nervous system.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "12785130:0",
+          "12785130:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "12785130:2": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:2",
+        "doc_id": 12785130,
+        "sentence_id": 2,
+        "text": "Multiple SFK molecules, such as Src and Fyn, closely associate with their substrate, NMDA receptors, via indirect and direct binding mechanisms.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "12785130:0",
+          "12785130:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "12785130:3": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:3",
+        "doc_id": 12785130,
+        "sentence_id": 3,
+        "text": "The NMDA receptor is associated with an SFK signaling complex consisting of SFKs; the SFK-activating phosphatase, protein tyrosine phosphatase α; and the SFK-inactivating kinase, C-terminal Src kinase.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "12785130/f4": [
+            "result_sentence_ids"
+          ],
+          "12785130/f5": [
+            "result_sentence_ids"
+          ],
+          "12785130/f6": [
+            "result_sentence_ids"
+          ],
+          "12785130/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.7278847120746721,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "12785130:4": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:4",
+        "doc_id": 12785130,
+        "sentence_id": 4,
+        "text": "Early studies have demonstrated that intramolecular interactions with the SH2 or SH3 domain lock SFKs in a closed conformation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "12785130:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "12785130:5": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:5",
+        "doc_id": 12785130,
+        "sentence_id": 5,
+        "text": "Disruption of the interdomain interactions can induce the activation of SFKs with multiple signaling pathways involved in regulation of this process.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "12785130:3",
+          "12785130:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "12785130:6": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:6",
+        "doc_id": 12785130,
+        "sentence_id": 6,
+        "text": "The enzyme activity of SFKs appears 'graded', exhibiting different levels coinciding with activation states.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "12785130:7",
+          "12785130:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "12785130:7": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:7",
+        "doc_id": 12785130,
+        "sentence_id": 7,
+        "text": "It has also been proposed that the SH2 and SH3 domains may stimulate catalytic activity of protein tyrosine kinases, such as Abl.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "12785130/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "12785130:8"
+        ],
+        "score": 0.5457177481853444,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "12785130:8": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:8",
+        "doc_id": 12785130,
+        "sentence_id": 8,
+        "text": "Recently, it has been found that the enzyme activity of neuronal Src protein is associated with its stability, and that the SH2 and SH3 domain interactions may act not only to constrain the activation of neuronal Src, but also to regulate the enzyme activity of active neuronal Src.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "12785130:7"
+        ],
+        "score": 0.3957865796287315,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "12785130:9": {
+        "node_id": "scifact_v1_2dad77882e:S:12785130:9",
+        "doc_id": 12785130,
+        "sentence_id": 9,
+        "text": "Collectively, these findings demonstrate novel mechanisms underlying the regulation of SFKs.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "12785130:7",
+          "12785130:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "16280642:0": {
+        "node_id": "scifact_v1_2dad77882e:S:16280642:0",
+        "doc_id": 16280642,
+        "sentence_id": 0,
+        "text": "Podosomes (also termed invadopodia in cancer cells) are actin-rich adhesion structures with matrix degradation activity that develop in various cell types.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16280642/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.5797020703595489,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16280642:1": {
+        "node_id": "scifact_v1_2dad77882e:S:16280642:1",
+        "doc_id": 16280642,
+        "sentence_id": 1,
+        "text": "Despite their significant physiological importance, the molecular mechanism of podosome formation is largely unknown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16280642:0",
+          "16280642:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "16280642:2": {
+        "node_id": "scifact_v1_2dad77882e:S:16280642:2",
+        "doc_id": 16280642,
+        "sentence_id": 2,
+        "text": "In this study, we investigated the molecular mechanisms of podosome formation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16280642:0",
+          "16280642:3",
+          "16280642:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "16280642:3": {
+        "node_id": "scifact_v1_2dad77882e:S:16280642:3",
+        "doc_id": 16280642,
+        "sentence_id": 3,
+        "text": "The expression of various phosphoinositide-binding domains revealed that the podosomes in Src-transformed NIH3T3 (NIH-src) cells are enriched with PtdIns(3,4)P2, suggesting an important role of this phosphoinositide in podosome formation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16280642/f2": [
+            "result_sentence_ids"
+          ],
+          "16280642/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16280642:4",
+          "16280642:5"
+        ],
+        "score": 0.4938664796639387,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16280642:4": {
+        "node_id": "scifact_v1_2dad77882e:S:16280642:4",
+        "doc_id": 16280642,
+        "sentence_id": 4,
+        "text": "Live-cell imaging analysis revealed that Src-expression stimulated podosome formation at focal adhesions of NIH3T3 cells after PtdIns(3,4)P2 accumulation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16280642/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16280642:3",
+          "16280642:5",
+          "16280642:6"
+        ],
+        "score": 0.6690199371851334,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16280642:5": {
+        "node_id": "scifact_v1_2dad77882e:S:16280642:5",
+        "doc_id": 16280642,
+        "sentence_id": 5,
+        "text": "The adaptor protein Tks5/FISH, which is essential for podosome formation, was found to form a complex with Grb2 at adhesion sites in an Src-dependent manner.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16280642/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16280642:3",
+          "16280642:4",
+          "16280642:6",
+          "16280642:7"
+        ],
+        "score": 0.3403978138628453,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16280642:6": {
+        "node_id": "scifact_v1_2dad77882e:S:16280642:6",
+        "doc_id": 16280642,
+        "sentence_id": 6,
+        "text": "Further, it was found that N-WASP bound all SH3 domains of Tks5/FISH, which facilitated circular podosome formation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16280642/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16280642:4",
+          "16280642:5",
+          "16280642:7"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "16280642:7": {
+        "node_id": "scifact_v1_2dad77882e:S:16280642:7",
+        "doc_id": 16280642,
+        "sentence_id": 7,
+        "text": "These results indicate that augmentation of the N-WASP-Arp2/3 signal was accomplished on the platform of Tks5/FISH-Grb2 complex at focal adhesions, which is stabilized by PtdIns(3,4)P2.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "16280642/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "16280642:5",
+          "16280642:6"
+        ],
+        "score": 0.4334478070392831,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19752008:0": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:0",
+        "doc_id": 19752008,
+        "sentence_id": 0,
+        "text": "Phosphatidylinositol (PtdIns) 3-kinase is an enzyme implicated in growth factor signal transduction by associating with receptor and nonreceptor tyrosine kinases, including the platelet-derived growth factor receptor.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19752008/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.9745128148948147,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19752008:1": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:1",
+        "doc_id": 19752008,
+        "sentence_id": 1,
+        "text": "Inhibitors of PtdIns 3-kinase could potentially give a better understanding of the function and regulatory mechanisms of the enzyme.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:0"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "19752008:2": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:2",
+        "doc_id": 19752008,
+        "sentence_id": 2,
+        "text": "Quercetin, a naturally occurring bioflavinoid, was previously shown to inhibit PtdIns 3-kinase with an IC50 of 1.3 microgram/ml (3.8 microM); inhibition appeared to be directed at the ATP-binding site of the kinase.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:0",
+          "19752008:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "19752008:3": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:3",
+        "doc_id": 19752008,
+        "sentence_id": 3,
+        "text": "Analogs of quercetin were investigated as PtdIns 3-kinase inhibitors, with the most potent ones exhibiting IC50 values in the range of 1.7-8.4 micrograms/ml.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:4",
+          "19752008:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "19752008:4": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:4",
+        "doc_id": 19752008,
+        "sentence_id": 4,
+        "text": "In contrast, genistein, a potent tyrosine kinase inhibitor of the isoflavone class, did not inhibit PtdIns 3-kinase significantly (IC50 > 30 micrograms/ml).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19752008/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:5",
+          "19752008:6"
+        ],
+        "score": 0.5260010697225789,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19752008:5": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:5",
+        "doc_id": 19752008,
+        "sentence_id": 5,
+        "text": "Since quercetin has also been shown to inhibit other PtdIns and protein kinases, other chromones were evaluated as inhibitors of PtdIns 3-kinase without affecting PtdIns 4-kinase or selected protein kinases.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:4",
+          "19752008:6",
+          "19752008:7"
+        ],
+        "score": 0.26307280874264655,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19752008:6": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:6",
+        "doc_id": 19752008,
+        "sentence_id": 6,
+        "text": "One such compound, 2-(4-morpholinyl)-8-phenyl-4H-1-benzopyran-4-one (also known as 2-(4-morpholinyl)-8-phenylchromone, LY294002), completely and specifically abolished PtdIns 3-kinase activity (IC50 = 0.43 microgram/ml; 1.40 microM) but did not inhibit PtdIns 4-kinase or tested protein and lipid kinases.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19752008/f7": [
+            "result_sentence_ids"
+          ],
+          "19752008/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:4",
+          "19752008:5",
+          "19752008:7",
+          "19752008:8"
+        ],
+        "score": 0.3704662892634367,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19752008:7": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:7",
+        "doc_id": 19752008,
+        "sentence_id": 7,
+        "text": "Analogs of LY294002 demonstrated a very selective structure-activity relationship, with slight changes in structure causing marked decreases in inhibition.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19752008/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:5",
+          "19752008:6",
+          "19752008:8"
+        ],
+        "score": 0.1375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19752008:8": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:8",
+        "doc_id": 19752008,
+        "sentence_id": 8,
+        "text": "LY294002 was shown to completely abolish PtdIns 3-kinase activity in fMet-Leu-Phe-stimulated human neutrophils, as well as inhibit proliferation of smooth muscle cells in cultured rabbit aortic segments.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "19752008/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:6",
+          "19752008:7"
+        ],
+        "score": 0.33456111960664764,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "19752008:9": {
+        "node_id": "scifact_v1_2dad77882e:S:19752008:9",
+        "doc_id": 19752008,
+        "sentence_id": 9,
+        "text": "Since PtdIns 3-kinase appears to be centrally involved with growth factor signal transduction, the development of specific inhibitors against the kinase may be beneficial in the treatment of proliferative diseases as well as in elucidating the biological role of the kinase in cellular proliferation and growth factor response.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "19752008:7",
+          "19752008:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "26688294:1": {
+        "node_id": "scifact_v1_2dad77882e:S:26688294:1",
+        "doc_id": 26688294,
+        "sentence_id": 1,
+        "text": "For the schizophrenia-linked genes NRG1 and ERBB4, NMDAR hypofunction is thus considered a key detrimental consequence of the excessive NRG1-ErbB4 signaling found in people with schizophrenia.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26688294:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "26688294:2": {
+        "node_id": "scifact_v1_2dad77882e:S:26688294:2",
+        "doc_id": 26688294,
+        "sentence_id": 2,
+        "text": "However, we show here that neuregulin 1β–ErbB4 (NRG1β-ErbB4) signaling does not cause general hypofunction of NMDARs.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26688294:3",
+          "26688294:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "26688294:3": {
+        "node_id": "scifact_v1_2dad77882e:S:26688294:3",
+        "doc_id": 26688294,
+        "sentence_id": 3,
+        "text": "Rather, we find that, in the hippocampus and prefrontal cortex, NRG1β-ErbB4 signaling suppresses the enhancement of synaptic NMDAR currents by the nonreceptor tyrosine kinase Src.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26688294/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26688294:4",
+          "26688294:5"
+        ],
+        "score": 0.9150096014988112,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "26688294:4": {
+        "node_id": "scifact_v1_2dad77882e:S:26688294:4",
+        "doc_id": 26688294,
+        "sentence_id": 4,
+        "text": "NRG1β-ErbB4 signaling prevented induction of long-term potentiation at hippocampal Schaffer collateral–CA1 synapses and suppressed Src-dependent enhancement of NMDAR responses during theta-burst stimulation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26688294/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26688294:3",
+          "26688294:5",
+          "26688294:6"
+        ],
+        "score": 0.32039781386284527,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "26688294:5": {
+        "node_id": "scifact_v1_2dad77882e:S:26688294:5",
+        "doc_id": 26688294,
+        "sentence_id": 5,
+        "text": "Moreover, NRG1β-ErbB4 signaling prevented theta burst–induced phosphorylation of GluN2B by inhibiting Src kinase activity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26688294/f7": [
+            "result_sentence_ids"
+          ],
+          "26688294/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26688294:3",
+          "26688294:4",
+          "26688294:6"
+        ],
+        "score": 0.617528504156924,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "26688294:6": {
+        "node_id": "scifact_v1_2dad77882e:S:26688294:6",
+        "doc_id": 26688294,
+        "sentence_id": 6,
+        "text": "We propose that NRG1-ErbB4 signaling participates in cognitive dysfunction in schizophrenia by aberrantly suppressing Src-mediated enhancement of synaptic NMDAR function.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "26688294/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "26688294:4",
+          "26688294:5"
+        ],
+        "score": 0.33725678107003043,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "44408494:0": {
+        "node_id": "scifact_v1_2dad77882e:S:44408494:0",
+        "doc_id": 44408494,
+        "sentence_id": 0,
+        "text": "Multiple lines of evidence, from molecular and cellular to epidemiological, have implicated nicotinic transmission in the pathology of Alzheimer's disease (AD) and Parkinson's disease (PD).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "44408494:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "44408494:1": {
+        "node_id": "scifact_v1_2dad77882e:S:44408494:1",
+        "doc_id": 44408494,
+        "sentence_id": 1,
+        "text": "This review article presents evidence for nicotinic acetylcholine receptor (nAChR)-mediated protection and the signal transduction involved in this mechanism.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "44408494:2",
+          "44408494:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "44408494:2": {
+        "node_id": "scifact_v1_2dad77882e:S:44408494:2",
+        "doc_id": 44408494,
+        "sentence_id": 2,
+        "text": "The data is based mainly on our studies using rat-cultured primary neurons.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "44408494/f3": [
+            "context_sentence_ids"
+          ],
+          "44408494/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "44408494:3",
+          "44408494:4"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "44408494:3": {
+        "node_id": "scifact_v1_2dad77882e:S:44408494:3",
+        "doc_id": 44408494,
+        "sentence_id": 3,
+        "text": "Nicotine-induced protection was blocked by an alpha7 nAChR antagonist, a phosphatidylinositol 3-kinase (PI3K) inhibitor, and an Src inhibitor.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "44408494/f9": [
+            "context_sentence_ids"
+          ],
+          "44408494/f10": [
+            "context_sentence_ids"
+          ],
+          "44408494/f3": [
+            "result_sentence_ids"
+          ],
+          "44408494/f4": [
+            "result_sentence_ids"
+          ],
+          "44408494/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "44408494:2",
+          "44408494:4",
+          "44408494:5"
+        ],
+        "score": 0.7232879636293067,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "44408494:4": {
+        "node_id": "scifact_v1_2dad77882e:S:44408494:4",
+        "doc_id": 44408494,
+        "sentence_id": 4,
+        "text": "Levels of phosphorylated Akt, an effector of PI3K, Bcl-2 and Bcl-x were increased by nicotine administration.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "44408494/f9": [
+            "context_sentence_ids"
+          ],
+          "44408494/f10": [
+            "context_sentence_ids"
+          ],
+          "44408494/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "44408494:2",
+          "44408494:3",
+          "44408494:5"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "44408494:5": {
+        "node_id": "scifact_v1_2dad77882e:S:44408494:5",
+        "doc_id": 44408494,
+        "sentence_id": 5,
+        "text": "From these experimental data, our hypothesis for the mechanism of nAChR-mediated survival signal transduction is that the alpha7 nAChR stimulates the Src family, which activates PI3K to phosphorylate Akt, which subsequently transmits the signal to up-regulate Bcl-2 and Bcl-x.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "44408494/f9": [
+            "result_sentence_ids"
+          ],
+          "44408494/f10": [
+            "result_sentence_ids"
+          ],
+          "44408494/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "44408494:3",
+          "44408494:4"
+        ],
+        "score": 0.32632114786753197,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "44408494:6": {
+        "node_id": "scifact_v1_2dad77882e:S:44408494:6",
+        "doc_id": 44408494,
+        "sentence_id": 6,
+        "text": "Up-regulation of Bcl-2 and Bcl-x could prevent cells from neuronal death induced by beta-amyloid (Abeta), glutamate and rotenone.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "44408494:4",
+          "44408494:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "44408494:7": {
+        "node_id": "scifact_v1_2dad77882e:S:44408494:7",
+        "doc_id": 44408494,
+        "sentence_id": 7,
+        "text": "These findings suggest that protective therapy with nAChR stimulation could delay the progress of neurodegenerative diseases such as AD and PD.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "44408494:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "45764440:0": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:0",
+        "doc_id": 45764440,
+        "sentence_id": 0,
+        "text": "The nonreceptor protein tyrosine kinase Src is overexpressed in 70% of pancreatic adenocarcinomas.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45764440/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45764440:2"
+        ],
+        "score": 1.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45764440:1": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:1",
+        "doc_id": 45764440,
+        "sentence_id": 1,
+        "text": "Here, we describe the effect of molecular and pharmacological down-regulation of Src on incidence, growth, and metastasis of pancreatic tumor cells in an orthotopic model.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45764440:0",
+          "45764440:2",
+          "45764440:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "45764440:2": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:2",
+        "doc_id": 45764440,
+        "sentence_id": 2,
+        "text": "Src expression in L3.6pl human pancreatic tumor cells was reduced by stable expression of a plasmid encoding small interfering RNA (siRNA) to c-src.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45764440/f7": [
+            "context_sentence_ids"
+          ],
+          "45764440/f6": [
+            "context_sentence_ids"
+          ],
+          "45764440/f8": [
+            "context_sentence_ids"
+          ],
+          "45764440/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45764440:0",
+          "45764440:3",
+          "45764440:4"
+        ],
+        "score": 0.2972291411535276,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45764440:3": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:3",
+        "doc_id": 45764440,
+        "sentence_id": 3,
+        "text": "In stable siRNA clones, Src expression was reduced >80%, with no change in expression of the related kinases c-Yes and c-Lyn, and proliferation rates were similar in all clones.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45764440/f7": [
+            "context_sentence_ids"
+          ],
+          "45764440/f6": [
+            "context_sentence_ids"
+          ],
+          "45764440/f8": [
+            "context_sentence_ids"
+          ],
+          "45764440/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45764440:2",
+          "45764440:4"
+        ],
+        "score": 0.32953511598359136,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45764440:4": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:4",
+        "doc_id": 45764440,
+        "sentence_id": 4,
+        "text": "Phosphorylation of Akt and p44/42 Erk mitogen-activated protein kinase and production of VEGF and IL-8 in culture supernatants were also reduced (P < 0.005).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "45764440/f7": [
+            "result_sentence_ids"
+          ],
+          "45764440/f6": [
+            "result_sentence_ids"
+          ],
+          "45764440/f8": [
+            "result_sentence_ids"
+          ],
+          "45764440/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45764440:2",
+          "45764440:3"
+        ],
+        "score": 0.3383558306194644,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "45764440:5": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:5",
+        "doc_id": 45764440,
+        "sentence_id": 5,
+        "text": "On orthotopic implantation of varying cell numbers into nude mice, tumor incidence was unchanged; however, in the siRNA clones, large tumors failed to develop, and incidence of metastasis was significantly reduced, suggesting that c-Src activity is critical to tumor progression.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45764440:3",
+          "45764440:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "45764440:6": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:6",
+        "doc_id": 45764440,
+        "sentence_id": 6,
+        "text": "To examine this possibility further, animals bearing established wild-type tumors were treated with the Src/Abl-selective inhibitor BMS-354825 (dasatinib).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45764440:4",
+          "45764440:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "45764440:7": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:7",
+        "doc_id": 45764440,
+        "sentence_id": 7,
+        "text": "Tumor size was decreased, and incidence of metastases was significantly reduced in treated mice compared with controls.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "45764440:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "45764440:8": {
+        "node_id": "scifact_v1_2dad77882e:S:45764440:8",
+        "doc_id": 45764440,
+        "sentence_id": 8,
+        "text": "These results demonstrate that Src activation contributes to pancreatic tumor progression in this model, offering Src as a candidate for targeted therapy.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.38972421554052594,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      }
+    },
+    "context": {
+      "claim": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+      "papers": [
+        {
+          "doc_id": 16280642,
+          "title": "Sequential signals toward podosome formation in NIH-src cells",
+          "rank": 1
+        },
+        {
+          "doc_id": 5914739,
+          "title": "Local changes in lipid environment of TCR microclusters regulate membrane binding by the CD3ε cytoplasmic domain",
+          "rank": 2
+        },
+        {
+          "doc_id": 5270265,
+          "title": "Combating trastuzumab resistance by targeting SRC, a common node downstream of multiple resistance pathways",
+          "rank": 3
+        },
+        {
+          "doc_id": 19752008,
+          "title": "A specific inhibitor of phosphatidylinositol 3-kinase, 2-(4-morpholinyl)-8-phenyl-4H-1-benzopyran-4-one (LY294002).",
+          "rank": 4
+        },
+        {
+          "doc_id": 26688294,
+          "title": "Schizophrenia susceptibility pathway neuregulin 1–ErbB4 suppresses Src upregulation of NMDA receptors",
+          "rank": 5
+        },
+        {
+          "doc_id": 45764440,
+          "title": "Inhibition of SRC expression and activity inhibits tumor progression and metastasis of human pancreatic adenocarcinoma cells in an orthotopic nude mouse model.",
+          "rank": 6
+        },
+        {
+          "doc_id": 12785130,
+          "title": "The regulation of N-methyl-D-aspartate receptors by Src kinase.",
+          "rank": 7
+        },
+        {
+          "doc_id": 4447785,
+          "title": "A gp130–Src–YAP module links inflammation to epithelial regeneration",
+          "rank": 8
+        },
+        {
+          "doc_id": 4611267,
+          "title": "Lateral Hypothalamic Signaling Mechanisms Underlying Feeding Stimulation: Differential Contributions of Src Family Tyrosine Kinases to Feeding Triggered Either by NMDA Injection or by Food Deprivation",
+          "rank": 9
+        },
+        {
+          "doc_id": 44408494,
+          "title": "Nicotinic receptor-mediated neuroprotection in neurodegenerative disease models.",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "16280642:2": {
+          "node_id": "scifact_v1_2dad77882e:S:16280642:2",
+          "doc_id": 16280642,
+          "sentence_id": 2,
+          "text": "In this study, we investigated the molecular mechanisms of podosome formation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16280642:3": {
+          "node_id": "scifact_v1_2dad77882e:S:16280642:3",
+          "doc_id": 16280642,
+          "sentence_id": 3,
+          "text": "The expression of various phosphoinositide-binding domains revealed that the podosomes in Src-transformed NIH3T3 (NIH-src) cells are enriched with PtdIns(3,4)P2, suggesting an important role of this phosphoinositide in podosome formation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16280642:4": {
+          "node_id": "scifact_v1_2dad77882e:S:16280642:4",
+          "doc_id": 16280642,
+          "sentence_id": 4,
+          "text": "Live-cell imaging analysis revealed that Src-expression stimulated podosome formation at focal adhesions of NIH3T3 cells after PtdIns(3,4)P2 accumulation.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "16280642/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16280642:5": {
+          "node_id": "scifact_v1_2dad77882e:S:16280642:5",
+          "doc_id": 16280642,
+          "sentence_id": 5,
+          "text": "The adaptor protein Tks5/FISH, which is essential for podosome formation, was found to form a complex with Grb2 at adhesion sites in an Src-dependent manner.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16280642:6": {
+          "node_id": "scifact_v1_2dad77882e:S:16280642:6",
+          "doc_id": 16280642,
+          "sentence_id": 6,
+          "text": "Further, it was found that N-WASP bound all SH3 domains of Tks5/FISH, which facilitated circular podosome formation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5914739:3": {
+          "node_id": "scifact_v1_2dad77882e:S:5914739:3",
+          "doc_id": 5914739,
+          "sentence_id": 3,
+          "text": "Here, we show that TCR triggering by peptide--MHC complexes induces dissociation of the CD3ε cytoplasmic domain from the plasma membrane.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5914739:4": {
+          "node_id": "scifact_v1_2dad77882e:S:5914739:4",
+          "doc_id": 5914739,
+          "sentence_id": 4,
+          "text": "Release of the CD3ε cytoplasmic domain from the membrane is accompanied by a substantial focal reduction in negative charge and available PS in TCR microclusters.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "5914739/f9": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5914739:5": {
+          "node_id": "scifact_v1_2dad77882e:S:5914739:5",
+          "doc_id": 5914739,
+          "sentence_id": 5,
+          "text": "These changes in the lipid composition of TCR microclusters even occur when TCR signaling is blocked with a Src kinase inhibitor.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "5914739/f9": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5914739:6": {
+          "node_id": "scifact_v1_2dad77882e:S:5914739:6",
+          "doc_id": 5914739,
+          "sentence_id": 6,
+          "text": "Local changes in the lipid composition of TCR microclusters thus render the CD3ε cytoplasmic domain accessible during early stages of T cell activation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5270265:1": {
+          "node_id": "scifact_v1_2dad77882e:S:5270265:1",
+          "doc_id": 5270265,
+          "sentence_id": 1,
+          "text": "However, about half of individuals with ERBB2-overexpressing breast cancer do not respond to trastuzumab-based therapies, owing to various resistance mechanisms.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5270265:2": {
+          "node_id": "scifact_v1_2dad77882e:S:5270265:2",
+          "doc_id": 5270265,
+          "sentence_id": 2,
+          "text": "Clinically applicable regimens for overcoming trastuzumab resistance of different mechanisms are not yet available.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5270265:3": {
+          "node_id": "scifact_v1_2dad77882e:S:5270265:3",
+          "doc_id": 5270265,
+          "sentence_id": 3,
+          "text": "We show that the nonreceptor tyrosine kinase c-SRC (SRC) is a key modulator of trastuzumab response and a common node downstream of multiple trastuzumab resistance pathways.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "5270265/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5270265:4": {
+          "node_id": "scifact_v1_2dad77882e:S:5270265:4",
+          "doc_id": 5270265,
+          "sentence_id": 4,
+          "text": "We find that SRC is activated in both acquired and de novo trastuzumab-resistant cells and uncover a novel mechanism of SRC regulation involving dephosphorylation by PTEN.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5270265:5": {
+          "node_id": "scifact_v1_2dad77882e:S:5270265:5",
+          "doc_id": 5270265,
+          "sentence_id": 5,
+          "text": "Increased SRC activation conferred considerable trastuzumab resistance in breast cancer cells and correlated with trastuzumab resistance in patients.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19752008:0": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:0",
+          "doc_id": 19752008,
+          "sentence_id": 0,
+          "text": "Phosphatidylinositol (PtdIns) 3-kinase is an enzyme implicated in growth factor signal transduction by associating with receptor and nonreceptor tyrosine kinases, including the platelet-derived growth factor receptor.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "19752008/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "19752008:1": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:1",
+          "doc_id": 19752008,
+          "sentence_id": 1,
+          "text": "Inhibitors of PtdIns 3-kinase could potentially give a better understanding of the function and regulatory mechanisms of the enzyme.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19752008:2": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:2",
+          "doc_id": 19752008,
+          "sentence_id": 2,
+          "text": "Quercetin, a naturally occurring bioflavinoid, was previously shown to inhibit PtdIns 3-kinase with an IC50 of 1.3 microgram/ml (3.8 microM); inhibition appeared to be directed at the ATP-binding site of the kinase.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26688294:1": {
+          "node_id": "scifact_v1_2dad77882e:S:26688294:1",
+          "doc_id": 26688294,
+          "sentence_id": 1,
+          "text": "For the schizophrenia-linked genes NRG1 and ERBB4, NMDAR hypofunction is thus considered a key detrimental consequence of the excessive NRG1-ErbB4 signaling found in people with schizophrenia.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26688294:2": {
+          "node_id": "scifact_v1_2dad77882e:S:26688294:2",
+          "doc_id": 26688294,
+          "sentence_id": 2,
+          "text": "However, we show here that neuregulin 1β–ErbB4 (NRG1β-ErbB4) signaling does not cause general hypofunction of NMDARs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26688294:3": {
+          "node_id": "scifact_v1_2dad77882e:S:26688294:3",
+          "doc_id": 26688294,
+          "sentence_id": 3,
+          "text": "Rather, we find that, in the hippocampus and prefrontal cortex, NRG1β-ErbB4 signaling suppresses the enhancement of synaptic NMDAR currents by the nonreceptor tyrosine kinase Src.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "26688294/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26688294:4": {
+          "node_id": "scifact_v1_2dad77882e:S:26688294:4",
+          "doc_id": 26688294,
+          "sentence_id": 4,
+          "text": "NRG1β-ErbB4 signaling prevented induction of long-term potentiation at hippocampal Schaffer collateral–CA1 synapses and suppressed Src-dependent enhancement of NMDAR responses during theta-burst stimulation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26688294:5": {
+          "node_id": "scifact_v1_2dad77882e:S:26688294:5",
+          "doc_id": 26688294,
+          "sentence_id": 5,
+          "text": "Moreover, NRG1β-ErbB4 signaling prevented theta burst–induced phosphorylation of GluN2B by inhibiting Src kinase activity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45764440:0": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:0",
+          "doc_id": 45764440,
+          "sentence_id": 0,
+          "text": "The nonreceptor protein tyrosine kinase Src is overexpressed in 70% of pancreatic adenocarcinomas.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "45764440/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45764440:1": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:1",
+          "doc_id": 45764440,
+          "sentence_id": 1,
+          "text": "Here, we describe the effect of molecular and pharmacological down-regulation of Src on incidence, growth, and metastasis of pancreatic tumor cells in an orthotopic model.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45764440:2": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:2",
+          "doc_id": 45764440,
+          "sentence_id": 2,
+          "text": "Src expression in L3.6pl human pancreatic tumor cells was reduced by stable expression of a plasmid encoding small interfering RNA (siRNA) to c-src.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:1": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:1",
+          "doc_id": 12785130,
+          "sentence_id": 1,
+          "text": "Recent data have shown that SFKs serve as a convergent point of multiple signaling pathways regulating N-methyl-d-aspartate (NMDA) receptors in the central nervous system.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:2": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:2",
+          "doc_id": 12785130,
+          "sentence_id": 2,
+          "text": "Multiple SFK molecules, such as Src and Fyn, closely associate with their substrate, NMDA receptors, via indirect and direct binding mechanisms.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:3": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:3",
+          "doc_id": 12785130,
+          "sentence_id": 3,
+          "text": "The NMDA receptor is associated with an SFK signaling complex consisting of SFKs; the SFK-activating phosphatase, protein tyrosine phosphatase α; and the SFK-inactivating kinase, C-terminal Src kinase.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "12785130/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "12785130:4": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:4",
+          "doc_id": 12785130,
+          "sentence_id": 4,
+          "text": "Early studies have demonstrated that intramolecular interactions with the SH2 or SH3 domain lock SFKs in a closed conformation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:5": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:5",
+          "doc_id": 12785130,
+          "sentence_id": 5,
+          "text": "Disruption of the interdomain interactions can induce the activation of SFKs with multiple signaling pathways involved in regulation of this process.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4447785:1": {
+          "node_id": "scifact_v1_2dad77882e:S:4447785:1",
+          "doc_id": 4447785,
+          "sentence_id": 1,
+          "text": "Here we show in mice and human cells that gp130, a co-receptor for IL-6 cytokines, triggers activation of YAP and Notch, transcriptional regulators that control tissue growth and regeneration, independently of the gp130 effector STAT3.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4447785:2": {
+          "node_id": "scifact_v1_2dad77882e:S:4447785:2",
+          "doc_id": 4447785,
+          "sentence_id": 2,
+          "text": "Through YAP and Notch, intestinal gp130 signalling stimulates epithelial cell proliferation, causes aberrant differentiation and confers resistance to mucosal erosion.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4447785:3": {
+          "node_id": "scifact_v1_2dad77882e:S:4447785:3",
+          "doc_id": 4447785,
+          "sentence_id": 3,
+          "text": "gp130 associates with the related tyrosine kinases Src and Yes, which are activated on receptor engagement to phosphorylate YAP and induce its stabilization and nuclear translocation.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4447785/f7": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4447785:4": {
+          "node_id": "scifact_v1_2dad77882e:S:4447785:4",
+          "doc_id": 4447785,
+          "sentence_id": 4,
+          "text": "This signalling module is strongly activated upon mucosal injury to promote healing and maintain barrier function.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:4": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:4",
+          "doc_id": 4611267,
+          "sentence_id": 4,
+          "text": "Because protein-tyrosine kinases (PTKs) participate in NMDA-R signaling mechanisms, we determined PTK involvement in LHA mechanisms underlying both types of feeding stimulation through food intake and biochemical measurements.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4611267/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:5": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:5",
+          "doc_id": 4611267,
+          "sentence_id": 5,
+          "text": "LHA injections of PTK inhibitors significantly suppressed feeding elicited by LHA NMDA injection (up to 69%) but only mildly suppressed deprivation feeding (24%), suggesting that PTKs may be less critical for signals underlying this feeding behavior.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:6": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:6",
+          "doc_id": 4611267,
+          "sentence_id": 6,
+          "text": "Conversely, food deprivation but not NMDA injection produced marked increases in apparent activity for Src PTKs and in the expression of Pyk2, an Src-activating PTK.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4611267/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:7": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:7",
+          "doc_id": 4611267,
+          "sentence_id": 7,
+          "text": "When considered together, the behavioral and biochemical results demonstrate that, although it is easier to suppress NMDA-elicited feeding by PTK inhibitors, food deprivation readily drives PTK activity in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:8": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:8",
+          "doc_id": 4611267,
+          "sentence_id": 8,
+          "text": "The latter result may reflect greater PTK recruitment by neurotransmitter receptors, distinct from the NMDA-R, that are activated during deprivation-elicited but not NMDA-elicited feeding.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "44408494:1": {
+          "node_id": "scifact_v1_2dad77882e:S:44408494:1",
+          "doc_id": 44408494,
+          "sentence_id": 1,
+          "text": "This review article presents evidence for nicotinic acetylcholine receptor (nAChR)-mediated protection and the signal transduction involved in this mechanism.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "44408494:2": {
+          "node_id": "scifact_v1_2dad77882e:S:44408494:2",
+          "doc_id": 44408494,
+          "sentence_id": 2,
+          "text": "The data is based mainly on our studies using rat-cultured primary neurons.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "44408494:3": {
+          "node_id": "scifact_v1_2dad77882e:S:44408494:3",
+          "doc_id": 44408494,
+          "sentence_id": 3,
+          "text": "Nicotine-induced protection was blocked by an alpha7 nAChR antagonist, a phosphatidylinositol 3-kinase (PI3K) inhibitor, and an Src inhibitor.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "44408494/f9": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "44408494:4": {
+          "node_id": "scifact_v1_2dad77882e:S:44408494:4",
+          "doc_id": 44408494,
+          "sentence_id": 4,
+          "text": "Levels of phosphorylated Akt, an effector of PI3K, Bcl-2 and Bcl-x were increased by nicotine administration.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "44408494/f9": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "44408494:5": {
+          "node_id": "scifact_v1_2dad77882e:S:44408494:5",
+          "doc_id": 44408494,
+          "sentence_id": 5,
+          "text": "From these experimental data, our hypothesis for the mechanism of nAChR-mediated survival signal transduction is that the alpha7 nAChR stimulates the Src family, which activates PI3K to phosphorylate Akt, which subsequently transmits the signal to up-regulate Bcl-2 and Bcl-x.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "44408494/f9": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "26688294:6": {
+          "node_id": "scifact_v1_2dad77882e:S:26688294:6",
+          "doc_id": 26688294,
+          "sentence_id": 6,
+          "text": "We propose that NRG1-ErbB4 signaling participates in cognitive dysfunction in schizophrenia by aberrantly suppressing Src-mediated enhancement of synaptic NMDAR function.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16280642:0": {
+          "node_id": "scifact_v1_2dad77882e:S:16280642:0",
+          "doc_id": 16280642,
+          "sentence_id": 0,
+          "text": "Podosomes (also termed invadopodia in cancer cells) are actin-rich adhesion structures with matrix degradation activity that develop in various cell types.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "16280642:1": {
+          "node_id": "scifact_v1_2dad77882e:S:16280642:1",
+          "doc_id": 16280642,
+          "sentence_id": 1,
+          "text": "Despite their significant physiological importance, the molecular mechanism of podosome formation is largely unknown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:6": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:6",
+          "doc_id": 12785130,
+          "sentence_id": 6,
+          "text": "The enzyme activity of SFKs appears 'graded', exhibiting different levels coinciding with activation states.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:7": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:7",
+          "doc_id": 12785130,
+          "sentence_id": 7,
+          "text": "It has also been proposed that the SH2 and SH3 domains may stimulate catalytic activity of protein tyrosine kinases, such as Abl.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:8": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:8",
+          "doc_id": 12785130,
+          "sentence_id": 8,
+          "text": "Recently, it has been found that the enzyme activity of neuronal Src protein is associated with its stability, and that the SH2 and SH3 domain interactions may act not only to constrain the activation of neuronal Src, but also to regulate the enzyme activity of active neuronal Src.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:9": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:9",
+          "doc_id": 12785130,
+          "sentence_id": 9,
+          "text": "Collectively, these findings demonstrate novel mechanisms underlying the regulation of SFKs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19752008:3": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:3",
+          "doc_id": 19752008,
+          "sentence_id": 3,
+          "text": "Analogs of quercetin were investigated as PtdIns 3-kinase inhibitors, with the most potent ones exhibiting IC50 values in the range of 1.7-8.4 micrograms/ml.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19752008:4": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:4",
+          "doc_id": 19752008,
+          "sentence_id": 4,
+          "text": "In contrast, genistein, a potent tyrosine kinase inhibitor of the isoflavone class, did not inhibit PtdIns 3-kinase significantly (IC50 > 30 micrograms/ml).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19752008:5": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:5",
+          "doc_id": 19752008,
+          "sentence_id": 5,
+          "text": "Since quercetin has also been shown to inhibit other PtdIns and protein kinases, other chromones were evaluated as inhibitors of PtdIns 3-kinase without affecting PtdIns 4-kinase or selected protein kinases.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19752008:6": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:6",
+          "doc_id": 19752008,
+          "sentence_id": 6,
+          "text": "One such compound, 2-(4-morpholinyl)-8-phenyl-4H-1-benzopyran-4-one (also known as 2-(4-morpholinyl)-8-phenylchromone, LY294002), completely and specifically abolished PtdIns 3-kinase activity (IC50 = 0.43 microgram/ml; 1.40 microM) but did not inhibit PtdIns 4-kinase or tested protein and lipid kinases.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5270265:6": {
+          "node_id": "scifact_v1_2dad77882e:S:5270265:6",
+          "doc_id": 5270265,
+          "sentence_id": 6,
+          "text": "Targeting SRC in combination with trastuzumab sensitized multiple lines of trastuzumab-resistant cells to trastuzumab and eliminated trastuzumab-resistant tumors in vivo, suggesting the potential clinical application of this strategy to overcome trastuzumab resistance.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5914739:0": {
+          "node_id": "scifact_v1_2dad77882e:S:5914739:0",
+          "doc_id": 5914739,
+          "sentence_id": 0,
+          "text": "The CD3ε and ζ cytoplasmic domains of the T cell receptor bind to the inner leaflet of the plasma membrane (PM), and a previous nuclear magnetic resonance structure showed that both tyrosines of the CD3ε immunoreceptor tyrosine-based activation motif partition into the bilayer.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "5914739:1": {
+          "node_id": "scifact_v1_2dad77882e:S:5914739:1",
+          "doc_id": 5914739,
+          "sentence_id": 1,
+          "text": "Electrostatic interactions between acidic phospholipids and clusters of basic CD3ε residues were previously shown to be essential for CD3ε and ζ membrane binding.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5914739:2": {
+          "node_id": "scifact_v1_2dad77882e:S:5914739:2",
+          "doc_id": 5914739,
+          "sentence_id": 2,
+          "text": "Phosphatidylserine (PS) is the most abundant negatively charged lipid on the inner leaflet of the PM and makes a major contribution to membrane binding by the CD3ε cytoplasmic domain.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "16280642:7": {
+          "node_id": "scifact_v1_2dad77882e:S:16280642:7",
+          "doc_id": 16280642,
+          "sentence_id": 7,
+          "text": "These results indicate that augmentation of the N-WASP-Arp2/3 signal was accomplished on the platform of Tks5/FISH-Grb2 complex at focal adhesions, which is stabilized by PtdIns(3,4)P2.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45764440:6": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:6",
+          "doc_id": 45764440,
+          "sentence_id": 6,
+          "text": "To examine this possibility further, animals bearing established wild-type tumors were treated with the Src/Abl-selective inhibitor BMS-354825 (dasatinib).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45764440:7": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:7",
+          "doc_id": 45764440,
+          "sentence_id": 7,
+          "text": "Tumor size was decreased, and incidence of metastases was significantly reduced in treated mice compared with controls.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45764440:8": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:8",
+          "doc_id": 45764440,
+          "sentence_id": 8,
+          "text": "These results demonstrate that Src activation contributes to pancreatic tumor progression in this model, offering Src as a candidate for targeted therapy.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        },
+        "19752008:7": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:7",
+          "doc_id": 19752008,
+          "sentence_id": 7,
+          "text": "Analogs of LY294002 demonstrated a very selective structure-activity relationship, with slight changes in structure causing marked decreases in inhibition.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19752008:8": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:8",
+          "doc_id": 19752008,
+          "sentence_id": 8,
+          "text": "LY294002 was shown to completely abolish PtdIns 3-kinase activity in fMet-Leu-Phe-stimulated human neutrophils, as well as inhibit proliferation of smooth muscle cells in cultured rabbit aortic segments.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "12785130:0": {
+          "node_id": "scifact_v1_2dad77882e:S:12785130:0",
+          "doc_id": 12785130,
+          "sentence_id": 0,
+          "text": "Src family kinases (SFKs) play critical roles in the regulation of many cellular functions by growth factors, G-protein-coupled receptors and ligand-gated ion channels.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        },
+        "45764440:3": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:3",
+          "doc_id": 45764440,
+          "sentence_id": 3,
+          "text": "In stable siRNA clones, Src expression was reduced >80%, with no change in expression of the related kinases c-Yes and c-Lyn, and proliferation rates were similar in all clones.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45764440:4": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:4",
+          "doc_id": 45764440,
+          "sentence_id": 4,
+          "text": "Phosphorylation of Akt and p44/42 Erk mitogen-activated protein kinase and production of VEGF and IL-8 in culture supernatants were also reduced (P < 0.005).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "45764440:5": {
+          "node_id": "scifact_v1_2dad77882e:S:45764440:5",
+          "doc_id": 45764440,
+          "sentence_id": 5,
+          "text": "On orthotopic implantation of varying cell numbers into nude mice, tumor incidence was unchanged; however, in the siRNA clones, large tumors failed to develop, and incidence of metastasis was significantly reduced, suggesting that c-Src activity is critical to tumor progression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "19752008:9": {
+          "node_id": "scifact_v1_2dad77882e:S:19752008:9",
+          "doc_id": 19752008,
+          "sentence_id": 9,
+          "text": "Since PtdIns 3-kinase appears to be centrally involved with growth factor signal transduction, the development of specific inhibitors against the kinase may be beneficial in the treatment of proliferative diseases as well as in elucidating the biological role of the kinase in cellular proliferation and growth factor response.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "44408494:6": {
+          "node_id": "scifact_v1_2dad77882e:S:44408494:6",
+          "doc_id": 44408494,
+          "sentence_id": 6,
+          "text": "Up-regulation of Bcl-2 and Bcl-x could prevent cells from neuronal death induced by beta-amyloid (Abeta), glutamate and rotenone.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "44408494:7": {
+          "node_id": "scifact_v1_2dad77882e:S:44408494:7",
+          "doc_id": 44408494,
+          "sentence_id": 7,
+          "text": "These findings suggest that protective therapy with nAChR stimulation could delay the progress of neurodegenerative diseases such as AD and PD.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:2": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:2",
+          "doc_id": 4611267,
+          "sentence_id": 2,
+          "text": "Under both paradigms, the NMDA receptor (NMDA-R) within the LHA appears critically involved in transferring signals encoded by Glu to stimulate feeding.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:3": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:3",
+          "doc_id": 4611267,
+          "sentence_id": 3,
+          "text": "However, the intracellular mechanisms underlying this signal transfer are unknown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:0": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:0",
+          "doc_id": 4611267,
+          "sentence_id": 0,
+          "text": "In rats, feeding can be triggered experimentally using many approaches.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4611267/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "4611267:1": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:1",
+          "doc_id": 4611267,
+          "sentence_id": 1,
+          "text": "Included among these are (1) food deprivation and (2) acute microinjection of the neurotransmitter l-glutamate (Glu) or its receptor agonist NMDA into the lateral hypothalamic area (LHA).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4447785:0": {
+          "node_id": "scifact_v1_2dad77882e:S:4447785:0",
+          "doc_id": 4447785,
+          "sentence_id": 0,
+          "text": "Inflammation promotes regeneration of injured tissues through poorly understood mechanisms, some of which involve interleukin (IL)-6 family members, the expression of which is elevated in many diseases including inflammatory bowel diseases and colorectal cancer.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4611267:9": {
+          "node_id": "scifact_v1_2dad77882e:S:4611267:9",
+          "doc_id": 4611267,
+          "sentence_id": 9,
+          "text": "These results also demonstrate how the use of only one feeding stimulation paradigm may fail to reveal the true contributions of signaling molecules to pathways underlying feeding behavior in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "44408494:0": {
+          "node_id": "scifact_v1_2dad77882e:S:44408494:0",
+          "doc_id": 44408494,
+          "sentence_id": 0,
+          "text": "Multiple lines of evidence, from molecular and cellular to epidemiological, have implicated nicotinic transmission in the pathology of Alzheimer's disease (AD) and Parkinson's disease (PD).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "16280642/f4": {
+          "doc_id": 16280642,
+          "statement": "Live-cell imaging revealed that Src-expression stimulated podosome formation at focal adhesions of NIH3T3 cells after PtdIns(3,4)P2 accumulation.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "Src-expression",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "OTHER",
+                "aspect": "expression",
+                "state_text": "Src-expression"
+              }
+            ]
+          },
+          "object": {
+            "text": "podosome formation at focal adhesions",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_4d46a9367f3dfc24956987af",
+            "entity_ffbb5c7ac6c94791bb8063f0",
+            "entity_a765c42a84edccb24af53d59",
+            "entity_463a9344618b8767c35a9f6f"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "16280642:4"
+          ]
+        },
+        "5914739/f9": {
+          "doc_id": 5914739,
+          "statement": "The changes in TCR microcluster lipid composition, consisting of focal reductions in negative charge and available PS, occur even when TCR signaling is blocked with a Src kinase inhibitor.",
+          "relation_category": "OTHER",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "lipid composition of TCR microclusters",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "focal reductions in negative charge and available PS in TCR microclusters",
+            "combination": "COMPOSITE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "focal reduction in availability",
+                "state_text": "available PS"
+              }
+            ]
+          },
+          "condition_ref": "B5",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_cfa85398d3a38a39e7796d55",
+            "entity_7827bcea6b3d2292bb86b12b",
+            "entity_c901f3620470aa5fb54b3996",
+            "entity_bff326d23d601b04d7f5833a",
+            "entity_1a21f138cd679cdfca80cc24",
+            "entity_8d7a947f059352ad799a5a09"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "5914739:4",
+            "5914739:5"
+          ]
+        },
+        "5270265/f3": {
+          "doc_id": 5270265,
+          "statement": "The nonreceptor tyrosine kinase c-SRC (SRC) is a key modulator of trastuzumab response.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "The nonreceptor tyrosine kinase c-SRC (SRC)",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "trastuzumab response",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B9",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_0d93be056379c4deebd87382",
+            "entity_fc87ce6c4561f27d216aa51a"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "5270265:3"
+          ]
+        },
+        "19752008/f1": {
+          "doc_id": 19752008,
+          "statement": "PtdIns 3-kinase is implicated in growth factor signal transduction by associating with receptor and nonreceptor tyrosine kinases, including the platelet-derived growth factor receptor.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "PtdIns 3-kinase",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "growth factor signal transduction",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B13",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_c066d679818a36e33be06ad0",
+            "entity_3833a6d91c1104882934a0da",
+            "entity_15ac04c567dbe066a5cc594a",
+            "entity_207ca619291769f9e42102dd"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "19752008:0"
+          ]
+        },
+        "26688294/f4": {
+          "doc_id": 26688294,
+          "statement": "In the hippocampus and prefrontal cortex, NRG1β-ErbB4 signaling suppresses the enhancement of synaptic NMDAR currents by Src.",
+          "relation_category": "EFFECT",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "NRG1β-ErbB4 signaling",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "Src-mediated enhancement of synaptic NMDAR currents",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B15",
+          "comparison_ref": "C5",
+          "entity_ids": [
+            "entity_57732f05f0c452efda290b43",
+            "entity_7c83464e264c433c0af119f8",
+            "entity_eec24e8d8a2b23be42397a3b",
+            "entity_63e4ba555f24f2b4ec4a546f",
+            "entity_bcfa92271558b26961cdaf7b"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "26688294:3"
+          ]
+        },
+        "45764440/f1": {
+          "doc_id": 45764440,
+          "statement": "Src is overexpressed in 70% of pancreatic adenocarcinomas.",
+          "relation_category": "ASSOCIATION",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "Src expression",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "expression",
+                "state_text": "overexpressed"
+              }
+            ]
+          },
+          "object": {
+            "text": "pancreatic adenocarcinomas",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B20",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_a0d32a5a2ca08c3e1520784f",
+            "entity_aa6fe4093fca3a1f1991e682"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "45764440:0"
+          ]
+        },
+        "12785130/f4": {
+          "doc_id": 12785130,
+          "statement": "The NMDA receptor-associated SFK signaling complex consists of SFKs, the SFK-activating phosphatase protein tyrosine phosphatase α, and the SFK-inactivating kinase C-terminal Src kinase.",
+          "relation_category": "COMPOSITION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "The NMDA receptor-associated SFK signaling complex",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "composition",
+                "state_text": "associated with the NMDA receptor"
+              }
+            ]
+          },
+          "object": {
+            "text": "SFKs, protein tyrosine phosphatase α, and C-terminal Src kinase",
+            "combination": "ALL_OF",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "SFK-activating phosphatase"
+              },
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "SFK-inactivating kinase"
+              }
+            ]
+          },
+          "condition_ref": "B23",
+          "comparison_ref": "C7",
+          "entity_ids": [
+            "entity_73fefb1fc3a66d907e934b31",
+            "entity_792b59e0800a38151ed55707",
+            "entity_14b7499f798420a50b20270b",
+            "entity_6b252d1298768d31f941a073"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "12785130:3"
+          ]
+        },
+        "4447785/f7": {
+          "doc_id": 4447785,
+          "statement": "gp130 associates with the related tyrosine kinases Src and Yes.",
+          "relation_category": "INTERACTION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "gp130",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "the related tyrosine kinases Src and Yes",
+            "combination": "ALL_OF",
+            "states": []
+          },
+          "condition_ref": "B24",
+          "comparison_ref": "C8",
+          "entity_ids": [
+            "entity_bd5cf633f7789d403ef03f9e",
+            "entity_6f5078e0c5e5b0f171dc5a85",
+            "entity_e10a2203318259fdcb299150"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "4447785:3"
+          ]
+        },
+        "4611267/f4": {
+          "doc_id": 4611267,
+          "statement": "In rats, food deprivation produced marked increases in apparent activity of Src PTKs in the investigation of LHA signaling.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "food deprivation",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "apparent activity of Src PTKs",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B27",
+          "comparison_ref": "C9",
+          "entity_ids": [
+            "entity_ba48290831eef0c69a6e779a",
+            "entity_96567b5f6781940aceb55267",
+            "entity_879080afb8b0c567e4d54365",
+            "entity_7accae1a07509ff068267212"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "4611267:6",
+            "4611267:0",
+            "4611267:4"
+          ]
+        },
+        "44408494/f9": {
+          "doc_id": 44408494,
+          "statement": "In the authors' proposed mechanism, the Src family stimulated by alpha7 nAChR activates PI3K.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "the Src family stimulated by alpha7 nAChR",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "stimulated by alpha7 nAChR"
+              }
+            ]
+          },
+          "object": {
+            "text": "PI3K",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B30",
+          "comparison_ref": "C11",
+          "entity_ids": [
+            "entity_61cd295f76fce0844ad41822",
+            "entity_bc1877983da11ad7e4a03a63",
+            "entity_1b3911a812d13be80518df55"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "44408494:4",
+            "44408494:3",
+            "44408494:5"
+          ]
+        }
+      },
+      "entities": {
+        "entity_4d46a9367f3dfc24956987af": {
+          "name": "focal adhesions",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_ffbb5c7ac6c94791bb8063f0": {
+          "name": "podosome formation",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_a765c42a84edccb24af53d59": {
+          "name": "NIH3T3 cells",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_463a9344618b8767c35a9f6f": {
+          "name": "Src",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_cfa85398d3a38a39e7796d55": {
+          "name": "negative charge",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_7827bcea6b3d2292bb86b12b": {
+          "name": "Src kinase inhibitor",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_c901f3620470aa5fb54b3996": {
+          "name": "TCR signaling",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_bff326d23d601b04d7f5833a": {
+          "name": "Phosphatidylserine",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_1a21f138cd679cdfca80cc24": {
+          "name": "TCR microclusters",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_8d7a947f059352ad799a5a09": {
+          "name": "lipid composition of TCR microclusters",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_0d93be056379c4deebd87382": {
+          "name": "trastuzumab response",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_fc87ce6c4561f27d216aa51a": {
+          "name": "c-SRC",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_c066d679818a36e33be06ad0": {
+          "name": "Phosphatidylinositol (PtdIns) 3-kinase",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_3833a6d91c1104882934a0da": {
+          "name": "growth factor signal transduction",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_15ac04c567dbe066a5cc594a": {
+          "name": "receptor and nonreceptor tyrosine kinases",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_207ca619291769f9e42102dd": {
+          "name": "platelet-derived growth factor receptor",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_57732f05f0c452efda290b43": {
+          "name": "prefrontal cortex",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_7c83464e264c433c0af119f8": {
+          "name": "neuregulin 1β–ErbB4 signaling",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_eec24e8d8a2b23be42397a3b": {
+          "name": "synaptic NMDAR currents",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_63e4ba555f24f2b4ec4a546f": {
+          "name": "hippocampus",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_bcfa92271558b26961cdaf7b": {
+          "name": "Src",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_a0d32a5a2ca08c3e1520784f": {
+          "name": "pancreatic adenocarcinomas",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_aa6fe4093fca3a1f1991e682": {
+          "name": "Src",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_73fefb1fc3a66d907e934b31": {
+          "name": "protein tyrosine phosphatase α",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_792b59e0800a38151ed55707": {
+          "name": "Src family kinases",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_14b7499f798420a50b20270b": {
+          "name": "SFK signaling complex",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_6b252d1298768d31f941a073": {
+          "name": "C-terminal Src kinase",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_bd5cf633f7789d403ef03f9e": {
+          "name": "Yes",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_6f5078e0c5e5b0f171dc5a85": {
+          "name": "gp130",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_e10a2203318259fdcb299150": {
+          "name": "Src",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_ba48290831eef0c69a6e779a": {
+          "name": "rats",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_96567b5f6781940aceb55267": {
+          "name": "food deprivation",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_879080afb8b0c567e4d54365": {
+          "name": "lateral hypothalamic area",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_7accae1a07509ff068267212": {
+          "name": "Src PTKs",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_61cd295f76fce0844ad41822": {
+          "name": "nicotinic acetylcholine receptor",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_bc1877983da11ad7e4a03a63": {
+          "name": "Src family",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_1b3911a812d13be80518df55": {
+          "name": "phosphatidylinositol 3-kinase",
+          "type": "PROTEIN",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 16280642,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "focal adhesions"
+                ],
+                "text": "focal adhesions"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "NIH3T3 cells"
+                ],
+                "text": "NIH3T3 cells"
+              }
+            ],
+            "methods": [
+              {
+                "text": "Live-cell imaging analysis"
+              }
+            ],
+            "setting": "IN_VITRO",
+            "timing": [
+              {
+                "anchor_text": "PtdIns(3,4)P2 accumulation",
+                "kind": "OTHER",
+                "text": "after PtdIns(3,4)P2 accumulation"
+              }
+            ]
+          }
+        },
+        "B5": {
+          "doc_id": 5914739,
+          "value": {
+            "administration": [
+              {
+                "entity_name": "Src kinase inhibitor"
+              }
+            ],
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "TCR microclusters"
+                ],
+                "text": "TCR microclusters"
+              }
+            ],
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "TCR signaling",
+                  "Src kinase inhibitor"
+                ],
+                "text": "TCR signaling is blocked with a Src kinase inhibitor"
+              }
+            ]
+          }
+        },
+        "B9": {
+          "doc_id": 5270265,
+          "value": {}
+        },
+        "B13": {
+          "doc_id": 19752008,
+          "value": {}
+        },
+        "B15": {
+          "doc_id": 26688294,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "hippocampus"
+                ],
+                "text": "hippocampus"
+              },
+              {
+                "entity_names": [
+                  "prefrontal cortex"
+                ],
+                "text": "prefrontal cortex"
+              }
+            ]
+          }
+        },
+        "B20": {
+          "doc_id": 45764440,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "pancreatic adenocarcinomas"
+                ],
+                "text": "pancreatic adenocarcinomas"
+              }
+            ]
+          }
+        },
+        "B23": {
+          "doc_id": 12785130,
+          "value": {}
+        },
+        "B24": {
+          "doc_id": 4447785,
+          "value": {}
+        },
+        "B27": {
+          "doc_id": 4611267,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "lateral hypothalamic area"
+                ],
+                "text": "LHA"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "rats"
+                ],
+                "role": "HOST",
+                "species_text": "rats"
+              }
+            ],
+            "methods": [
+              {
+                "text": "biochemical measurements"
+              }
+            ],
+            "setting": "IN_VIVO"
+          }
+        },
+        "B30": {
+          "doc_id": 44408494,
+          "value": {
+            "other": [
+              {
+                "entity_names": [
+                  "nicotinic acetylcholine receptor"
+                ],
+                "text": "the mechanism of nAChR-mediated survival signal transduction"
+              }
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 16280642,
+          "value": {}
+        },
+        "C2": {
+          "doc_id": 5914739,
+          "value": {}
+        },
+        "C3": {
+          "doc_id": 5270265,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 19752008,
+          "value": {}
+        },
+        "C5": {
+          "doc_id": 26688294,
+          "value": {}
+        },
+        "C6": {
+          "doc_id": 45764440,
+          "value": {}
+        },
+        "C7": {
+          "doc_id": 12785130,
+          "value": {}
+        },
+        "C8": {
+          "doc_id": 4447785,
+          "value": {}
+        },
+        "C9": {
+          "doc_id": 4611267,
+          "value": {}
+        },
+        "C11": {
+          "doc_id": 44408494,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47526,
+      "candidate_sentences": 79,
+      "final_sentences": 79,
+      "findings_in_context": 10,
+      "candidate_blocks": 47,
+      "accepted_seeds": 28,
+      "budget_rejected_blocks": 0,
+      "dropped_blocks": [],
+      "metadata_dropped": [
+        "16280642/f2",
+        "5914739/f10",
+        "5270265/f4",
+        "19752008/f5",
+        "26688294/f7",
+        "45764440/f7",
+        "12785130/f5",
+        "4447785/f9",
+        "4611267/f6",
+        "44408494/f10"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

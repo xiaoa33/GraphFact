@@ -1,0 +1,78 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 334,
+  "model_review": {
+    "claim_id": 334,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张有关的关键证据。f2明确记录一氧化氮生物利用度下降与脑血管痉挛发生相关，未将相关性夸大为已证实的因果关系。f4和f5保留了对照猴全部发生显著痉挛及其中1只发生卒中和死亡的结果；f9保留了亚硝酸钠输注在灵长类蛛网膜下腔出血模型中的预防作用、治疗组无显著痉挛，以及第7天动脉面积减少的组间数值和统计显著性。f3和f10还保留了脑脊液亚硝酸盐下降及其浓度与痉挛程度负相关的辅助证据。因此，证据覆盖完整，但这并不意味着原文已直接证明主张所述的一氧化氮耗竭因果机制。",
+    "finding_refs": [
+      {
+        "doc_id": 25079962,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 25079962,
+        "finding_id": "f3"
+      },
+      {
+        "doc_id": 25079962,
+        "finding_id": "f4"
+      },
+      {
+        "doc_id": 25079962,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 25079962,
+        "finding_id": "f9"
+      },
+      {
+        "doc_id": 25079962,
+        "finding_id": "f10"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "一氧化氮生物利用度下降与脑血管痉挛的发生相关。",
+      "在自体血凝块置于右侧大脑中动脉周围的猴模型中，8只盐水对照猴全部出现显著血管痉挛，其中1只发生卒中并死亡。",
+      "亚硝酸钠输注预防了该灵长类蛛网膜下腔出血模型中的迟发性脑血管痉挛，治疗组无动物出现显著痉挛。",
+      "蛛网膜下腔出血后第7天，治疗组右侧大脑中动脉面积平均减少8%（SD 9%），盐水对照组减少47%（SD 5%），P<0.001。",
+      "对照猴脑脊液亚硝酸盐从3.1（SD 1.5）μmol/L降至第7天的0.4（SD 0.1）及第14天的0.4（SD 0.4）μmol/L，P=0.03。",
+      "脑脊液亚硝酸盐浓度与脑血管痉挛程度负相关，P<0.001。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 25079962,
+      "gold_groups": [
+        [
+          1
+        ],
+        [
+          10
+        ],
+        [
+          12
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f2",
+        "f4",
+        "f5",
+        "f9"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 12102,
+    "completion_tokens": 666,
+    "total_tokens": 12768
+  },
+  "api_seconds": 7.812,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,1835 @@
+{
+  "claim": "Repressing IL-18 has negative effects on atherosclerotic lesion composition and progression.",
+  "papers": [
+    {
+      "doc_id": 24384587,
+      "title": "Interleukin 18 function in atherosclerosis is mediated by the interleukin 18 receptor and the Na-Cl co-transporter",
+      "rank": 1
+    },
+    {
+      "doc_id": 17421851,
+      "title": "Expression of interleukin-18 in human atherosclerotic plaques and relation to plaque instability.",
+      "rank": 2
+    },
+    {
+      "doc_id": 4303939,
+      "title": "Inflammasome-mediated dysbiosis regulates progression of NAFLD and obesity",
+      "rank": 3
+    },
+    {
+      "doc_id": 2192419,
+      "title": "Local proliferation dominates lesional macrophage accumulation in atherosclerosis",
+      "rank": 4
+    },
+    {
+      "doc_id": 5107861,
+      "title": "Chronic variable stress activates hematopoietic stem cells",
+      "rank": 5
+    },
+    {
+      "doc_id": 14407673,
+      "title": "Myeloid-specific Krüppel-like factor 2 inactivation increases macrophage and neutrophil adhesion and promotes atherosclerosis.",
+      "rank": 6
+    },
+    {
+      "doc_id": 17438862,
+      "title": "Local neuroinflammation and the progression of Alzheimer’s disease",
+      "rank": 7
+    },
+    {
+      "doc_id": 25050364,
+      "title": "Interleukin-18 null mutation increases weight and food intake and reduces energy expenditure and lipid substrate utilization in high-fat diet fed mice",
+      "rank": 8
+    },
+    {
+      "doc_id": 13108582,
+      "title": "IL-18 induction of osteopontin mediates cardiac fibrosis and diastolic dysfunction in mice.",
+      "rank": 9
+    },
+    {
+      "doc_id": 19332616,
+      "title": "Coronary plaque disruption.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "24384587:0": {
+      "node_id": "scifact_v1_2dad77882e:S:24384587:0",
+      "doc_id": 24384587,
+      "sentence_id": 0,
+      "text": "Interleukin-18 (IL18) participates in atherogenesis through several putative mechanisms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24384587:1": {
+      "node_id": "scifact_v1_2dad77882e:S:24384587:1",
+      "doc_id": 24384587,
+      "sentence_id": 1,
+      "text": "Interruption of IL18 action reduces atherosclerosis in mice.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "24384587/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24384587:2": {
+      "node_id": "scifact_v1_2dad77882e:S:24384587:2",
+      "doc_id": 24384587,
+      "sentence_id": 2,
+      "text": "Here, we show that absence of the IL18 receptor (IL18r) does not affect atherosclerosis in apolipoprotein E–deficient (Apoe−/−) mice, nor does it affect IL18 cell surface binding to or signaling in endothelial cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24384587:3": {
+      "node_id": "scifact_v1_2dad77882e:S:24384587:3",
+      "doc_id": 24384587,
+      "sentence_id": 3,
+      "text": "As identified initially by co-immunoprecipitation with IL18, we found that IL18 interacts with the Na-Cl co-transporter (NCC; also known as SLC12A3), a 12-transmembrane-domain ion transporter protein preferentially expressed in the kidney.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17421851:5": {
+      "node_id": "scifact_v1_2dad77882e:S:17421851:5",
+      "doc_id": 17421851,
+      "sentence_id": 5,
+      "text": "To examine the role of IL-18 in atherosclerosis, we determined the relation between IL-18 mRNA expression and signs of plaque instability using real-time quantitative PCR.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17421851:6": {
+      "node_id": "scifact_v1_2dad77882e:S:17421851:6",
+      "doc_id": 17421851,
+      "sentence_id": 6,
+      "text": "Interestingly, significantly higher levels of IL-18 mRNA were found in symptomatic (unstable) plaques than asymptomatic (stable) plaques (P<0.01).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17421851:7": {
+      "node_id": "scifact_v1_2dad77882e:S:17421851:7",
+      "doc_id": 17421851,
+      "sentence_id": 7,
+      "text": "CONCLUSIONS These results suggest, for the first time, a major role for IL-18 in atherosclerotic plaque destabilization leading to acute ischemic syndromes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303939:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4303939:0",
+      "doc_id": 4303939,
+      "sentence_id": 0,
+      "text": "Non-alcoholic fatty liver disease (NAFLD) is the hepatic manifestation of metabolic syndrome and the leading cause of chronic liver disease in the Western world.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303939:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4303939:1",
+      "doc_id": 4303939,
+      "sentence_id": 1,
+      "text": "Twenty per cent of NAFLD individuals develop chronic hepatic inflammation (non-alcoholic steatohepatitis, NASH) associated with cirrhosis, portal hypertension and hepatocellular carcinoma, yet the causes of progression from NAFLD to NASH remain obscure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303939:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4303939:2",
+      "doc_id": 4303939,
+      "sentence_id": 2,
+      "text": "Here, we show that the NLRP6 and NLRP3 inflammasomes and the effector protein IL-18 negatively regulate NAFLD/NASH progression, as well as multiple aspects of metabolic syndrome via modulation of the gut microbiota.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4303939/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303939:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4303939:3",
+      "doc_id": 4303939,
+      "sentence_id": 3,
+      "text": "Different mouse models reveal that inflammasome-deficiency-associated changes in the configuration of the gut microbiota are associated with exacerbated hepatic steatosis and inflammation through influx of TLR4 and TLR9 agonists into the portal circulation, leading to enhanced hepatic tumour-necrosis factor (TNF)-α expression that drives NASH progression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303939:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4303939:4",
+      "doc_id": 4303939,
+      "sentence_id": 4,
+      "text": "Furthermore, co-housing of inflammasome-deficient mice with wild-type mice results in exacerbation of hepatic steatosis and obesity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:2": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:2",
+      "doc_id": 2192419,
+      "sentence_id": 2,
+      "text": "Recent work has indicated, however, that macrophage accumulation does not depend on monocyte recruitment in some inflammatory contexts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:3": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:3",
+      "doc_id": 2192419,
+      "sentence_id": 3,
+      "text": "We therefore revisited the mechanism underlying macrophage accumulation in atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:4": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:4",
+      "doc_id": 2192419,
+      "sentence_id": 4,
+      "text": "In murine atherosclerotic lesions, we found that macrophages turn over rapidly, after 4 weeks.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2192419/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:5": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:5",
+      "doc_id": 2192419,
+      "sentence_id": 5,
+      "text": "Replenishment of macrophages in these experimental atheromata depends predominantly on local macrophage proliferation rather than monocyte influx.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:6": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:6",
+      "doc_id": 2192419,
+      "sentence_id": 6,
+      "text": "The microenvironment orchestrates macrophage proliferation through the involvement of scavenger receptor A (SR-A).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:7": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:7",
+      "doc_id": 5107861,
+      "sentence_id": 7,
+      "text": "Under conditions of chronic variable stress in mice, sympathetic nerve fibers released surplus noradrenaline, which signaled bone marrow niche cells to decrease CXCL12 levels through the β3-adrenergic receptor.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:8": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:8",
+      "doc_id": 5107861,
+      "sentence_id": 8,
+      "text": "Consequently, hematopoietic stem cell proliferation was elevated, leading to an increased output of neutrophils and inflammatory monocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:9",
+      "doc_id": 5107861,
+      "sentence_id": 9,
+      "text": "When atherosclerosis-prone Apoe(-/-) mice were subjected to chronic stress, accelerated hematopoiesis promoted plaque features associated with vulnerable lesions that cause myocardial infarction and stroke in humans.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5107861/f13": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "14407673:8": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:8",
+      "doc_id": 14407673,
+      "sentence_id": 8,
+      "text": "The increased atherosclerosis in myeKlf2(-/-)Ldlr(-/-) mice was associated with elevated presence of neutrophils and macrophages, with corresponding increase of myeloperoxidase as well as chlorinated and nitrosylated tyrosine epitopes in their lesion areas compared with myeKlf2(+/+)Ldlr(-/-) mice.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14407673/f14": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:9": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:9",
+      "doc_id": 14407673,
+      "sentence_id": 9,
+      "text": "CONCLUSIONS This study documents a role for myeloid KLF2 expression in modulating atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:10": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:10",
+      "doc_id": 14407673,
+      "sentence_id": 10,
+      "text": "The increased neutrophil accumulation and atherosclerosis progression with myeloid-specific KLF2 deficiency also underscores the importance of neutrophils in promoting vascular oxidative stress and atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14407673/f14": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:11": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:11",
+      "doc_id": 14407673,
+      "sentence_id": 11,
+      "text": "Collectively, these results suggest that elevating KLF2 expression may be a novel strategy for prevention and treatment of atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:0": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:0",
+      "doc_id": 17438862,
+      "sentence_id": 0,
+      "text": "Postmortem immunohistochemical studies have revealed a state of chronic inflammation limited to lesioned areas of brain in Alzheimer’s disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:1": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:1",
+      "doc_id": 17438862,
+      "sentence_id": 1,
+      "text": "Some key actors in this inflammation are activated microglia (brain macrophages), proteins of the classical complement cascade, the pentraxins, cytokines, and chemokines.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:2": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:2",
+      "doc_id": 17438862,
+      "sentence_id": 2,
+      "text": "The inflammation does not involve the adaptive immune system or peripheral organs, but is rather due to the phylogenetically much older innate immune system, which appears to operate in most tissues of the body.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:5": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:5",
+      "doc_id": 25050364,
+      "sentence_id": 5,
+      "text": "Reductions in energy expenditure of IL-18 knockout mice were seen across fasting vs. feeding conditions, low- vs. high-fat diets, high vs. low levels of physical activity and times of day, suggesting actions on basal metabolic rate.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:6": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:6",
+      "doc_id": 25050364,
+      "sentence_id": 6,
+      "text": "The circadian amplitude of energy expenditure, but not respiratory exchange ratio, food intake, or motor activity, also was blunted in IL-18 knockout mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:7": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:7",
+      "doc_id": 25050364,
+      "sentence_id": 7,
+      "text": "Central IL-18 administration reduced high-fat diet intake in wildtype mice, but not in mice lacking the IL-18 receptor.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "25050364/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:8": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:8",
+      "doc_id": 25050364,
+      "sentence_id": 8,
+      "text": "CONCLUSION The loss-of-function results support the hypothesis that endogenous IL-18 suppresses appetite and promote energy expenditure and lipid fuel substrate utilization not only during sickness, but also in healthy adults consuming high-fat diets.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:2",
+      "doc_id": 13108582,
+      "sentence_id": 2,
+      "text": "In the present study, we determined the role of IL-18 in the regulation of cardiac OPN expression and the subsequent interstitial fibrosis and diastolic dysfunction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:3",
+      "doc_id": 13108582,
+      "sentence_id": 3,
+      "text": "We demonstrated parallel increases in IL-18, OPN expression, and interstitial fibrosis in murine models of left ventricular pressure and volume overload.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:4",
+      "doc_id": 13108582,
+      "sentence_id": 4,
+      "text": "Exogenous recombinant (r)IL-18 administered for 2 wk increased cardiac OPN expression, interstitial fibrosis, and diastolic dysfunction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:5",
+      "doc_id": 13108582,
+      "sentence_id": 5,
+      "text": "Stimulation of the T helper (Th)1 lymphocyte phenotype with a selective toll-like receptor (TLR)9 agonist induced cardiac IL-18 and OPN expression, which was associated with increased cardiac fibrillar collagen concentrations and interstitial fibrosis resulting in diastolic dysfunction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:6": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:6",
+      "doc_id": 13108582,
+      "sentence_id": 6,
+      "text": "rIL-18 induced OPN expression and protein levels in primary of cardiac fibroblast cultures.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19332616:0": {
+      "node_id": "scifact_v1_2dad77882e:S:19332616:0",
+      "doc_id": 19332616,
+      "sentence_id": 0,
+      "text": "Coronary atherosclerosis is by far the most frequent cause of ischemic heart disease, and plaque disruption with superimposed thrombosis is the main cause of the acute coronary syndromes of unstable angina, myocardial infarction, and sudden death.1 2 3 4 5 Therefore, for event-free survival, the vital question is not why atherosclerosis develops but rather why, after years of indolent growth, it suddenly becomes complicated by life-threatening thrombosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19332616:1": {
+      "node_id": "scifact_v1_2dad77882e:S:19332616:1",
+      "doc_id": 19332616,
+      "sentence_id": 1,
+      "text": "The composition and vulnerability of plaque rather than its volume or the consequent severity of stenosis produced have emerged as being the most important determinants for the development of the thrombus-mediated acute coronary syndromes; lipid-rich and soft plaques are more dangerous than collagen-rich and hard plaques because they are more unstable and rupture-prone and highly thrombogenic after disruption.6 This review will explore potential mechanisms responsible for the sudden conversion of a stable atherosclerotic plaque to an unstable and life-threatening atherothrombotic lesion—an event known as plaque fissuring, rupture, or disruption.7 8   Atherosclerosis is the result of a complex interaction between blood elements, disturbed flow, and vessel wall abnormality, involving several pathological processes: inflammation, with increased endothelial permeability, endothelial activation, and monocyte recruitment9 10 11 12 13 14 ; growth, with smooth muscle cell (SMC) proliferation, migration, and matrix synthesis15 16 ; degeneration, with lipid accumulation17 18 ; necrosis, possibly related to the cytotoxic effect of oxidized lipid19 ; calcification/ossification, which may represent an active rather than a dystrophic process20 21 ; and thrombosis, with platelet recruitment and fibrin formation.1 22 23 Thrombotic factors may play a role early during atherogenesis, but a flow-limiting thrombus does not develop until mature plaques are present, which is why thrombosis often is classified as a complication rather than a genuine component of atherosclerosis.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19332616:2": {
+      "node_id": "scifact_v1_2dad77882e:S:19332616:2",
+      "doc_id": 19332616,
+      "sentence_id": 2,
+      "text": "### Mature Plaques: Atherosis and Sclerosis   As the name atherosclerosis implies, mature …",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24384587:4": {
+      "node_id": "scifact_v1_2dad77882e:S:24384587:4",
+      "doc_id": 24384587,
+      "sentence_id": 4,
+      "text": "NCC is expressed in atherosclerotic lesions, where it colocalizes with IL18r.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "24384587/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24384587:5": {
+      "node_id": "scifact_v1_2dad77882e:S:24384587:5",
+      "doc_id": 24384587,
+      "sentence_id": 5,
+      "text": "In Apoe−/− mice, combined deficiency of IL18r and NCC, but not single deficiency of either protein, protects mice from atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24384587:6": {
+      "node_id": "scifact_v1_2dad77882e:S:24384587:6",
+      "doc_id": 24384587,
+      "sentence_id": 6,
+      "text": "Peritoneal macrophages from Apoe−/− mice or from Apoe−/− mice lacking IL18r or NCC show IL18 binding and induction of cell signaling and cytokine and chemokine expression, but macrophages from Apoe−/− mice with combined deficiency of IL18r and NCC have a blunted response.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17421851:1": {
+      "node_id": "scifact_v1_2dad77882e:S:17421851:1",
+      "doc_id": 17421851,
+      "sentence_id": 1,
+      "text": "Its expression and role in atherosclerosis, however, are unknown.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17421851:2": {
+      "node_id": "scifact_v1_2dad77882e:S:17421851:2",
+      "doc_id": 17421851,
+      "sentence_id": 2,
+      "text": "METHODS AND RESULTS In the present study, we examined stable and unstable human carotid atherosclerotic plaques retrieved by endarterectomy for the presence of IL-18 using reverse transcription-polymerase chain reaction (PCR), Western blot, and immunohistochemical techniques.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17421851/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17421851:3": {
+      "node_id": "scifact_v1_2dad77882e:S:17421851:3",
+      "doc_id": 17421851,
+      "sentence_id": 3,
+      "text": "IL-18 was highly expressed in the atherosclerotic plaques compared with control normal arteries and was localized mainly in plaque macrophages.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17421851/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17421851:4": {
+      "node_id": "scifact_v1_2dad77882e:S:17421851:4",
+      "doc_id": 17421851,
+      "sentence_id": 4,
+      "text": "IL-18 receptor was also upregulated in plaque macrophages and endothelial cells, suggesting potential biological effects.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17421851:0": {
+      "node_id": "scifact_v1_2dad77882e:S:17421851:0",
+      "doc_id": 17421851,
+      "sentence_id": 0,
+      "text": "BACKGROUND Interleukin (IL)-18 is a potent proinflammatory cytokine with potential atherogenic properties.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:0": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:0",
+      "doc_id": 25050364,
+      "sentence_id": 0,
+      "text": "OBJECTIVE The proinflammatory cytokine interleukin-18 (IL-18) putatively modulates food intake and energy metabolism, but the effects of IL-18 in high-fat diet fed animals are unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:1": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:1",
+      "doc_id": 25050364,
+      "sentence_id": 1,
+      "text": "Whether IL-18 alters basal metabolic rate or metabolic processes of living is unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:2": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:2",
+      "doc_id": 25050364,
+      "sentence_id": 2,
+      "text": "Here, we tested the hypothesis that IL-18 modulates weight gain, energy intake, whole-body energy expenditure, and utilization of lipid as a fuel substrate in high-fat diet fed mice.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:3": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:3",
+      "doc_id": 25050364,
+      "sentence_id": 3,
+      "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "25050364/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25050364:4": {
+      "node_id": "scifact_v1_2dad77882e:S:25050364:4",
+      "doc_id": 25050364,
+      "sentence_id": 4,
+      "text": "RESULTS Chow-reared IL-18 knockout mice were overweight at 6 months of age and then gained excess weight on both low-fat and high-fat diets, ate more high-fat diet, and showed reduced whole-body energy expenditure and increased respiratory exchange ratios.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:6",
+      "doc_id": 14407673,
+      "sentence_id": 6,
+      "text": "Neutrophils from myeKlf2(-/-) mice also adhered more robustly to endothelial cells, and fewer myeKlf2(-/-) neutrophils survived in culture over a 24-hour period in comparison with myeKlf2(+/+) neutrophils.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:7",
+      "doc_id": 14407673,
+      "sentence_id": 7,
+      "text": "When myeKlf2(-/-) mice were mated to Ldlr(-/-) mice and then fed a high fat and high cholesterol diet, significant increase in atherosclerosis was observed in the myeKlf2(-/-)Ldlr(-/-) mice compared with myeKlf2(+/+)Ldlr(-/-) littermates.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14407673/f14": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "24384587:7": {
+      "node_id": "scifact_v1_2dad77882e:S:24384587:7",
+      "doc_id": 24384587,
+      "sentence_id": 7,
+      "text": "An interaction between NCC and IL18r on macrophages was detected by co-immunoprecipitation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:8": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:8",
+      "doc_id": 13108582,
+      "sentence_id": 8,
+      "text": "Furthermore, a mutation in the transcriptional factor interferon regulatory factor (IRF)1 or IRF1 small interfering RNA (siRNA) resulted in the decreased expression of IL-18 and OPN in cardiac fibroblasts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:9": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:9",
+      "doc_id": 13108582,
+      "sentence_id": 9,
+      "text": "With pressure overload, IRF1-mutant mice showed downregulation of IL-18 and OPN expression in cardiac tissue, reduced cardiac fibrotic development, and increased left ventricular function compared with wild type.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:10": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:10",
+      "doc_id": 13108582,
+      "sentence_id": 10,
+      "text": "These results provide direct evidence that the induction of IL-18 regulates OPN-mediated cardiac fibrosis and diastolic dysfunction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "13108582:7": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:7",
+      "doc_id": 13108582,
+      "sentence_id": 7,
+      "text": "Conditioned media from TLR9-stimulated T lymphocyte cultures induced IL-18 and OPN expression in cardiac fibroblasts, while blockade of the IL-18 receptor with a neutralizing antibody abolished the increase in OPN expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "5107861:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:0",
+      "doc_id": 5107861,
+      "sentence_id": 0,
+      "text": "Exposure to psychosocial stress is a risk factor for many diseases, including atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:1",
+      "doc_id": 5107861,
+      "sentence_id": 1,
+      "text": "Although incompletely understood, interaction between the psyche and the immune system provides one potential mechanism linking stress and disease inception and progression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:2",
+      "doc_id": 5107861,
+      "sentence_id": 2,
+      "text": "Known cross-talk between the brain and immune system includes the hypothalamic-pituitary-adrenal axis, which centrally drives glucocorticoid production in the adrenal cortex, and the sympathetic-adrenal-medullary axis, which controls stress-induced catecholamine release in support of the fight-or-flight reflex.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:7": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:7",
+      "doc_id": 2192419,
+      "sentence_id": 7,
+      "text": "Our study reveals macrophage proliferation as a key event in atherosclerosis and identifies macrophage self-renewal as a therapeutic target for cardiovascular disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:1": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:1",
+      "doc_id": 2192419,
+      "sentence_id": 1,
+      "text": "The observation that circulating monocytes give rise to lesional macrophages has reinforced the concept that monocyte infiltration dictates macrophage buildup.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:0": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:0",
+      "doc_id": 2192419,
+      "sentence_id": 0,
+      "text": "During the inflammatory response that drives atherogenesis, macrophages accumulate progressively in the expanding arterial wall.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13108582:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13108582:1",
+      "doc_id": 13108582,
+      "sentence_id": 1,
+      "text": "OPN and the cytokine interleukin (IL)-18 have been shown to be overexpressed in an array of human cardiac pathologies.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:3": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:3",
+      "doc_id": 17438862,
+      "sentence_id": 3,
+      "text": "Chronic inflammation can damage host tissue and the brain may be particularly vulnerable because of the postmitotic nature of neurons.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:4": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:4",
+      "doc_id": 17438862,
+      "sentence_id": 4,
+      "text": "Many of the inflammatory mediators have been shown to be locally produced and selectively elevated in affected regions of Alzheimer’s brain.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:5": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:5",
+      "doc_id": 17438862,
+      "sentence_id": 5,
+      "text": "Moreover, studies of tissue in such degenerative processes as atherosclerosis and infarcted heart suggest a similar local innate immune reaction may be important in such conditions.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17438862/f10": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:6": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:6",
+      "doc_id": 17438862,
+      "sentence_id": 6,
+      "text": "Much epidemiological and limited clinical evidence suggests that nonsteroidal anti-inflammatory drugs may impede the onset and slow the progression of Alzheimer’s disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:7": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:7",
+      "doc_id": 17438862,
+      "sentence_id": 7,
+      "text": "But these drugs strike at the periphery of the inflammatory reaction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:0",
+      "doc_id": 14407673,
+      "sentence_id": 0,
+      "text": "RATIONALE Hemizygous deficiency of the transcription factor Krüppel-like factor 2 (KLF2) has been shown previously to augment atherosclerosis in hypercholesterolemic mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:1",
+      "doc_id": 14407673,
+      "sentence_id": 1,
+      "text": "However, the cell type responsible for the increased atherosclerosis due to KLF2 deficiency has not been identified.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:2",
+      "doc_id": 14407673,
+      "sentence_id": 2,
+      "text": "This study examined the consequence of myeloid cell-specific KLF2 inactivation in atherosclerosis.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "14407673:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:3",
+      "doc_id": 14407673,
+      "sentence_id": 3,
+      "text": "METHODS AND RESULTS Cell-specific knockout mice were generated by Cre/loxP recombination.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:4",
+      "doc_id": 14407673,
+      "sentence_id": 4,
+      "text": "Macrophages isolated from myeloid-specific Klf2 knockout (myeKlf2(-/-)) mice were similar to myeKlf2(+/+) macrophages in response to activation, polarization, and lipid accumulation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:3",
+      "doc_id": 5107861,
+      "sentence_id": 3,
+      "text": "It remains unknown, however, whether chronic stress changes hematopoietic stem cell activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303939:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4303939:5",
+      "doc_id": 4303939,
+      "sentence_id": 5,
+      "text": "Thus, altered interactions between the gut microbiota and the host, produced by defective NLRP3 and NLRP6 inflammasome sensing, may govern the rate of progression of multiple metabolic syndrome-associated abnormalities, highlighting the central role of the microbiota in the pathogenesis of heretofore seemingly unrelated systemic auto-inflammatory and metabolic disorders.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14407673:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14407673:5",
+      "doc_id": 14407673,
+      "sentence_id": 5,
+      "text": "However, in comparison to myeKlf2(+/+) macrophages, myeKlf2(-/-) macrophages adhered more robustly to endothelial cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17438862:8": {
+      "node_id": "scifact_v1_2dad77882e:S:17438862:8",
+      "doc_id": 17438862,
+      "sentence_id": 8,
+      "text": "Much better results might be obtained if drugs were found that could inhibit the activation of microglia or the complement system in brain, and combinations of drugs aimed at different inflammatory targets might be much more effective than single agents.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "24384587/f7": {
+      "doc_id": 24384587,
+      "statement": "NCC colocalizes with IL18r in atherosclerotic lesions.",
+      "relation_category": "LOCATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "NCC",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "IL18r",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_7aab5b1a32c3eaec0c538dc0",
+        "entity_b98aa08d2fb3a8437627d8d6",
+        "entity_456088faa41910a4b36038e0"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "24384587:4"
+      ]
+    },
+    "17421851/f3": {
+      "doc_id": 17421851,
+      "statement": "IL-18 was localized mainly in plaque macrophages in human carotid atherosclerotic plaques.",
+      "relation_category": "LOCATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "IL-18",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "plaque macrophages",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_288c14c98559b892a4620c24",
+        "entity_642cb4efefcbc873a55b9c5d",
+        "entity_987cbbe4a104f21316a93dd2"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "17421851:2",
+        "17421851:3"
+      ]
+    },
+    "4303939/f1": {
+      "doc_id": 4303939,
+      "statement": "The NLRP6 and NLRP3 inflammasomes and the effector protein IL-18 negatively regulate NAFLD/NASH progression via modulation of the gut microbiota.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "the NLRP6 and NLRP3 inflammasomes and the effector protein IL-18",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "effector protein"
+          }
+        ]
+      },
+      "object": {
+        "text": "NAFLD/NASH progression",
+        "combination": "COMPOSITE",
+        "states": []
+      },
+      "condition_ref": "B10",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_ea88cc99005c518f553c301a",
+        "entity_23bf387ee8d0b188935c46ad",
+        "entity_4a7a2c86d7990b7fbcebd7d8",
+        "entity_4c2c8bc9fb075ede4ae2e2bc",
+        "entity_a25bb4bc7db180493ed33a97",
+        "entity_cff02a847a20c79681ee194f"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4303939:2"
+      ]
+    },
+    "2192419/f4": {
+      "doc_id": 2192419,
+      "statement": "In murine atherosclerotic lesions, macrophages turn over rapidly, after 4 weeks.",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "macrophages in murine atherosclerotic lesions",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "macrophage turnover",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B14",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_0f6a8c0eacfec978955d6389",
+        "entity_aa4ea7528b173a5f1acc5363"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "2192419:4"
+      ]
+    },
+    "5107861/f13": {
+      "doc_id": 5107861,
+      "statement": "In atherosclerosis-prone Apoe(-/-) mice subjected to chronic stress, accelerated hematopoiesis promoted plaque features associated with vulnerable lesions.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "accelerated hematopoiesis",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "accelerated"
+          }
+        ]
+      },
+      "object": {
+        "text": "plaque features associated with vulnerable lesions",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B17",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_73bd9195ee89f6164897dfe9",
+        "entity_505d4d2ec7233883a1f1f6c1",
+        "entity_15175b52aeef86654313b58c",
+        "entity_db8b2788894ee7f5c5126ac8",
+        "entity_bf7d16d641d214e040846d83"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5107861:9"
+      ]
+    },
+    "14407673/f14": {
+      "doc_id": 14407673,
+      "statement": "The authors interpret increased neutrophil accumulation and atherosclerosis progression with myeloid-specific KLF2 deficiency as underscoring the importance of neutrophils in promoting atherosclerosis.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "neutrophils",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "atherosclerosis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B21",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_a4645a1b42d4f0bda3fabd99",
+        "entity_8e53700305713bce874f4f12",
+        "entity_bd823a6781c01c52e47172ad"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14407673:7",
+        "14407673:8",
+        "14407673:10"
+      ]
+    },
+    "17438862/f10": {
+      "doc_id": 17438862,
+      "statement": "Studies of tissue suggest that a similar local innate immune reaction may be important in atherosclerosis.",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "a similar local innate immune reaction",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "similar"
+          }
+        ]
+      },
+      "object": {
+        "text": "atherosclerosis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B24",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_a4645a1b42d4f0bda3fabd99",
+        "entity_58f3a3d5c8cd5529780ceb46"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "17438862:5"
+      ]
+    },
+    "25050364/f12": {
+      "doc_id": 25050364,
+      "statement": "Intracerebroventricular IL-18 administration did not reduce high-fat diet intake in mice lacking the IL-18 receptor.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "NEGATED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "central IL-18 administration",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": "Central IL-18 administration"
+          }
+        ]
+      },
+      "object": {
+        "text": "high-fat diet intake",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B27",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_15175b52aeef86654313b58c",
+        "entity_b8df5b839d994896e804d715",
+        "entity_197034100cca86ee3afb7560",
+        "entity_6ab2475af643edda1c6d030d",
+        "entity_75d38c35b65b196f62ada234"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "25050364:3",
+        "25050364:7"
+      ]
+    },
+    "24384587/f1": {
+      "doc_id": 24384587,
+      "statement": "Interruption of IL18 action reduces atherosclerosis in mice.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "Interruption of IL18 action",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "INHIBITION",
+            "aspect": "action",
+            "state_text": "Interruption of IL18 action"
+          }
+        ]
+      },
+      "object": {
+        "text": "atherosclerosis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_15175b52aeef86654313b58c",
+        "entity_227608cf32f76112e087563b",
+        "entity_a4645a1b42d4f0bda3fabd99"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "24384587:1"
+      ]
+    }
+  },
+  "entities": {
+    "entity_7aab5b1a32c3eaec0c538dc0": {
+      "name": "Na-Cl co-transporter",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_b98aa08d2fb3a8437627d8d6": {
+      "name": "IL18 receptor",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_456088faa41910a4b36038e0": {
+      "name": "atherosclerotic lesions",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_288c14c98559b892a4620c24": {
+      "name": "Interleukin (IL)-18",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_642cb4efefcbc873a55b9c5d": {
+      "name": "human carotid atherosclerotic plaques",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": "Homo sapiens"
+    },
+    "entity_987cbbe4a104f21316a93dd2": {
+      "name": "plaque macrophages",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_ea88cc99005c518f553c301a": {
+      "name": "gut microbiota",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_23bf387ee8d0b188935c46ad": {
+      "name": "non-alcoholic fatty liver disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_4a7a2c86d7990b7fbcebd7d8": {
+      "name": "non-alcoholic steatohepatitis",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_4c2c8bc9fb075ede4ae2e2bc": {
+      "name": "NLRP6 inflammasome",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_a25bb4bc7db180493ed33a97": {
+      "name": "NLRP3 inflammasomes",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_cff02a847a20c79681ee194f": {
+      "name": "IL-18",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_0f6a8c0eacfec978955d6389": {
+      "name": "macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_aa4ea7528b173a5f1acc5363": {
+      "name": "atherosclerotic lesions",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": "Mus musculus"
+    },
+    "entity_73bd9195ee89f6164897dfe9": {
+      "name": "plaque features associated with vulnerable lesions",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_505d4d2ec7233883a1f1f6c1": {
+      "name": "hematopoiesis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_15175b52aeef86654313b58c": {
+      "name": "mice",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_db8b2788894ee7f5c5126ac8": {
+      "name": "stress",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_bf7d16d641d214e040846d83": {
+      "name": "atherosclerosis-prone Apoe(-/-) mice",
+      "type": "POPULATION",
+      "taxon": "Mus musculus"
+    },
+    "entity_a4645a1b42d4f0bda3fabd99": {
+      "name": "atherosclerosis",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_8e53700305713bce874f4f12": {
+      "name": "Krüppel-like factor 2",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_bd823a6781c01c52e47172ad": {
+      "name": "neutrophils",
+      "type": "CELL",
+      "taxon": "Mus musculus"
+    },
+    "entity_58f3a3d5c8cd5529780ceb46": {
+      "name": "local innate immune reaction",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b8df5b839d994896e804d715": {
+      "name": "IL-18 receptor",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_197034100cca86ee3afb7560": {
+      "name": "interleukin-18",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_6ab2475af643edda1c6d030d": {
+      "name": "food intake",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_75d38c35b65b196f62ada234": {
+      "name": "mice lacking the IL-18 receptor",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_227608cf32f76112e087563b": {
+      "name": "Interleukin-18",
+      "type": "PROTEIN",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 24384587,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "atherosclerotic lesions"
+            ],
+            "text": "atherosclerotic lesions"
+          }
+        ]
+      }
+    },
+    "B5": {
+      "doc_id": 17421851,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "human carotid atherosclerotic plaques"
+            ],
+            "text": "human carotid atherosclerotic plaques"
+          }
+        ],
+        "biological_systems": [
+          {
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "methods": [
+          {
+            "text": "immunohistochemical techniques"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "human carotid atherosclerotic plaques"
+            ],
+            "text": "retrieved by endarterectomy"
+          }
+        ],
+        "setting": "EX_VIVO"
+      }
+    },
+    "B10": {
+      "doc_id": 4303939,
+      "value": {}
+    },
+    "B14": {
+      "doc_id": 2192419,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "atherosclerotic lesions"
+            ],
+            "text": "murine atherosclerotic lesions"
+          }
+        ],
+        "biological_systems": [
+          {
+            "role": "HOST",
+            "species_text": "murine"
+          }
+        ],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "kind": "OTHER",
+            "text": "after 4 weeks"
+          }
+        ]
+      }
+    },
+    "B17": {
+      "doc_id": 5107861,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "stress"
+            ],
+            "text": "subjected to chronic stress"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "HOST",
+            "species_text": "mice",
+            "strain_or_genotype_text": "Apoe(-/-)"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "atherosclerosis-prone Apoe(-/-) mice"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "atherosclerosis-prone Apoe(-/-) mice"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B21": {
+      "doc_id": 14407673,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Krüppel-like factor 2"
+            ],
+            "text": "myeloid-specific KLF2 deficiency"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "neutrophils"
+            ],
+            "text": "neutrophils"
+          }
+        ]
+      }
+    },
+    "B24": {
+      "doc_id": 17438862,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "atherosclerosis"
+            ],
+            "text": "atherosclerosis"
+          }
+        ],
+        "methods": [
+          {
+            "text": "studies of tissue"
+          }
+        ]
+      }
+    },
+    "B27": {
+      "doc_id": 25050364,
+      "value": {
+        "administration": [
+          {
+            "entity_name": "interleukin-18",
+            "route_text": "intracerebroventricular"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "IL-18 receptor"
+            ],
+            "text": "lacking the IL-18 receptor"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice",
+              "mice lacking the IL-18 receptor"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": "lacking the IL-18 receptor"
+          }
+        ],
+        "environment": [
+          {
+            "text": "high-fat diet"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "mice lacking the IL-18 receptor"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "mice lacking the IL-18 receptor"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B2": {
+      "doc_id": 24384587,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "HOST",
+            "species_text": "mice"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 24384587,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 17421851,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 4303939,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 2192419,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 5107861,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 14407673,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 17438862,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 25050364,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

@@ -1,0 +1,697 @@
+{
+  "id": 1212,
+  "claim": "The deregulated and prolonged activation of monocytes has deleterious effects in chronic infectious conditions.",
+  "gold_label": "NOINFO",
+  "gold_evidence": {},
+  "paper_hit_at_1": null,
+  "paper_hit_at_5": null,
+  "paper_hit_at_10": null,
+  "finding_evidence_hit": null,
+  "finding_evidence_complete": null,
+  "gold_sentence_count": 0,
+  "finding_gold_sentences_hit": 0,
+  "direct_sentence_gold_hits": 0,
+  "retrieval": {
+    "query_text": "The deregulated and prolonged activation of monocytes has deleterious effects in chronic infectious conditions.",
+    "lucene_query": "\"deregulated\" OR \"prolonged\" OR \"activation\" OR \"monocytes\" OR \"deleterious\" OR \"effects\" OR \"chronic\" OR \"infectious\" OR \"conditions\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 23901235,
+        "score": 2.0,
+        "title": "A role for interleukin-1β in determining the lineage fate of embryonic rat hippocampal neural precursor cells."
+      },
+      {
+        "rank": 2,
+        "doc_id": 5572127,
+        "score": 1.6557909725049662,
+        "title": "Atm-deficient mice exhibit increased sensitivity to dextran sulfate sodium-induced colitis characterized by elevated DNA damage and persistent immune activation."
+      },
+      {
+        "rank": 3,
+        "doc_id": 463533,
+        "score": 1.5531610909059566,
+        "title": "Health-Related Quality of Life as Measured with EQ-5D among Populations with and without Specific Chronic Conditions: A Population-Based Survey in Shaanxi Province, China"
+      },
+      {
+        "rank": 4,
+        "doc_id": 21498497,
+        "score": 1.5337050051373975,
+        "title": "TLR activation triggers the rapid differentiation of monocytes into macrophages and dendritic cells"
+      },
+      {
+        "rank": 5,
+        "doc_id": 19644821,
+        "score": 1.3707940281521744,
+        "title": "Lin28b is sufficient to drive liver cancer and necessary for its maintenance in murine models."
+      },
+      {
+        "rank": 6,
+        "doc_id": 2423940,
+        "score": 1.356138533236618,
+        "title": "The Drosophila DHR96 nuclear receptor binds cholesterol and regulates cholesterol homeostasis."
+      },
+      {
+        "rank": 7,
+        "doc_id": 16905344,
+        "score": 1.3435774117095258,
+        "title": "Another Barrier to Regeneration in the CNS: Activated Macrophages Induce Extensive Retraction of Dystrophic Axons through Direct Physical Interactions"
+      },
+      {
+        "rank": 8,
+        "doc_id": 23601616,
+        "score": 1.3428278205155593,
+        "title": "Liraglutide improves hippocampal synaptic plasticity associated with increased expression of Mash1 in ob/ob mice"
+      },
+      {
+        "rank": 9,
+        "doc_id": 46517055,
+        "score": 1.295873901045581,
+        "title": "Influence of DNA on the activities and inhibition of neutrophil serine proteases in cystic fibrosis sputum."
+      },
+      {
+        "rank": 10,
+        "doc_id": 36444198,
+        "score": 1.253240746416322,
+        "title": "Subpopulations of mouse blood monocytes differ in maturation stage and inflammatory response."
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:23901235:f2",
+        "doc_id": 23901235,
+        "finding_id": "f2",
+        "statement": "Prolonged release of IL-1β from activated microglia has a deleterious effect on hippocampal neurons.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 23901235,
+            "sentence_id": 2,
+            "text": "Prolonged release of interleukin-1β (IL-1β) from activated microglia has a deleterious effect on hippocampal neurons and is implicated in the impaired neurogenesis and cognitive dysfunction associated with aging, Alzheimer's disease and depression.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "interleukin-1β",
+            "taxon": null,
+            "entity_id": "entity_55d9e3a9a74473dc8d16c2af",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "activated microglia",
+            "taxon": null,
+            "entity_id": "entity_6fb7d5148009414b41536bc4",
+            "type": "CELL"
+          },
+          {
+            "name": "hippocampal neurons",
+            "taxon": null,
+            "entity_id": "entity_c5ef6447f443e79722edf8fa",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5572127:f11",
+        "doc_id": 5572127,
+        "finding_id": "f11",
+        "statement": "ATM may be a critical immunoregulatory factor dampening the deleterious effects of chronic DSS-induced inflammation.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 5572127,
+            "sentence_id": 8,
+            "text": "ATM, therefore, may be a critical immunoregulatory factor dampening the deleterious effects of chronic DSS-induced inflammation, necessary for systemic genomic stability and homeostasis of the gut epithelial barrier.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "chronic DSS-induced inflammation",
+            "taxon": null,
+            "entity_id": "entity_af8b068053bb9ee1347a681f",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "ataxia telangiectasia mutated",
+            "taxon": null,
+            "entity_id": "entity_cf9328fb1a3fb0e90e8447ed",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19644821:f10",
+        "doc_id": 19644821,
+        "finding_id": "f10",
+        "statement": "Conditional Lin28b deletion prolonged survival.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 19644821,
+            "sentence_id": 4,
+            "text": "Both intravenous siRNA against Lin28b and conditional Lin28b deletion reduced tumor burden and prolonged survival.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Lin28b",
+            "taxon": null,
+            "entity_id": "entity_dfda8d1b49c579f64dcf9e72",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "survival",
+            "taxon": null,
+            "entity_id": "entity_8a4b4adb27591eca1078f5d6",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21498497:f12",
+        "doc_id": 21498497,
+        "finding_id": "f12",
+        "statement": "TLR-induced differentiation of monocytes into either macrophages or dendritic cells seems to crucially influence effective host defenses in human infectious disease.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21498497,
+            "sentence_id": 6,
+            "text": "Thus, TLR-induced differentiation of monocytes into either macrophages or dendritic cells seems to crucially influence effective host defenses in human infectious disease.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "effective host defenses",
+            "taxon": null,
+            "entity_id": "entity_39b1a62449cceafe4cc67422",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "human monocytes",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d9dda7d7f860fd41bbebbfff",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16905344:f12",
+        "doc_id": 16905344,
+        "finding_id": "f12",
+        "statement": "Contact with astrocytes had no deleterious effect on adult dystrophic axons.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 16905344,
+            "sentence_id": 9,
+            "text": "Contact with astrocytes had no deleterious effect on adult dystrophic axons, suggesting that the induction of extensive retraction was specific to phagocytic cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16905344,
+            "sentence_id": 4,
+            "text": "We used time-lapse imaging of adult dorsal root ganglion neurons in an in vitro model of the glial scar to examine macrophage-axon interactions and observed that adhesive contacts and considerable physical interplay between macrophages and dystrophic axons led to extensive axonal retraction.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adult dorsal root ganglion neurons",
+            "taxon": null,
+            "entity_id": "entity_e853eedd6939d337888b8608",
+            "type": "CELL"
+          },
+          {
+            "name": "dystrophic adult axons",
+            "taxon": null,
+            "entity_id": "entity_352d597a48ea75c2ffb36386",
+            "type": "CELL"
+          },
+          {
+            "name": "astrocytes",
+            "taxon": null,
+            "entity_id": "entity_241a14d18e9c861c745b1cc5",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2423940:f1",
+        "doc_id": 2423940,
+        "finding_id": "f1",
+        "statement": "Cholesterol homeostasis is required to maintain normal cellular function and avoid the deleterious effects of hypercholesterolemia.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 2423940,
+            "sentence_id": 0,
+            "text": "Cholesterol homeostasis is required to maintain normal cellular function and avoid the deleterious effects of hypercholesterolemia.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cholesterol homeostasis",
+            "taxon": null,
+            "entity_id": "entity_b86080cac158fde51a913f28",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "deleterious effects of hypercholesterolemia",
+            "taxon": null,
+            "entity_id": "entity_9674327259eca5a0fe10fc76",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "normal cellular function",
+            "taxon": null,
+            "entity_id": "entity_332e2278d0790ead64cdb8d0",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:463533:f13",
+        "doc_id": 463533,
+        "finding_id": "f13",
+        "statement": "Increases in the number of chronic conditions were reported to have a gradient effect in the EQ VAS analysis; the direction was not specified in that statement.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 463533,
+            "sentence_id": 0,
+            "text": "INTRODUCTION The aim of this study was to examine health-related quality of life (HRQoL) as measured by EQ-5D and to investigate the influence of chronic conditions and other risk factors on HRQoL based on a distributed sample located in Shaanxi Province, China.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 463533,
+            "sentence_id": 1,
+            "text": "METHODS A multi-stage stratified cluster sampling method was performed to select subjects.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 463533,
+            "sentence_id": 6,
+            "text": "Higher EQ VAS scores were associated with the male gender, higher level of education, employment, younger age, an urban area of residence, access to free medical service and higher levels of physical activity.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 463533,
+            "sentence_id": 9,
+            "text": "Increases in age, number of chronic conditions and frequency of physical activity were found to have a gradient effect.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 463533,
+            "sentence_id": 3,
+            "text": "Multivariable linear regression models were used to investigate factors associated with EQ VAS.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 463533,
+            "sentence_id": 7,
+            "text": "Except for anemia, all the selected chronic diseases were indicative of a negative EQ VAS score.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "number of chronic conditions",
+            "taxon": null,
+            "entity_id": "entity_24c0e78b7a58a81b06687893",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "EQ VAS",
+            "taxon": null,
+            "entity_id": "entity_d78ec2704f08b67343424d33",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:46517055:f14",
+        "doc_id": 46517055,
+        "finding_id": "f14",
+        "statement": "Combining the effects of protease inhibitors with those of DNA-degrading agents could counter the deleterious proteolytic effects of NSPs in CF lung secretions.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 46517055,
+            "sentence_id": 9,
+            "text": "Combining the effects of protease inhibitors with that of DNA-degrading agents could counter the deleterious proteolytic effects of NSPs in CF lung secretions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "protease inhibitors",
+            "taxon": null,
+            "entity_id": "entity_e83a7d6bcfc077a5ef201d5d",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "DNA-degrading agents",
+            "taxon": null,
+            "entity_id": "entity_58feb8813d591e61937691b5",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cystic fibrosis",
+            "taxon": null,
+            "entity_id": "entity_1b3dd9438034c50702d6e3e7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "deleterious proteolytic effects",
+            "taxon": null,
+            "entity_id": "entity_d2aae5c71c36cc9168c3c597",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16905344:f13",
+        "doc_id": 16905344,
+        "finding_id": "f13",
+        "statement": "The absence of a deleterious effect from astrocyte contact suggested that induction of extensive axonal retraction was specific to phagocytic cells.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 16905344,
+            "sentence_id": 9,
+            "text": "Contact with astrocytes had no deleterious effect on adult dystrophic axons, suggesting that the induction of extensive retraction was specific to phagocytic cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16905344,
+            "sentence_id": 4,
+            "text": "We used time-lapse imaging of adult dorsal root ganglion neurons in an in vitro model of the glial scar to examine macrophage-axon interactions and observed that adhesive contacts and considerable physical interplay between macrophages and dystrophic axons led to extensive axonal retraction.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 16905344,
+            "sentence_id": 8,
+            "text": "Unlike intrinsically active cell line macrophages, both primary macrophages and microglia required activation to induce axonal retraction.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adult dorsal root ganglion neurons",
+            "taxon": null,
+            "entity_id": "entity_e853eedd6939d337888b8608",
+            "type": "CELL"
+          },
+          {
+            "name": "phagocytic cells",
+            "taxon": null,
+            "entity_id": "entity_9691e0a5b10bdb384afd1709",
+            "type": "CELL"
+          },
+          {
+            "name": "axonal retraction",
+            "taxon": null,
+            "entity_id": "entity_30c631c34480263762eaae73",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "astrocytes",
+            "taxon": null,
+            "entity_id": "entity_241a14d18e9c861c745b1cc5",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:36444198:f10",
+        "doc_id": 36444198,
+        "finding_id": "f10",
+        "statement": "Under inflammatory conditions elicited either by acute infection with Listeria monocytogenes or chronic infection with Leishmania major, immature Ly-6C(high) monocytes increased significantly, resembling the inflammatory left shift of granulocytes.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 36444198,
+            "sentence_id": 3,
+            "text": "In this study we identify three subpopulations of mouse monocytes that can be distinguished by differential expression of Ly-6C, CD43, CD11c, MBR, and CD62L.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 36444198,
+            "sentence_id": 9,
+            "text": "Under inflammatory conditions elicited either by acute infection with Listeria monocytogenes or chronic infection with Leishmania major, there was a significant increase in immature Ly-6C(high) monocytes, resembling the inflammatory left shift of granulocytes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Ly-6C(high) monocytes",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_dc47ffcf2119277d6cc29bf3",
+            "type": "CELL"
+          },
+          {
+            "name": "Listeria monocytogenes",
+            "taxon": null,
+            "entity_id": "entity_d150ca3dc5ba5d7b53ebc93f",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "Leishmania major",
+            "taxon": null,
+            "entity_id": "entity_b45cf37cc34627780da51f0b",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:23601616:f2",
+        "doc_id": 23601616,
+        "finding_id": "f2",
+        "statement": "Daily subcutaneous Liraglutide treatment rescued the deleterious effects on LTP in adult obese diabetic ob/ob mice (P<0.001).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 23601616,
+            "sentence_id": 3,
+            "text": "Results:Long-term potentiation (LTP) induced by area CA1 was completely abolished in ob/ob mice compared with lean controls.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 23601616,
+            "sentence_id": 2,
+            "text": "This study examined effects of daily subcutaneous treatment with GLP-1 mimetic, Liraglutide, on synaptic plasticity, hippocampal gene expression and metabolic control in adult obese diabetic (ob/ob) mice.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 23601616,
+            "sentence_id": 4,
+            "text": "Deleterious effects on LTP were rescued (P<0.001) with Liraglutide.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ob/ob mice",
+            "taxon": null,
+            "entity_id": "entity_31ef4e7df92fbbd5b3e1fd33",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "area CA1",
+            "taxon": null,
+            "entity_id": "entity_84f7edbbaa9ea56064793b0b",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "long-term potentiation",
+            "taxon": null,
+            "entity_id": "entity_49c761fa1ef2537a153f0ad3",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Liraglutide",
+            "taxon": null,
+            "entity_id": "entity_20ce4021d0d2d8a001b049f0",
+            "type": "CHEMICAL"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:23901235:2",
+        "sentence_id": 2,
+        "text": "Prolonged release of interleukin-1β (IL-1β) from activated microglia has a deleterious effect on hippocampal neurons and is implicated in the impaired neurogenesis and cognitive dysfunction associated with aging, Alzheimer's disease and depression.",
+        "doc_id": 23901235,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.563647747039795
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:463533:9",
+        "sentence_id": 9,
+        "text": "Increases in age, number of chronic conditions and frequency of physical activity were found to have a gradient effect.   \n",
+        "doc_id": 463533,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.323102951049805
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21498497:6",
+        "sentence_id": 6,
+        "text": "Thus, TLR-induced differentiation of monocytes into either macrophages or dendritic cells seems to crucially influence effective host defenses in human infectious disease.",
+        "doc_id": 21498497,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.571497917175293
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5572127:8",
+        "sentence_id": 8,
+        "text": "ATM, therefore, may be a critical immunoregulatory factor dampening the deleterious effects of chronic DSS-induced inflammation, necessary for systemic genomic stability and homeostasis of the gut epithelial barrier.",
+        "doc_id": 5572127,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.364217281341553
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:23601616:4",
+        "sentence_id": 4,
+        "text": "Deleterious effects on LTP were rescued (P<0.001) with Liraglutide.",
+        "doc_id": 23601616,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.260970115661621
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2423940:0",
+        "sentence_id": 0,
+        "text": "Cholesterol homeostasis is required to maintain normal cellular function and avoid the deleterious effects of hypercholesterolemia.",
+        "doc_id": 2423940,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.741191864013672
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:46517055:9",
+        "sentence_id": 9,
+        "text": "Combining the effects of protease inhibitors with that of DNA-degrading agents could counter the deleterious proteolytic effects of NSPs in CF lung secretions.",
+        "doc_id": 46517055,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.54897403717041
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:36444198:9",
+        "sentence_id": 9,
+        "text": "Under inflammatory conditions elicited either by acute infection with Listeria monocytogenes or chronic infection with Leishmania major, there was a significant increase in immature Ly-6C(high) monocytes, resembling the inflammatory left shift of granulocytes.",
+        "doc_id": 36444198,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.533300399780273
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:19644821:4",
+        "sentence_id": 4,
+        "text": "Both intravenous siRNA against Lin28b and conditional Lin28b deletion reduced tumor burden and prolonged survival.",
+        "doc_id": 19644821,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.287986755371094
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:16905344:9",
+        "sentence_id": 9,
+        "text": "Contact with astrocytes had no deleterious effect on adult dystrophic axons, suggesting that the induction of extensive retraction was specific to phagocytic cells.",
+        "doc_id": 16905344,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.169023036956787
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:16905344:1",
+        "sentence_id": 1,
+        "text": "Macrophage infiltration correlates spatiotemporally with this deleterious phenomenon, but the direct involvement of these inflammatory cells has not been demonstrated.",
+        "doc_id": 16905344,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.9272959232330322
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:46517055:6",
+        "sentence_id": 6,
+        "text": "The activities of the three proteases were unchanged in these conditions, but subsequent DNase treatment produced a dramatic increase in all three proteolytic activities.",
+        "doc_id": 46517055,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 3.7213516235351562
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

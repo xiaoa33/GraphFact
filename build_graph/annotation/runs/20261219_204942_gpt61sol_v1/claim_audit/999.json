@@ -1,0 +1,74 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 999,
+  "model_review": {
+    "claim_id": 999,
+    "coverage": "COMPLETE",
+    "explanation": "金标准证据为摘要第5句。f8直接保留了Pyridostatin（PDS）处理降低同源重组（HR）缺陷细胞增殖的结果，干预、细胞背景、结局及降低方向均准确，并完整保留其机制描述；f9至f12进一步分别记录这些机制。因此，相关科学证据已完整保留，而非仅作为背景引用。原文未提供剂量、时程或定量效应，标注也未擅自添加。",
+    "finding_refs": [
+      {
+        "doc_id": 16472469,
+        "finding_id": "f8"
+      },
+      {
+        "doc_id": 16472469,
+        "finding_id": "f9"
+      },
+      {
+        "doc_id": 16472469,
+        "finding_id": "f10"
+      },
+      {
+        "doc_id": 16472469,
+        "finding_id": "f11"
+      },
+      {
+        "doc_id": 16472469,
+        "finding_id": "f12"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "Pyridostatin（PDS）处理降低HR缺陷细胞的增殖。",
+      "该增殖抑制涉及DNA双链断裂累积、检查点激活和G2/M进程失调。",
+      "PDS加重HR缺陷本身固有的复制缺陷。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 16472469,
+      "gold_groups": [
+        [
+          5
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f8",
+        "f9",
+        "f10",
+        "f11",
+        "f12",
+        "f14"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 7923,
+    "completion_tokens": 381,
+    "total_tokens": 8304,
+    "prompt_tokens_details": {
+      "cached_tokens": 307,
+      "cache_write_tokens": 7613
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 99
+    }
+  },
+  "api_seconds": 7.36,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,54 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 792,
+  "model_review": {
+    "claim_id": 792,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句组第6、7句的核心证据。f2明确记录所有已识别的医患误解均与患者在诊疗中缺乏参与有关，并保留了未表达期望、偏好或对医生决定与行动的回应等具体含义；f3明确记录这些误解均与潜在或实际的不良结局相关，包括治疗不依从。标注同时保留了全科诊疗场景及定性研究性质，且将结果表述为关联，没有将其夸大为已证实的因果关系。",
+    "finding_refs": [
+      {
+        "doc_id": 3610080,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 3610080,
+        "finding_id": "f3"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "所有已识别的医患误解均与患者在诊疗过程中缺乏参与有关。",
+      "缺乏参与具体涉及未表达期望、偏好，或未表达对医生决定和行动的回应。",
+      "所有已识别的医患误解均与潜在或实际的不良结局相关，治疗不依从是其中的例子。",
+      "证据来自全科诊疗场景中的定性研究，描述的是关联而非已证实的因果效应。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 3610080,
+      "gold_groups": [
+        [
+          6,
+          7
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f2",
+        "f3",
+        "f4"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 4363,
+    "completion_tokens": 355,
+    "total_tokens": 4718
+  },
+  "api_seconds": 7.359,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

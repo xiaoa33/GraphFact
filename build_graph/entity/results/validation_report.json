@@ -1,0 +1,16 @@
+{
+  "status": "PASSED",
+  "source_records": 71789,
+  "aggregated_entities": 59007,
+  "mapping_rows": 71789,
+  "finding_entity_links": 168693,
+  "candidate_groups": 5080,
+  "checks": [
+    "each source entity appears in exactly one group and mapping",
+    "every finding/entity link resolves",
+    "no cross-type or cross-scope automatic merges",
+    "document-scoped entities remain in one document",
+    "candidate entity IDs all exist"
+  ],
+  "api_calls": 0
+}

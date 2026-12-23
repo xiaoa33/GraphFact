@@ -1,0 +1,1893 @@
+{
+  "id": 1042,
+  "claim": "Repressing IL-18 has negative effects on atherosclerotic lesion composition and progression.",
+  "gold_label": "CONTRADICT",
+  "gold_evidence": {
+    "17421851": [
+      {
+        "sentences": [
+          6
+        ],
+        "label": "CONTRADICT"
+      },
+      {
+        "sentences": [
+          7
+        ],
+        "label": "CONTRADICT"
+      }
+    ]
+  },
+  "paper_hit_at_1": false,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 2,
+  "finding_gold_sentences_hit": 2,
+  "direct_sentence_gold_hits": 2,
+  "retrieval": {
+    "query_text": "Repressing IL-18 has negative effects on atherosclerotic lesion composition and progression.",
+    "lucene_query": "\"Repressing\" OR \"IL\" OR \"18\" OR \"negative\" OR \"effects\" OR \"atherosclerotic\" OR \"lesion\" OR \"composition\" OR \"progression\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 13923069,
+        "score": 2.0,
+        "title": "Targeted nanoparticles containing the proresolving peptide Ac2-26 protect against advanced atherosclerosis in hypercholesterolemic mice"
+      },
+      {
+        "rank": 2,
+        "doc_id": 17421851,
+        "score": 1.8787608529041075,
+        "title": "Expression of interleukin-18 in human atherosclerotic plaques and relation to plaque instability."
+      },
+      {
+        "rank": 3,
+        "doc_id": 4303939,
+        "score": 1.7767844129644739,
+        "title": "Inflammasome-mediated dysbiosis regulates progression of NAFLD and obesity"
+      },
+      {
+        "rank": 4,
+        "doc_id": 24384587,
+        "score": 1.691773252137173,
+        "title": "Interleukin 18 function in atherosclerosis is mediated by the interleukin 18 receptor and the Na-Cl co-transporter"
+      },
+      {
+        "rank": 5,
+        "doc_id": 7711685,
+        "score": 1.6481904575984316,
+        "title": "Lessons from sudden coronary death: a comprehensive morphological classification scheme for atherosclerotic lesions."
+      },
+      {
+        "rank": 6,
+        "doc_id": 25050364,
+        "score": 1.5018173696400692,
+        "title": "Interleukin-18 null mutation increases weight and food intake and reduces energy expenditure and lipid substrate utilization in high-fat diet fed mice"
+      },
+      {
+        "rank": 7,
+        "doc_id": 9334631,
+        "score": 1.464434988656571,
+        "title": "C-reactive protein decreases interleukin-10 secretion in activated human monocyte-derived macrophages via inhibition of cyclic AMP production."
+      },
+      {
+        "rank": 8,
+        "doc_id": 1122198,
+        "score": 1.4268742601126148,
+        "title": "Increased atherosclerosis in mice reconstituted with apolipoprotein E null macrophages."
+      },
+      {
+        "rank": 9,
+        "doc_id": 2192419,
+        "score": 1.4078002665148261,
+        "title": "Local proliferation dominates lesional macrophage accumulation in atherosclerosis"
+      },
+      {
+        "rank": 10,
+        "doc_id": 33684572,
+        "score": 1.3913887979125117,
+        "title": "Transmission of atherosclerosis susceptibility with gut microbial transplantation."
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:13923069:f1",
+        "doc_id": 13923069,
+        "finding_id": "f1",
+        "statement": "Chronic, nonresolving inflammation is a critical factor in the clinical progression of advanced atherosclerotic lesions.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 13923069,
+            "sentence_id": 0,
+            "text": "Chronic, nonresolving inflammation is a critical factor in the clinical progression of advanced atherosclerotic lesions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "advanced atherosclerotic lesions",
+            "taxon": null,
+            "entity_id": "entity_5a7de845ec87232c74d66859",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Chronic, nonresolving inflammation",
+            "taxon": null,
+            "entity_id": "entity_a2aacd72ad7035bbaec016bc",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17421851:f3",
+        "doc_id": 17421851,
+        "finding_id": "f3",
+        "statement": "IL-18 was localized mainly in plaque macrophages in human carotid atherosclerotic plaques.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 17421851,
+            "sentence_id": 2,
+            "text": "METHODS AND RESULTS In the present study, we examined stable and unstable human carotid atherosclerotic plaques retrieved by endarterectomy for the presence of IL-18 using reverse transcription-polymerase chain reaction (PCR), Western blot, and immunohistochemical techniques.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 3,
+            "text": "IL-18 was highly expressed in the atherosclerotic plaques compared with control normal arteries and was localized mainly in plaque macrophages.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Interleukin (IL)-18",
+            "taxon": null,
+            "entity_id": "entity_288c14c98559b892a4620c24",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "human carotid atherosclerotic plaques",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_642cb4efefcbc873a55b9c5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "plaque macrophages",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_987cbbe4a104f21316a93dd2",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4303939:f1",
+        "doc_id": 4303939,
+        "finding_id": "f1",
+        "statement": "The NLRP6 and NLRP3 inflammasomes and the effector protein IL-18 negatively regulate NAFLD/NASH progression via modulation of the gut microbiota.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4303939,
+            "sentence_id": 2,
+            "text": "Here, we show that the NLRP6 and NLRP3 inflammasomes and the effector protein IL-18 negatively regulate NAFLD/NASH progression, as well as multiple aspects of metabolic syndrome via modulation of the gut microbiota.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "gut microbiota",
+            "taxon": null,
+            "entity_id": "entity_ea88cc99005c518f553c301a",
+            "type": "OTHER"
+          },
+          {
+            "name": "non-alcoholic fatty liver disease",
+            "taxon": null,
+            "entity_id": "entity_23bf387ee8d0b188935c46ad",
+            "type": "DISEASE"
+          },
+          {
+            "name": "non-alcoholic steatohepatitis",
+            "taxon": null,
+            "entity_id": "entity_4a7a2c86d7990b7fbcebd7d8",
+            "type": "DISEASE"
+          },
+          {
+            "name": "NLRP6 inflammasome",
+            "taxon": null,
+            "entity_id": "entity_4c2c8bc9fb075ede4ae2e2bc",
+            "type": "OTHER"
+          },
+          {
+            "name": "NLRP3 inflammasomes",
+            "taxon": null,
+            "entity_id": "entity_a25bb4bc7db180493ed33a97",
+            "type": "OTHER"
+          },
+          {
+            "name": "IL-18",
+            "taxon": null,
+            "entity_id": "entity_cff02a847a20c79681ee194f",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17421851:f2",
+        "doc_id": 17421851,
+        "finding_id": "f2",
+        "statement": "IL-18 was highly expressed in human carotid atherosclerotic plaques compared with control normal arteries.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 17421851,
+            "sentence_id": 3,
+            "text": "IL-18 was highly expressed in the atherosclerotic plaques compared with control normal arteries and was localized mainly in plaque macrophages.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 2,
+            "text": "METHODS AND RESULTS In the present study, we examined stable and unstable human carotid atherosclerotic plaques retrieved by endarterectomy for the presence of IL-18 using reverse transcription-polymerase chain reaction (PCR), Western blot, and immunohistochemical techniques.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Interleukin (IL)-18",
+            "taxon": null,
+            "entity_id": "entity_288c14c98559b892a4620c24",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "human carotid atherosclerotic plaques",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_642cb4efefcbc873a55b9c5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "control normal arteries",
+            "taxon": null,
+            "entity_id": "entity_d286189dfffbb9fa2d7fad5e",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24384587:f6",
+        "doc_id": 24384587,
+        "finding_id": "f6",
+        "statement": "NCC is expressed in atherosclerotic lesions.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 24384587,
+            "sentence_id": 4,
+            "text": "NCC is expressed in atherosclerotic lesions, where it colocalizes with IL18r.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Na-Cl co-transporter",
+            "taxon": null,
+            "entity_id": "entity_7aab5b1a32c3eaec0c538dc0",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "atherosclerotic lesions",
+            "taxon": null,
+            "entity_id": "entity_456088faa41910a4b36038e0",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17421851:f7",
+        "doc_id": 17421851,
+        "finding_id": "f7",
+        "statement": "The results suggest a major role for IL-18 in atherosclerotic plaque destabilization leading to acute ischemic syndromes.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 17421851,
+            "sentence_id": 7,
+            "text": "CONCLUSIONS These results suggest, for the first time, a major role for IL-18 in atherosclerotic plaque destabilization leading to acute ischemic syndromes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 3,
+            "text": "IL-18 was highly expressed in the atherosclerotic plaques compared with control normal arteries and was localized mainly in plaque macrophages.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 5,
+            "text": "To examine the role of IL-18 in atherosclerosis, we determined the relation between IL-18 mRNA expression and signs of plaque instability using real-time quantitative PCR.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 4,
+            "text": "IL-18 receptor was also upregulated in plaque macrophages and endothelial cells, suggesting potential biological effects.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 6,
+            "text": "Interestingly, significantly higher levels of IL-18 mRNA were found in symptomatic (unstable) plaques than asymptomatic (stable) plaques (P<0.01).   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 2,
+            "text": "METHODS AND RESULTS In the present study, we examined stable and unstable human carotid atherosclerotic plaques retrieved by endarterectomy for the presence of IL-18 using reverse transcription-polymerase chain reaction (PCR), Western blot, and immunohistochemical techniques.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "atherosclerotic plaque destabilization",
+            "taxon": null,
+            "entity_id": "entity_a79e47d7f82a9f4aea3e6f78",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Interleukin (IL)-18",
+            "taxon": null,
+            "entity_id": "entity_288c14c98559b892a4620c24",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "acute ischemic syndromes",
+            "taxon": null,
+            "entity_id": "entity_d6770556194999ff55e378b4",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17421851:f5",
+        "doc_id": 17421851,
+        "finding_id": "f5",
+        "statement": "IL-18 receptor was upregulated in endothelial cells in human carotid atherosclerotic plaques; the comparison baseline was not specified.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 17421851,
+            "sentence_id": 2,
+            "text": "METHODS AND RESULTS In the present study, we examined stable and unstable human carotid atherosclerotic plaques retrieved by endarterectomy for the presence of IL-18 using reverse transcription-polymerase chain reaction (PCR), Western blot, and immunohistochemical techniques.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 4,
+            "text": "IL-18 receptor was also upregulated in plaque macrophages and endothelial cells, suggesting potential biological effects.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "IL-18 receptor",
+            "taxon": null,
+            "entity_id": "entity_f4524935b76d3e0ef12a010b",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "endothelial cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_2ae8aec0578448438f3ae56c",
+            "type": "CELL"
+          },
+          {
+            "name": "human carotid atherosclerotic plaques",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_642cb4efefcbc873a55b9c5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24384587:f7",
+        "doc_id": 24384587,
+        "finding_id": "f7",
+        "statement": "NCC colocalizes with IL18r in atherosclerotic lesions.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 24384587,
+            "sentence_id": 4,
+            "text": "NCC is expressed in atherosclerotic lesions, where it colocalizes with IL18r.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Na-Cl co-transporter",
+            "taxon": null,
+            "entity_id": "entity_7aab5b1a32c3eaec0c538dc0",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "IL18 receptor",
+            "taxon": null,
+            "entity_id": "entity_b98aa08d2fb3a8437627d8d6",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "atherosclerotic lesions",
+            "taxon": null,
+            "entity_id": "entity_456088faa41910a4b36038e0",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:33684572:f10",
+        "doc_id": 33684572,
+        "finding_id": "f10",
+        "statement": "Proportions of specific taxa correlated with atherosclerotic lesion area in recipients.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 33684572,
+            "sentence_id": 7,
+            "text": "Proportions of specific taxa were also identified that correlated with plasma TMAO levels in donors and recipients and with atherosclerotic lesion area in recipients.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 33684572,
+            "sentence_id": 3,
+            "text": "An atherosclerosis-prone and high TMAO-producing strain, C57BL/6J, and an atherosclerosis-resistant and low TMAO-producing strain, NZW/LacJ, were selected as donors for cecal microbial transplantation into apolipoprotein e null mice in which resident intestinal microbes were first suppressed with antibiotics.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "atherosclerotic lesion area",
+            "taxon": null,
+            "entity_id": "entity_d39b6cc2aa1300db08f4b96e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Proportions of specific taxa",
+            "taxon": null,
+            "entity_id": "entity_c8bdb5f2d57e6edce482b712",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "apolipoprotein e null mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_2d39ef0be1da4959f2fb1df0",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9334631:f1",
+        "doc_id": 9334631,
+        "finding_id": "f1",
+        "statement": "Atherosclerotic plaques express CRP and IL-10.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 9334631,
+            "sentence_id": 1,
+            "text": "Atherosclerotic plaques express CRP and interleukin (IL)-10, a major antiinflammatory cytokine.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "interleukin (IL)-10",
+            "taxon": null,
+            "entity_id": "entity_70efda15b4c9c473c279f3d1",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "atherosclerotic plaques",
+            "taxon": null,
+            "entity_id": "entity_ad0f47962687bbb4199ee807",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "C-Reactive protein",
+            "taxon": null,
+            "entity_id": "entity_878b078087326ba3633f7572",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1122198:f1",
+        "doc_id": 1122198,
+        "finding_id": "f1",
+        "statement": "Macrophage-derived foam cells express apolipoprotein E abundantly in atherosclerotic lesions.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 1122198,
+            "sentence_id": 0,
+            "text": "Macrophage-derived foam cells express apolipoprotein E (apoE) abundantly in atherosclerotic lesions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "apolipoprotein E",
+            "taxon": null,
+            "entity_id": "entity_90bf4147a1073588711b2c02",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "atherosclerotic lesions",
+            "taxon": null,
+            "entity_id": "entity_456088faa41910a4b36038e0",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Macrophage-derived foam cells",
+            "taxon": null,
+            "entity_id": "entity_d27e3aa70f7d87201ddc3e36",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2192419:f4",
+        "doc_id": 2192419,
+        "finding_id": "f4",
+        "statement": "In murine atherosclerotic lesions, macrophages turn over rapidly, after 4 weeks.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 2192419,
+            "sentence_id": 4,
+            "text": "In murine atherosclerotic lesions, we found that macrophages turn over rapidly, after 4 weeks.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "macrophages",
+            "taxon": null,
+            "entity_id": "entity_0f6a8c0eacfec978955d6389",
+            "type": "CELL"
+          },
+          {
+            "name": "atherosclerotic lesions",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_aa4ea7528b173a5f1acc5363",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4303939:f2",
+        "doc_id": 4303939,
+        "finding_id": "f2",
+        "statement": "The NLRP6 and NLRP3 inflammasomes and the effector protein IL-18 negatively regulate multiple aspects of metabolic syndrome via modulation of the gut microbiota.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4303939,
+            "sentence_id": 2,
+            "text": "Here, we show that the NLRP6 and NLRP3 inflammasomes and the effector protein IL-18 negatively regulate NAFLD/NASH progression, as well as multiple aspects of metabolic syndrome via modulation of the gut microbiota.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "NLRP3 inflammasomes",
+            "taxon": null,
+            "entity_id": "entity_a25bb4bc7db180493ed33a97",
+            "type": "OTHER"
+          },
+          {
+            "name": "IL-18",
+            "taxon": null,
+            "entity_id": "entity_cff02a847a20c79681ee194f",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "gut microbiota",
+            "taxon": null,
+            "entity_id": "entity_ea88cc99005c518f553c301a",
+            "type": "OTHER"
+          },
+          {
+            "name": "metabolic syndrome",
+            "taxon": null,
+            "entity_id": "entity_32982edc4a8065b57bcfedba",
+            "type": "DISEASE"
+          },
+          {
+            "name": "NLRP6 inflammasome",
+            "taxon": null,
+            "entity_id": "entity_4c2c8bc9fb075ede4ae2e2bc",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:13923069:f3",
+        "doc_id": 13923069,
+        "finding_id": "f3",
+        "statement": "When administered to fat-fed Ldlr−/− mice with preexisting atherosclerotic lesions, Col IV–Ac2-26 NPs were targeted to lesions.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 13923069,
+            "sentence_id": 3,
+            "text": "Collagen IV (Col IV)–targeted nanoparticles (NPs) containing Ac2-26 were evaluated for their therapeutic effect on chronic, advanced atherosclerosis in fat-fed Ldlr−/− mice.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 13923069,
+            "sentence_id": 4,
+            "text": "When administered to mice with preexisting lesions, Col IV–Ac2-26 NPs were targeted to lesions and led to a marked improvement in key advanced plaque properties, including an increase in the protective collagen layer overlying lesions (which was associated with a decrease in lesional collagenase activity), suppression of oxidative stress, and a decrease in plaque necrosis.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "Collagen IV (Col IV)–targeted nanoparticles (NPs) containing Ac2-26",
+            "taxon": null,
+            "entity_id": "entity_5e6c3f183ea26e59c41bb147",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "advanced atherosclerotic lesions",
+            "taxon": null,
+            "entity_id": "entity_5a7de845ec87232c74d66859",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f12",
+        "doc_id": 25050364,
+        "finding_id": "f12",
+        "statement": "Intracerebroventricular IL-18 administration did not reduce high-fat diet intake in mice lacking the IL-18 receptor.",
+        "direction": "DECREASE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 7,
+            "text": "Central IL-18 administration reduced high-fat diet intake in wildtype mice, but not in mice lacking the IL-18 receptor.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "IL-18 receptor",
+            "taxon": null,
+            "entity_id": "entity_b8df5b839d994896e804d715",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "food intake",
+            "taxon": null,
+            "entity_id": "entity_6ab2475af643edda1c6d030d",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "mice lacking the IL-18 receptor",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_75d38c35b65b196f62ada234",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7711685:f2",
+        "doc_id": 7711685,
+        "finding_id": "f2",
+        "statement": "Recent autopsy studies suggest that the paradigm attributing death in atherosclerotic coronary artery disease to rupture of an advanced atherosclerotic lesion is incomplete, although it may be partially true.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 7711685,
+            "sentence_id": 2,
+            "text": "Although this assumption may be partially true, recent autopsy studies suggest that it is incomplete.  ",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7711685,
+            "sentence_id": 1,
+            "text": "That scheme, largely an outgrowth of observations of autopsy tissues by Davies and colleagues,1 2 asserts that the cause of death in atherosclerotic coronary artery disease is rupture of an advanced atherosclerotic lesion.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "death",
+            "taxon": null,
+            "entity_id": "entity_83d6568613ed43640fbca567",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "current paradigm",
+            "taxon": null,
+            "entity_id": "entity_24259aabe405bb3eb514cbca",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9334631:f3",
+        "doc_id": 9334631,
+        "finding_id": "f3",
+        "statement": "IL-10 delivery attenuates lesions.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 9334631,
+            "sentence_id": 2,
+            "text": "IL-10 deficiency results in increased lesion formation, whereas IL-10 delivery attenuates lesions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lesion formation",
+            "taxon": null,
+            "entity_id": "entity_d1cfc96e3ed9977b35bf161c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "interleukin (IL)-10",
+            "taxon": null,
+            "entity_id": "entity_70efda15b4c9c473c279f3d1",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9334631:f2",
+        "doc_id": 9334631,
+        "finding_id": "f2",
+        "statement": "IL-10 deficiency results in increased lesion formation.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 9334631,
+            "sentence_id": 2,
+            "text": "IL-10 deficiency results in increased lesion formation, whereas IL-10 delivery attenuates lesions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "interleukin (IL)-10",
+            "taxon": null,
+            "entity_id": "entity_70efda15b4c9c473c279f3d1",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "lesion formation",
+            "taxon": null,
+            "entity_id": "entity_d1cfc96e3ed9977b35bf161c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7711685:f4",
+        "doc_id": 7711685,
+        "finding_id": "f4",
+        "statement": "The AHA morphological classification scheme implies an orderly, linear pattern of lesion progression, which the authors regard as ambiguous because it is unclear whether all lesions progress through a single sequence of events.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 7711685,
+            "sentence_id": 5,
+            "text": "Second, it implies an orderly, linear pattern of lesion progression.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7711685,
+            "sentence_id": 3,
+            "text": "To reconsider this paradigm, we reexamined the morphological classification scheme for lesions proposed by the American Heart Association (AHA).3 4 This scheme is difficult to use for 2 reasons.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7711685,
+            "sentence_id": 6,
+            "text": "This tends to be ambiguous, because it is not clear whether there is a single sequence of events during the progression of all lesions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lesion progression",
+            "taxon": null,
+            "entity_id": "entity_6a471d22fb008af32d8354bf",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "morphological classification scheme for lesions proposed by the American Heart Association (AHA)",
+            "taxon": null,
+            "entity_id": "entity_587eeda08f0ee020ab8d4f2e",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17421851:f4",
+        "doc_id": 17421851,
+        "finding_id": "f4",
+        "statement": "IL-18 receptor was upregulated in plaque macrophages; the comparison baseline was not specified.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 17421851,
+            "sentence_id": 4,
+            "text": "IL-18 receptor was also upregulated in plaque macrophages and endothelial cells, suggesting potential biological effects.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17421851,
+            "sentence_id": 2,
+            "text": "METHODS AND RESULTS In the present study, we examined stable and unstable human carotid atherosclerotic plaques retrieved by endarterectomy for the presence of IL-18 using reverse transcription-polymerase chain reaction (PCR), Western blot, and immunohistochemical techniques.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "plaque macrophages",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_987cbbe4a104f21316a93dd2",
+            "type": "CELL"
+          },
+          {
+            "name": "IL-18 receptor",
+            "taxon": null,
+            "entity_id": "entity_f4524935b76d3e0ef12a010b",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "human carotid atherosclerotic plaques",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_642cb4efefcbc873a55b9c5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17421851:f1",
+        "doc_id": 17421851,
+        "finding_id": "f1",
+        "statement": "Interleukin (IL)-18 is a potent proinflammatory cytokine with potential atherogenic properties.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 17421851,
+            "sentence_id": 0,
+            "text": "BACKGROUND Interleukin (IL)-18 is a potent proinflammatory cytokine with potential atherogenic properties.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Interleukin (IL)-18",
+            "taxon": null,
+            "entity_id": "entity_288c14c98559b892a4620c24",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "proinflammatory cytokine",
+            "taxon": null,
+            "entity_id": "entity_9146ff7608189577abffdbae",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7711685:f1",
+        "doc_id": 7711685,
+        "finding_id": "f1",
+        "statement": "The existing paradigm, largely derived from observations of autopsy tissues by Davies and colleagues, asserts that rupture of an advanced atherosclerotic lesion causes death in atherosclerotic coronary artery disease; the review cautions that this assumption may be only partially true and incomplete.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 7711685,
+            "sentence_id": 1,
+            "text": "That scheme, largely an outgrowth of observations of autopsy tissues by Davies and colleagues,1 2 asserts that the cause of death in atherosclerotic coronary artery disease is rupture of an advanced atherosclerotic lesion.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7711685,
+            "sentence_id": 2,
+            "text": "Although this assumption may be partially true, recent autopsy studies suggest that it is incomplete.  ",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7711685,
+            "sentence_id": 0,
+            "text": "This review will reconsider the current paradigm for understanding the critical, final steps in the progression of atherosclerotic lesions.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "atherosclerotic coronary artery disease",
+            "taxon": null,
+            "entity_id": "entity_48ee7157da6bc5de0c035e85",
+            "type": "DISEASE"
+          },
+          {
+            "name": "current paradigm",
+            "taxon": null,
+            "entity_id": "entity_24259aabe405bb3eb514cbca",
+            "type": "OTHER"
+          },
+          {
+            "name": "rupture of an advanced atherosclerotic lesion",
+            "taxon": null,
+            "entity_id": "entity_37a8fd2345dbab9cd9f3403d",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "death",
+            "taxon": null,
+            "entity_id": "entity_83d6568613ed43640fbca567",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:13923069:f10",
+        "doc_id": 13923069,
+        "finding_id": "f10",
+        "statement": "The authors conclude that administration of a resolution-mediating peptide in a targeted NP stabilizes advanced atherosclerotic lesions through activation of its receptor on myeloid cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 13923069,
+            "sentence_id": 3,
+            "text": "Collagen IV (Col IV)–targeted nanoparticles (NPs) containing Ac2-26 were evaluated for their therapeutic effect on chronic, advanced atherosclerosis in fat-fed Ldlr−/− mice.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 13923069,
+            "sentence_id": 2,
+            "text": "The proresolving actions of annexin A1, which are mediated through its receptor N-formyl peptide receptor 2 (FPR2/ALX), can be mimicked by an amino-terminal peptide encompassing amino acids 2–26 (Ac2-26).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 13923069,
+            "sentence_id": 6,
+            "text": "Thus, administration of a resolution-mediating peptide in a targeted NP activates its receptor on myeloid cells to stabilize advanced atherosclerotic lesions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 13923069,
+            "sentence_id": 4,
+            "text": "When administered to mice with preexisting lesions, Col IV–Ac2-26 NPs were targeted to lesions and led to a marked improvement in key advanced plaque properties, including an increase in the protective collagen layer overlying lesions (which was associated with a decrease in lesional collagenase activity), suppression of oxidative stress, and a decrease in plaque necrosis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 13923069,
+            "sentence_id": 5,
+            "text": "In mice lacking FPR2/ALX in myeloid cells, these improvements were not seen.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "N-formyl peptide receptor 2",
+            "taxon": null,
+            "entity_id": "entity_e0b7ae65153723447e149172",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "Collagen IV (Col IV)–targeted nanoparticles (NPs) containing Ac2-26",
+            "taxon": null,
+            "entity_id": "entity_5e6c3f183ea26e59c41bb147",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "advanced atherosclerotic lesions",
+            "taxon": null,
+            "entity_id": "entity_5a7de845ec87232c74d66859",
+            "type": "DISEASE"
+          },
+          {
+            "name": "myeloid cells",
+            "taxon": null,
+            "entity_id": "entity_e7cca2e0f62535ee47b84c79",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f13",
+        "doc_id": 25050364,
+        "finding_id": "f13",
+        "statement": "The reduction in energy expenditure in IL-18 knockout mice across feeding states, diet fat levels, physical activity levels, and times of day suggests that IL-18 acts on basal metabolic rate.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 5,
+            "text": "Reductions in energy expenditure of IL-18 knockout mice were seen across fasting vs. feeding conditions, low- vs. high-fat diets, high vs. low levels of physical activity and times of day, suggesting actions on basal metabolic rate.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "basal metabolic rate",
+            "taxon": null,
+            "entity_id": "entity_ebf19d943bcf9c5e2b3ce464",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "IL-18 knockout mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "whole-body energy expenditure",
+            "taxon": null,
+            "entity_id": "entity_4dc5cf5e7010a42d4f189db2",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f11",
+        "doc_id": 25050364,
+        "finding_id": "f11",
+        "statement": "Intracerebroventricular IL-18 administration reduced high-fat diet intake in wildtype mice.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 7,
+            "text": "Central IL-18 administration reduced high-fat diet intake in wildtype mice, but not in mice lacking the IL-18 receptor.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "wildtype mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_42271cbb20efc2aac89bff87",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "food intake",
+            "taxon": null,
+            "entity_id": "entity_6ab2475af643edda1c6d030d",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f7",
+        "doc_id": 25050364,
+        "finding_id": "f7",
+        "statement": "The circadian amplitude of energy expenditure was blunted in IL-18 knockout mice relative to wildtype littermates.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 6,
+            "text": "The circadian amplitude of energy expenditure, but not respiratory exchange ratio, food intake, or motor activity, also was blunted in IL-18 knockout mice.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "wildtype mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_42271cbb20efc2aac89bff87",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "whole-body energy expenditure",
+            "taxon": null,
+            "entity_id": "entity_4dc5cf5e7010a42d4f189db2",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "IL-18 knockout mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f9",
+        "doc_id": 25050364,
+        "finding_id": "f9",
+        "statement": "The circadian amplitude of food intake was not blunted in IL-18 knockout mice relative to wildtype littermates.",
+        "direction": "DECREASE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 6,
+            "text": "The circadian amplitude of energy expenditure, but not respiratory exchange ratio, food intake, or motor activity, also was blunted in IL-18 knockout mice.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "wildtype mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_42271cbb20efc2aac89bff87",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "IL-18 knockout mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "food intake",
+            "taxon": null,
+            "entity_id": "entity_6ab2475af643edda1c6d030d",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f10",
+        "doc_id": 25050364,
+        "finding_id": "f10",
+        "statement": "The circadian amplitude of motor activity was not blunted in IL-18 knockout mice relative to wildtype littermates.",
+        "direction": "DECREASE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 6,
+            "text": "The circadian amplitude of energy expenditure, but not respiratory exchange ratio, food intake, or motor activity, also was blunted in IL-18 knockout mice.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "wildtype mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_42271cbb20efc2aac89bff87",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "IL-18 knockout mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "motor activity",
+            "taxon": null,
+            "entity_id": "entity_7913460b847083316efea3f3",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f8",
+        "doc_id": 25050364,
+        "finding_id": "f8",
+        "statement": "The circadian amplitude of respiratory exchange ratio was not blunted in IL-18 knockout mice relative to wildtype littermates.",
+        "direction": "DECREASE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 6,
+            "text": "The circadian amplitude of energy expenditure, but not respiratory exchange ratio, food intake, or motor activity, also was blunted in IL-18 knockout mice.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "respiratory exchange ratio",
+            "taxon": null,
+            "entity_id": "entity_a41f04ece79383a62153d5f8",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "IL-18 knockout mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "wildtype mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_42271cbb20efc2aac89bff87",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f4",
+        "doc_id": 25050364,
+        "finding_id": "f4",
+        "statement": "Chow-reared IL-18 knockout mice ate more high-fat diet than wildtype littermates.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 4,
+            "text": "RESULTS Chow-reared IL-18 knockout mice were overweight at 6 months of age and then gained excess weight on both low-fat and high-fat diets, ate more high-fat diet, and showed reduced whole-body energy expenditure and increased respiratory exchange ratios.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "food intake",
+            "taxon": null,
+            "entity_id": "entity_6ab2475af643edda1c6d030d",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "IL-18 knockout mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "wildtype mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_42271cbb20efc2aac89bff87",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f6",
+        "doc_id": 25050364,
+        "finding_id": "f6",
+        "statement": "Chow-reared IL-18 knockout mice showed increased respiratory exchange ratios relative to wildtype littermates.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 4,
+            "text": "RESULTS Chow-reared IL-18 knockout mice were overweight at 6 months of age and then gained excess weight on both low-fat and high-fat diets, ate more high-fat diet, and showed reduced whole-body energy expenditure and increased respiratory exchange ratios.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "IL-18 knockout mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "respiratory exchange ratio",
+            "taxon": null,
+            "entity_id": "entity_a41f04ece79383a62153d5f8",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "wildtype mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_42271cbb20efc2aac89bff87",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25050364:f1",
+        "doc_id": 25050364,
+        "finding_id": "f1",
+        "statement": "Chow-reared IL-18 knockout mice were overweight at 6 months of age relative to wildtype littermates.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25050364,
+            "sentence_id": 3,
+            "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25050364,
+            "sentence_id": 4,
+            "text": "RESULTS Chow-reared IL-18 knockout mice were overweight at 6 months of age and then gained excess weight on both low-fat and high-fat diets, ate more high-fat diet, and showed reduced whole-body energy expenditure and increased respiratory exchange ratios.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "IL-18 knockout mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_3e1a25ce8be4cf7f4ca4ecb1",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "wildtype mice",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_42271cbb20efc2aac89bff87",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "interleukin-18",
+            "taxon": null,
+            "entity_id": "entity_197034100cca86ee3afb7560",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "weight",
+            "taxon": null,
+            "entity_id": "entity_1036db4decaa47707b0f453d",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:13923069:0",
+        "sentence_id": 0,
+        "text": "Chronic, nonresolving inflammation is a critical factor in the clinical progression of advanced atherosclerotic lesions.",
+        "doc_id": 13923069,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.70344352722168
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7711685:0",
+        "sentence_id": 0,
+        "text": "This review will reconsider the current paradigm for understanding the critical, final steps in the progression of atherosclerotic lesions.",
+        "doc_id": 7711685,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.462593078613281
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17421851:3",
+        "sentence_id": 3,
+        "text": "IL-18 was highly expressed in the atherosclerotic plaques compared with control normal arteries and was localized mainly in plaque macrophages.",
+        "doc_id": 17421851,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.849306106567383
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17421851:7",
+        "sentence_id": 7,
+        "text": "CONCLUSIONS These results suggest, for the first time, a major role for IL-18 in atherosclerotic plaque destabilization leading to acute ischemic syndromes.",
+        "doc_id": 17421851,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.467682838439941
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4303939:2",
+        "sentence_id": 2,
+        "text": "Here, we show that the NLRP6 and NLRP3 inflammasomes and the effector protein IL-18 negatively regulate NAFLD/NASH progression, as well as multiple aspects of metabolic syndrome via modulation of the gut microbiota.",
+        "doc_id": 4303939,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.219830513000488
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25050364:3",
+        "sentence_id": 3,
+        "text": "METHODS Food intake, whole-body metabolism, and motor activity of IL-18 knockout mice were compared to those of wildtype littermates; anorectic effects of intracerebroventricular IL-18 administration were compared between IL-18 receptor knockout, IL-18/IL-18R knockout and wildtype mice.   \n",
+        "doc_id": 25050364,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.177810192108154
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25050364:0",
+        "sentence_id": 0,
+        "text": "OBJECTIVE The proinflammatory cytokine interleukin-18 (IL-18) putatively modulates food intake and energy metabolism, but the effects of IL-18 in high-fat diet fed animals are unknown.",
+        "doc_id": 25050364,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.168498516082764
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24384587:4",
+        "sentence_id": 4,
+        "text": "NCC is expressed in atherosclerotic lesions, where it colocalizes with IL18r.",
+        "doc_id": 24384587,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.932385444641113
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17421851:4",
+        "sentence_id": 4,
+        "text": "IL-18 receptor was also upregulated in plaque macrophages and endothelial cells, suggesting potential biological effects.",
+        "doc_id": 17421851,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.270205974578857
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9334631:2",
+        "sentence_id": 2,
+        "text": "IL-10 deficiency results in increased lesion formation, whereas IL-10 delivery attenuates lesions.",
+        "doc_id": 9334631,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.222052574157715
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1122198:0",
+        "sentence_id": 0,
+        "text": "Macrophage-derived foam cells express apolipoprotein E (apoE) abundantly in atherosclerotic lesions.",
+        "doc_id": 1122198,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.165026664733887
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25050364:7",
+        "sentence_id": 7,
+        "text": "Central IL-18 administration reduced high-fat diet intake in wildtype mice, but not in mice lacking the IL-18 receptor.   \n",
+        "doc_id": 25050364,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.0004563331604
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2192419:4",
+        "sentence_id": 4,
+        "text": "In murine atherosclerotic lesions, we found that macrophages turn over rapidly, after 4 weeks.",
+        "doc_id": 2192419,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.999017238616943
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7711685:1",
+        "sentence_id": 1,
+        "text": "That scheme, largely an outgrowth of observations of autopsy tissues by Davies and colleagues,1 2 asserts that the cause of death in atherosclerotic coronary artery disease is rupture of an advanced atherosclerotic lesion.",
+        "doc_id": 7711685,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.944602966308594
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9334631:1",
+        "sentence_id": 1,
+        "text": "Atherosclerotic plaques express CRP and interleukin (IL)-10, a major antiinflammatory cytokine.",
+        "doc_id": 9334631,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.906764030456543
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17421851:2",
+        "sentence_id": 2,
+        "text": "METHODS AND RESULTS In the present study, we examined stable and unstable human carotid atherosclerotic plaques retrieved by endarterectomy for the presence of IL-18 using reverse transcription-polymerase chain reaction (PCR), Western blot, and immunohistochemical techniques.",
+        "doc_id": 17421851,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.781225681304932
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7711685:5",
+        "sentence_id": 5,
+        "text": "Second, it implies an orderly, linear pattern of lesion progression.",
+        "doc_id": 7711685,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.6024980545043945
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17421851:5",
+        "sentence_id": 5,
+        "text": "To examine the role of IL-18 in atherosclerosis, we determined the relation between IL-18 mRNA expression and signs of plaque instability using real-time quantitative PCR.",
+        "doc_id": 17421851,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.542210578918457
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:33684572:7",
+        "sentence_id": 7,
+        "text": "Proportions of specific taxa were also identified that correlated with plasma TMAO levels in donors and recipients and with atherosclerotic lesion area in recipients.",
+        "doc_id": 33684572,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.41568660736084
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:13923069:6",
+        "sentence_id": 6,
+        "text": "Thus, administration of a resolution-mediating peptide in a targeted NP activates its receptor on myeloid cells to stabilize advanced atherosclerotic lesions.",
+        "doc_id": 13923069,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.41568660736084
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17421851:0",
+        "sentence_id": 0,
+        "text": "BACKGROUND Interleukin (IL)-18 is a potent proinflammatory cytokine with potential atherogenic properties.",
+        "doc_id": 17421851,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.16359281539917
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25050364:1",
+        "sentence_id": 1,
+        "text": "Whether IL-18 alters basal metabolic rate or metabolic processes of living is unknown.",
+        "doc_id": 25050364,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.020700931549072
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7711685:6",
+        "sentence_id": 6,
+        "text": "This tends to be ambiguous, because it is not clear whether there is a single sequence of events during the progression of all lesions.",
+        "doc_id": 7711685,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.848184108734131
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25050364:6",
+        "sentence_id": 6,
+        "text": "The circadian amplitude of energy expenditure, but not respiratory exchange ratio, food intake, or motor activity, also was blunted in IL-18 knockout mice.",
+        "doc_id": 25050364,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.305779457092285
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17421851:6",
+        "sentence_id": 6,
+        "text": "Interestingly, significantly higher levels of IL-18 mRNA were found in symptomatic (unstable) plaques than asymptomatic (stable) plaques (P<0.01).   \n",
+        "doc_id": 17421851,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.205961227416992
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

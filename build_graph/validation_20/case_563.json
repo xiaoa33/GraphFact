@@ -1,0 +1,2072 @@
+{
+  "id": 563,
+  "claim": "In British Men, haplogroup I decreases risk of cardiovascular disease.",
+  "gold_label": "CONTRADICT",
+  "gold_evidence": {
+    "2867345": [
+      {
+        "sentences": [
+          7
+        ],
+        "label": "CONTRADICT"
+      }
+    ]
+  },
+  "paper_hit_at_1": true,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 1,
+  "finding_gold_sentences_hit": 1,
+  "direct_sentence_gold_hits": 1,
+  "retrieval": {
+    "query_text": "In British Men, haplogroup I decreases risk of cardiovascular disease.",
+    "lucene_query": "\"British\" OR \"Men\" OR \"haplogroup\" OR \"I\" OR \"decreases\" OR \"risk\" OR \"cardiovascular\" OR \"disease\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 2867345,
+        "score": 2.0,
+        "title": "Inheritance of coronary artery disease in men: an analysis of the role of the Y chromosome"
+      },
+      {
+        "rank": 2,
+        "doc_id": 8780599,
+        "score": 1.2545085261123943,
+        "title": "The Polymeal: a more natural, safer, and probably tastier (than the Polypill) strategy to reduce cardiovascular disease by more than 75%."
+      },
+      {
+        "rank": 3,
+        "doc_id": 27466734,
+        "score": 1.1186768240739666,
+        "title": "Development and validation of QRISK3 risk prediction algorithms to estimate future risk of cardiovascular disease: prospective cohort study"
+      },
+      {
+        "rank": 4,
+        "doc_id": 16233471,
+        "score": 1.1108570339305508,
+        "title": "The intersection between aging and cardiovascular disease."
+      },
+      {
+        "rank": 5,
+        "doc_id": 29253460,
+        "score": 1.0992886274344777,
+        "title": "Sex-related differences in the presentation, treatment and outcomes among patients with acute coronary syndromes: the Global Registry of Acute Coronary Events."
+      },
+      {
+        "rank": 6,
+        "doc_id": 25355575,
+        "score": 1.080388459951408,
+        "title": "High cardiovascular mortality in Russia cannot be explained by the classical risk factors. The Arkhangelsk study 2000"
+      },
+      {
+        "rank": 7,
+        "doc_id": 4841908,
+        "score": 1.0775580864743757,
+        "title": "Distinct Metabolomic Signatures Are Associated with Longevity in Humans"
+      },
+      {
+        "rank": 8,
+        "doc_id": 752423,
+        "score": 1.003807889674138,
+        "title": "Aging, habitual exercise, and dynamic arterial compliance."
+      },
+      {
+        "rank": 9,
+        "doc_id": 30981192,
+        "score": 0.9558723191015573,
+        "title": "How to control residual cardiovascular risk despite statin treatment: focusing on HDL-cholesterol."
+      },
+      {
+        "rank": 10,
+        "doc_id": 4506414,
+        "score": 0.9393944762711319,
+        "title": "Blood pressure and incidence of twelve cardiovascular diseases: lifetime risks, healthy life-years lost, and age-specific associations in 1·25 million people"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:2867345:f2",
+        "doc_id": 2867345,
+        "finding_id": "f2",
+        "statement": "Of nine haplogroups identified among British men, R1b1b2 and I jointly accounted for roughly 90% of Y chromosome variants.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 2867345,
+            "sentence_id": 2,
+            "text": "METHODS We genotyped 11 markers of the male-specific region of the Y chromosome in 3233 biologically unrelated British men from three cohorts: the British Heart Foundation Family Heart Study (BHF-FHS), West of Scotland Coronary Prevention Study (WOSCOPS), and Cardiogenics Study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 3,
+            "text": "On the basis of this information, each Y chromosome was tracked back into one of 13 ancient lineages defined as haplogroups.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 6,
+            "text": "FINDINGS Of nine haplogroups identified, two (R1b1b2 and I) accounted for roughly 90% of the Y chromosome variants among British men.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "West of Scotland Coronary Prevention Study",
+            "taxon": null,
+            "entity_id": "entity_176b477046c49bbe0e57affa",
+            "type": "POPULATION"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_a9b0a1bb55c6149db6b45f9d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Cardiogenics Study",
+            "taxon": null,
+            "entity_id": "entity_7081dc39f262441b4397cf4c",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Y chromosome",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e319881b66d02fcdaa16dc15",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "R1b1b2",
+            "taxon": null,
+            "entity_id": "entity_bc733917f7a33cce32458a83",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "British Heart Foundation Family Heart Study",
+            "taxon": null,
+            "entity_id": "entity_1f7639bf45e375acd97779e6",
+            "type": "POPULATION"
+          },
+          {
+            "name": "haplogroup I",
+            "taxon": null,
+            "entity_id": "entity_815d028795208efda1222386",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2867345:f6",
+        "doc_id": 2867345,
+        "finding_id": "f6",
+        "statement": "The association between haplogroup I and increased risk of coronary artery disease was independent of traditional cardiovascular and socioeconomic risk factors; cohort-specific adjusted estimates were not reported.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2867345,
+            "sentence_id": 2,
+            "text": "METHODS We genotyped 11 markers of the male-specific region of the Y chromosome in 3233 biologically unrelated British men from three cohorts: the British Heart Foundation Family Heart Study (BHF-FHS), West of Scotland Coronary Prevention Study (WOSCOPS), and Cardiogenics Study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 7,
+            "text": "Carriers of haplogroup I had about a 50% higher age-adjusted risk of coronary artery disease than did men with other Y chromosome lineages in BHF-FHS (odds ratio 1·75, 95% CI 1·20-2·54, p=0·004), WOSCOPS (1·45, 1·08-1·95, p=0·012), and joint analysis of both populations (1·56, 1·24-1·97, p=0·0002).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 4,
+            "text": "We then examined associations between common Y chromosome haplogroups and the risk of coronary artery disease in cross-sectional BHF-FHS and prospective WOSCOPS.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 8,
+            "text": "The association between haplogroup I and increased risk of coronary artery disease was independent of traditional cardiovascular and socioeconomic risk factors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_a9b0a1bb55c6149db6b45f9d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "West of Scotland Coronary Prevention Study",
+            "taxon": null,
+            "entity_id": "entity_176b477046c49bbe0e57affa",
+            "type": "POPULATION"
+          },
+          {
+            "name": "coronary artery disease",
+            "taxon": null,
+            "entity_id": "entity_83cceecabfca13d18f2e820f",
+            "type": "DISEASE"
+          },
+          {
+            "name": "British Heart Foundation Family Heart Study",
+            "taxon": null,
+            "entity_id": "entity_1f7639bf45e375acd97779e6",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Y chromosome",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e319881b66d02fcdaa16dc15",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "haplogroup I",
+            "taxon": null,
+            "entity_id": "entity_815d028795208efda1222386",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2867345:f4",
+        "doc_id": 2867345,
+        "finding_id": "f4",
+        "statement": "In prospective WOSCOPS, carriers of haplogroup I had higher age-adjusted risk of coronary artery disease than men with other Y chromosome lineages (odds ratio 1·45, 95% CI 1·08-1·95, p=0·012).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2867345,
+            "sentence_id": 2,
+            "text": "METHODS We genotyped 11 markers of the male-specific region of the Y chromosome in 3233 biologically unrelated British men from three cohorts: the British Heart Foundation Family Heart Study (BHF-FHS), West of Scotland Coronary Prevention Study (WOSCOPS), and Cardiogenics Study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 4,
+            "text": "We then examined associations between common Y chromosome haplogroups and the risk of coronary artery disease in cross-sectional BHF-FHS and prospective WOSCOPS.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 7,
+            "text": "Carriers of haplogroup I had about a 50% higher age-adjusted risk of coronary artery disease than did men with other Y chromosome lineages in BHF-FHS (odds ratio 1·75, 95% CI 1·20-2·54, p=0·004), WOSCOPS (1·45, 1·08-1·95, p=0·012), and joint analysis of both populations (1·56, 1·24-1·97, p=0·0002).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "haplogroup I",
+            "taxon": null,
+            "entity_id": "entity_815d028795208efda1222386",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "Y chromosome",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e319881b66d02fcdaa16dc15",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "coronary artery disease",
+            "taxon": null,
+            "entity_id": "entity_83cceecabfca13d18f2e820f",
+            "type": "DISEASE"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_a9b0a1bb55c6149db6b45f9d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "West of Scotland Coronary Prevention Study",
+            "taxon": null,
+            "entity_id": "entity_176b477046c49bbe0e57affa",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2867345:f7",
+        "doc_id": 2867345,
+        "finding_id": "f7",
+        "statement": "Macrophage transcriptome analysis in the Cardiogenics Study identified 19 molecular pathways showing strong differential expression between men with haplogroup I and men with other Y chromosome lineages.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2867345,
+            "sentence_id": 5,
+            "text": "Finally, we undertook functional analysis of Y chromosome effects on monocyte and macrophage transcriptome in British men from the Cardiogenics Study.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 9,
+            "text": "Analysis of macrophage transcriptome in the Cardiogenics Study revealed that 19 molecular pathways showing strong differential expression between men with haplogroup I and other lineages of the Y chromosome were interconnected by common genes related to inflammation and immunity, and that some of them have a strong relevance to atherosclerosis.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_a9b0a1bb55c6149db6b45f9d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "haplogroup I",
+            "taxon": null,
+            "entity_id": "entity_815d028795208efda1222386",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "Cardiogenics Study",
+            "taxon": null,
+            "entity_id": "entity_7081dc39f262441b4397cf4c",
+            "type": "POPULATION"
+          },
+          {
+            "name": "19 molecular pathways",
+            "taxon": null,
+            "entity_id": "entity_95ecebfa9c22e468d88a230e",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "macrophage",
+            "taxon": null,
+            "entity_id": "entity_a74d8c621ad3fc7eef511db7",
+            "type": "CELL"
+          },
+          {
+            "name": "Y chromosome",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e319881b66d02fcdaa16dc15",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8780599:f5",
+        "doc_id": 8780599,
+        "finding_id": "f5",
+        "statement": "For men in the life-table model from age 50, taking the Polymeal daily represented a decrease in life expectancy with cardiovascular disease of 2.4 years.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 8780599,
+            "sentence_id": 4,
+            "text": "Data from the Framingham heart study and the Framingham offspring study were used to build life tables to model the benefits of the Polymeal in the general population from age 50, assuming multiplicative correlations.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 8780599,
+            "sentence_id": 6,
+            "text": "For men, taking the Polymeal daily represented an increase in total life expectancy of 6.6 years, an increase in life expectancy free from cardiovascular disease of 9.0 years, and a decrease in life expectancy with cardiovascular disease of 2.4 years.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Polymeal",
+            "taxon": null,
+            "entity_id": "entity_471993c8d420aee7664f2231",
+            "type": "OTHER"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_1447ad4aec48561f042092f2",
+            "type": "POPULATION"
+          },
+          {
+            "name": "life expectancy with cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_efb33ca36655cbe472baaca0",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "life tables",
+            "taxon": null,
+            "entity_id": "entity_da2913574cfa488b16071db0",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2867345:f3",
+        "doc_id": 2867345,
+        "finding_id": "f3",
+        "statement": "In cross-sectional BHF-FHS, carriers of haplogroup I had higher age-adjusted risk of coronary artery disease than men with other Y chromosome lineages (odds ratio 1·75, 95% CI 1·20-2·54, p=0·004).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2867345,
+            "sentence_id": 2,
+            "text": "METHODS We genotyped 11 markers of the male-specific region of the Y chromosome in 3233 biologically unrelated British men from three cohorts: the British Heart Foundation Family Heart Study (BHF-FHS), West of Scotland Coronary Prevention Study (WOSCOPS), and Cardiogenics Study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 4,
+            "text": "We then examined associations between common Y chromosome haplogroups and the risk of coronary artery disease in cross-sectional BHF-FHS and prospective WOSCOPS.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 7,
+            "text": "Carriers of haplogroup I had about a 50% higher age-adjusted risk of coronary artery disease than did men with other Y chromosome lineages in BHF-FHS (odds ratio 1·75, 95% CI 1·20-2·54, p=0·004), WOSCOPS (1·45, 1·08-1·95, p=0·012), and joint analysis of both populations (1·56, 1·24-1·97, p=0·0002).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "coronary artery disease",
+            "taxon": null,
+            "entity_id": "entity_83cceecabfca13d18f2e820f",
+            "type": "DISEASE"
+          },
+          {
+            "name": "British Heart Foundation Family Heart Study",
+            "taxon": null,
+            "entity_id": "entity_1f7639bf45e375acd97779e6",
+            "type": "POPULATION"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_a9b0a1bb55c6149db6b45f9d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Y chromosome",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e319881b66d02fcdaa16dc15",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "haplogroup I",
+            "taxon": null,
+            "entity_id": "entity_815d028795208efda1222386",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:16233471:f3",
+        "doc_id": 16233471,
+        "finding_id": "f3",
+        "statement": "Aging poses the largest risk factor for cardiovascular disease.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 16233471,
+            "sentence_id": 2,
+            "text": "Aging is an inevitable part of life and unfortunately poses the largest risk factor for cardiovascular disease.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "aging",
+            "taxon": null,
+            "entity_id": "entity_353aa51be296d20691a7329c",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4841908:f5",
+        "doc_id": 4841908,
+        "finding_id": "f5",
+        "statement": "Higher plasma concentrations of isocitrate are associated with risk of future cardiovascular disease.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4841908,
+            "sentence_id": 1,
+            "text": "Here we use liquid chromatography/mass spectrometry to quantify 217 plasma metabolites and examine their relation to longevity in a large cohort of men and women followed for up to 20 years.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4841908,
+            "sentence_id": 3,
+            "text": "Higher concentrations of isocitrate, but not taurocholate, are also associated with worse cardiovascular health at baseline, as well as risk of future cardiovascular disease and death.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "isocitrate",
+            "taxon": null,
+            "entity_id": "entity_ebd8f56c237a6be4e12bf648",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "men and women",
+            "taxon": null,
+            "entity_id": "entity_a3b7c7e959e296b9f7a75c0b",
+            "type": "POPULATION"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "liquid chromatography/mass spectrometry",
+            "taxon": null,
+            "entity_id": "entity_6636ff7e91667e9083c1040e",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4841908:f6",
+        "doc_id": 4841908,
+        "finding_id": "f6",
+        "statement": "Higher plasma concentrations of taurocholate are not associated with risk of future cardiovascular disease.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4841908,
+            "sentence_id": 3,
+            "text": "Higher concentrations of isocitrate, but not taurocholate, are also associated with worse cardiovascular health at baseline, as well as risk of future cardiovascular disease and death.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4841908,
+            "sentence_id": 1,
+            "text": "Here we use liquid chromatography/mass spectrometry to quantify 217 plasma metabolites and examine their relation to longevity in a large cohort of men and women followed for up to 20 years.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "liquid chromatography/mass spectrometry",
+            "taxon": null,
+            "entity_id": "entity_6636ff7e91667e9083c1040e",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "men and women",
+            "taxon": null,
+            "entity_id": "entity_a3b7c7e959e296b9f7a75c0b",
+            "type": "POPULATION"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "taurocholate",
+            "taxon": null,
+            "entity_id": "entity_bdec008ac7898cc0aff46528",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2867345:f5",
+        "doc_id": 2867345,
+        "finding_id": "f5",
+        "statement": "In the joint analysis of BHF-FHS and WOSCOPS, carriers of haplogroup I had higher age-adjusted risk of coronary artery disease than men with other Y chromosome lineages (odds ratio 1·56, 95% CI 1·24-1·97, p=0·0002); the authors described the elevation as about 50%.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2867345,
+            "sentence_id": 7,
+            "text": "Carriers of haplogroup I had about a 50% higher age-adjusted risk of coronary artery disease than did men with other Y chromosome lineages in BHF-FHS (odds ratio 1·75, 95% CI 1·20-2·54, p=0·004), WOSCOPS (1·45, 1·08-1·95, p=0·012), and joint analysis of both populations (1·56, 1·24-1·97, p=0·0002).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 4,
+            "text": "We then examined associations between common Y chromosome haplogroups and the risk of coronary artery disease in cross-sectional BHF-FHS and prospective WOSCOPS.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 2,
+            "text": "METHODS We genotyped 11 markers of the male-specific region of the Y chromosome in 3233 biologically unrelated British men from three cohorts: the British Heart Foundation Family Heart Study (BHF-FHS), West of Scotland Coronary Prevention Study (WOSCOPS), and Cardiogenics Study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "British Heart Foundation Family Heart Study",
+            "taxon": null,
+            "entity_id": "entity_1f7639bf45e375acd97779e6",
+            "type": "POPULATION"
+          },
+          {
+            "name": "West of Scotland Coronary Prevention Study",
+            "taxon": null,
+            "entity_id": "entity_176b477046c49bbe0e57affa",
+            "type": "POPULATION"
+          },
+          {
+            "name": "coronary artery disease",
+            "taxon": null,
+            "entity_id": "entity_83cceecabfca13d18f2e820f",
+            "type": "DISEASE"
+          },
+          {
+            "name": "haplogroup I",
+            "taxon": null,
+            "entity_id": "entity_815d028795208efda1222386",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "Y chromosome",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e319881b66d02fcdaa16dc15",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_a9b0a1bb55c6149db6b45f9d",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29253460:f2",
+        "doc_id": 29253460,
+        "finding_id": "f2",
+        "statement": "Women with ACS who underwent coronary angiography had higher rates of cardiovascular risk factors than men.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 29253460,
+            "sentence_id": 3,
+            "text": "RESULTS Women were older than men and had higher rates of cardiovascular risk factors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29253460,
+            "sentence_id": 1,
+            "text": "METHODS The study comprised 7638 women and 19 117 men with ACS who underwent coronary angiography and were included in GRACE (Global Registry of Acute Coronary Events) from 1999-2006.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29253460,
+            "sentence_id": 9,
+            "text": "CONCLUSIONS Women with ACS were more likely to have cardiovascular disease risk factors and atypical symptoms such as nausea compared with men, but were more likely to have normal/mild angiographic coronary artery disease.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "acute coronary syndromes",
+            "taxon": null,
+            "entity_id": "entity_99be417f1534b8e6fada9a29",
+            "type": "DISEASE"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_5f1200017773d3ac9c09378b",
+            "type": "POPULATION"
+          },
+          {
+            "name": "cardiovascular risk factors",
+            "taxon": null,
+            "entity_id": "entity_c0ea12f0c628abfe94ecc144",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_e0348af3dccce0dd730ac03d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Global Registry of Acute Coronary Events",
+            "taxon": null,
+            "entity_id": "entity_ae50e1c9836ece50b504de9f",
+            "type": "OTHER"
+          },
+          {
+            "name": "coronary angiography",
+            "taxon": null,
+            "entity_id": "entity_aeac986e3ad7e017a28e110e",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25355575:f4",
+        "doc_id": 25355575,
+        "finding_id": "f4",
+        "statement": "Despite high cardiovascular mortality in Russia, calculated coronary heart disease risk using the Framingham and Norwegian risk scores was lower in all age groups of men and women in Arkhangelsk than in studies from Western Europe and the USA.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 25355575,
+            "sentence_id": 6,
+            "text": "Though the cardiovascular mortality is high in Russia, the calculated risk for coronary heart disease (the Framingham risk score and the Norwegian risk score) was lower in all age groups of men and women in Arkhangelsk compared with studies from the Western Europe and USA.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25355575,
+            "sentence_id": 5,
+            "text": "The paper presents sex specific data on risk factors for coronary heart disease.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25355575,
+            "sentence_id": 3,
+            "text": "A total of 1968 men and 1737 women aged 18–75 years participated in a health survey in Arkhangelsk, Russia, over the period 1999–2000.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cardiovascular mortality",
+            "taxon": null,
+            "entity_id": "entity_c1ed2cc394d5c5d8a79e332c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Norwegian risk score",
+            "taxon": null,
+            "entity_id": "entity_4708126b91d9c3a7bae8d4b7",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "Russia",
+            "taxon": null,
+            "entity_id": "entity_6c5588f3eff9f4096a9df1f6",
+            "type": "OTHER"
+          },
+          {
+            "name": "Framingham risk score",
+            "taxon": null,
+            "entity_id": "entity_15901704c0f72c676a94c59b",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "coronary heart disease",
+            "taxon": null,
+            "entity_id": "entity_34dead56fb7af7505710e692",
+            "type": "DISEASE"
+          },
+          {
+            "name": "men and women in Arkhangelsk",
+            "taxon": null,
+            "entity_id": "entity_bbf53401b0399e7828a3b79f",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:30981192:f1",
+        "doc_id": 30981192,
+        "finding_id": "f1",
+        "statement": "Lowering LDL-C is the primary target in the management of dyslipidemia in patients at high risk of cardiovascular disease.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 30981192,
+            "sentence_id": 0,
+            "text": "Lowering low-density lipoprotein-cholesterol (LDL-C) is the primary target in the management of dyslipidemia in patients at high risk of cardiovascular disease.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "dyslipidemia",
+            "taxon": null,
+            "entity_id": "entity_658a6cfcbe6627c9df247bf4",
+            "type": "DISEASE"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "low-density lipoprotein-cholesterol",
+            "taxon": null,
+            "entity_id": "entity_3f5da974a9f029186b13a40a",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:752423:f7",
+        "doc_id": 752423,
+        "finding_id": "f7",
+        "statement": "Attenuation of age-related reductions in central arterial compliance and restoration of compliance may be one mechanism by which habitual exercise lowers cardiovascular disease risk in previously sedentary healthy middle-aged and older men.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 752423,
+            "sentence_id": 10,
+            "text": "CONCLUSIONS Regular aerobic-endurance exercise attenuates age-related reductions in central arterial compliance and restores levels in previously sedentary healthy middle-aged and older men.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 752423,
+            "sentence_id": 11,
+            "text": "This may be one mechanism by which habitual exercise lowers the risk of cardiovascular disease in this population.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "habitual exercise",
+            "taxon": null,
+            "entity_id": "entity_093e489207191eb65ba8b902",
+            "type": "OTHER"
+          },
+          {
+            "name": "middle-aged and older sedentary healthy men",
+            "taxon": null,
+            "entity_id": "entity_1b1d240044ea8fa03bdd282e",
+            "type": "POPULATION"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "central arterial compliance",
+            "taxon": null,
+            "entity_id": "entity_06ab2dea4e73b8a5fb3c9ba7",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4506414:f3",
+        "doc_id": 4506414,
+        "finding_id": "f3",
+        "statement": "In each age group, there was no evidence of a J-shaped increase in cardiovascular disease risk at lower blood pressures.",
+        "direction": "NON_MONOTONIC",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4506414,
+            "sentence_id": 2,
+            "text": "METHODS We used linked electronic health records from 1997 to 2010 in the CALIBER (CArdiovascular research using LInked Bespoke studies and Electronic health Records) programme to assemble a cohort of 1·25 million patients, 30 years of age or older and initially free from cardiovascular disease, a fifth of whom received blood pressure-lowering treatments.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4506414,
+            "sentence_id": 6,
+            "text": "In each age group, the lowest risk for cardiovascular disease was in people with systolic blood pressure of 90-114 mm Hg and diastolic blood pressure of 60-74 mm Hg, with no evidence of a J-shaped increased risk at lower blood pressures.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "blood pressure",
+            "taxon": null,
+            "entity_id": "entity_a2fc8888e088536494bb7cec",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_3c18dbba3a06cb4a4a720ae4",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27466734:f6",
+        "doc_id": 27466734,
+        "finding_id": "f6",
+        "statement": "In men, the QRISK3 algorithm explained 54.8% of the variation in time to diagnosis of cardiovascular disease; the D statistic was 2.26 and Harrell's C statistic was 0.86.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 27466734,
+            "sentence_id": 9,
+            "text": "Measures of calibration and discrimination were determined in the validation cohort for men and women separately and for individual subgroups by age group, ethnicity, and baseline disease status.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 14,
+            "text": "In women, the algorithm explained 59.6% of the variation in time to diagnosis of cardiovascular disease (R2, with higher values indicating more variation), and the D statistic was 2.48 and Harrell's C statistic was 0.88 (both measures of discrimination, with higher values indicating better discrimination).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 15,
+            "text": "The corresponding values for men were 54.8%, 2.26, and 0.86.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 1,
+            "text": "Design Prospective open cohort study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 5,
+            "text": "Patients were free of cardiovascular disease and not prescribed statins at baseline.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 6,
+            "text": "Methods Cox proportional hazards models in the derivation cohort to derive separate risk equations in men and women for evaluation at 10 years.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "discrimination",
+            "taxon": null,
+            "entity_id": "entity_300c656104dbfd53e813479b",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "variation in time to diagnosis of cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_9c1be6ac60029eb35eec21c2",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "validation cohort",
+            "taxon": null,
+            "entity_id": "entity_04bcde0456736d4bab80de01",
+            "type": "POPULATION"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "QRISK3 algorithms",
+            "taxon": null,
+            "entity_id": "entity_6c42d959d383fa6c449c721e",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27466734:f3",
+        "doc_id": 27466734,
+        "finding_id": "f3",
+        "statement": "HIV/AIDS was not statistically significant as a candidate cardiovascular disease risk factor and was the exception to the new risk factors meeting the model inclusion criteria.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 27466734,
+            "sentence_id": 6,
+            "text": "Methods Cox proportional hazards models in the derivation cohort to derive separate risk equations in men and women for evaluation at 10 years.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 7,
+            "text": "Risk factors considered included those already in QRISK2 (age, ethnicity, deprivation, systolic blood pressure, body mass index, total cholesterol: high density lipoprotein cholesterol ratio, smoking, family history of coronary heart disease in a first degree relative aged less than 60 years, type 1 diabetes, type 2 diabetes, treated hypertension, rheumatoid arthritis, atrial fibrillation, chronic kidney disease (stage 4 or 5)) and new risk factors (chronic kidney disease (stage 3, 4, or 5), a measure of systolic blood pressure variability (standard deviation of repeated measures), migraine, corticosteroids, systemic lupus erythematosus (SLE), atypical antipsychotics, severe mental illness, and HIV/AIDs).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 1,
+            "text": "Design Prospective open cohort study.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 5,
+            "text": "Patients were free of cardiovascular disease and not prescribed statins at baseline.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 12,
+            "text": "All new risk factors considered met the model inclusion criteria except for HIV/AIDS, which was not statistically significant.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 27466734,
+            "sentence_id": 4,
+            "text": "7.89 million patients aged 25-84 years were in the derivation cohort and 2.67 million patients in the validation cohort.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "model inclusion criteria",
+            "taxon": null,
+            "entity_id": "entity_234c2dde73deef1e1b9b1ff1",
+            "type": "OTHER"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          },
+          {
+            "name": "HIV/AIDS",
+            "taxon": null,
+            "entity_id": "entity_83e66b481ec9efc12b3461a9",
+            "type": "DISEASE"
+          },
+          {
+            "name": "derivation cohort",
+            "taxon": null,
+            "entity_id": "entity_0add6cf6990b39a0030acfe9",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:752423:f1",
+        "doc_id": 752423,
+        "finding_id": "f1",
+        "statement": "A reduction in compliance of the large-sized cardiothoracic (central) arteries is an independent risk factor for the development of cardiovascular disease with advancing age.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 752423,
+            "sentence_id": 0,
+            "text": "BACKGROUND A reduction in compliance of the large-sized cardiothoracic (central) arteries is an independent risk factor for the development of cardiovascular disease with advancing age.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "central arterial compliance",
+            "taxon": null,
+            "entity_id": "entity_06ab2dea4e73b8a5fb3c9ba7",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25355575:f5",
+        "doc_id": 25355575,
+        "finding_id": "f5",
+        "statement": "The authors suggest that high cardiovascular mortality in Russia may not be driven solely by the classic risk factors for coronary heart disease.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 25355575,
+            "sentence_id": 6,
+            "text": "Though the cardiovascular mortality is high in Russia, the calculated risk for coronary heart disease (the Framingham risk score and the Norwegian risk score) was lower in all age groups of men and women in Arkhangelsk compared with studies from the Western Europe and USA.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25355575,
+            "sentence_id": 7,
+            "text": "Our data suggest that high cardiovascular mortality in Russia may be driven not only by the classic risk factors for coronary heart disease.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Russia",
+            "taxon": null,
+            "entity_id": "entity_6c5588f3eff9f4096a9df1f6",
+            "type": "OTHER"
+          },
+          {
+            "name": "cardiovascular mortality",
+            "taxon": null,
+            "entity_id": "entity_c1ed2cc394d5c5d8a79e332c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "classic risk factors for coronary heart disease",
+            "taxon": null,
+            "entity_id": "entity_6fd3b4cb7d826ff40471e029",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8780599:f4",
+        "doc_id": 8780599,
+        "finding_id": "f4",
+        "statement": "For men in the life-table model from age 50, taking the Polymeal daily represented an increase in life expectancy free from cardiovascular disease of 9.0 years.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 8780599,
+            "sentence_id": 4,
+            "text": "Data from the Framingham heart study and the Framingham offspring study were used to build life tables to model the benefits of the Polymeal in the general population from age 50, assuming multiplicative correlations.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 8780599,
+            "sentence_id": 6,
+            "text": "For men, taking the Polymeal daily represented an increase in total life expectancy of 6.6 years, an increase in life expectancy free from cardiovascular disease of 9.0 years, and a decrease in life expectancy with cardiovascular disease of 2.4 years.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "life expectancy free from cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_85cca8fc1b486d6ee0ca719c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Polymeal",
+            "taxon": null,
+            "entity_id": "entity_471993c8d420aee7664f2231",
+            "type": "OTHER"
+          },
+          {
+            "name": "life tables",
+            "taxon": null,
+            "entity_id": "entity_da2913574cfa488b16071db0",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_1447ad4aec48561f042092f2",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8780599:f8",
+        "doc_id": 8780599,
+        "finding_id": "f8",
+        "statement": "For women in the life-table model from age 50, taking the Polymeal daily represented a decrease in life expectancy with cardiovascular disease of 3.3 years.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 8780599,
+            "sentence_id": 6,
+            "text": "For men, taking the Polymeal daily represented an increase in total life expectancy of 6.6 years, an increase in life expectancy free from cardiovascular disease of 9.0 years, and a decrease in life expectancy with cardiovascular disease of 2.4 years.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 8780599,
+            "sentence_id": 7,
+            "text": "The corresponding differences for women were 4.8, 8.1, and 3.3 years.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 8780599,
+            "sentence_id": 4,
+            "text": "Data from the Framingham heart study and the Framingham offspring study were used to build life tables to model the benefits of the Polymeal in the general population from age 50, assuming multiplicative correlations.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Polymeal",
+            "taxon": null,
+            "entity_id": "entity_471993c8d420aee7664f2231",
+            "type": "OTHER"
+          },
+          {
+            "name": "life expectancy with cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_efb33ca36655cbe472baaca0",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "life tables",
+            "taxon": null,
+            "entity_id": "entity_da2913574cfa488b16071db0",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_f2d8e2438f142008dc9ef03f",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2867345:f9",
+        "doc_id": 2867345,
+        "finding_id": "f9",
+        "statement": "The authors interpreted the human Y chromosome as associated with coronary artery disease risk in men of European ancestry, possibly through interactions of immunity and inflammation.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2867345,
+            "sentence_id": 9,
+            "text": "Analysis of macrophage transcriptome in the Cardiogenics Study revealed that 19 molecular pathways showing strong differential expression between men with haplogroup I and other lineages of the Y chromosome were interconnected by common genes related to inflammation and immunity, and that some of them have a strong relevance to atherosclerosis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 7,
+            "text": "Carriers of haplogroup I had about a 50% higher age-adjusted risk of coronary artery disease than did men with other Y chromosome lineages in BHF-FHS (odds ratio 1·75, 95% CI 1·20-2·54, p=0·004), WOSCOPS (1·45, 1·08-1·95, p=0·012), and joint analysis of both populations (1·56, 1·24-1·97, p=0·0002).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 10,
+            "text": "INTERPRETATION The human Y chromosome is associated with risk of coronary artery disease in men of European ancestry, possibly through interactions of immunity and inflammation.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 8,
+            "text": "The association between haplogroup I and increased risk of coronary artery disease was independent of traditional cardiovascular and socioeconomic risk factors.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Y chromosome",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e319881b66d02fcdaa16dc15",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "immunity",
+            "taxon": null,
+            "entity_id": "entity_eb50d0600a44ab62cf66e16c",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "inflammation",
+            "taxon": null,
+            "entity_id": "entity_2a71d9ee72d7510721c647a6",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_a9b0a1bb55c6149db6b45f9d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "coronary artery disease",
+            "taxon": null,
+            "entity_id": "entity_83cceecabfca13d18f2e820f",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4506414:f2",
+        "doc_id": 4506414,
+        "finding_id": "f2",
+        "statement": "In each age group, the lowest cardiovascular disease risk was in people with systolic blood pressure of 90-114 mm Hg and diastolic blood pressure of 60-74 mm Hg.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4506414,
+            "sentence_id": 2,
+            "text": "METHODS We used linked electronic health records from 1997 to 2010 in the CALIBER (CArdiovascular research using LInked Bespoke studies and Electronic health Records) programme to assemble a cohort of 1·25 million patients, 30 years of age or older and initially free from cardiovascular disease, a fifth of whom received blood pressure-lowering treatments.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4506414,
+            "sentence_id": 6,
+            "text": "In each age group, the lowest risk for cardiovascular disease was in people with systolic blood pressure of 90-114 mm Hg and diastolic blood pressure of 60-74 mm Hg, with no evidence of a J-shaped increased risk at lower blood pressures.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "systolic blood pressure",
+            "taxon": null,
+            "entity_id": "entity_9ec911c399c2c92cd4b47aae",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "diastolic blood pressure",
+            "taxon": null,
+            "entity_id": "entity_575d94c5f0963f2a30a46fa1",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_3c18dbba3a06cb4a4a720ae4",
+            "type": "POPULATION"
+          },
+          {
+            "name": "cardiovascular disease",
+            "taxon": null,
+            "entity_id": "entity_deb7c8571e259855e461fe11",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:30981192:f5",
+        "doc_id": 30981192,
+        "finding_id": "f5",
+        "statement": "High TG levels are recognized as an independent risk factor for cardiovascular morbidity and mortality.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 30981192,
+            "sentence_id": 3,
+            "text": "Low HDL-C and high TG levels are common and are recognized as independent risk factors for cardiovascular morbidity and mortality.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "triglyceride",
+            "taxon": null,
+            "entity_id": "entity_864088223745ca78af65fc48",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "mortality",
+            "taxon": null,
+            "entity_id": "entity_6ef2c3894a84d2986d3ebbac",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "cardiovascular morbidity",
+            "taxon": null,
+            "entity_id": "entity_dbdcca3e642769f3e3b222de",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:30981192:f4",
+        "doc_id": 30981192,
+        "finding_id": "f4",
+        "statement": "Low HDL-C is recognized as an independent risk factor for cardiovascular morbidity and mortality.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 30981192,
+            "sentence_id": 3,
+            "text": "Low HDL-C and high TG levels are common and are recognized as independent risk factors for cardiovascular morbidity and mortality.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mortality",
+            "taxon": null,
+            "entity_id": "entity_6ef2c3894a84d2986d3ebbac",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "high-density lipoprotein-cholesterol",
+            "taxon": null,
+            "entity_id": "entity_c1deb6ff74f66a3f17d082a8",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cardiovascular morbidity",
+            "taxon": null,
+            "entity_id": "entity_dbdcca3e642769f3e3b222de",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29253460:f10",
+        "doc_id": 29253460,
+        "finding_id": "f10",
+        "statement": "Among patients with ACS and advanced angiographic disease, women had a higher risk of death than men (4% vs 3%, p<0.01); the outcome time window was not specified.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 29253460,
+            "sentence_id": 2,
+            "text": "Normal vessels/mild disease was defined as <50% stenosis in all epicardial vessels; advanced disease was defined as >or=one vessel with >or=50% stenosis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29253460,
+            "sentence_id": 5,
+            "text": "Women were more likely to have normal/mild disease (12% vs 6%, p<0.001) and less likely to have left-main and three-vessel disease (27% vs 32%, p<0.001) or undergo percutaneous coronary intervention (65% vs 68%, p<0.001).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29253460,
+            "sentence_id": 1,
+            "text": "METHODS The study comprised 7638 women and 19 117 men with ACS who underwent coronary angiography and were included in GRACE (Global Registry of Acute Coronary Events) from 1999-2006.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29253460,
+            "sentence_id": 7,
+            "text": "Women with advanced disease had a higher risk of death (4% vs 3%, p<0.01).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Global Registry of Acute Coronary Events",
+            "taxon": null,
+            "entity_id": "entity_ae50e1c9836ece50b504de9f",
+            "type": "OTHER"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_e0348af3dccce0dd730ac03d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_5f1200017773d3ac9c09378b",
+            "type": "POPULATION"
+          },
+          {
+            "name": "advanced disease",
+            "taxon": null,
+            "entity_id": "entity_f58c5e3e3bf4d0eb63d33d7e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "acute coronary syndromes",
+            "taxon": null,
+            "entity_id": "entity_99be417f1534b8e6fada9a29",
+            "type": "DISEASE"
+          },
+          {
+            "name": "coronary angiography",
+            "taxon": null,
+            "entity_id": "entity_aeac986e3ad7e017a28e110e",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "death",
+            "taxon": null,
+            "entity_id": "entity_83d6568613ed43640fbca567",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29253460:f9",
+        "doc_id": 29253460,
+        "finding_id": "f9",
+        "statement": "Women and men with ACS and normal or mild angiographic disease were treated less aggressively than those with advanced disease.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 29253460,
+            "sentence_id": 2,
+            "text": "Normal vessels/mild disease was defined as <50% stenosis in all epicardial vessels; advanced disease was defined as >or=one vessel with >or=50% stenosis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29253460,
+            "sentence_id": 6,
+            "text": "Women and men with normal and mild disease were treated less aggressively than those with advanced disease.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29253460,
+            "sentence_id": 1,
+            "text": "METHODS The study comprised 7638 women and 19 117 men with ACS who underwent coronary angiography and were included in GRACE (Global Registry of Acute Coronary Events) from 1999-2006.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "treated less aggressively",
+            "taxon": null,
+            "entity_id": "entity_47b3a6dcff9d41860d1581b4",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_e0348af3dccce0dd730ac03d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Normal vessels/mild disease",
+            "taxon": null,
+            "entity_id": "entity_b502aab03c0f5ab1356dd9ef",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "advanced disease",
+            "taxon": null,
+            "entity_id": "entity_f58c5e3e3bf4d0eb63d33d7e",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "coronary angiography",
+            "taxon": null,
+            "entity_id": "entity_aeac986e3ad7e017a28e110e",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "women",
+            "taxon": null,
+            "entity_id": "entity_5f1200017773d3ac9c09378b",
+            "type": "POPULATION"
+          },
+          {
+            "name": "acute coronary syndromes",
+            "taxon": null,
+            "entity_id": "entity_99be417f1534b8e6fada9a29",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Global Registry of Acute Coronary Events",
+            "taxon": null,
+            "entity_id": "entity_ae50e1c9836ece50b504de9f",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:25355575:f3",
+        "doc_id": 25355575,
+        "finding_id": "f3",
+        "statement": "Cardiovascular diseases remained the major cause of death in Russia during the period described since the beginning of the 1990s.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 25355575,
+            "sentence_id": 0,
+            "text": "Since the beginning of the 1990s the public health situation in Russia has been characterized by an extremely high mortality and a significant reduction in life expectancy.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 25355575,
+            "sentence_id": 1,
+            "text": "Cardiovascular diseases remained the major cause of death.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cardiovascular diseases",
+            "taxon": null,
+            "entity_id": "entity_87fc1c9fe32364d3d54fbe72",
+            "type": "DISEASE"
+          },
+          {
+            "name": "death",
+            "taxon": null,
+            "entity_id": "entity_83d6568613ed43640fbca567",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Russia",
+            "taxon": null,
+            "entity_id": "entity_6c5588f3eff9f4096a9df1f6",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2867345:f8",
+        "doc_id": 2867345,
+        "finding_id": "f8",
+        "statement": "The 19 molecular pathways differentially expressed between haplogroup I and other Y chromosome lineages in Cardiogenics macrophage transcriptomes were interconnected by common genes related to inflammation and immunity; some of these pathways had strong relevance to atherosclerosis.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2867345,
+            "sentence_id": 9,
+            "text": "Analysis of macrophage transcriptome in the Cardiogenics Study revealed that 19 molecular pathways showing strong differential expression between men with haplogroup I and other lineages of the Y chromosome were interconnected by common genes related to inflammation and immunity, and that some of them have a strong relevance to atherosclerosis.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2867345,
+            "sentence_id": 5,
+            "text": "Finally, we undertook functional analysis of Y chromosome effects on monocyte and macrophage transcriptome in British men from the Cardiogenics Study.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "haplogroup I",
+            "taxon": null,
+            "entity_id": "entity_815d028795208efda1222386",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "macrophage",
+            "taxon": null,
+            "entity_id": "entity_a74d8c621ad3fc7eef511db7",
+            "type": "CELL"
+          },
+          {
+            "name": "Y chromosome",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_e319881b66d02fcdaa16dc15",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "atherosclerosis",
+            "taxon": null,
+            "entity_id": "entity_a4645a1b42d4f0bda3fabd99",
+            "type": "DISEASE"
+          },
+          {
+            "name": "men",
+            "taxon": null,
+            "entity_id": "entity_a9b0a1bb55c6149db6b45f9d",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Cardiogenics Study",
+            "taxon": null,
+            "entity_id": "entity_7081dc39f262441b4397cf4c",
+            "type": "POPULATION"
+          },
+          {
+            "name": "common genes related to inflammation and immunity",
+            "taxon": null,
+            "entity_id": "entity_599e97c2acf32bd87ce747fa",
+            "type": "GENE"
+          },
+          {
+            "name": "19 molecular pathways",
+            "taxon": null,
+            "entity_id": "entity_95ecebfa9c22e468d88a230e",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:2867345:8",
+        "sentence_id": 8,
+        "text": "The association between haplogroup I and increased risk of coronary artery disease was independent of traditional cardiovascular and socioeconomic risk factors.",
+        "doc_id": 2867345,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 12.044454574584961
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2867345:6",
+        "sentence_id": 6,
+        "text": "FINDINGS Of nine haplogroups identified, two (R1b1b2 and I) accounted for roughly 90% of the Y chromosome variants among British men.",
+        "doc_id": 2867345,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 11.715693473815918
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:8780599:6",
+        "sentence_id": 6,
+        "text": "For men, taking the Polymeal daily represented an increase in total life expectancy of 6.6 years, an increase in life expectancy free from cardiovascular disease of 9.0 years, and a decrease in life expectancy with cardiovascular disease of 2.4 years.",
+        "doc_id": 8780599,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.639117240905762
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:27466734:0",
+        "sentence_id": 0,
+        "text": "Objectives To develop and validate updated QRISK3 prediction algorithms to estimate the 10 year risk of cardiovascular disease in women and men accounting for potential new risk factors.",
+        "doc_id": 27466734,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.467198371887207
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29253460:3",
+        "sentence_id": 3,
+        "text": "RESULTS Women were older than men and had higher rates of cardiovascular risk factors.",
+        "doc_id": 29253460,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.770951271057129
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25355575:6",
+        "sentence_id": 6,
+        "text": "Though the cardiovascular mortality is high in Russia, the calculated risk for coronary heart disease (the Framingham risk score and the Norwegian risk score) was lower in all age groups of men and women in Arkhangelsk compared with studies from the Western Europe and USA.",
+        "doc_id": 25355575,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.634751796722412
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29253460:9",
+        "sentence_id": 9,
+        "text": "CONCLUSIONS Women with ACS were more likely to have cardiovascular disease risk factors and atypical symptoms such as nausea compared with men, but were more likely to have normal/mild angiographic coronary artery disease.",
+        "doc_id": 29253460,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.627493381500244
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2867345:4",
+        "sentence_id": 4,
+        "text": "We then examined associations between common Y chromosome haplogroups and the risk of coronary artery disease in cross-sectional BHF-FHS and prospective WOSCOPS.",
+        "doc_id": 2867345,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.501312255859375
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4841908:3",
+        "sentence_id": 3,
+        "text": "Higher concentrations of isocitrate, but not taurocholate, are also associated with worse cardiovascular health at baseline, as well as risk of future cardiovascular disease and death.",
+        "doc_id": 4841908,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.14724063873291
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:752423:11",
+        "sentence_id": 11,
+        "text": "This may be one mechanism by which habitual exercise lowers the risk of cardiovascular disease in this population.",
+        "doc_id": 752423,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.049559593200684
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:16233471:2",
+        "sentence_id": 2,
+        "text": "Aging is an inevitable part of life and unfortunately poses the largest risk factor for cardiovascular disease.",
+        "doc_id": 16233471,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.049559593200684
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2867345:5",
+        "sentence_id": 5,
+        "text": "Finally, we undertook functional analysis of Y chromosome effects on monocyte and macrophage transcriptome in British men from the Cardiogenics Study.   \n",
+        "doc_id": 2867345,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.816455841064453
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2867345:9",
+        "sentence_id": 9,
+        "text": "Analysis of macrophage transcriptome in the Cardiogenics Study revealed that 19 molecular pathways showing strong differential expression between men with haplogroup I and other lineages of the Y chromosome were interconnected by common genes related to inflammation and immunity, and that some of them have a strong relevance to atherosclerosis.   \n",
+        "doc_id": 2867345,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.677996635437012
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2867345:7",
+        "sentence_id": 7,
+        "text": "Carriers of haplogroup I had about a 50% higher age-adjusted risk of coronary artery disease than did men with other Y chromosome lineages in BHF-FHS (odds ratio 1·75, 95% CI 1·20-2·54, p=0·004), WOSCOPS (1·45, 1·08-1·95, p=0·012), and joint analysis of both populations (1·56, 1·24-1·97, p=0·0002).",
+        "doc_id": 2867345,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.661283493041992
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25355575:7",
+        "sentence_id": 7,
+        "text": "Our data suggest that high cardiovascular mortality in Russia may be driven not only by the classic risk factors for coronary heart disease.",
+        "doc_id": 25355575,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.314253807067871
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:30981192:0",
+        "sentence_id": 0,
+        "text": "Lowering low-density lipoprotein-cholesterol (LDL-C) is the primary target in the management of dyslipidemia in patients at high risk of cardiovascular disease.",
+        "doc_id": 30981192,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.314253807067871
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:752423:0",
+        "sentence_id": 0,
+        "text": "BACKGROUND A reduction in compliance of the large-sized cardiothoracic (central) arteries is an independent risk factor for the development of cardiovascular disease with advancing age.   \n",
+        "doc_id": 752423,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.314253807067871
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4506414:3",
+        "sentence_id": 3,
+        "text": "We studied the heterogeneity in the age-specific associations of clinically measured blood pressure with 12 acute and chronic cardiovascular diseases, and estimated the lifetime risks (up to 95 years of age) and cardiovascular disease-free life-years lost adjusted for other risk factors at index ages 30, 60, and 80 years.",
+        "doc_id": 4506414,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.3014116287231445
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2867345:2",
+        "sentence_id": 2,
+        "text": "METHODS We genotyped 11 markers of the male-specific region of the Y chromosome in 3233 biologically unrelated British men from three cohorts: the British Heart Foundation Family Heart Study (BHF-FHS), West of Scotland Coronary Prevention Study (WOSCOPS), and Cardiogenics Study.",
+        "doc_id": 2867345,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.299652576446533
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2867345:10",
+        "sentence_id": 10,
+        "text": "INTERPRETATION The human Y chromosome is associated with risk of coronary artery disease in men of European ancestry, possibly through interactions of immunity and inflammation.   \n",
+        "doc_id": 2867345,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.141942501068115
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:25355575:1",
+        "sentence_id": 1,
+        "text": "Cardiovascular diseases remained the major cause of death.",
+        "doc_id": 25355575,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.98814058303833
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:27466734:5",
+        "sentence_id": 5,
+        "text": "Patients were free of cardiovascular disease and not prescribed statins at baseline.",
+        "doc_id": 27466734,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.68707275390625
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29253460:6",
+        "sentence_id": 6,
+        "text": "Women and men with normal and mild disease were treated less aggressively than those with advanced disease.",
+        "doc_id": 29253460,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.5384521484375
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4506414:6",
+        "sentence_id": 6,
+        "text": "In each age group, the lowest risk for cardiovascular disease was in people with systolic blood pressure of 90-114 mm Hg and diastolic blood pressure of 60-74 mm Hg, with no evidence of a J-shaped increased risk at lower blood pressures.",
+        "doc_id": 4506414,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.516754150390625
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

@@ -1,0 +1,13 @@
+{
+  "created": "2026-12-23T12:07:13.976969+08:00",
+  "sha256": {
+    "retrieval_v3\\retrieval_v3.py": "b1ae572abb6531f82820c08ffa8cccbaa79de41d7c40ec016cc27537b5877108",
+    "retrieval_v2\\retrieval_v2.py": "7c428a80d8087d2eb7b9c5a693ac109e3213814998ca62bba05bdcd63f67b639",
+    "retrieval_v3\\answer_protocol_v3.py": "deb0d59c92403f763c0b7e9546cc4a81ac3902fbee0da6471070fbf939dbc0f9",
+    "retrieval_v2\\search.sqlite": "e1ebe71193815eb08f829f2616c7ef740ea7000a065cbb04556ab5862b63cc2d",
+    "retrieval_v3\\sentence_index.sqlite": "f778ecee0c72cafd548447aef40693c7cf272f95a6d0de13fc74284089f8daca"
+  },
+  "window_radius": 2,
+  "character_budget": 48000,
+  "retrieval_rules_changed": false
+}

@@ -1,0 +1,11 @@
+Collecting neo4j<7,>=5
+  Downloading neo4j-6.4.1-py3-none-any.whl.metadata (5.5 kB)
+Collecting pytz (from neo4j<7,>=5)
+  Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Downloading neo4j-6.4.1-py3-none-any.whl (390 kB)
+Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Installing collected packages: pytz, neo4j
+Successfully installed neo4j-6.4.1 pytz-2026.6
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip

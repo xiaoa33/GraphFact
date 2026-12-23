@@ -1,0 +1,62 @@
+2026-12-23T11:50:51.9169540+08:00 CREATED [....................] 0/20 0% phase=INITIALIZING; api_calls=0
+2026-12-23T11:50:54+08:00 STARTED [........................] 0/45952 0.0% {"api_calls":0,"phase":"build all-sentence index"}
+2026-12-23T11:50:56+08:00 PROGRESS [##......................] 5000/45952 10.9% {"phase":"build all-sentence index"}
+2026-12-23T11:50:57+08:00 PROGRESS [#####...................] 10000/45952 21.8% {"phase":"build all-sentence index"}
+2026-12-23T11:50:58+08:00 PROGRESS [#######.................] 15000/45952 32.6% {"phase":"build all-sentence index"}
+2026-12-23T11:50:59+08:00 PROGRESS [##########..............] 20000/45952 43.5% {"phase":"build all-sentence index"}
+2026-12-23T11:51:00+08:00 PROGRESS [#############...........] 25000/45952 54.4% {"phase":"build all-sentence index"}
+2026-12-23T11:51:02+08:00 PROGRESS [###############.........] 30000/45952 65.3% {"phase":"build all-sentence index"}
+2026-12-23T11:51:02+08:00 PROGRESS [##################......] 35000/45952 76.2% {"phase":"build all-sentence index"}
+2026-12-23T11:51:04+08:00 PROGRESS [####################....] 40000/45952 87.0% {"phase":"build all-sentence index"}
+2026-12-23T11:51:05+08:00 PROGRESS [#######################.] 45000/45952 97.9% {"phase":"build all-sentence index"}
+2026-12-23T11:51:06+08:00 FINISHED [########################] 45952/45952 100.0% {"api_calls":0,"phase":"build all-sentence index"}
+2026-12-23T11:51:06+08:00 STARTED [........................] 0/20 0.0% {"phase":"20 sentence-centered retrievals"}
+2026-12-23T11:51:11+08:00 PROGRESS [#.......................] 1/20 5.0% {"candidate_sentences":80,"characters":47347,"claim_id":109,"final_sentences":0,"phase":"20 sentence-centered retrievals","seconds":4.11}
+2026-12-23T11:51:13+08:00 PROGRESS [##......................] 2/20 10.0% {"candidate_sentences":119,"characters":46653,"claim_id":119,"final_sentences":4,"phase":"20 sentence-centered retrievals","seconds":2.047}
+2026-12-23T11:51:15+08:00 FAILED [........................] 0/20 0.0% {"error":"Metadata alone exceeds the declared character budget","exit_code":1,"phase":"index/retrieval"}
+2026-12-23T11:53:28+08:00 STARTED [........................] 0/20 0.0% {"phase":"20 sentence-centered retrievals"}
+2026-12-23T11:53:31+08:00 PROGRESS [#.......................] 1/20 5.0% {"candidate_sentences":80,"characters":47939,"claim_id":109,"final_sentences":80,"phase":"20 sentence-centered retrievals","seconds":2.141}
+2026-12-23T11:53:32+08:00 PROGRESS [##......................] 2/20 10.0% {"candidate_sentences":119,"characters":47773,"claim_id":119,"final_sentences":87,"phase":"20 sentence-centered retrievals","seconds":1.188}
+2026-12-23T11:53:33+08:00 PROGRESS [###.....................] 3/20 15.0% {"candidate_sentences":105,"characters":47714,"claim_id":159,"final_sentences":88,"phase":"20 sentence-centered retrievals","seconds":1.296}
+2026-12-23T11:53:34+08:00 PROGRESS [####....................] 4/20 20.0% {"candidate_sentences":113,"characters":47984,"claim_id":164,"final_sentences":86,"phase":"20 sentence-centered retrievals","seconds":1.438}
+2026-12-23T11:53:35+08:00 PROGRESS [######..................] 5/20 25.0% {"candidate_sentences":67,"characters":47868,"claim_id":224,"final_sentences":67,"phase":"20 sentence-centered retrievals","seconds":1.016}
+2026-12-23T11:53:37+08:00 PROGRESS [#######.................] 6/20 30.0% {"candidate_sentences":66,"characters":47922,"claim_id":286,"final_sentences":66,"phase":"20 sentence-centered retrievals","seconds":1.781}
+2026-12-23T11:53:39+08:00 PROGRESS [########................] 7/20 35.0% {"candidate_sentences":79,"characters":47986,"claim_id":326,"final_sentences":79,"phase":"20 sentence-centered retrievals","seconds":1.437}
+2026-12-23T11:53:40+08:00 PROGRESS [#########...............] 8/20 40.0% {"candidate_sentences":97,"characters":47910,"claim_id":413,"final_sentences":87,"phase":"20 sentence-centered retrievals","seconds":1.235}
+2026-12-23T11:53:41+08:00 PROGRESS [##########..............] 9/20 45.0% {"candidate_sentences":76,"characters":47872,"claim_id":466,"final_sentences":76,"phase":"20 sentence-centered retrievals","seconds":1.078}
+2026-12-23T11:53:43+08:00 PROGRESS [############............] 10/20 50.0% {"candidate_sentences":84,"characters":47097,"claim_id":547,"final_sentences":84,"phase":"20 sentence-centered retrievals","seconds":1.594}
+2026-12-23T11:53:44+08:00 PROGRESS [#############...........] 11/20 55.0% {"candidate_sentences":91,"characters":47966,"claim_id":548,"final_sentences":89,"phase":"20 sentence-centered retrievals","seconds":0.984}
+2026-12-23T11:53:45+08:00 PROGRESS [##############..........] 12/20 60.0% {"candidate_sentences":108,"characters":47866,"claim_id":563,"final_sentences":85,"phase":"20 sentence-centered retrievals","seconds":1.094}
+2026-12-23T11:53:45+08:00 PROGRESS [###############.........] 13/20 65.0% {"candidate_sentences":73,"characters":47907,"claim_id":992,"final_sentences":73,"phase":"20 sentence-centered retrievals","seconds":0.593}
+2026-12-23T11:53:46+08:00 PROGRESS [################........] 14/20 70.0% {"candidate_sentences":89,"characters":47877,"claim_id":1025,"final_sentences":87,"phase":"20 sentence-centered retrievals","seconds":1.25}
+2026-12-23T11:53:47+08:00 PROGRESS [##################......] 15/20 75.0% {"candidate_sentences":80,"characters":47867,"claim_id":1042,"final_sentences":80,"phase":"20 sentence-centered retrievals","seconds":0.985}
+2026-12-23T11:53:49+08:00 PROGRESS [###################.....] 16/20 80.0% {"candidate_sentences":135,"characters":47994,"claim_id":1087,"final_sentences":86,"phase":"20 sentence-centered retrievals","seconds":1.828}
+2026-12-23T11:53:51+08:00 PROGRESS [####################....] 17/20 85.0% {"candidate_sentences":79,"characters":47416,"claim_id":1212,"final_sentences":79,"phase":"20 sentence-centered retrievals","seconds":1.406}
+2026-12-23T11:53:52+08:00 PROGRESS [#####################...] 18/20 90.0% {"candidate_sentences":76,"characters":47749,"claim_id":1220,"final_sentences":76,"phase":"20 sentence-centered retrievals","seconds":1.766}
+2026-12-23T11:53:54+08:00 PROGRESS [######################..] 19/20 95.0% {"candidate_sentences":60,"characters":47636,"claim_id":1347,"final_sentences":60,"phase":"20 sentence-centered retrievals","seconds":1.344}
+2026-12-23T11:53:55+08:00 PROGRESS [########################] 20/20 100.0% {"candidate_sentences":96,"characters":47909,"claim_id":1373,"final_sentences":86,"phase":"20 sentence-centered retrievals","seconds":0.875}
+2026-12-23T11:53:55+08:00 FINISHED [########################] 20/20 100.0% {"api_calls":0,"phase":"retrieval frozen before scoring"}
+2026-12-23T11:56:41+08:00 STARTED [........................] 0/20 0.0% {"phase":"zero-API provenance, protocol and coverage verification"}
+2026-12-23T11:56:51+08:00 PROGRESS [#.......................] 1/20 5.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [##......................] 2/20 10.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [###.....................] 3/20 15.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [####....................] 4/20 20.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [######..................] 5/20 25.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [#######.................] 6/20 30.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [########................] 7/20 35.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [#########...............] 8/20 40.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [##########..............] 9/20 45.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [############............] 10/20 50.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [#############...........] 11/20 55.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [##############..........] 12/20 60.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [###############.........] 13/20 65.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [################........] 14/20 70.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [##################......] 15/20 75.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [###################.....] 16/20 80.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [####################....] 17/20 85.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [#####################...] 18/20 90.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [######################..] 19/20 95.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 PROGRESS [########################] 20/20 100.0% {"phase":"provenance, citation fixtures and post-freeze scoring"}
+2026-12-23T11:56:51+08:00 FINISHED [########################] 20/20 100.0% {"phase":"zero-API verification","summary":{"candidate_any":16,"candidate_complete":16,"candidate_hit_count":31,"character_reduction_percent":32.52,"characters_after_total":956252,"characters_before_total":1417106,"claims":20,"evidence_claims":16,"final_any":16,"final_complete":16,"final_hit_count":31,"gold_sentence_count":31,"model_api_calls":0,"noinfo_claims":4,"v2_complete":12,"v2_hit_count":26}}
+2026-12-23T12:00:02+08:00 DELIVERY_COMPLETED [####################] 20/20 100% exit_code=0; model_api_calls=0
+2026-12-23T12:01:20+08:00 DELIVERY_COMPLETED [####################] 20/20 100% exit_code=0; model_api_calls=0

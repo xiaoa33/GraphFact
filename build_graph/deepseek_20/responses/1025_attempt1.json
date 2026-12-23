@@ -1,0 +1,32 @@
+{
+  "id": "4d0d6bc0-4ba4-4fab-aa7e-6c04d0e76a3e",
+  "object": "chat.completion",
+  "created": 1797995117,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"NOINFO\",\"explanation_zh\":\"检索证据未直接比较脂解水平降低与脂肪组织中p38磷酸化水平升高；nicotine通路显示的是脂解增加伴p38激活，因果方向相反，且无降低脂解的干预实验。\",\"citations\":[{\"finding_id\":\"32408470/f9\",\"doc_id\":32408470,\"sentence_ids\":[3],\"reason_zh\":\"nicotine依赖性MKP1减少激活p38并升高IRS1磷酸化，未涉及脂解降低。\"},{\"finding_id\":\"32408470/f5\",\"doc_id\":4319174,\"sentence_ids\":[5],\"reason_zh\":\"仅显示冷暴露经巨噬细胞诱导白色脂肪脂解，未测p38磷酸化。\"},{\"finding_id\":\"17933691/f5\",\"doc_id\":17933691,\"sentence_ids\":[7],\"reason_zh\":\"仅比较不同来源脂肪细胞脂解水平相近，未涉及p38。\"}],\"limitations_zh\":[\"证据中无脂解降低的干预或遗传操作\",\"无脂肪组织p38磷酸化水平的直接测量对比\",\"现有nicotine通路为脂解升高而非降低\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9455,
+    "completion_tokens": 244,
+    "total_tokens": 9699,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 9327
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

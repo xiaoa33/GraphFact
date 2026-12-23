@@ -1,0 +1,32 @@
+{
+  "id": "05d492a0-1fcb-4c31-9b5b-6fa7b57cf044",
+  "object": "chat.completion",
+  "created": 1797995108,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"CONTRADICT\",\"explanation_zh\":\"证据显示三环类抗抑郁药可减少偏头痛发作次数并降低头痛强度，与“加重偏头痛”相反。\",\"citations\":[{\"finding_id\":\"14606752/f2\",\"doc_id\":14606752,\"sentence_ids\":[6],\"reason_zh\":\"三环类抗抑郁药较安慰剂显著减少偏头痛发作次数。\"},{\"finding_id\":\"14606752/f7\",\"doc_id\":14606752,\"sentence_ids\":[8],\"reason_zh\":\"三环类抗抑郁药较安慰剂更可能使头痛强度降低至少50%。\"}],\"limitations_zh\":[\"仅涉及三环类抗抑郁药作为治疗干预的随机试验汇总，未涵盖其他类别抗抑郁药或偏头痛严重度直接结局。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 16518,
+    "completion_tokens": 173,
+    "total_tokens": 16691,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 16390
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

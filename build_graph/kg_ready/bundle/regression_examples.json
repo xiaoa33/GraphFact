@@ -1,0 +1,66 @@
+[
+  {
+    "doc_id": 4709641,
+    "finding_id": "f1",
+    "statement": "Human iPSC-derived neurons expressing ApoE4 had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β peptides.",
+    "relation": {
+      "category": "ASSOCIATION",
+      "comparison_conclusion": null,
+      "direction": "INCREASE",
+      "modality": "ASSERTED",
+      "polarity": "AFFIRMED",
+      "predicate_text": "is associated with higher levels of",
+      "significance": null
+    },
+    "evidence": {
+      "context_sentence_ids": [],
+      "result_sentence_ids": [
+        1
+      ]
+    }
+  },
+  {
+    "doc_id": 4709641,
+    "finding_id": "f4",
+    "statement": "ApoE4 did not increase Aβ production in mouse neurons.",
+    "relation": {
+      "category": "EFFECT",
+      "comparison_conclusion": null,
+      "direction": "INCREASE",
+      "modality": "ASSERTED",
+      "polarity": "NEGATED",
+      "predicate_text": "increases",
+      "significance": null
+    },
+    "evidence": {
+      "context_sentence_ids": [],
+      "result_sentence_ids": [
+        2
+      ]
+    }
+  },
+  {
+    "doc_id": 13734012,
+    "finding_id": "f1",
+    "statement": "Of 32,441 archived appendix samples, 16 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million).",
+    "relation": {
+      "category": "MEASUREMENT",
+      "comparison_conclusion": null,
+      "direction": "NOT_APPLICABLE",
+      "modality": "ASSERTED",
+      "polarity": "AFFIRMED",
+      "predicate_text": "showed positivity for",
+      "significance": null
+    },
+    "evidence": {
+      "context_sentence_ids": [
+        1,
+        2,
+        3
+      ],
+      "result_sentence_ids": [
+        4
+      ]
+    }
+  }
+]

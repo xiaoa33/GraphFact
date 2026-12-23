@@ -1,0 +1,32 @@
+{
+  "id": "a96d1d1b-f047-41af-87c3-f5ee44e2cd76",
+  "object": "chat.completion",
+  "created": 1797996608,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"SUPPORT\",\"explanation_zh\":\"该证据直接表明，在人iPSC来源神经元中通过基因编辑将ApoE4转换为ApoE3，可逆转tau磷酸化升高、Aβ生成增加及GABA能神经元退化等ApoE4相关表型。\",\"citations\":[{\"finding_id\":\"4709641/f5\",\"doc_id\":4709641,\"sentence_ids\":[1,3],\"reason_zh\":\"基因编辑将ApoE4转为ApoE3可挽救tau磷酸化、Aβ生成及GABA能神经元退化表型。\"}],\"limitations_zh\":[\"证据来自体外iPSC来源神经元研究，未涉及人体内治疗应用或长期安全性。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 22632,
+    "completion_tokens": 156,
+    "total_tokens": 22788,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 22504
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

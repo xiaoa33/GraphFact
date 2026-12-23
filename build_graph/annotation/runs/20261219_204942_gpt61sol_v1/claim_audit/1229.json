@@ -1,0 +1,70 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1229,
+  "model_review": {
+    "claim_id": 1229,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句4的关键证据：CLASPs是黏着斑相关细胞外基质降解所必需的，抑制基质金属蛋白酶会减慢黏着斑解体，其效应与耗减CLASP或PHLDB2（LL5β）类似。周围语境中的微管依赖性囊泡递送、停靠和局部融合，以及局部分泌促进黏着斑周转的作者假说也得到保留，且假说性质未被改写为确定结论。原文摘要未直接证明被递送的囊泡货物就是MMP，也未量化其对解体的贡献比例；这属于所提供证据的边界，而不是标注遗漏。",
+    "finding_refs": [
+      {
+        "doc_id": 1676568,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 1676568,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 1676568,
+        "finding_id": "f8"
+      },
+      {
+        "doc_id": 1676568,
+        "finding_id": "f9"
+      },
+      {
+        "doc_id": 1676568,
+        "finding_id": "f10"
+      },
+      {
+        "doc_id": 1676568,
+        "finding_id": "f11"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "在集体迁移的人角质形成细胞中，CLASPs是黏着斑相关细胞外基质降解所必需的。",
+      "抑制基质金属蛋白酶会减慢黏着斑解体，与耗减CLASP或PHLDB2（LL5β）的效应类似。",
+      "CLASP介导的黏着斑处微管锚定建立了定向运输途径，使胞吐囊泡在黏着斑附近递送、停靠和局部融合。",
+      "作者提出CLASPs耦联微管组织、囊泡运输和细胞与基质的相互作用，通过局部分泌切断细胞—基质连接，从而促进黏着斑周转。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 1676568,
+      "gold_groups": [
+        [
+          4
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f4",
+        "f5",
+        "f6",
+        "f7"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 7005,
+    "completion_tokens": 530,
+    "total_tokens": 7535
+  },
+  "api_seconds": 6.703,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

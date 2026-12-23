@@ -1,0 +1,12 @@
+{
+  "summary": {
+    "paper_hit_at_1": 12,
+    "paper_hit_at_5": 14,
+    "paper_hit_at_10": 16,
+    "finding_evidence_hit": 15,
+    "finding_evidence_complete": 13,
+    "finding_gold_sentences_hit": 26,
+    "gold_sentence_count": 31
+  },
+  "note": "Large repeated per-question retrieval data removed; source and checks retained."
+}

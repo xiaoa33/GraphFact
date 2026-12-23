@@ -1,0 +1,47 @@
+{
+  "status": "PASSED",
+  "scope": "Independent staged Git checkout with materialized LFS files",
+  "staged_files": 601,
+  "required_files_checked": [
+    "retrieve_evidence.py",
+    "build_graph/kg_ready/bundle/graph.sqlite",
+    "build_graph/kg_ready/bundle/manifest.json",
+    "build_graph/retrieval_v2/search.sqlite",
+    "build_graph/retrieval_v2/transition_edges.json",
+    "build_graph/retrieval_v3/sentence_index.sqlite",
+    "build_graph/entity/final/entities.jsonl",
+    "build_graph/entity/final/entity_mapping.csv",
+    "build_graph/annotation/runs/20261219_204942_gpt61sol_v1/annotations.jsonl",
+    "raw_data/data/corpus.jsonl",
+    "raw_data/data/claims_train.jsonl",
+    "raw_data/data/claims_dev.jsonl",
+    "raw_data/data/claims_test.jsonl",
+    "build_graph/kg_ready/export_neo4j_csv.py",
+    "build_graph/kg_ready/import_neo4j.py",
+    "文档/交接说明.md",
+    "文档/数据与知识图谱构建_工作报告.md"
+  ],
+  "snapshot_checks": {
+    "status": "PASSED",
+    "annotations": 5183,
+    "example_evidence": "4709641:3",
+    "citation_status": "PASSED",
+    "full_measurements_available": true,
+    "backend": "sqlite",
+    "model_api_calls": 0
+  },
+  "no_secrets_tracked": true,
+  "model_api_calls": 0,
+  "csv_roundtrip": {
+    "nodes": 386883,
+    "relationships": 922891,
+    "both_csv_byte_identical_to_local_originals": true
+  },
+  "local_only": [
+    "raw request/response ZIP",
+    "per-paper annotation/state duplicates",
+    "Neo4j import CSV (restore from SQLite)",
+    "runtime and credentials",
+    "derived adjacency cache (automatically rebuilt)"
+  ]
+}

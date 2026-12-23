@@ -1,0 +1,5697 @@
+{
+  "id": 589,
+  "claim": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+    "ranked_papers": [
+      {
+        "doc_id": 10984005,
+        "score": 1.4,
+        "lexical_score": 78.66512607775753,
+        "entity_match_score": 45.215200195777676,
+        "title": "ADHD medications and risk of serious cardiovascular events in young and middle-aged adults.",
+        "rank": 1
+      },
+      {
+        "doc_id": 25451374,
+        "score": 0.47379312236325677,
+        "lexical_score": 29.309533683398378,
+        "entity_match_score": 11.440237787951789,
+        "title": "Cardiovascular risk and events in 17 low-, middle-, and high-income countries.",
+        "rank": 2
+      },
+      {
+        "doc_id": 1831916,
+        "score": 0.41044765166128566,
+        "lexical_score": 23.822064168462916,
+        "entity_match_score": 12.165022053454916,
+        "title": "Association Between ADHD and Obesity: A Systematic Review and Meta-Analysis.",
+        "rank": 3
+      },
+      {
+        "doc_id": 5114940,
+        "score": 0.3996633894499555,
+        "lexical_score": 23.478108897663038,
+        "entity_match_score": 11.440237787951789,
+        "title": "Pharmacological interventions for smoking cessation: an overview and network meta-analysis.",
+        "rank": 4
+      },
+      {
+        "doc_id": 1068106,
+        "score": 0.38311576801709724,
+        "lexical_score": 25.787845680662812,
+        "entity_match_score": 6.250747145038065,
+        "title": "Is emotional dysregulation part of the psychopathology of ADHD in adults?",
+        "rank": 5
+      },
+      {
+        "doc_id": 752423,
+        "score": 0.3668463869778031,
+        "lexical_score": 28.85801728277871,
+        "entity_match_score": 0.0,
+        "title": "Aging, habitual exercise, and dynamic arterial compliance.",
+        "rank": 6
+      },
+      {
+        "doc_id": 30981192,
+        "score": 0.3525436336260527,
+        "lexical_score": 19.771427365022575,
+        "entity_match_score": 11.440237787951789,
+        "title": "How to control residual cardiovascular risk despite statin treatment: focusing on HDL-cholesterol.",
+        "rank": 7
+      },
+      {
+        "doc_id": 54490092,
+        "score": 0.3278800129240753,
+        "lexical_score": 17.831260532967534,
+        "entity_match_score": 11.440237787951789,
+        "title": "Impact of blood pressure variability on cardiovascular events in elderly patients with hypertension.",
+        "rank": 8
+      },
+      {
+        "doc_id": 35495268,
+        "score": 0.3239792643802476,
+        "lexical_score": 17.524407656969696,
+        "entity_match_score": 11.440237787951789,
+        "title": "Cardiovascular effects of intensive lifestyle intervention in type 2 diabetes.",
+        "rank": 9
+      },
+      {
+        "doc_id": 42404093,
+        "score": 0.31911911896565787,
+        "lexical_score": 19.633505158038297,
+        "entity_match_score": 7.860185057472165,
+        "title": "Incidence of adverse drug events and potential adverse drug events. Implications for prevention. ADE Prevention Study Group.",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "752423:0": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:0",
+        "doc_id": 752423,
+        "sentence_id": 0,
+        "text": "BACKGROUND A reduction in compliance of the large-sized cardiothoracic (central) arteries is an independent risk factor for the development of cardiovascular disease with advancing age.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:1",
+          "752423:2"
+        ],
+        "score": 0.30566422456700026,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "752423:1": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:1",
+        "doc_id": 752423,
+        "sentence_id": 1,
+        "text": "METHODS AND RESULTS We determined the role of habitual exercise on the age-related decrease in central arterial compliance by using both cross-sectional and interventional approaches.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f2": [
+            "context_sentence_ids"
+          ],
+          "752423/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:0",
+          "752423:2",
+          "752423:3"
+        ],
+        "score": 0.11448017250288145,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "752423:2": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:2",
+        "doc_id": 752423,
+        "sentence_id": 2,
+        "text": "First, we studied 151 healthy men aged 18 to 77 years: 54 were sedentary, 45 were recreationally active, and 53 were endurance exercise-trained.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f2": [
+            "context_sentence_ids"
+          ],
+          "752423/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:0",
+          "752423:1",
+          "752423:3"
+        ],
+        "score": 0.024999999999999998,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "752423:3": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:3",
+        "doc_id": 752423,
+        "sentence_id": 3,
+        "text": "Central arterial compliance (simultaneous B-mode ultrasound and arterial applanation tonometry on the common carotid artery) was lower (P:<0.05) in middle-aged and older men than in young men in all 3 groups.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f2": [
+            "result_sentence_ids"
+          ],
+          "752423/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:1",
+          "752423:2",
+          "752423:5"
+        ],
+        "score": 0.33984990506652996,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "752423:4": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:4",
+        "doc_id": 752423,
+        "sentence_id": 4,
+        "text": "There were no significant differences between sedentary and recreationally active men at any age.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:2",
+          "752423:3",
+          "752423:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "752423:5": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:5",
+        "doc_id": 752423,
+        "sentence_id": 5,
+        "text": "However, arterial compliance in the endurance-trained middle-aged and older men was 20% to 35% higher than in the 2 less active groups (P:<0.01).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:3",
+          "752423:7"
+        ],
+        "score": 0.27624349838369944,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "752423:6": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:6",
+        "doc_id": 752423,
+        "sentence_id": 6,
+        "text": "As such, age-related differences in central arterial compliance were smaller in the endurance-trained men than in the sedentary and recreationally active men.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:5",
+          "752423:7",
+          "752423:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "752423:7": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:7",
+        "doc_id": 752423,
+        "sentence_id": 7,
+        "text": "Second, we studied 20 middle-aged and older (53+/-2 years) sedentary healthy men before and after a 3-month aerobic exercise intervention (primarily walking).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:5",
+          "752423:8",
+          "752423:9"
+        ],
+        "score": 0.18133006476131297,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "752423:8": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:8",
+        "doc_id": 752423,
+        "sentence_id": 8,
+        "text": "Regular exercise increased central arterial compliance (P:<0.01) to levels similar to those of the middle-aged and older endurance-trained men.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:10",
+          "752423:7",
+          "752423:9"
+        ],
+        "score": 0.33417773143014373,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "752423:9": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:9",
+        "doc_id": 752423,
+        "sentence_id": 9,
+        "text": "These effects were independent of changes in body mass, adiposity, arterial blood pressure, or maximal oxygen consumption.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:10",
+          "752423:11",
+          "752423:7",
+          "752423:8"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "752423:10": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:10",
+        "doc_id": 752423,
+        "sentence_id": 10,
+        "text": "CONCLUSIONS Regular aerobic-endurance exercise attenuates age-related reductions in central arterial compliance and restores levels in previously sedentary healthy middle-aged and older men.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f7": [
+            "context_sentence_ids"
+          ],
+          "752423/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:11",
+          "752423:8",
+          "752423:9"
+        ],
+        "score": 0.38177716758574615,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "752423:11": {
+        "node_id": "scifact_v1_2dad77882e:S:752423:11",
+        "doc_id": 752423,
+        "sentence_id": 11,
+        "text": "This may be one mechanism by which habitual exercise lowers the risk of cardiovascular disease in this population.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "752423/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "752423:10",
+          "752423:9"
+        ],
+        "score": 0.27274419282029055,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1068106:1": {
+        "node_id": "scifact_v1_2dad77882e:S:1068106:1",
+        "doc_id": 1068106,
+        "sentence_id": 1,
+        "text": "The disorder is characterized by symptoms of inattention, hyperactivity, and impulsivity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1068106:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1068106:2": {
+        "node_id": "scifact_v1_2dad77882e:S:1068106:2",
+        "doc_id": 1068106,
+        "sentence_id": 2,
+        "text": "Alongside these symptoms, it is discussed whether symptoms of emotional dysregulation could add additional and better description of the psychopathology of ADHD.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1068106:3",
+          "1068106:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1068106:3": {
+        "node_id": "scifact_v1_2dad77882e:S:1068106:3",
+        "doc_id": 1068106,
+        "sentence_id": 3,
+        "text": "Neither the current ICD-10 and DSM-IV nor the upcoming DSM-5 includes symptoms of emotional dysregulation as a core aspect of ADHD.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1068106/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1068106:4",
+          "1068106:5"
+        ],
+        "score": 0.30907111596636805,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1068106:4": {
+        "node_id": "scifact_v1_2dad77882e:S:1068106:4",
+        "doc_id": 1068106,
+        "sentence_id": 4,
+        "text": "Several authors (e.g., Wender 1995) describe adult ADHD in a more differentiated way and propose concepts of the disorder that consider the subjective experiences of the adult patient by introducing the symptomatology of emotional symptoms.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1068106/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1068106:3",
+          "1068106:5",
+          "1068106:6"
+        ],
+        "score": 0.20296356527412998,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1068106:5": {
+        "node_id": "scifact_v1_2dad77882e:S:1068106:5",
+        "doc_id": 1068106,
+        "sentence_id": 5,
+        "text": "Empirical studies attest this dimension sufficient reliability and validity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1068106/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1068106:3",
+          "1068106:4",
+          "1068106:6",
+          "1068106:7"
+        ],
+        "score": 0.13,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1068106:6": {
+        "node_id": "scifact_v1_2dad77882e:S:1068106:6",
+        "doc_id": 1068106,
+        "sentence_id": 6,
+        "text": "Symptoms of emotional dysregulation are definable and seem to be distinct factors of the psychopathology of adult ADHD.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1068106/f8": [
+            "context_sentence_ids"
+          ],
+          "1068106/f6": [
+            "result_sentence_ids"
+          ],
+          "1068106/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1068106:4",
+          "1068106:5",
+          "1068106:7",
+          "1068106:8"
+        ],
+        "score": 0.327196979728856,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1068106:7": {
+        "node_id": "scifact_v1_2dad77882e:S:1068106:7",
+        "doc_id": 1068106,
+        "sentence_id": 7,
+        "text": "Pharmacological and psychotherapeutic interventions help to alleviate this type of symptoms.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1068106/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1068106:5",
+          "1068106:6",
+          "1068106:8"
+        ],
+        "score": 0.13,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1068106:8": {
+        "node_id": "scifact_v1_2dad77882e:S:1068106:8",
+        "doc_id": 1068106,
+        "sentence_id": 8,
+        "text": "This review attests a decisive role to the emotional symptoms in the ADHD symptomatology, which should be taken in serious consideration by future research.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1068106/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1068106:6",
+          "1068106:7"
+        ],
+        "score": 0.33948382585627523,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1831916:0": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:0",
+        "doc_id": 1831916,
+        "sentence_id": 0,
+        "text": "OBJECTIVE Impulsivity and inattention related to attention deficit hyperactivity disorder (ADHD) may increase food intake and, consequently, weight gain.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:2"
+        ],
+        "score": 0.21845505968740817,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1831916:1": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:1",
+        "doc_id": 1831916,
+        "sentence_id": 1,
+        "text": "However, findings on the association between obesity/overweight and ADHD are mixed.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:0",
+          "1831916:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1831916:2": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:2",
+        "doc_id": 1831916,
+        "sentence_id": 2,
+        "text": "The authors conducted a meta-analysis to estimate this association.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1831916/f13": [
+            "context_sentence_ids"
+          ],
+          "1831916/f3": [
+            "context_sentence_ids"
+          ],
+          "1831916/f2": [
+            "context_sentence_ids"
+          ],
+          "1831916/f4": [
+            "context_sentence_ids"
+          ],
+          "1831916/f1": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:0"
+        ],
+        "score": 0.049999999999999996,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1831916:3": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:3",
+        "doc_id": 1831916,
+        "sentence_id": 3,
+        "text": "METHOD A broad range of databases was searched through Aug. 31, 2014.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1831916:4": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:4",
+        "doc_id": 1831916,
+        "sentence_id": 4,
+        "text": "Unpublished studies were also obtained.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:2",
+          "1831916:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1831916:5": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:5",
+        "doc_id": 1831916,
+        "sentence_id": 5,
+        "text": "Study quality was rated with the Newcastle-Ottawa Scale.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1831916:6": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:6",
+        "doc_id": 1831916,
+        "sentence_id": 6,
+        "text": "Random-effects models were used.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1831916/f3": [
+            "context_sentence_ids"
+          ],
+          "1831916/f2": [
+            "context_sentence_ids"
+          ],
+          "1831916/f4": [
+            "context_sentence_ids"
+          ],
+          "1831916/f1": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:8"
+        ],
+        "score": 0.049999999999999996,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1831916:7": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:7",
+        "doc_id": 1831916,
+        "sentence_id": 7,
+        "text": "RESULTS Forty-two studies that included a total of 728,136 individuals (48,161 ADHD subjects; 679,975 comparison subjects) were retained.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:6",
+          "1831916:8",
+          "1831916:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1831916:8": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:8",
+        "doc_id": 1831916,
+        "sentence_id": 8,
+        "text": "A significant association between obesity and ADHD was found for both children (odds ratio=1.20, 95% CI=1.05-1.37) and adults (odds ratio=1.55, 95% CI=1.32-1.81).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1831916/f2": [
+            "result_sentence_ids"
+          ],
+          "1831916/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:10",
+          "1831916:6",
+          "1831916:9"
+        ],
+        "score": 0.3011147205065558,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1831916:9": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:9",
+        "doc_id": 1831916,
+        "sentence_id": 9,
+        "text": "The pooled prevalence of obesity was increased by about 70% in adults with ADHD (28.2%, 95% CI=22.8-34.4) compared with those without ADHD (16.4%, 95% CI=13.4-19.9), and by about 40% in children with ADHD (10.3%, 95% CI=7.9-13.3) compared with those without ADHD (7.4%, 95% CI=5.4-10.1).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1831916/f3": [
+            "result_sentence_ids"
+          ],
+          "1831916/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:10",
+          "1831916:8"
+        ],
+        "score": 0.36011327394239523,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1831916:10": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:10",
+        "doc_id": 1831916,
+        "sentence_id": 10,
+        "text": "The significant association between ADHD and obesity remained when limited to studies 1) reporting odds ratios adjusted for possible confounding factors; 2) diagnosing ADHD by direct interview; and 3) using directly measured height and weight.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:8",
+          "1831916:9"
+        ],
+        "score": 0.2144176278712917,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1831916:11": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:11",
+        "doc_id": 1831916,
+        "sentence_id": 11,
+        "text": "Gender, study setting, study country, and study quality did not moderate the association between obesity and ADHD.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:10",
+          "1831916:13",
+          "1831916:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1831916:12": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:12",
+        "doc_id": 1831916,
+        "sentence_id": 12,
+        "text": "ADHD was also significantly associated with overweight.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:10",
+          "1831916:13"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1831916:13": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:13",
+        "doc_id": 1831916,
+        "sentence_id": 13,
+        "text": "Individuals medicated for ADHD were not at higher risk of obesity.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "1831916/f13": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.4528692294101083,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "1831916:14": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:14",
+        "doc_id": 1831916,
+        "sentence_id": 14,
+        "text": "CONCLUSIONS This study provides meta-analytic evidence for a significant association between ADHD and obesity/overweight.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:13"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "1831916:15": {
+        "node_id": "scifact_v1_2dad77882e:S:1831916:15",
+        "doc_id": 1831916,
+        "sentence_id": 15,
+        "text": "Further research should address possible underlying mechanisms and the long-term effects of ADHD treatments on weight in individuals with both ADHD and obesity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "1831916:13"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:4": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:4",
+        "doc_id": 5114940,
+        "sentence_id": 4,
+        "text": "OBJECTIVES How do NRT, bupropion and varenicline compare with placebo and with each other in achieving long-term abstinence (six months or longer)?",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:5": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:5",
+        "doc_id": 5114940,
+        "sentence_id": 5,
+        "text": "How do the remaining treatments compare with placebo in achieving long-term abstinence?",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:6",
+          "5114940:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:6": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:6",
+        "doc_id": 5114940,
+        "sentence_id": 6,
+        "text": "How do the risks of adverse and serious adverse events (SAEs) compare between the treatments, and are there instances where the harms may outweigh the benefits?   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:7",
+          "5114940:8"
+        ],
+        "score": 0.2556899289743554,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:7": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:7",
+        "doc_id": 5114940,
+        "sentence_id": 7,
+        "text": "METHODS The overview is restricted to Cochrane reviews, all of which include randomised trials.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f14": [
+            "context_sentence_ids"
+          ],
+          "5114940/f29": [
+            "context_sentence_ids"
+          ],
+          "5114940/f17": [
+            "context_sentence_ids"
+          ],
+          "5114940/f18": [
+            "context_sentence_ids"
+          ],
+          "5114940/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:6",
+          "5114940:8",
+          "5114940:9"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:8": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:8",
+        "doc_id": 5114940,
+        "sentence_id": 8,
+        "text": "Participants are usually adult smokers, but we exclude reviews of smoking cessation for pregnant women and in particular disease groups or specific settings.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f14": [
+            "context_sentence_ids"
+          ],
+          "5114940/f29": [
+            "context_sentence_ids"
+          ],
+          "5114940/f17": [
+            "context_sentence_ids"
+          ],
+          "5114940/f18": [
+            "context_sentence_ids"
+          ],
+          "5114940/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:10",
+          "5114940:6",
+          "5114940:7",
+          "5114940:9"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:9": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:9",
+        "doc_id": 5114940,
+        "sentence_id": 9,
+        "text": "We cover nicotine replacement therapy (NRT), antidepressants (bupropion and nortriptyline), nicotine receptor partial agonists (varenicline and cytisine), anxiolytics, selective type 1 cannabinoid receptor antagonists (rimonabant), clonidine, lobeline, dianicline, mecamylamine, Nicobrevin, opioid antagonists, nicotine vaccines, and silver acetate.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f29": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:10",
+          "5114940:11",
+          "5114940:7",
+          "5114940:8"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:10": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:10",
+        "doc_id": 5114940,
+        "sentence_id": 10,
+        "text": "Our outcome for benefit is continuous or prolonged abstinence at least six months from the start of treatment.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:11",
+          "5114940:8",
+          "5114940:9"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:11": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:11",
+        "doc_id": 5114940,
+        "sentence_id": 11,
+        "text": "Our outcome for harms is the incidence of serious adverse events associated with each of the treatments.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f18": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:10",
+          "5114940:9"
+        ],
+        "score": 0.23393288364496231,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:12": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:12",
+        "doc_id": 5114940,
+        "sentence_id": 12,
+        "text": "We searched the Cochrane Database of Systematic Reviews (CDSR) in The Cochrane Library, for any reviews with 'smoking' in the title, abstract or keyword fields.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:10",
+          "5114940:11"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:13": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:13",
+        "doc_id": 5114940,
+        "sentence_id": 13,
+        "text": "The last search was conducted in November 2012.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:11",
+          "5114940:15"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:14": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:14",
+        "doc_id": 5114940,
+        "sentence_id": 14,
+        "text": "We assessed methodological quality using a revised version of the AMSTAR scale.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:15"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:15": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:15",
+        "doc_id": 5114940,
+        "sentence_id": 15,
+        "text": "For NRT, bupropion and varenicline we conducted network meta-analyses, comparing each with the others and with placebo for benefit, and varenicline and bupropion for risks of serious adverse events.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.24215201562272431,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:16": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:16",
+        "doc_id": 5114940,
+        "sentence_id": 16,
+        "text": "MAIN RESULTS We identified 12 treatment-specific reviews.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:15"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:17": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:17",
+        "doc_id": 5114940,
+        "sentence_id": 17,
+        "text": "The analyses covered 267 studies, involving 101,804 participants.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:15",
+          "5114940:19"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:18": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:18",
+        "doc_id": 5114940,
+        "sentence_id": 18,
+        "text": "Both NRT and bupropion were superior to placebo (odds ratios (OR) 1.84; 95% credible interval (CredI) 1.71 to 1.99, and 1.82; 95% CredI 1.60 to 2.06 respectively).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:19"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:19": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:19",
+        "doc_id": 5114940,
+        "sentence_id": 19,
+        "text": "Varenicline increased the odds of quitting compared with placebo (OR 2.88; 95% CredI 2.40 to 3.47).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.1375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:20": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:20",
+        "doc_id": 5114940,
+        "sentence_id": 20,
+        "text": "Head-to-head comparisons between bupropion and NRT showed equal efficacy (OR 0.99; 95% CredI 0.86 to 1.13).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:19"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:21": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:21",
+        "doc_id": 5114940,
+        "sentence_id": 21,
+        "text": "Varenicline was superior to single forms of NRT (OR 1.57; 95% CredI 1.29 to 1.91), and to bupropion (OR 1.59; 95% CredI 1.29 to 1.96).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:19"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:23": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:23",
+        "doc_id": 5114940,
+        "sentence_id": 23,
+        "text": "Combination NRT also outperformed single formulations.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:25"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:24": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:24",
+        "doc_id": 5114940,
+        "sentence_id": 24,
+        "text": "The four categories of NRT performed similarly against each other, apart from 'other' NRT, which was marginally more effective than NRT gum (OR 1.21; 95% CredI 1.01 to 1.46).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:25"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:25": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:25",
+        "doc_id": 5114940,
+        "sentence_id": 25,
+        "text": "Cytisine (a nicotine receptor partial agonist) returned positive findings (risk ratio (RR) 3.98; 95% CI 2.01 to 7.87), without significant adverse events or SAEs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f14": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:27"
+        ],
+        "score": 0.2550891946212759,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:26": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:26",
+        "doc_id": 5114940,
+        "sentence_id": 26,
+        "text": "Across the 82 included and excluded bupropion trials, our estimate of six seizures in the bupropion arms versus none in the placebo arms was lower than the expected rate (1:1000), at about 1:1500.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:25",
+          "5114940:27",
+          "5114940:28"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:27": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:27",
+        "doc_id": 5114940,
+        "sentence_id": 27,
+        "text": "SAE meta-analysis of the bupropion studies demonstrated no excess of neuropsychiatric (RR 0.88; 95% CI 0.31 to 2.50) or cardiovascular events (RR 0.77; 95% CI 0.37 to 1.59).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f17": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:25",
+          "5114940:28"
+        ],
+        "score": 0.26436122494668357,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:28": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:28",
+        "doc_id": 5114940,
+        "sentence_id": 28,
+        "text": "SAE meta-analysis of 14 varenicline trials found no difference between the varenicline and placebo arms (RR 1.06; 95% CI 0.72 to 1.55), and subgroup analyses detected no significant excess of neuropsychiatric events (RR 0.53; 95% CI 0.17 to 1.67), or of cardiac events (RR 1.26; 95% CI 0.62 to 2.56).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f18": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:27"
+        ],
+        "score": 0.1375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:29": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:29",
+        "doc_id": 5114940,
+        "sentence_id": 29,
+        "text": "Nortriptyline increased the chances of quitting (RR 2.03; 95% CI 1.48 to 2.78).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:27",
+          "5114940:28"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:30": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:30",
+        "doc_id": 5114940,
+        "sentence_id": 30,
+        "text": "Neither nortriptyline nor bupropion were shown to enhance the effect of NRT compared with NRT alone.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:28"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:37": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:37",
+        "doc_id": 5114940,
+        "sentence_id": 37,
+        "text": "Combination NRT and varenicline are equally effective as quitting aids.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:39"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:38": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:38",
+        "doc_id": 5114940,
+        "sentence_id": 38,
+        "text": "Nortriptyline also improves the chances of quitting.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:39"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5114940:39": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:39",
+        "doc_id": 5114940,
+        "sentence_id": 39,
+        "text": "On current evidence, none of the treatments appear to have an incidence of adverse events that would mitigate their use.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5114940/f29": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.33320091846007416,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5114940:40": {
+        "node_id": "scifact_v1_2dad77882e:S:5114940:40",
+        "doc_id": 5114940,
+        "sentence_id": 40,
+        "text": "Further research is warranted into the safety of varenicline and into cytisine's potential as an effective and affordable treatment, but not into the efficacy and safety of NRT.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5114940:39"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10984005:0": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:0",
+        "doc_id": 10984005,
+        "sentence_id": 0,
+        "text": "CONTEXT More than 1.5 million US adults use stimulants and other medications labeled for treatment of attention-deficit/hyperactivity disorder (ADHD).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10984005:1": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:1",
+        "doc_id": 10984005,
+        "sentence_id": 1,
+        "text": "These agents can increase heart rate and blood pressure, raising concerns about their cardiovascular safety.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:2",
+          "10984005:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10984005:2": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:2",
+        "doc_id": 10984005,
+        "sentence_id": 2,
+        "text": "OBJECTIVE To examine whether current use of medications prescribed primarily to treat ADHD is associated with increased risk of serious cardiovascular events in young and middle-aged adults.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:3",
+          "10984005:4"
+        ],
+        "score": 1.0589084189117528,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10984005:3": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:3",
+        "doc_id": 10984005,
+        "sentence_id": 3,
+        "text": "DESIGN, SETTING, AND PARTICIPANTS Retrospective, population-based cohort study using electronic health care records from 4 study sites (OptumInsight Epidemiology, Tennessee Medicaid, Kaiser Permanente California, and the HMO Research Network), starting in 1986 at 1 site and ending in 2005 at all sites, with additional covariate assessment using 2007 survey data.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10984005/f5": [
+            "context_sentence_ids"
+          ],
+          "10984005/f7": [
+            "context_sentence_ids"
+          ],
+          "10984005/f8": [
+            "context_sentence_ids"
+          ],
+          "10984005/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:2",
+          "10984005:4"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10984005:4": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:4",
+        "doc_id": 10984005,
+        "sentence_id": 4,
+        "text": "Participants were adults aged 25 through 64 years with dispensed prescriptions for methylphenidate, amphetamine, or atomoxetine at baseline.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10984005/f5": [
+            "context_sentence_ids"
+          ],
+          "10984005/f7": [
+            "context_sentence_ids"
+          ],
+          "10984005/f8": [
+            "context_sentence_ids"
+          ],
+          "10984005/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:2",
+          "10984005:3",
+          "10984005:6"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10984005:5": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:5",
+        "doc_id": 10984005,
+        "sentence_id": 5,
+        "text": "Each medication user (n = 150,359) was matched to 2 nonusers on study site, birth year, sex, and calendar year (443,198 total users and nonusers).   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:3",
+          "10984005:4",
+          "10984005:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10984005:6": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:6",
+        "doc_id": 10984005,
+        "sentence_id": 6,
+        "text": "MAIN OUTCOME MEASURES Serious cardiovascular events, including myocardial infarction (MI), sudden cardiac death (SCD), or stroke, with comparison between current or new users and remote users to account for potential healthy-user bias.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10984005/f5": [
+            "context_sentence_ids"
+          ],
+          "10984005/f7": [
+            "context_sentence_ids"
+          ],
+          "10984005/f8": [
+            "context_sentence_ids"
+          ],
+          "10984005/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:4"
+        ],
+        "score": 0.5453025513818363,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10984005:7": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:7",
+        "doc_id": 10984005,
+        "sentence_id": 7,
+        "text": "RESULTS During 806,182 person-years of follow-up (median, 1.3 years per person), 1357 cases of MI, 296 cases of SCD, and 575 cases of stroke occurred.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:6",
+          "10984005:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10984005:8": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:8",
+        "doc_id": 10984005,
+        "sentence_id": 8,
+        "text": "There were 107,322 person-years of current use (median, 0.33 years), with a crude incidence per 1000 person-years of 1.34 (95% CI, 1.14-1.57) for MI, 0.30 (95% CI, 0.20-0.42) for SCD, and 0.56 (95% CI, 0.43-0.72) for stroke.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:10",
+          "10984005:6",
+          "10984005:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10984005:9": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:9",
+        "doc_id": 10984005,
+        "sentence_id": 9,
+        "text": "The multivariable-adjusted rate ratio (RR) of serious cardiovascular events for current use vs nonuse of ADHD medications was 0.83 (95% CI, 0.72-0.96).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10984005/f11": [
+            "context_sentence_ids"
+          ],
+          "10984005/f5": [
+            "result_sentence_ids"
+          ],
+          "10984005/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:10",
+          "10984005:11"
+        ],
+        "score": 0.7702810983874059,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10984005:10": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:10",
+        "doc_id": 10984005,
+        "sentence_id": 10,
+        "text": "Among new users of ADHD medications, the adjusted RR was 0.77 (95% CI, 0.63-0.94).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10984005/f11": [
+            "context_sentence_ids"
+          ],
+          "10984005/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:11",
+          "10984005:12",
+          "10984005:9"
+        ],
+        "score": 0.45369259279647844,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10984005:11": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:11",
+        "doc_id": 10984005,
+        "sentence_id": 11,
+        "text": "The adjusted RR for current use vs remote use was 1.03 (95% CI, 0.86-1.24); for new use vs remote use, the adjusted RR was 1.02 (95% CI, 0.82-1.28); the upper limit of 1.28 corresponds to an additional 0.19 events per 1000 person-years at ages 25-44 years and 0.77 events per 1000 person-years at ages 45-64 years.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10984005/f7": [
+            "result_sentence_ids"
+          ],
+          "10984005/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:10",
+          "10984005:12",
+          "10984005:13",
+          "10984005:9"
+        ],
+        "score": 0.5676579767375349,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10984005:12": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:12",
+        "doc_id": 10984005,
+        "sentence_id": 12,
+        "text": "CONCLUSIONS Among young and middle-aged adults, current or new use of ADHD medications, compared with nonuse or remote use, was not associated with an increased risk of serious cardiovascular events.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10984005/f11": [
+            "context_sentence_ids"
+          ],
+          "10984005/f5": [
+            "result_sentence_ids"
+          ],
+          "10984005/f7": [
+            "result_sentence_ids"
+          ],
+          "10984005/f8": [
+            "result_sentence_ids"
+          ],
+          "10984005/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:10",
+          "10984005:11",
+          "10984005:13"
+        ],
+        "score": 1.33,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "10984005:13": {
+        "node_id": "scifact_v1_2dad77882e:S:10984005:13",
+        "doc_id": 10984005,
+        "sentence_id": 13,
+        "text": "Apparent protective associations likely represent healthy-user bias.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10984005/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10984005:11",
+          "10984005:12"
+        ],
+        "score": 0.25,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25451374:0": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:0",
+        "doc_id": 25451374,
+        "sentence_id": 0,
+        "text": "BACKGROUND More than 80% of deaths from cardiovascular disease are estimated to occur in low-income and middle-income countries, but the reasons are unknown.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:1",
+          "25451374:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25451374:1": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:1",
+        "doc_id": 25451374,
+        "sentence_id": 1,
+        "text": "METHODS We enrolled 156,424 persons from 628 urban and rural communities in 17 countries (3 high-income, 10 middle-income, and 4 low-income countries) and assessed their cardiovascular risk using the INTERHEART Risk Score, a validated score for quantifying risk-factor burden without the use of laboratory testing (with higher scores indicating greater risk-factor burden).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25451374/f3": [
+            "context_sentence_ids"
+          ],
+          "25451374/f8": [
+            "context_sentence_ids"
+          ],
+          "25451374/f9": [
+            "context_sentence_ids"
+          ],
+          "25451374/f6": [
+            "context_sentence_ids"
+          ],
+          "25451374/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:2"
+        ],
+        "score": 0.30254570234800954,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25451374:2": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:2",
+        "doc_id": 25451374,
+        "sentence_id": 2,
+        "text": "Participants were followed for incident cardiovascular disease and death for a mean of 4.1 years.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25451374/f3": [
+            "context_sentence_ids"
+          ],
+          "25451374/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:1"
+        ],
+        "score": 0.075,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25451374:3": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:3",
+        "doc_id": 25451374,
+        "sentence_id": 3,
+        "text": "RESULTS The mean",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:1",
+          "25451374:2",
+          "25451374:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25451374:4": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:4",
+        "doc_id": 25451374,
+        "sentence_id": 4,
+        "text": "INTERHEART Risk Score was highest in high-income countries, intermediate in middle-income countries, and lowest in low-income countries (P<0.001).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:2",
+          "25451374:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25451374:5": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:5",
+        "doc_id": 25451374,
+        "sentence_id": 5,
+        "text": "However, the rates of major cardiovascular events (death from cardiovascular causes, myocardial infarction, stroke, or heart failure) were lower in high-income countries than in middle- and low-income countries (3.99 events per 1000 person-years vs. 5.38 and 6.43 events per 1000 person-years, respectively; P<0.001).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25451374/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:7"
+        ],
+        "score": 0.41759434534551165,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25451374:6": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:6",
+        "doc_id": 25451374,
+        "sentence_id": 6,
+        "text": "Case fatality rates were also lowest in high-income countries (6.5%, 15.9%, and 17.3% in high-, middle-, and low-income countries, respectively; P=0.01).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:5",
+          "25451374:7",
+          "25451374:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25451374:7": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:7",
+        "doc_id": 25451374,
+        "sentence_id": 7,
+        "text": "Urban communities had a higher risk-factor burden than rural communities but lower rates of cardiovascular events (4.83 vs. 6.25 events per 1000 person-years, P<0.001) and case fatality rates (13.52% vs. 17.25%, P<0.001).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25451374/f6": [
+            "result_sentence_ids"
+          ],
+          "25451374/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:5",
+          "25451374:8",
+          "25451374:9"
+        ],
+        "score": 0.35686284171092897,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25451374:8": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:8",
+        "doc_id": 25451374,
+        "sentence_id": 8,
+        "text": "The use of preventive medications and revascularization procedures was significantly more common in high-income countries than in middle- or low-income countries (P<0.001).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25451374/f8": [
+            "result_sentence_ids"
+          ],
+          "25451374/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:7",
+          "25451374:9"
+        ],
+        "score": 0.3876157096629924,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25451374:9": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:9",
+        "doc_id": 25451374,
+        "sentence_id": 9,
+        "text": "CONCLUSIONS Although the risk-factor burden was lowest in low-income countries, the rates of major cardiovascular disease and death were substantially higher in low-income countries than in high-income countries.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25451374/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:7",
+          "25451374:8"
+        ],
+        "score": 0.3716250918259269,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "25451374:10": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:10",
+        "doc_id": 25451374,
+        "sentence_id": 10,
+        "text": "The high burden of risk factors in high-income countries may have been mitigated by better control of risk factors and more frequent use of proven pharmacologic therapies and revascularization.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:8",
+          "25451374:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25451374:11": {
+        "node_id": "scifact_v1_2dad77882e:S:25451374:11",
+        "doc_id": 25451374,
+        "sentence_id": 11,
+        "text": "(Funded by the Population Health Research Institute and others.).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25451374:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30981192:0": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:0",
+        "doc_id": 30981192,
+        "sentence_id": 0,
+        "text": "Lowering low-density lipoprotein-cholesterol (LDL-C) is the primary target in the management of dyslipidemia in patients at high risk of cardiovascular disease.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30981192/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30981192:1",
+          "30981192:2"
+        ],
+        "score": 0.2540111726660444,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30981192:1": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:1",
+        "doc_id": 30981192,
+        "sentence_id": 1,
+        "text": "However, patients who have achieved LDL-C levels below the currently recommended targets may still experience cardiovascular events.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30981192/f2": [
+            "result_sentence_ids"
+          ],
+          "30981192/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30981192:0",
+          "30981192:2",
+          "30981192:3"
+        ],
+        "score": 0.3692018916008537,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30981192:2": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:2",
+        "doc_id": 30981192,
+        "sentence_id": 2,
+        "text": "This may result, in part, from elevated triglyceride (TG) levels and low levels of high-density lipoprotein-cholesterol (HDL-C).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30981192/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30981192:0",
+          "30981192:1",
+          "30981192:3"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30981192:3": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:3",
+        "doc_id": 30981192,
+        "sentence_id": 3,
+        "text": "Low HDL-C and high TG levels are common and are recognized as independent risk factors for cardiovascular morbidity and mortality.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30981192/f5": [
+            "result_sentence_ids"
+          ],
+          "30981192/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30981192:1",
+          "30981192:2"
+        ],
+        "score": 0.2611819579550736,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30981192:4": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:4",
+        "doc_id": 30981192,
+        "sentence_id": 4,
+        "text": "Furthermore, atherogenic dyslipidemia, characterized by low levels of HDL-C, high TG, and small, dense LDL particles, is a typical phenotype of dyslipidemia in subjects with insulin resistance and metabolic syndrome.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30981192:2",
+          "30981192:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30981192:5": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:5",
+        "doc_id": 30981192,
+        "sentence_id": 5,
+        "text": "Therefore, to reduce further the risk of coronary heart disease (CHD), raising HDL-C and lowering TG may be the secondary therapeutic target for patients who achieve LDL-C levels below the currently recommended targets but are still at risk of CHD.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30981192:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30981192:6": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:6",
+        "doc_id": 30981192,
+        "sentence_id": 6,
+        "text": "However, whether increasing HDL-C levels alone reduces CHD has not yet been confirmed in large randomized clinical trials, and whether functional HDL is more important than HDL-C in reducing CHD remains controversial.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30981192:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30981192:7": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:7",
+        "doc_id": 30981192,
+        "sentence_id": 7,
+        "text": "Large CHD endpoint trials that include many patients with diabetes are underway to compare combination treatments with statin and niacin, fibrates, or cholesteryl ester transfer protein inhibitors with statin alone treatments.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30981192:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30981192:8": {
+        "node_id": "scifact_v1_2dad77882e:S:30981192:8",
+        "doc_id": 30981192,
+        "sentence_id": 8,
+        "text": "In this review, we discuss the rationale and importance of increasing HDL-C levels with and without lowering TG levels in the treatment and prevention of cardiovascular events.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.20611810953376142,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "35495268:0": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:0",
+        "doc_id": 35495268,
+        "sentence_id": 0,
+        "text": "BACKGROUND Weight loss is recommended for overweight or obese patients with type 2 diabetes on the basis of short-term studies, but long-term effects on cardiovascular disease remain unknown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:1",
+          "35495268:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "35495268:1": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:1",
+        "doc_id": 35495268,
+        "sentence_id": 1,
+        "text": "We examined whether an intensive lifestyle intervention for weight loss would decrease cardiovascular morbidity and mortality among such patients.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:2",
+          "35495268:3"
+        ],
+        "score": 0.103977474030903,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "35495268:2": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:2",
+        "doc_id": 35495268,
+        "sentence_id": 2,
+        "text": "METHODS In 16 study centers in the United States, we randomly assigned 5145 overweight or obese patients with type 2 diabetes to participate in an intensive lifestyle intervention that promoted weight loss through decreased caloric intake and increased physical activity (intervention group) or to receive diabetes support and education (control group).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "35495268/f6": [
+            "context_sentence_ids"
+          ],
+          "35495268/f4": [
+            "context_sentence_ids"
+          ],
+          "35495268/f5": [
+            "context_sentence_ids"
+          ],
+          "35495268/f3": [
+            "context_sentence_ids"
+          ],
+          "35495268/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:1",
+          "35495268:3",
+          "35495268:4"
+        ],
+        "score": 0.04854275752699533,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "35495268:3": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:3",
+        "doc_id": 35495268,
+        "sentence_id": 3,
+        "text": "The primary outcome was a composite of death from cardiovascular causes, nonfatal myocardial infarction, nonfatal stroke, or hospitalization for angina during a maximum follow-up of 13.5 years.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "35495268/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:1",
+          "35495268:2",
+          "35495268:4",
+          "35495268:5"
+        ],
+        "score": 0.09022076835542064,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "35495268:4": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:4",
+        "doc_id": 35495268,
+        "sentence_id": 4,
+        "text": "RESULTS The trial was stopped early on the basis of a futility analysis when the median follow-up was 9.6 years.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "35495268/f6": [
+            "context_sentence_ids"
+          ],
+          "35495268/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:2",
+          "35495268:3",
+          "35495268:5",
+          "35495268:6"
+        ],
+        "score": 0.04666666666666666,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "35495268:5": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:5",
+        "doc_id": 35495268,
+        "sentence_id": 5,
+        "text": "Weight loss was greater in the intervention group than in the control group throughout the study (8.6% vs. 0.7% at 1 year; 6.0% vs. 3.5% at study end).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "35495268/f4": [
+            "context_sentence_ids"
+          ],
+          "35495268/f3": [
+            "context_sentence_ids"
+          ],
+          "35495268/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:3",
+          "35495268:4",
+          "35495268:6",
+          "35495268:7"
+        ],
+        "score": 0.016666666666666666,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "35495268:6": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:6",
+        "doc_id": 35495268,
+        "sentence_id": 6,
+        "text": "The intensive lifestyle intervention also produced greater reductions in glycated hemoglobin and greater initial improvements in fitness and all cardiovascular risk factors, except for low-density-lipoprotein cholesterol levels.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "35495268/f4": [
+            "result_sentence_ids"
+          ],
+          "35495268/f3": [
+            "result_sentence_ids"
+          ],
+          "35495268/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:4",
+          "35495268:5",
+          "35495268:7",
+          "35495268:8"
+        ],
+        "score": 0.2388043992906531,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "35495268:7": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:7",
+        "doc_id": 35495268,
+        "sentence_id": 7,
+        "text": "The primary outcome occurred in 403 patients in the intervention group and in 418 in the control group (1.83 and 1.92 events per 100 person-years, respectively; hazard ratio in the intervention group, 0.95; 95% confidence interval, 0.83 to 1.09; P=0.51).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "35495268/f6": [
+            "context_sentence_ids"
+          ],
+          "35495268/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:5",
+          "35495268:6",
+          "35495268:8"
+        ],
+        "score": 0.1669220783307097,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "35495268:8": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:8",
+        "doc_id": 35495268,
+        "sentence_id": 8,
+        "text": "CONCLUSIONS An intensive lifestyle intervention focusing on weight loss did not reduce the rate of cardiovascular events in overweight or obese adults with type 2 diabetes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "35495268/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:6",
+          "35495268:7"
+        ],
+        "score": 0.4096183432466531,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "35495268:9": {
+        "node_id": "scifact_v1_2dad77882e:S:35495268:9",
+        "doc_id": 35495268,
+        "sentence_id": 9,
+        "text": "(Funded by the National Institutes of Health and others; Look AHEAD ClinicalTrials.gov number, NCT00017953.).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "35495268:7",
+          "35495268:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:0": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:0",
+        "doc_id": 42404093,
+        "sentence_id": 0,
+        "text": "OBJECTIVES To assess incidence and preventability of adverse drug events (ADEs) and potential ADEs.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:1": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:1",
+        "doc_id": 42404093,
+        "sentence_id": 1,
+        "text": "To analyze preventable events to develop prevention strategies.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:2",
+          "42404093:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:2": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:2",
+        "doc_id": 42404093,
+        "sentence_id": 2,
+        "text": "DESIGN Prospective cohort study.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "42404093/f5": [
+            "context_sentence_ids"
+          ],
+          "42404093/f9": [
+            "context_sentence_ids"
+          ],
+          "42404093/f3": [
+            "context_sentence_ids"
+          ],
+          "42404093/f4": [
+            "context_sentence_ids"
+          ],
+          "42404093/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:3"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "42404093:3": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:3",
+        "doc_id": 42404093,
+        "sentence_id": 3,
+        "text": "PARTICIPANTS All 4031 adult admissions to a stratified random sample of 11 medical and surgical units in two tertiary care hospitals over a 6-month period.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "42404093/f5": [
+            "context_sentence_ids"
+          ],
+          "42404093/f9": [
+            "context_sentence_ids"
+          ],
+          "42404093/f3": [
+            "context_sentence_ids"
+          ],
+          "42404093/f4": [
+            "context_sentence_ids"
+          ],
+          "42404093/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:2"
+        ],
+        "score": 0.15505321086985913,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "42404093:4": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:4",
+        "doc_id": 42404093,
+        "sentence_id": 4,
+        "text": "Units included two medical and three surgical intensive care units and four medical and two surgical general care units.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:2",
+          "42404093:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:5": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:5",
+        "doc_id": 42404093,
+        "sentence_id": 5,
+        "text": "MAIN OUTCOME MEASURES Adverse drug events and potential ADEs.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:3",
+          "42404093:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:6": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:6",
+        "doc_id": 42404093,
+        "sentence_id": 6,
+        "text": "METHODS Incidents were detected by stimulated self-report by nurses and pharmacists and by daily review of all charts by nurse investigators.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:7",
+          "42404093:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:7": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:7",
+        "doc_id": 42404093,
+        "sentence_id": 7,
+        "text": "Incidents were subsequently classified by two independent reviewers as to whether they represented ADEs or potential ADEs and as to severity and preventability.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "42404093/f5": [
+            "context_sentence_ids"
+          ],
+          "42404093/f9": [
+            "context_sentence_ids"
+          ],
+          "42404093/f3": [
+            "context_sentence_ids"
+          ],
+          "42404093/f4": [
+            "context_sentence_ids"
+          ],
+          "42404093/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:8"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "42404093:8": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:8",
+        "doc_id": 42404093,
+        "sentence_id": 8,
+        "text": "RESULTS Over 6 months, 247 ADEs and 194 potential ADEs were identified.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "42404093/f5": [
+            "context_sentence_ids"
+          ],
+          "42404093/f9": [
+            "context_sentence_ids"
+          ],
+          "42404093/f3": [
+            "context_sentence_ids"
+          ],
+          "42404093/f4": [
+            "context_sentence_ids"
+          ],
+          "42404093/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:10",
+          "42404093:7"
+        ],
+        "score": 0.045,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "42404093:9": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:9",
+        "doc_id": 42404093,
+        "sentence_id": 9,
+        "text": "Extrapolated event rates were 6.5 ADEs and 5.5 potential ADEs per 100 nonobstetrical admissions, for mean numbers per hospital per year of approximately 1900 ADEs and 1600 potential ADEs.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:10",
+          "42404093:7",
+          "42404093:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:10": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:10",
+        "doc_id": 42404093,
+        "sentence_id": 10,
+        "text": "Of all ADEs, 1% were fatal (none preventable), 12% life-threatening, 30% serious, and 57% significant.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "42404093/f5": [
+            "result_sentence_ids"
+          ],
+          "42404093/f3": [
+            "result_sentence_ids"
+          ],
+          "42404093/f4": [
+            "result_sentence_ids"
+          ],
+          "42404093/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:12",
+          "42404093:8"
+        ],
+        "score": 0.2332043916484528,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "42404093:11": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:11",
+        "doc_id": 42404093,
+        "sentence_id": 11,
+        "text": "Twenty-eight percent were judged preventable.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:10",
+          "42404093:12"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:12": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:12",
+        "doc_id": 42404093,
+        "sentence_id": 12,
+        "text": "Of the life-threatening and serious ADEs, 42% were preventable, compared with 18% of significant ADEs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "42404093/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:10"
+        ],
+        "score": 0.2332043916484528,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "42404093:13": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:13",
+        "doc_id": 42404093,
+        "sentence_id": 13,
+        "text": "Errors resulting in preventable ADEs occurred most often at the stages of ordering (56%) and administration (34%); transcription (6%) and dispensing errors (4%) were less common.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:12",
+          "42404093:15"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:14": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:14",
+        "doc_id": 42404093,
+        "sentence_id": 14,
+        "text": "Errors were much more likely to be intercepted if the error occurred earlier in the process: 48% at the ordering stage vs 0% at the administration stage.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:12",
+          "42404093:15"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:15": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:15",
+        "doc_id": 42404093,
+        "sentence_id": 15,
+        "text": "CONCLUSION Adverse drug events were common and often preventable; serious ADEs were more likely to be preventable.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.29143288364496234,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "42404093:16": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:16",
+        "doc_id": 42404093,
+        "sentence_id": 16,
+        "text": "Most resulted from errors at the ordering stage, but many also occurred at the administration stage.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:15"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "42404093:17": {
+        "node_id": "scifact_v1_2dad77882e:S:42404093:17",
+        "doc_id": 42404093,
+        "sentence_id": 17,
+        "text": "Prevention strategies should target both stages of the drug delivery process.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "42404093:15"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "54490092:0": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:0",
+        "doc_id": 54490092,
+        "sentence_id": 0,
+        "text": "Blood pressure variability is one of the characteristic features of hypertension in the elderly.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "54490092:1": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:1",
+        "doc_id": 54490092,
+        "sentence_id": 1,
+        "text": "However, its clinical significance remains to be determined.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:2",
+          "54490092:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "54490092:2": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:2",
+        "doc_id": 54490092,
+        "sentence_id": 2,
+        "text": "We therefore examined the impact of blood pressure variability on the development of cardiovascular events in elderly hypertensive patients.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:3",
+          "54490092:4"
+        ],
+        "score": 0.1835738672609356,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:3": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:3",
+        "doc_id": 54490092,
+        "sentence_id": 3,
+        "text": "A total of 106 consecutive hypertensive patients aged more than 60 years old (mean age, 73.9 +/-",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f5": [
+            "context_sentence_ids"
+          ],
+          "54490092/f2": [
+            "context_sentence_ids"
+          ],
+          "54490092/f4": [
+            "context_sentence_ids"
+          ],
+          "54490092/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:2",
+          "54490092:4",
+          "54490092:5"
+        ],
+        "score": 0.10011686523073372,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:4": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:4",
+        "doc_id": 54490092,
+        "sentence_id": 4,
+        "text": "8.1 years old; male, 54%), all of whom underwent 24-h ambulatory blood pressure monitoring, were followed up (median, 34 months; range, 3-60 months).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f5": [
+            "context_sentence_ids"
+          ],
+          "54490092/f2": [
+            "context_sentence_ids"
+          ],
+          "54490092/f4": [
+            "context_sentence_ids"
+          ],
+          "54490092/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:2",
+          "54490092:3",
+          "54490092:5",
+          "54490092:6"
+        ],
+        "score": 0.01875,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:5": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:5",
+        "doc_id": 54490092,
+        "sentence_id": 5,
+        "text": "During the follow-up period, 39 cardiovascular events were observed, including 14 cases of cerebral infarction and 7 cases of acute myocardial infarction.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:3",
+          "54490092:4",
+          "54490092:6",
+          "54490092:7"
+        ],
+        "score": 0.2721014378669906,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:6": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:6",
+        "doc_id": 54490092,
+        "sentence_id": 6,
+        "text": "The coefficient of variation (CV) of 24-h systolic blood pressure (SBP) values was used as an index of blood pressure variability.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f5": [
+            "context_sentence_ids"
+          ],
+          "54490092/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:4",
+          "54490092:5",
+          "54490092:7",
+          "54490092:8"
+        ],
+        "score": 0.05996984856341915,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:7": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:7",
+        "doc_id": 54490092,
+        "sentence_id": 7,
+        "text": "The patients showed a mean CV value of 10.6%, and were divided into two groups according to this mean value as a cut-off point: a high CV group (n = 46) and a low CV group (n = 60).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f5": [
+            "context_sentence_ids"
+          ],
+          "54490092/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:5",
+          "54490092:6",
+          "54490092:8",
+          "54490092:9"
+        ],
+        "score": 0.01875,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:8": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:8",
+        "doc_id": 54490092,
+        "sentence_id": 8,
+        "text": "Although baseline clinical characteristics were similar in the two groups, Kaplan-Meier plots for event-free survival revealed that the rate of cardiovascular events was significantly higher in high CV group than in low CV group (p < 0.05).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:10",
+          "54490092:6",
+          "54490092:7",
+          "54490092:9"
+        ],
+        "score": 0.26519675784748975,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:9": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:9",
+        "doc_id": 54490092,
+        "sentence_id": 9,
+        "text": "Cox's proportional hazards analysis showed that increased blood pressure variability (a high CV value of 24-h SBP) was an independent predictive variable for cardiovascular events.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f9": [
+            "context_sentence_ids"
+          ],
+          "54490092/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:10",
+          "54490092:11",
+          "54490092:7",
+          "54490092:8"
+        ],
+        "score": 0.30644419238028797,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:10": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:10",
+        "doc_id": 54490092,
+        "sentence_id": 10,
+        "text": "The CV value of daytime SBP and the SD value of both 24-h SBP and daytime SBP also had positive correlations with the onset of cardiovascular events.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f9": [
+            "context_sentence_ids"
+          ],
+          "54490092/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:11",
+          "54490092:8",
+          "54490092:9"
+        ],
+        "score": 0.2598270023201008,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "54490092:11": {
+        "node_id": "scifact_v1_2dad77882e:S:54490092:11",
+        "doc_id": 54490092,
+        "sentence_id": 11,
+        "text": "These results suggest that increased blood pressure variability may be an independent risk factor for cardiovascular events in elderly hypertensive patients.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "54490092/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "54490092:10",
+          "54490092:9"
+        ],
+        "score": 0.38233796986551505,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      }
+    },
+    "context": {
+      "claim": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+      "papers": [
+        {
+          "doc_id": 10984005,
+          "title": "ADHD medications and risk of serious cardiovascular events in young and middle-aged adults.",
+          "rank": 1
+        },
+        {
+          "doc_id": 25451374,
+          "title": "Cardiovascular risk and events in 17 low-, middle-, and high-income countries.",
+          "rank": 2
+        },
+        {
+          "doc_id": 1831916,
+          "title": "Association Between ADHD and Obesity: A Systematic Review and Meta-Analysis.",
+          "rank": 3
+        },
+        {
+          "doc_id": 5114940,
+          "title": "Pharmacological interventions for smoking cessation: an overview and network meta-analysis.",
+          "rank": 4
+        },
+        {
+          "doc_id": 1068106,
+          "title": "Is emotional dysregulation part of the psychopathology of ADHD in adults?",
+          "rank": 5
+        },
+        {
+          "doc_id": 752423,
+          "title": "Aging, habitual exercise, and dynamic arterial compliance.",
+          "rank": 6
+        },
+        {
+          "doc_id": 30981192,
+          "title": "How to control residual cardiovascular risk despite statin treatment: focusing on HDL-cholesterol.",
+          "rank": 7
+        },
+        {
+          "doc_id": 54490092,
+          "title": "Impact of blood pressure variability on cardiovascular events in elderly patients with hypertension.",
+          "rank": 8
+        },
+        {
+          "doc_id": 35495268,
+          "title": "Cardiovascular effects of intensive lifestyle intervention in type 2 diabetes.",
+          "rank": 9
+        },
+        {
+          "doc_id": 42404093,
+          "title": "Incidence of adverse drug events and potential adverse drug events. Implications for prevention. ADE Prevention Study Group.",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "10984005:10": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:10",
+          "doc_id": 10984005,
+          "sentence_id": 10,
+          "text": "Among new users of ADHD medications, the adjusted RR was 0.77 (95% CI, 0.63-0.94).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "10984005/f11": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:11": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:11",
+          "doc_id": 10984005,
+          "sentence_id": 11,
+          "text": "The adjusted RR for current use vs remote use was 1.03 (95% CI, 0.86-1.24); for new use vs remote use, the adjusted RR was 1.02 (95% CI, 0.82-1.28); the upper limit of 1.28 corresponds to an additional 0.19 events per 1000 person-years at ages 25-44 years and 0.77 events per 1000 person-years at ages 45-64 years.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:12": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:12",
+          "doc_id": 10984005,
+          "sentence_id": 12,
+          "text": "CONCLUSIONS Among young and middle-aged adults, current or new use of ADHD medications, compared with nonuse or remote use, was not associated with an increased risk of serious cardiovascular events.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "10984005/f11": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:13": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:13",
+          "doc_id": 10984005,
+          "sentence_id": 13,
+          "text": "Apparent protective associations likely represent healthy-user bias.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "10984005/f11": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:3": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:3",
+          "doc_id": 25451374,
+          "sentence_id": 3,
+          "text": "RESULTS The mean",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:4": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:4",
+          "doc_id": 25451374,
+          "sentence_id": 4,
+          "text": "INTERHEART Risk Score was highest in high-income countries, intermediate in middle-income countries, and lowest in low-income countries (P<0.001).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:5": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:5",
+          "doc_id": 25451374,
+          "sentence_id": 5,
+          "text": "However, the rates of major cardiovascular events (death from cardiovascular causes, myocardial infarction, stroke, or heart failure) were lower in high-income countries than in middle- and low-income countries (3.99 events per 1000 person-years vs. 5.38 and 6.43 events per 1000 person-years, respectively; P<0.001).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25451374/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:6": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:6",
+          "doc_id": 25451374,
+          "sentence_id": 6,
+          "text": "Case fatality rates were also lowest in high-income countries (6.5%, 15.9%, and 17.3% in high-, middle-, and low-income countries, respectively; P=0.01).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:7": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:7",
+          "doc_id": 25451374,
+          "sentence_id": 7,
+          "text": "Urban communities had a higher risk-factor burden than rural communities but lower rates of cardiovascular events (4.83 vs. 6.25 events per 1000 person-years, P<0.001) and case fatality rates (13.52% vs. 17.25%, P<0.001).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:11": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:11",
+          "doc_id": 1831916,
+          "sentence_id": 11,
+          "text": "Gender, study setting, study country, and study quality did not moderate the association between obesity and ADHD.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:12": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:12",
+          "doc_id": 1831916,
+          "sentence_id": 12,
+          "text": "ADHD was also significantly associated with overweight.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:13": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:13",
+          "doc_id": 1831916,
+          "sentence_id": 13,
+          "text": "Individuals medicated for ADHD were not at higher risk of obesity.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1831916/f13": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "1831916:14": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:14",
+          "doc_id": 1831916,
+          "sentence_id": 14,
+          "text": "CONCLUSIONS This study provides meta-analytic evidence for a significant association between ADHD and obesity/overweight.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:15": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:15",
+          "doc_id": 1831916,
+          "sentence_id": 15,
+          "text": "Further research should address possible underlying mechanisms and the long-term effects of ADHD treatments on weight in individuals with both ADHD and obesity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5114940:37": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:37",
+          "doc_id": 5114940,
+          "sentence_id": 37,
+          "text": "Combination NRT and varenicline are equally effective as quitting aids.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5114940:38": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:38",
+          "doc_id": 5114940,
+          "sentence_id": 38,
+          "text": "Nortriptyline also improves the chances of quitting.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5114940:39": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:39",
+          "doc_id": 5114940,
+          "sentence_id": 39,
+          "text": "On current evidence, none of the treatments appear to have an incidence of adverse events that would mitigate their use.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "5114940/f29": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "5114940:40": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:40",
+          "doc_id": 5114940,
+          "sentence_id": 40,
+          "text": "Further research is warranted into the safety of varenicline and into cytisine's potential as an effective and affordable treatment, but not into the efficacy and safety of NRT.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1068106:6": {
+          "node_id": "scifact_v1_2dad77882e:S:1068106:6",
+          "doc_id": 1068106,
+          "sentence_id": 6,
+          "text": "Symptoms of emotional dysregulation are definable and seem to be distinct factors of the psychopathology of adult ADHD.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1068106/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1068106:7": {
+          "node_id": "scifact_v1_2dad77882e:S:1068106:7",
+          "doc_id": 1068106,
+          "sentence_id": 7,
+          "text": "Pharmacological and psychotherapeutic interventions help to alleviate this type of symptoms.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1068106:8": {
+          "node_id": "scifact_v1_2dad77882e:S:1068106:8",
+          "doc_id": 1068106,
+          "sentence_id": 8,
+          "text": "This review attests a decisive role to the emotional symptoms in the ADHD symptomatology, which should be taken in serious consideration by future research.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "1068106/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:8": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:8",
+          "doc_id": 752423,
+          "sentence_id": 8,
+          "text": "Regular exercise increased central arterial compliance (P:<0.01) to levels similar to those of the middle-aged and older endurance-trained men.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:9": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:9",
+          "doc_id": 752423,
+          "sentence_id": 9,
+          "text": "These effects were independent of changes in body mass, adiposity, arterial blood pressure, or maximal oxygen consumption.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:10": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:10",
+          "doc_id": 752423,
+          "sentence_id": 10,
+          "text": "CONCLUSIONS Regular aerobic-endurance exercise attenuates age-related reductions in central arterial compliance and restores levels in previously sedentary healthy middle-aged and older men.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "752423/f7": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:11": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:11",
+          "doc_id": 752423,
+          "sentence_id": 11,
+          "text": "This may be one mechanism by which habitual exercise lowers the risk of cardiovascular disease in this population.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "752423/f7": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30981192:0": {
+          "node_id": "scifact_v1_2dad77882e:S:30981192:0",
+          "doc_id": 30981192,
+          "sentence_id": 0,
+          "text": "Lowering low-density lipoprotein-cholesterol (LDL-C) is the primary target in the management of dyslipidemia in patients at high risk of cardiovascular disease.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30981192:1": {
+          "node_id": "scifact_v1_2dad77882e:S:30981192:1",
+          "doc_id": 30981192,
+          "sentence_id": 1,
+          "text": "However, patients who have achieved LDL-C levels below the currently recommended targets may still experience cardiovascular events.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "30981192/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30981192:2": {
+          "node_id": "scifact_v1_2dad77882e:S:30981192:2",
+          "doc_id": 30981192,
+          "sentence_id": 2,
+          "text": "This may result, in part, from elevated triglyceride (TG) levels and low levels of high-density lipoprotein-cholesterol (HDL-C).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30981192:3": {
+          "node_id": "scifact_v1_2dad77882e:S:30981192:3",
+          "doc_id": 30981192,
+          "sentence_id": 3,
+          "text": "Low HDL-C and high TG levels are common and are recognized as independent risk factors for cardiovascular morbidity and mortality.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:9": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:9",
+          "doc_id": 54490092,
+          "sentence_id": 9,
+          "text": "Cox's proportional hazards analysis showed that increased blood pressure variability (a high CV value of 24-h SBP) was an independent predictive variable for cardiovascular events.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:10": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:10",
+          "doc_id": 54490092,
+          "sentence_id": 10,
+          "text": "The CV value of daytime SBP and the SD value of both 24-h SBP and daytime SBP also had positive correlations with the onset of cardiovascular events.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:11": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:11",
+          "doc_id": 54490092,
+          "sentence_id": 11,
+          "text": "These results suggest that increased blood pressure variability may be an independent risk factor for cardiovascular events in elderly hypertensive patients.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "35495268:6": {
+          "node_id": "scifact_v1_2dad77882e:S:35495268:6",
+          "doc_id": 35495268,
+          "sentence_id": 6,
+          "text": "The intensive lifestyle intervention also produced greater reductions in glycated hemoglobin and greater initial improvements in fitness and all cardiovascular risk factors, except for low-density-lipoprotein cholesterol levels.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "35495268:7": {
+          "node_id": "scifact_v1_2dad77882e:S:35495268:7",
+          "doc_id": 35495268,
+          "sentence_id": 7,
+          "text": "The primary outcome occurred in 403 patients in the intervention group and in 418 in the control group (1.83 and 1.92 events per 100 person-years, respectively; hazard ratio in the intervention group, 0.95; 95% confidence interval, 0.83 to 1.09; P=0.51).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "35495268:8": {
+          "node_id": "scifact_v1_2dad77882e:S:35495268:8",
+          "doc_id": 35495268,
+          "sentence_id": 8,
+          "text": "CONCLUSIONS An intensive lifestyle intervention focusing on weight loss did not reduce the rate of cardiovascular events in overweight or obese adults with type 2 diabetes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "35495268:9": {
+          "node_id": "scifact_v1_2dad77882e:S:35495268:9",
+          "doc_id": 35495268,
+          "sentence_id": 9,
+          "text": "(Funded by the National Institutes of Health and others; Look AHEAD ClinicalTrials.gov number, NCT00017953.).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "42404093:13": {
+          "node_id": "scifact_v1_2dad77882e:S:42404093:13",
+          "doc_id": 42404093,
+          "sentence_id": 13,
+          "text": "Errors resulting in preventable ADEs occurred most often at the stages of ordering (56%) and administration (34%); transcription (6%) and dispensing errors (4%) were less common.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "42404093:14": {
+          "node_id": "scifact_v1_2dad77882e:S:42404093:14",
+          "doc_id": 42404093,
+          "sentence_id": 14,
+          "text": "Errors were much more likely to be intercepted if the error occurred earlier in the process: 48% at the ordering stage vs 0% at the administration stage.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "42404093:15": {
+          "node_id": "scifact_v1_2dad77882e:S:42404093:15",
+          "doc_id": 42404093,
+          "sentence_id": 15,
+          "text": "CONCLUSION Adverse drug events were common and often preventable; serious ADEs were more likely to be preventable.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        },
+        "42404093:16": {
+          "node_id": "scifact_v1_2dad77882e:S:42404093:16",
+          "doc_id": 42404093,
+          "sentence_id": 16,
+          "text": "Most resulted from errors at the ordering stage, but many also occurred at the administration stage.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "42404093:17": {
+          "node_id": "scifact_v1_2dad77882e:S:42404093:17",
+          "doc_id": 42404093,
+          "sentence_id": 17,
+          "text": "Prevention strategies should target both stages of the drug delivery process.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:0": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:0",
+          "doc_id": 10984005,
+          "sentence_id": 0,
+          "text": "CONTEXT More than 1.5 million US adults use stimulants and other medications labeled for treatment of attention-deficit/hyperactivity disorder (ADHD).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:1": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:1",
+          "doc_id": 10984005,
+          "sentence_id": 1,
+          "text": "These agents can increase heart rate and blood pressure, raising concerns about their cardiovascular safety.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:2": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:2",
+          "doc_id": 10984005,
+          "sentence_id": 2,
+          "text": "OBJECTIVE To examine whether current use of medications prescribed primarily to treat ADHD is associated with increased risk of serious cardiovascular events in young and middle-aged adults.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:3": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:3",
+          "doc_id": 10984005,
+          "sentence_id": 3,
+          "text": "DESIGN, SETTING, AND PARTICIPANTS Retrospective, population-based cohort study using electronic health care records from 4 study sites (OptumInsight Epidemiology, Tennessee Medicaid, Kaiser Permanente California, and the HMO Research Network), starting in 1986 at 1 site and ending in 2005 at all sites, with additional covariate assessment using 2007 survey data.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:4": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:4",
+          "doc_id": 10984005,
+          "sentence_id": 4,
+          "text": "Participants were adults aged 25 through 64 years with dispensed prescriptions for methylphenidate, amphetamine, or atomoxetine at baseline.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:7": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:7",
+          "doc_id": 10984005,
+          "sentence_id": 7,
+          "text": "RESULTS During 806,182 person-years of follow-up (median, 1.3 years per person), 1357 cases of MI, 296 cases of SCD, and 575 cases of stroke occurred.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:8": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:8",
+          "doc_id": 10984005,
+          "sentence_id": 8,
+          "text": "There were 107,322 person-years of current use (median, 0.33 years), with a crude incidence per 1000 person-years of 1.34 (95% CI, 1.14-1.57) for MI, 0.30 (95% CI, 0.20-0.42) for SCD, and 0.56 (95% CI, 0.43-0.72) for stroke.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:9": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:9",
+          "doc_id": 10984005,
+          "sentence_id": 9,
+          "text": "The multivariable-adjusted rate ratio (RR) of serious cardiovascular events for current use vs nonuse of ADHD medications was 0.83 (95% CI, 0.72-0.96).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "10984005/f11": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:5": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:5",
+          "doc_id": 10984005,
+          "sentence_id": 5,
+          "text": "Each medication user (n = 150,359) was matched to 2 nonusers on study site, birth year, sex, and calendar year (443,198 total users and nonusers).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10984005:6": {
+          "node_id": "scifact_v1_2dad77882e:S:10984005:6",
+          "doc_id": 10984005,
+          "sentence_id": 6,
+          "text": "MAIN OUTCOME MEASURES Serious cardiovascular events, including myocardial infarction (MI), sudden cardiac death (SCD), or stroke, with comparison between current or new users and remote users to account for potential healthy-user bias.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:8": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:8",
+          "doc_id": 25451374,
+          "sentence_id": 8,
+          "text": "The use of preventive medications and revascularization procedures was significantly more common in high-income countries than in middle- or low-income countries (P<0.001).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:9": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:9",
+          "doc_id": 25451374,
+          "sentence_id": 9,
+          "text": "CONCLUSIONS Although the risk-factor burden was lowest in low-income countries, the rates of major cardiovascular disease and death were substantially higher in low-income countries than in high-income countries.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25451374/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:10": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:10",
+          "doc_id": 25451374,
+          "sentence_id": 10,
+          "text": "The high burden of risk factors in high-income countries may have been mitigated by better control of risk factors and more frequent use of proven pharmacologic therapies and revascularization.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:11": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:11",
+          "doc_id": 25451374,
+          "sentence_id": 11,
+          "text": "(Funded by the Population Health Research Institute and others.).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:7": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:7",
+          "doc_id": 1831916,
+          "sentence_id": 7,
+          "text": "RESULTS Forty-two studies that included a total of 728,136 individuals (48,161 ADHD subjects; 679,975 comparison subjects) were retained.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:8": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:8",
+          "doc_id": 1831916,
+          "sentence_id": 8,
+          "text": "A significant association between obesity and ADHD was found for both children (odds ratio=1.20, 95% CI=1.05-1.37) and adults (odds ratio=1.55, 95% CI=1.32-1.81).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:9": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:9",
+          "doc_id": 1831916,
+          "sentence_id": 9,
+          "text": "The pooled prevalence of obesity was increased by about 70% in adults with ADHD (28.2%, 95% CI=22.8-34.4) compared with those without ADHD (16.4%, 95% CI=13.4-19.9), and by about 40% in children with ADHD (10.3%, 95% CI=7.9-13.3) compared with those without ADHD (7.4%, 95% CI=5.4-10.1).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:10": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:10",
+          "doc_id": 1831916,
+          "sentence_id": 10,
+          "text": "The significant association between ADHD and obesity remained when limited to studies 1) reporting odds ratios adjusted for possible confounding factors; 2) diagnosing ADHD by direct interview; and 3) using directly measured height and weight.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:1": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:1",
+          "doc_id": 752423,
+          "sentence_id": 1,
+          "text": "METHODS AND RESULTS We determined the role of habitual exercise on the age-related decrease in central arterial compliance by using both cross-sectional and interventional approaches.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:2": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:2",
+          "doc_id": 752423,
+          "sentence_id": 2,
+          "text": "First, we studied 151 healthy men aged 18 to 77 years: 54 were sedentary, 45 were recreationally active, and 53 were endurance exercise-trained.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:3": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:3",
+          "doc_id": 752423,
+          "sentence_id": 3,
+          "text": "Central arterial compliance (simultaneous B-mode ultrasound and arterial applanation tonometry on the common carotid artery) was lower (P:<0.05) in middle-aged and older men than in young men in all 3 groups.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:4": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:4",
+          "doc_id": 752423,
+          "sentence_id": 4,
+          "text": "There were no significant differences between sedentary and recreationally active men at any age.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:5": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:5",
+          "doc_id": 752423,
+          "sentence_id": 5,
+          "text": "However, arterial compliance in the endurance-trained middle-aged and older men was 20% to 35% higher than in the 2 less active groups (P:<0.01).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:6": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:6",
+          "doc_id": 752423,
+          "sentence_id": 6,
+          "text": "As such, age-related differences in central arterial compliance were smaller in the endurance-trained men than in the sedentary and recreationally active men.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:7": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:7",
+          "doc_id": 752423,
+          "sentence_id": 7,
+          "text": "Second, we studied 20 middle-aged and older (53+/-2 years) sedentary healthy men before and after a 3-month aerobic exercise intervention (primarily walking).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1068106:4": {
+          "node_id": "scifact_v1_2dad77882e:S:1068106:4",
+          "doc_id": 1068106,
+          "sentence_id": 4,
+          "text": "Several authors (e.g., Wender 1995) describe adult ADHD in a more differentiated way and propose concepts of the disorder that consider the subjective experiences of the adult patient by introducing the symptomatology of emotional symptoms.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1068106:5": {
+          "node_id": "scifact_v1_2dad77882e:S:1068106:5",
+          "doc_id": 1068106,
+          "sentence_id": 5,
+          "text": "Empirical studies attest this dimension sufficient reliability and validity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1068106:1": {
+          "node_id": "scifact_v1_2dad77882e:S:1068106:1",
+          "doc_id": 1068106,
+          "sentence_id": 1,
+          "text": "The disorder is characterized by symptoms of inattention, hyperactivity, and impulsivity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1068106:2": {
+          "node_id": "scifact_v1_2dad77882e:S:1068106:2",
+          "doc_id": 1068106,
+          "sentence_id": 2,
+          "text": "Alongside these symptoms, it is discussed whether symptoms of emotional dysregulation could add additional and better description of the psychopathology of ADHD.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1068106:3": {
+          "node_id": "scifact_v1_2dad77882e:S:1068106:3",
+          "doc_id": 1068106,
+          "sentence_id": 3,
+          "text": "Neither the current ICD-10 and DSM-IV nor the upcoming DSM-5 includes symptoms of emotional dysregulation as a core aspect of ADHD.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:7": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:7",
+          "doc_id": 54490092,
+          "sentence_id": 7,
+          "text": "The patients showed a mean CV value of 10.6%, and were divided into two groups according to this mean value as a cut-off point: a high CV group (n = 46) and a low CV group (n = 60).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:8": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:8",
+          "doc_id": 54490092,
+          "sentence_id": 8,
+          "text": "Although baseline clinical characteristics were similar in the two groups, Kaplan-Meier plots for event-free survival revealed that the rate of cardiovascular events was significantly higher in high CV group than in low CV group (p < 0.05).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "752423:0": {
+          "node_id": "scifact_v1_2dad77882e:S:752423:0",
+          "doc_id": 752423,
+          "sentence_id": 0,
+          "text": "BACKGROUND A reduction in compliance of the large-sized cardiothoracic (central) arteries is an independent risk factor for the development of cardiovascular disease with advancing age.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:0": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:0",
+          "doc_id": 25451374,
+          "sentence_id": 0,
+          "text": "BACKGROUND More than 80% of deaths from cardiovascular disease are estimated to occur in low-income and middle-income countries, but the reasons are unknown.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:1": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:1",
+          "doc_id": 25451374,
+          "sentence_id": 1,
+          "text": "METHODS We enrolled 156,424 persons from 628 urban and rural communities in 17 countries (3 high-income, 10 middle-income, and 4 low-income countries) and assessed their cardiovascular risk using the INTERHEART Risk Score, a validated score for quantifying risk-factor burden without the use of laboratory testing (with higher scores indicating greater risk-factor burden).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25451374/f3": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25451374:2": {
+          "node_id": "scifact_v1_2dad77882e:S:25451374:2",
+          "doc_id": 25451374,
+          "sentence_id": 2,
+          "text": "Participants were followed for incident cardiovascular disease and death for a mean of 4.1 years.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25451374/f3": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "1831916:6": {
+          "node_id": "scifact_v1_2dad77882e:S:1831916:6",
+          "doc_id": 1831916,
+          "sentence_id": 6,
+          "text": "Random-effects models were used.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:3": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:3",
+          "doc_id": 54490092,
+          "sentence_id": 3,
+          "text": "A total of 106 consecutive hypertensive patients aged more than 60 years old (mean age, 73.9 +/-",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:4": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:4",
+          "doc_id": 54490092,
+          "sentence_id": 4,
+          "text": "8.1 years old; male, 54%), all of whom underwent 24-h ambulatory blood pressure monitoring, were followed up (median, 34 months; range, 3-60 months).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:5": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:5",
+          "doc_id": 54490092,
+          "sentence_id": 5,
+          "text": "During the follow-up period, 39 cardiovascular events were observed, including 14 cases of cerebral infarction and 7 cases of acute myocardial infarction.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "54490092:6": {
+          "node_id": "scifact_v1_2dad77882e:S:54490092:6",
+          "doc_id": 54490092,
+          "sentence_id": 6,
+          "text": "The coefficient of variation (CV) of 24-h systolic blood pressure (SBP) values was used as an index of blood pressure variability.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5114940:25": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:25",
+          "doc_id": 5114940,
+          "sentence_id": 25,
+          "text": "Cytisine (a nicotine receptor partial agonist) returned positive findings (risk ratio (RR) 3.98; 95% CI 2.01 to 7.87), without significant adverse events or SAEs.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "5114940/f14": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5114940:26": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:26",
+          "doc_id": 5114940,
+          "sentence_id": 26,
+          "text": "Across the 82 included and excluded bupropion trials, our estimate of six seizures in the bupropion arms versus none in the placebo arms was lower than the expected rate (1:1000), at about 1:1500.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5114940:27": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:27",
+          "doc_id": 5114940,
+          "sentence_id": 27,
+          "text": "SAE meta-analysis of the bupropion studies demonstrated no excess of neuropsychiatric (RR 0.88; 95% CI 0.31 to 2.50) or cardiovascular events (RR 0.77; 95% CI 0.37 to 1.59).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5114940:28": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:28",
+          "doc_id": 5114940,
+          "sentence_id": 28,
+          "text": "SAE meta-analysis of 14 varenicline trials found no difference between the varenicline and placebo arms (RR 1.06; 95% CI 0.72 to 1.55), and subgroup analyses detected no significant excess of neuropsychiatric events (RR 0.53; 95% CI 0.17 to 1.67), or of cardiac events (RR 1.26; 95% CI 0.62 to 2.56).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5114940:29": {
+          "node_id": "scifact_v1_2dad77882e:S:5114940:29",
+          "doc_id": 5114940,
+          "sentence_id": 29,
+          "text": "Nortriptyline increased the chances of quitting (RR 2.03; 95% CI 1.48 to 2.78).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "35495268:5": {
+          "node_id": "scifact_v1_2dad77882e:S:35495268:5",
+          "doc_id": 35495268,
+          "sentence_id": 5,
+          "text": "Weight loss was greater in the intervention group than in the control group throughout the study (8.6% vs. 0.7% at 1 year; 6.0% vs. 3.5% at study end).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "10984005/f11": {
+          "doc_id": 10984005,
+          "statement": "The apparent protective associations of ADHD medication use with serious cardiovascular events likely represent healthy-user bias.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "apparent protective associations",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "apparent"
+              }
+            ]
+          },
+          "object": {
+            "text": "healthy-user bias",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_20e2e99c3de42ea47d531c91",
+            "entity_896db77e5b717d9527b19320",
+            "entity_5f9249ed1aaca472f546d41b"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "10984005:13",
+            "10984005:12",
+            "10984005:9",
+            "10984005:10"
+          ]
+        },
+        "25451374/f3": {
+          "doc_id": 25451374,
+          "statement": "Rates of major cardiovascular events were lower in high-income countries than in middle- and low-income countries: 3.99, 5.38, and 6.43 events per 1000 person-years, respectively.",
+          "relation_category": "ASSOCIATION",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "participants in high-income countries",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "rates of major cardiovascular events (death from cardiovascular causes, myocardial infarction, stroke, or heart failure)",
+            "combination": "COMPOSITE",
+            "states": []
+          },
+          "condition_ref": "B6",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_fc776ba8e45ffd6a1117fc5f",
+            "entity_2691ef52ceb9e1bdd8faf5f6",
+            "entity_9f42bc3124abe57e95356cee",
+            "entity_0d2d579487db6ef849446a36",
+            "entity_344bc580a2107ee37f3cd33d",
+            "entity_bf52888f395d5eb1a91562ba",
+            "entity_8d9a2ea100617a12ad852938"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "25451374:9",
+            "25451374:2",
+            "25451374:1",
+            "25451374:5"
+          ]
+        },
+        "1831916/f13": {
+          "doc_id": 1831916,
+          "statement": "Individuals medicated for ADHD were not at higher risk of obesity; the comparator was not specified.",
+          "relation_category": "ASSOCIATION",
+          "direction": "INCREASE",
+          "polarity": "NEGATED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "Individuals medicated for ADHD",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "medicated for ADHD"
+              }
+            ]
+          },
+          "object": {
+            "text": "risk of obesity",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B10",
+          "comparison_ref": "C7",
+          "entity_ids": [
+            "entity_61d29922c2ba0eb300d344b5",
+            "entity_645069570a8bd0c78a41b554"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "1831916:13"
+          ]
+        },
+        "5114940/f14": {
+          "doc_id": 5114940,
+          "statement": "Cytisine returned positive findings without significant adverse events or SAEs; the abstract does not clarify whether 'significant' denotes statistical significance or clinical importance.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "NEGATED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "Cytisine",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              }
+            ]
+          },
+          "object": {
+            "text": "significant adverse events or SAEs",
+            "combination": "ANY_OF",
+            "states": []
+          },
+          "condition_ref": "B13",
+          "comparison_ref": "C10",
+          "entity_ids": [
+            "entity_845b830987451a8da7c545b7",
+            "entity_7d5db59b934dd0c5e016fa0b",
+            "entity_8d1092703264dd4a3c609001"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "5114940:25"
+          ]
+        },
+        "1068106/f8": {
+          "doc_id": 1068106,
+          "statement": "This review attests a decisive role to emotional symptoms in ADHD symptomatology.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "emotional symptoms",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "ADHD symptomatology",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B15",
+          "comparison_ref": "C13",
+          "entity_ids": [
+            "entity_89c6ec23d30a443188ab9e24",
+            "entity_51b46b137ea6b53b203c6cd8",
+            "entity_d967a46cff9485cc610477d0"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "1068106:8",
+            "1068106:6"
+          ]
+        },
+        "752423/f7": {
+          "doc_id": 752423,
+          "statement": "Attenuation of age-related reductions in central arterial compliance and restoration of compliance may be one mechanism by which habitual exercise lowers cardiovascular disease risk in previously sedentary healthy middle-aged and older men.",
+          "relation_category": "EFFECT",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "exercise-related attenuation and restoration of central arterial compliance",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "attenuation of age-related reductions and restoration of levels",
+                "state_text": "with regular aerobic-endurance exercise"
+              }
+            ]
+          },
+          "object": {
+            "text": "cardiovascular disease risk",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B17",
+          "comparison_ref": "C14",
+          "entity_ids": [
+            "entity_093e489207191eb65ba8b902",
+            "entity_1b1d240044ea8fa03bdd282e",
+            "entity_deb7c8571e259855e461fe11",
+            "entity_06ab2dea4e73b8a5fb3c9ba7"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "752423:10",
+            "752423:11"
+          ]
+        },
+        "30981192/f2": {
+          "doc_id": 30981192,
+          "statement": "Patients who have achieved LDL-C levels below the currently recommended targets may still experience cardiovascular events.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "LDL-C levels below the currently recommended targets",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "levels",
+                "state_text": "below the currently recommended targets"
+              }
+            ]
+          },
+          "object": {
+            "text": "cardiovascular events",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B22",
+          "comparison_ref": "C18",
+          "entity_ids": [
+            "entity_3f5da974a9f029186b13a40a",
+            "entity_7d66c02be2884b383a147fe6"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "30981192:1"
+          ]
+        },
+        "5114940/f29": {
+          "doc_id": 5114940,
+          "statement": "On current evidence, none of the treatments appeared to have an incidence of adverse events that would mitigate their use.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "NEGATED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "the treatments covered by the review",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              }
+            ]
+          },
+          "object": {
+            "text": "an incidence of adverse events that would mitigate treatment use",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B13",
+          "comparison_ref": "C10",
+          "entity_ids": [
+            "entity_7d5db59b934dd0c5e016fa0b",
+            "entity_e2d2687914a8d517937b0ced"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "5114940:39"
+          ]
+        }
+      },
+      "entities": {
+        "entity_20e2e99c3de42ea47d531c91": {
+          "name": "adults",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_896db77e5b717d9527b19320": {
+          "name": "Apparent protective associations",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_5f9249ed1aaca472f546d41b": {
+          "name": "healthy-user bias",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_fc776ba8e45ffd6a1117fc5f": {
+          "name": "stroke",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_2691ef52ceb9e1bdd8faf5f6": {
+          "name": "myocardial infarction",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_9f42bc3124abe57e95356cee": {
+          "name": "middle-income countries",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_0d2d579487db6ef849446a36": {
+          "name": "high-income countries",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_344bc580a2107ee37f3cd33d": {
+          "name": "heart failure",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_bf52888f395d5eb1a91562ba": {
+          "name": "low-income countries",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_8d9a2ea100617a12ad852938": {
+          "name": "death from cardiovascular causes",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_61d29922c2ba0eb300d344b5": {
+          "name": "obesity",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_645069570a8bd0c78a41b554": {
+          "name": "attention deficit hyperactivity disorder",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_845b830987451a8da7c545b7": {
+          "name": "serious adverse events",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_7d5db59b934dd0c5e016fa0b": {
+          "name": "adverse events",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_8d1092703264dd4a3c609001": {
+          "name": "Cytisine",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_89c6ec23d30a443188ab9e24": {
+          "name": "ADHD symptomatology",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_51b46b137ea6b53b203c6cd8": {
+          "name": "emotional symptoms",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_d967a46cff9485cc610477d0": {
+          "name": "Attention-deficit hyperactivity disorder",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_093e489207191eb65ba8b902": {
+          "name": "habitual exercise",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_1b1d240044ea8fa03bdd282e": {
+          "name": "middle-aged and older sedentary healthy men",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_deb7c8571e259855e461fe11": {
+          "name": "cardiovascular disease",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_06ab2dea4e73b8a5fb3c9ba7": {
+          "name": "central arterial compliance",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_3f5da974a9f029186b13a40a": {
+          "name": "low-density lipoprotein-cholesterol",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_7d66c02be2884b383a147fe6": {
+          "name": "cardiovascular events",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_e2d2687914a8d517937b0ced": {
+          "name": "the treatments",
+          "type": "OTHER",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 10984005,
+          "value": {
+            "population": [
+              {
+                "entity_names": [
+                  "adults"
+                ],
+                "kind": "AGE",
+                "text": "young and middle-aged adults"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B6": {
+          "doc_id": 25451374,
+          "value": {
+            "population": [
+              {
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "156,424 persons from 628 urban and rural communities in 17 countries (3 high-income, 10 middle-income, and 4 low-income countries)"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION",
+            "timing": [
+              {
+                "kind": "FOLLOW_UP",
+                "text": "a mean of 4.1 years"
+              }
+            ]
+          }
+        },
+        "B10": {
+          "doc_id": 1831916,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "attention deficit hyperactivity disorder"
+                ],
+                "text": "medicated for ADHD"
+              }
+            ],
+            "population": [
+              {
+                "entity_names": [
+                  "attention deficit hyperactivity disorder"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "Individuals medicated for ADHD"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B13": {
+          "doc_id": 5114940,
+          "value": {
+            "population": [
+              {
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "Participants are usually adult smokers"
+              },
+              {
+                "kind": "EXCLUSION",
+                "text": "we exclude reviews of smoking cessation for pregnant women and in particular disease groups or specific settings"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B15": {
+          "doc_id": 1068106,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "Attention-deficit hyperactivity disorder"
+                ],
+                "text": "adult ADHD"
+              }
+            ],
+            "population": [
+              {
+                "kind": "AGE",
+                "text": "adult"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B17": {
+          "doc_id": 752423,
+          "value": {
+            "population": [
+              {
+                "entity_names": [
+                  "middle-aged and older sedentary healthy men"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "previously sedentary healthy middle-aged and older men"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B22": {
+          "doc_id": 30981192,
+          "value": {
+            "population": [
+              {
+                "entity_names": [
+                  "low-density lipoprotein-cholesterol"
+                ],
+                "kind": "INCLUSION",
+                "text": "patients who have achieved LDL-C levels below the currently recommended targets"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 10984005,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 25451374,
+          "value": {
+            "kind": "BETWEEN_GROUPS",
+            "reference_entity_names": [
+              "middle-income countries",
+              "low-income countries"
+            ],
+            "reference_text": "middle- and low-income countries"
+          }
+        },
+        "C7": {
+          "doc_id": 1831916,
+          "value": {}
+        },
+        "C10": {
+          "doc_id": 5114940,
+          "value": {}
+        },
+        "C13": {
+          "doc_id": 1068106,
+          "value": {}
+        },
+        "C14": {
+          "doc_id": 752423,
+          "value": {}
+        },
+        "C18": {
+          "doc_id": 30981192,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47691,
+      "candidate_sentences": 141,
+      "final_sentences": 88,
+      "findings_in_context": 8,
+      "candidate_blocks": 80,
+      "accepted_seeds": 27,
+      "budget_rejected_blocks": 62,
+      "dropped_blocks": [
+        {
+          "seed": "30981192:3",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "30981192:4",
+            "30981192:5"
+          ]
+        },
+        {
+          "seed": "5114940:6",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:4",
+            "5114940:5",
+            "5114940:6",
+            "5114940:7",
+            "5114940:8"
+          ]
+        },
+        {
+          "seed": "5114940:25",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:23",
+            "5114940:24"
+          ]
+        },
+        {
+          "seed": "5114940:15",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:13",
+            "5114940:14",
+            "5114940:15",
+            "5114940:16",
+            "5114940:17"
+          ]
+        },
+        {
+          "seed": "35495268:6",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:4",
+            "35495268:5"
+          ]
+        },
+        {
+          "seed": "5114940:11",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:9",
+            "5114940:10",
+            "5114940:11",
+            "5114940:12",
+            "5114940:13"
+          ]
+        },
+        {
+          "seed": "42404093:10",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:8",
+            "42404093:9",
+            "42404093:10",
+            "42404093:11",
+            "42404093:12"
+          ]
+        },
+        {
+          "seed": "42404093:12",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:10",
+            "42404093:11",
+            "42404093:12"
+          ]
+        },
+        {
+          "seed": "1831916:0",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "1831916:0",
+            "1831916:1",
+            "1831916:2"
+          ]
+        },
+        {
+          "seed": "30981192:8",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "30981192:6",
+            "30981192:7",
+            "30981192:8"
+          ]
+        },
+        {
+          "seed": "54490092:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "54490092:0",
+            "54490092:1",
+            "54490092:2"
+          ]
+        },
+        {
+          "seed": "42404093:3",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:1",
+            "42404093:2",
+            "42404093:3",
+            "42404093:4",
+            "42404093:5"
+          ]
+        },
+        {
+          "seed": "5114940:19",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:17",
+            "5114940:18",
+            "5114940:19",
+            "5114940:20",
+            "5114940:21"
+          ]
+        },
+        {
+          "seed": "5114940:28",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:30"
+          ]
+        },
+        {
+          "seed": "30981192:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "30981192:4"
+          ]
+        },
+        {
+          "seed": "35495268:1",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:0",
+            "35495268:1",
+            "35495268:2",
+            "35495268:3"
+          ]
+        },
+        {
+          "seed": "54490092:3",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "54490092:1",
+            "54490092:2"
+          ]
+        },
+        {
+          "seed": "35495268:3",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:1",
+            "35495268:2",
+            "35495268:3",
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "1831916:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "1831916:0",
+            "1831916:1",
+            "1831916:2",
+            "1831916:3",
+            "1831916:4"
+          ]
+        },
+        {
+          "seed": "1831916:6",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "1831916:4",
+            "1831916:5"
+          ]
+        },
+        {
+          "seed": "35495268:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:0",
+            "35495268:1",
+            "35495268:2",
+            "35495268:3",
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "35495268:4",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:2",
+            "35495268:3",
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "42404093:8",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:6",
+            "42404093:7",
+            "42404093:8",
+            "42404093:9",
+            "42404093:10"
+          ]
+        },
+        {
+          "seed": "5114940:7",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:5",
+            "5114940:6",
+            "5114940:7",
+            "5114940:8",
+            "5114940:9"
+          ]
+        },
+        {
+          "seed": "5114940:8",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:6",
+            "5114940:7",
+            "5114940:8",
+            "5114940:9",
+            "5114940:10"
+          ]
+        },
+        {
+          "seed": "5114940:9",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:7",
+            "5114940:8",
+            "5114940:9",
+            "5114940:10",
+            "5114940:11"
+          ]
+        },
+        {
+          "seed": "5114940:10",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:8",
+            "5114940:9",
+            "5114940:10",
+            "5114940:11",
+            "5114940:12"
+          ]
+        },
+        {
+          "seed": "54490092:4",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "54490092:2"
+          ]
+        },
+        {
+          "seed": "35495268:5",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:3",
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "42404093:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:0",
+            "42404093:1",
+            "42404093:2",
+            "42404093:3",
+            "42404093:4"
+          ]
+        },
+        {
+          "seed": "42404093:7",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:5",
+            "42404093:6",
+            "42404093:7",
+            "42404093:8",
+            "42404093:9"
+          ]
+        },
+        {
+          "seed": "30981192:3",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "30981192:4",
+            "30981192:5"
+          ]
+        },
+        {
+          "seed": "5114940:6",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:4",
+            "5114940:5",
+            "5114940:6",
+            "5114940:7",
+            "5114940:8"
+          ]
+        },
+        {
+          "seed": "5114940:25",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:23",
+            "5114940:24"
+          ]
+        },
+        {
+          "seed": "5114940:15",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:13",
+            "5114940:14",
+            "5114940:15",
+            "5114940:16",
+            "5114940:17"
+          ]
+        },
+        {
+          "seed": "35495268:6",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "5114940:11",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:9",
+            "5114940:10",
+            "5114940:11",
+            "5114940:12",
+            "5114940:13"
+          ]
+        },
+        {
+          "seed": "42404093:10",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:8",
+            "42404093:9",
+            "42404093:10",
+            "42404093:11",
+            "42404093:12"
+          ]
+        },
+        {
+          "seed": "42404093:12",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:10",
+            "42404093:11",
+            "42404093:12"
+          ]
+        },
+        {
+          "seed": "1831916:0",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "1831916:0",
+            "1831916:1",
+            "1831916:2"
+          ]
+        },
+        {
+          "seed": "30981192:8",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "30981192:6",
+            "30981192:7",
+            "30981192:8"
+          ]
+        },
+        {
+          "seed": "54490092:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "54490092:0",
+            "54490092:1",
+            "54490092:2"
+          ]
+        },
+        {
+          "seed": "42404093:3",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:1",
+            "42404093:2",
+            "42404093:3",
+            "42404093:4",
+            "42404093:5"
+          ]
+        },
+        {
+          "seed": "5114940:19",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:17",
+            "5114940:18",
+            "5114940:19",
+            "5114940:20",
+            "5114940:21"
+          ]
+        },
+        {
+          "seed": "5114940:28",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:30"
+          ]
+        },
+        {
+          "seed": "30981192:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "30981192:4"
+          ]
+        },
+        {
+          "seed": "35495268:1",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:0",
+            "35495268:1",
+            "35495268:2",
+            "35495268:3"
+          ]
+        },
+        {
+          "seed": "54490092:3",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "54490092:1",
+            "54490092:2"
+          ]
+        },
+        {
+          "seed": "35495268:3",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:1",
+            "35495268:2",
+            "35495268:3",
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "1831916:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "1831916:0",
+            "1831916:1",
+            "1831916:2",
+            "1831916:3",
+            "1831916:4"
+          ]
+        },
+        {
+          "seed": "1831916:6",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "1831916:4",
+            "1831916:5"
+          ]
+        },
+        {
+          "seed": "35495268:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:0",
+            "35495268:1",
+            "35495268:2",
+            "35495268:3",
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "35495268:4",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:2",
+            "35495268:3",
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "42404093:8",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:6",
+            "42404093:7",
+            "42404093:8",
+            "42404093:9",
+            "42404093:10"
+          ]
+        },
+        {
+          "seed": "5114940:7",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:5",
+            "5114940:6",
+            "5114940:7",
+            "5114940:8",
+            "5114940:9"
+          ]
+        },
+        {
+          "seed": "5114940:8",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:6",
+            "5114940:7",
+            "5114940:8",
+            "5114940:9",
+            "5114940:10"
+          ]
+        },
+        {
+          "seed": "5114940:9",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:7",
+            "5114940:8",
+            "5114940:9",
+            "5114940:10",
+            "5114940:11"
+          ]
+        },
+        {
+          "seed": "5114940:10",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "5114940:8",
+            "5114940:9",
+            "5114940:10",
+            "5114940:11",
+            "5114940:12"
+          ]
+        },
+        {
+          "seed": "54490092:4",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "54490092:2"
+          ]
+        },
+        {
+          "seed": "35495268:5",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "35495268:3",
+            "35495268:4"
+          ]
+        },
+        {
+          "seed": "42404093:2",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:0",
+            "42404093:1",
+            "42404093:2",
+            "42404093:3",
+            "42404093:4"
+          ]
+        },
+        {
+          "seed": "42404093:7",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "42404093:5",
+            "42404093:6",
+            "42404093:7",
+            "42404093:8",
+            "42404093:9"
+          ]
+        }
+      ],
+      "metadata_dropped": [
+        "54490092/f9",
+        "35495268/f6",
+        "10984005/f5",
+        "25451374/f8",
+        "1831916/f3",
+        "1068106/f3",
+        "752423/f2",
+        "30981192/f3",
+        "54490092/f5",
+        "35495268/f4"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

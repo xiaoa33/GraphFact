@@ -1,0 +1,65 @@
+{
+  "id": 547,
+  "claim": "IL-10 production by monocytes inhibits CD4 + T cell response.",
+  "answer": {
+    "label": "SUPPORT",
+    "explanation_zh": "证据显示PD-L1结合单核细胞上的PD-1可诱导单核细胞产生IL-10，并导致可逆的CD4+ T细胞功能障碍及抑制T细胞扩增与功能，与声称方向一致。",
+    "citations": [
+      {
+        "finding_id": "10648422/f10",
+        "doc_id": 10648422,
+        "sentence_ids": [
+          4
+        ],
+        "reason_zh": "PD-L1触发单核细胞PD-1诱导IL-10并致CD4+ T细胞功能障碍。"
+      },
+      {
+        "finding_id": "10648422/f11",
+        "doc_id": 10648422,
+        "sentence_ids": [
+          5
+        ],
+        "reason_zh": "微生物产物经单核细胞PD-1/IL-10抑制T细胞扩增。"
+      },
+      {
+        "finding_id": "10648422/f9",
+        "doc_id": 10648422,
+        "sentence_ids": [
+          4
+        ],
+        "reason_zh": "PD-1被PD-L1触发后单核细胞产生IL-10增加。"
+      }
+    ],
+    "limitations_zh": [
+      "证据为HIV感染等情境下的机制性描述，未直接定量单核细胞IL-10对CD4+应答的因果阻断。",
+      "未明确比较或干预设计（如IL-10中和）以确立抑制的直接因果。"
+    ],
+    "type": "json_object"
+  },
+  "model_requested": "deepseek-flash",
+  "model_returned": "deepseek-flash",
+  "thinking": "disabled",
+  "request_sha256": "f493c8d8b74eddd8e85fea0d5c27856045b075ef19c345acf407118143bdddf5",
+  "attempt": 1,
+  "elapsed_seconds": 1.609,
+  "usage": {
+    "prompt_tokens": 11423,
+    "completion_tokens": 267,
+    "total_tokens": 11690,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 11295
+  },
+  "citation_validation": "PASSED",
+  "input_findings": 33,
+  "input_sentences": 28,
+  "input_entities": 68,
+  "gold_in_request": false,
+  "response_file": "responses/547_attempt1.json"
+}

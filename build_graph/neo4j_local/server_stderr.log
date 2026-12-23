@@ -1,0 +1,22 @@
+Validating Neo4j configuration: C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\conf\neo4j.conf
+1 issue found.
+Warning: Config file [C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\conf\neo4j.conf] does not exist.
+
+Validating user Log4j configuration: C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\conf\user-logs.xml
+No issues found.
+
+Validating server Log4j configuration: C:\Users\xiamu\Desktop\u4F5C\u4E1A\u77E5\u8BC6\u56FE\u8C31\code\build_graph\neo4j_local\neo4j\neo4j-community-5.26.35\conf\server-logs.xml
+No issues found.
+
+Unexpected Neo4j server failure. See log for more info.
+Run with '--verbose' for a more detailed error message.
+Validating Neo4j configuration: C:\Users\xiamu\Documents\Codex\scifact-neo4j-local\neo4j\neo4j-community-5.26.35\conf\neo4j.conf
+1 issue found.
+Error: server.https.enabled declared multiple times.
+
+Skipping Log4j validation due to previous issues.
+
+Configuration contains errors. This validation can be performed again using 'neo4j-admin server validate-config'.
+Run with '--verbose' for a more detailed error message.
+Neo4j web server failed to start. See log for more info.
+Run with '--verbose' for a more detailed error message.

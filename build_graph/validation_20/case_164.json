@@ -1,0 +1,3131 @@
+{
+  "id": 164,
+  "claim": "Bariatric surgery increases rates of colorectal cancer.",
+  "gold_label": "SUPPORT",
+  "gold_evidence": {
+    "5824985": [
+      {
+        "sentences": [
+          11
+        ],
+        "label": "SUPPORT"
+      }
+    ]
+  },
+  "paper_hit_at_1": true,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 1,
+  "finding_gold_sentences_hit": 1,
+  "direct_sentence_gold_hits": 1,
+  "retrieval": {
+    "query_text": "Bariatric surgery increases rates of colorectal cancer.",
+    "lucene_query": "\"Bariatric\" OR \"surgery\" OR \"increases\" OR \"rates\" OR \"colorectal\" OR \"cancer\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 5824985,
+        "score": 2.0,
+        "title": "Bariatric Surgery in the United Kingdom: A Cohort Study of Weight Loss and Clinical Outcomes in Routine Clinical Care."
+      },
+      {
+        "rank": 2,
+        "doc_id": 18872233,
+        "score": 1.7166261853564726,
+        "title": "Mental Health Conditions Among Patients Seeking and Undergoing Bariatric Surgery: A Meta-analysis."
+      },
+      {
+        "rank": 3,
+        "doc_id": 40949706,
+        "score": 1.5804003992832314,
+        "title": "Preoperative Predictors of Weight Loss Following Bariatric Surgery: Systematic Review"
+      },
+      {
+        "rank": 4,
+        "doc_id": 19071857,
+        "score": 1.5078683769863415,
+        "title": "Mental Health Support Provided Throughout the Bariatric Surgery Clinical Pathway in French Specialized Care Centers for Obesity"
+      },
+      {
+        "rank": 5,
+        "doc_id": 29022271,
+        "score": 1.4745230456916167,
+        "title": "Recommendations for the presurgical psychosocial evaluation of bariatric surgery patients."
+      },
+      {
+        "rank": 6,
+        "doc_id": 756887,
+        "score": 1.4704735147276577,
+        "title": "A comparison of cancer screening practices in cancer survivors and in the general population: the Korean national health and nutrition examination survey (KNHANES) 2001–2007"
+      },
+      {
+        "rank": 7,
+        "doc_id": 7165938,
+        "score": 1.4687282701854731,
+        "title": "Overexpression of the circadian clock gene Bmal1 increases sensitivity to oxaliplatin in colorectal cancer."
+      },
+      {
+        "rank": 8,
+        "doc_id": 7627167,
+        "score": 1.4542157278930965,
+        "title": "Brief, four-session group CBT reduces binge eating behaviors among bariatric surgery candidates."
+      },
+      {
+        "rank": 9,
+        "doc_id": 43220289,
+        "score": 1.3998071820461666,
+        "title": "Psychological Outcome 4 Years after Restrictive Bariatric Surgery"
+      },
+      {
+        "rank": 10,
+        "doc_id": 3590806,
+        "score": 1.391225189298865,
+        "title": "Up-regulated NRIP2 in colorectal cancer initiating cells modulates the Wnt pathway by targeting RORβ"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f13",
+        "doc_id": 5824985,
+        "finding_id": "f13",
+        "statement": "No association was detected between bariatric surgery and cancer in the matched cohort.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 11,
+            "text": "No association was detected between bariatric surgery and fractures, cancer, or stroke.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "cancer",
+            "taxon": null,
+            "entity_id": "entity_55e7957a912c315cd6329e70",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40949706:f2",
+        "doc_id": 40949706,
+        "finding_id": "f2",
+        "statement": "Bariatric surgery generates substantial weight loss.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 40949706,
+            "sentence_id": 2,
+            "text": "Our objective was to identify preoperative psychosocial factors associated with weight loss following bariatric surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 1,
+            "text": "Surgery generates substantial weight loss, but 20–30% fails to achieve successful weight loss.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29022271:f5",
+        "doc_id": 29022271,
+        "finding_id": "f5",
+        "statement": "Bariatric behavioral health clinicians with specialized knowledge and experience are recommended to be involved in the evaluation and care of bariatric surgery patients both before and after surgery.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 29022271,
+            "sentence_id": 1,
+            "text": "Thus, it is recommended that bariatric behavioral health clinicians with specialized knowledge and experience be involved in the evaluation and care of patients both before and after surgery.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29022271,
+            "sentence_id": 4,
+            "text": "This document outlines recommendations for the psychosocial evaluation of bariatric surgery patients, appropriate qualifications of those conducting these evaluations, communication of evaluation results and suggested treatment plan, and the extension of behavioral healthcare of the bariatric patient to the entire span of the surgical and postsurgical process.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29022271,
+            "sentence_id": 0,
+            "text": "Psychosocial factors have significant potential to affect long-term outcomes of bariatric surgery, including emotional adjustment, adherence to the recommended postoperative lifestyle regimen, weight loss outcomes, and co-morbidity improvement and or resolution.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric behavioral health clinicians",
+            "taxon": null,
+            "entity_id": "entity_3ed985d04b3cbf1e8f00f7d2",
+            "type": "POPULATION"
+          },
+          {
+            "name": "evaluation and care of patients",
+            "taxon": null,
+            "entity_id": "entity_dee20d3f42807ab8be51a3ce",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f14",
+        "doc_id": 5824985,
+        "finding_id": "f14",
+        "statement": "No association was detected between bariatric surgery and stroke in the matched cohort.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 11,
+            "text": "No association was detected between bariatric surgery and fractures, cancer, or stroke.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "stroke",
+            "taxon": null,
+            "entity_id": "entity_fc776ba8e45ffd6a1117fc5f",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f12",
+        "doc_id": 5824985,
+        "finding_id": "f12",
+        "statement": "No association was detected between bariatric surgery and fractures in the matched cohort.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 11,
+            "text": "No association was detected between bariatric surgery and fractures, cancer, or stroke.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "fractures",
+            "taxon": null,
+            "entity_id": "entity_f7dc0e21146a24a18be9e6fc",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18872233:f1",
+        "doc_id": 18872233,
+        "finding_id": "f1",
+        "statement": "Bariatric surgery is associated with sustained weight loss for severely obese individuals.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18872233,
+            "sentence_id": 0,
+            "text": "IMPORTANCE Bariatric surgery is associated with sustained weight loss and improved physical health status for severely obese individuals.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_c1a03959e941c21c80825bcf",
+            "type": "OTHER"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:756887:f4",
+        "doc_id": 756887,
+        "finding_id": "f4",
+        "statement": "Among cancer survivors in the Korean surveys, the colorectal cancer screening rate according to national guidelines was 28.6%.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 756887,
+            "sentence_id": 0,
+            "text": "This study aimed to describe cancer screening rates for second primary cancer among cancer survivors in Korea, and to compare these rates with those of two control groups: individuals without a history of cancer but with other chronic diseases, and individuals without a history of cancer and without other chronic diseases.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 756887,
+            "sentence_id": 2,
+            "text": "The prevalence of breast, cervical, gastric, and colorectal cancer screening examinations according to national guidelines was assessed and compared to two control groups.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 756887,
+            "sentence_id": 1,
+            "text": "The study is a cross-sectional analysis of 15,556 adults ≥30 years old who participated in the 2001, 2005, and 2007 Korean National Health and Nutrition Examination Surveys (KNHANES).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 756887,
+            "sentence_id": 3,
+            "text": "Screening rates among cancer survivors were 48.5, 54.7, 34.7, and 28.6% for breast, cervical, gastric, and colorectal cancer screening, respectively.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer survivors",
+            "taxon": null,
+            "entity_id": "entity_090236ec79b9e0cf2deeb0cf",
+            "type": "POPULATION"
+          },
+          {
+            "name": "colorectal cancer screening",
+            "taxon": null,
+            "entity_id": "entity_122dbdd139418d59d804d177",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40949706:f3",
+        "doc_id": 40949706,
+        "finding_id": "f3",
+        "statement": "Following bariatric surgery, 20–30% fail to achieve successful weight loss.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "NEGATED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 40949706,
+            "sentence_id": 2,
+            "text": "Our objective was to identify preoperative psychosocial factors associated with weight loss following bariatric surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 1,
+            "text": "Surgery generates substantial weight loss, but 20–30% fails to achieve successful weight loss.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "successful weight loss",
+            "taxon": null,
+            "entity_id": "entity_5d2f0611254b5e3a20c84528",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19071857:f1",
+        "doc_id": 19071857,
+        "finding_id": "f1",
+        "statement": "International guidelines recommend pre-operative psychological assessment for bariatric surgery candidates.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 19071857,
+            "sentence_id": 0,
+            "text": "Pre-operative psychological assessment is recommended by international guidelines for bariatric surgery candidates.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Pre-operative psychological assessment",
+            "taxon": null,
+            "entity_id": "entity_458ca0c466e4041816920c86",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "international guidelines",
+            "taxon": null,
+            "entity_id": "entity_771e9dfde2fcd006857bff47",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18872233:f6",
+        "doc_id": 18872233,
+        "finding_id": "f6",
+        "statement": "Preoperative depression was not consistently associated with differences in weight outcomes following bariatric surgery.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18872233,
+            "sentence_id": 2,
+            "text": "OBJECTIVE To determine the prevalence of mental health conditions among bariatric surgery candidates and recipients, to evaluate the association between preoperative mental health conditions and health outcomes following bariatric surgery, and to evaluate the association between surgery and the clinical course of mental health conditions.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 8,
+            "text": "Neither depression nor binge eating disorder was consistently associated with differences in weight outcomes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 7,
+            "text": "There was conflicting evidence regarding the association between preoperative mental health conditions and postoperative weight loss.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 5,
+            "text": "FINDINGS We identified 68 publications meeting inclusion criteria: 59 reporting the prevalence of preoperative mental health conditions (65,363 patients) and 27 reporting associations between preoperative mental health conditions and postoperative outcomes (50,182 patients).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "weight outcomes",
+            "taxon": null,
+            "entity_id": "entity_eacbfa5fdab71ff1b3ebe3f0",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18872233:f2",
+        "doc_id": 18872233,
+        "finding_id": "f2",
+        "statement": "Bariatric surgery is associated with improved physical health status for severely obese individuals.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18872233,
+            "sentence_id": 0,
+            "text": "IMPORTANCE Bariatric surgery is associated with sustained weight loss and improved physical health status for severely obese individuals.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_c1a03959e941c21c80825bcf",
+            "type": "OTHER"
+          },
+          {
+            "name": "physical health status",
+            "taxon": null,
+            "entity_id": "entity_41f1cd8557154d608fb8a851",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3590806:f3",
+        "doc_id": 3590806,
+        "finding_id": "f3",
+        "statement": "Reinforced expression of NRIP2 increased Wnt activity in colorectal cancer cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3590806,
+            "sentence_id": 11,
+            "text": "Reinforced expression of NRIP2 increased Wnt activity, while silencing of NRIP2 attenuated Wnt activity.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3590806,
+            "sentence_id": 6,
+            "text": "NRIP2 overexpressed and knockdown colorectal cancer cells were produced to study the role of NRIP2 in Wnt pathway.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Nuclear Receptor-Interacting Protein 2",
+            "taxon": null,
+            "entity_id": "entity_b927d0b40acf483281f9fc52",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "Wnt pathway",
+            "taxon": null,
+            "entity_id": "entity_30725341c37d48e426df7c21",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "colorectal cancer cells",
+            "taxon": null,
+            "entity_id": "entity_7fe726bd0f01043792efc532",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7627167:f1",
+        "doc_id": 7627167,
+        "finding_id": "f1",
+        "statement": "Binge eating behaviors have been linked to poorer outcomes among bariatric surgery patients.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 7627167,
+            "sentence_id": 1,
+            "text": "Binge eating behaviors have been linked to poorer outcomes among bariatric surgery patients, and binge eating disorder have be considered a contraindication in surgery programs, some of which have mandated preoperative binge eating treatment.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery patients",
+            "taxon": null,
+            "entity_id": "entity_531c0bb0f9e81dd9578aff6a",
+            "type": "POPULATION"
+          },
+          {
+            "name": "binge eating behaviors",
+            "taxon": null,
+            "entity_id": "entity_72c0caae2750abac057208d0",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "outcomes",
+            "taxon": null,
+            "entity_id": "entity_4f925348b2b87f9702e70863",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18872233:f7",
+        "doc_id": 18872233,
+        "finding_id": "f7",
+        "statement": "Preoperative binge eating disorder was not consistently associated with differences in weight outcomes following bariatric surgery.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18872233,
+            "sentence_id": 2,
+            "text": "OBJECTIVE To determine the prevalence of mental health conditions among bariatric surgery candidates and recipients, to evaluate the association between preoperative mental health conditions and health outcomes following bariatric surgery, and to evaluate the association between surgery and the clinical course of mental health conditions.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 5,
+            "text": "FINDINGS We identified 68 publications meeting inclusion criteria: 59 reporting the prevalence of preoperative mental health conditions (65,363 patients) and 27 reporting associations between preoperative mental health conditions and postoperative outcomes (50,182 patients).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 7,
+            "text": "There was conflicting evidence regarding the association between preoperative mental health conditions and postoperative weight loss.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 8,
+            "text": "Neither depression nor binge eating disorder was consistently associated with differences in weight outcomes.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "binge eating disorder",
+            "taxon": null,
+            "entity_id": "entity_9581e2752cefda8773dcb398",
+            "type": "DISEASE"
+          },
+          {
+            "name": "weight outcomes",
+            "taxon": null,
+            "entity_id": "entity_eacbfa5fdab71ff1b3ebe3f0",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f8",
+        "doc_id": 5824985,
+        "finding_id": "f8",
+        "statement": "Bariatric surgery was associated with reduced risk of incident MI compared with matched obese patients without surgery (HR 0.28, 95% CI 0.10-0.74).",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 15,
+            "text": "This weight loss is accompanied by substantial improvements in pre-existing T2DM and hypertension, as well as a reduced risk of incident T2DM, hypertension, angina, MI, and obstructive sleep apnoea.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 9,
+            "text": "Protective hazard ratios (HRs) were detected for bariatric surgery for incident T2DM, 0.68 (95% CI 0.55-0.83); hypertension, 0.35 (95% CI 0.27-0.45); angina, 0.59 (95% CI 0.40-0.87);MI, 0.28 (95% CI 0.10-0.74); and obstructive sleep apnoea, 0.55 (95% CI 0.40-0.87).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "myocardial infarction",
+            "taxon": null,
+            "entity_id": "entity_2691ef52ceb9e1bdd8faf5f6",
+            "type": "DISEASE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f7",
+        "doc_id": 5824985,
+        "finding_id": "f7",
+        "statement": "Bariatric surgery was associated with reduced risk of incident angina compared with matched obese patients without surgery (HR 0.59, 95% CI 0.40-0.87).",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 15,
+            "text": "This weight loss is accompanied by substantial improvements in pre-existing T2DM and hypertension, as well as a reduced risk of incident T2DM, hypertension, angina, MI, and obstructive sleep apnoea.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 9,
+            "text": "Protective hazard ratios (HRs) were detected for bariatric surgery for incident T2DM, 0.68 (95% CI 0.55-0.83); hypertension, 0.35 (95% CI 0.27-0.45); angina, 0.59 (95% CI 0.40-0.87);MI, 0.28 (95% CI 0.10-0.74); and obstructive sleep apnoea, 0.55 (95% CI 0.40-0.87).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "angina",
+            "taxon": null,
+            "entity_id": "entity_7cb8326494de65af6cfa75ba",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f6",
+        "doc_id": 5824985,
+        "finding_id": "f6",
+        "statement": "Bariatric surgery was associated with reduced risk of incident hypertension compared with matched obese patients without surgery (HR 0.35, 95% CI 0.27-0.45).",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 15,
+            "text": "This weight loss is accompanied by substantial improvements in pre-existing T2DM and hypertension, as well as a reduced risk of incident T2DM, hypertension, angina, MI, and obstructive sleep apnoea.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 9,
+            "text": "Protective hazard ratios (HRs) were detected for bariatric surgery for incident T2DM, 0.68 (95% CI 0.55-0.83); hypertension, 0.35 (95% CI 0.27-0.45); angina, 0.59 (95% CI 0.40-0.87);MI, 0.28 (95% CI 0.10-0.74); and obstructive sleep apnoea, 0.55 (95% CI 0.40-0.87).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "hypertension",
+            "taxon": null,
+            "entity_id": "entity_526933a181b08cbe425e44e0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f5",
+        "doc_id": 5824985,
+        "finding_id": "f5",
+        "statement": "Bariatric surgery was associated with reduced risk of incident T2DM compared with matched obese patients without surgery (HR 0.68, 95% CI 0.55-0.83).",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 9,
+            "text": "Protective hazard ratios (HRs) were detected for bariatric surgery for incident T2DM, 0.68 (95% CI 0.55-0.83); hypertension, 0.35 (95% CI 0.27-0.45); angina, 0.59 (95% CI 0.40-0.87);MI, 0.28 (95% CI 0.10-0.74); and obstructive sleep apnoea, 0.55 (95% CI 0.40-0.87).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 15,
+            "text": "This weight loss is accompanied by substantial improvements in pre-existing T2DM and hypertension, as well as a reduced risk of incident T2DM, hypertension, angina, MI, and obstructive sleep apnoea.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "type 2 diabetes mellitus",
+            "taxon": null,
+            "entity_id": "entity_5b91dc33ca61a3b25dd26768",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29022271:f1",
+        "doc_id": 29022271,
+        "finding_id": "f1",
+        "statement": "Psychosocial factors have significant potential to affect emotional adjustment as a long-term outcome of bariatric surgery.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 29022271,
+            "sentence_id": 0,
+            "text": "Psychosocial factors have significant potential to affect long-term outcomes of bariatric surgery, including emotional adjustment, adherence to the recommended postoperative lifestyle regimen, weight loss outcomes, and co-morbidity improvement and or resolution.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "emotional adjustment",
+            "taxon": null,
+            "entity_id": "entity_d8b74e73fd22221d01af6e20",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Psychosocial factors",
+            "taxon": null,
+            "entity_id": "entity_da8e7765f08fede734531f20",
+            "type": "OTHER"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29022271:f3",
+        "doc_id": 29022271,
+        "finding_id": "f3",
+        "statement": "Psychosocial factors have significant potential to affect long-term weight loss outcomes of bariatric surgery.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 29022271,
+            "sentence_id": 0,
+            "text": "Psychosocial factors have significant potential to affect long-term outcomes of bariatric surgery, including emotional adjustment, adherence to the recommended postoperative lifestyle regimen, weight loss outcomes, and co-morbidity improvement and or resolution.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "Psychosocial factors",
+            "taxon": null,
+            "entity_id": "entity_da8e7765f08fede734531f20",
+            "type": "OTHER"
+          },
+          {
+            "name": "weight loss outcomes",
+            "taxon": null,
+            "entity_id": "entity_00b110ee448a0bf277133522",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18872233:f8",
+        "doc_id": 18872233,
+        "finding_id": "f8",
+        "statement": "Bariatric surgery was consistently associated with postoperative decreases in depression prevalence, with decreases of 8%-74% reported across 7 studies; moderate-quality evidence supported the association with lower postoperative rates of depression.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18872233,
+            "sentence_id": 12,
+            "text": "Moderate-quality evidence supports an association between bariatric surgery and lower rates of depression postoperatively.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 9,
+            "text": "Bariatric surgery was, however, consistently associated with postoperative decreases in the prevalence of depression (7 studies; 8%-74% decrease) and the severity of depressive symptoms (6 studies; 40%-70% decrease).   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_c1a03959e941c21c80825bcf",
+            "type": "OTHER"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7165938:f4",
+        "doc_id": 7165938,
+        "finding_id": "f4",
+        "statement": "Bmal1 overexpression increased colorectal cancer sensitivity to oxaliplatin in the HCT116 cells model in vivo.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 7165938,
+            "sentence_id": 8,
+            "text": "RESULTS Bmal1 overexpression inhibited colorectal cancer cell proliferation and increased colorectal cancer sensitivity to oxaliplatin in three colorectal cancer cell lines and HCT116 cells model in vivo.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "HCT116",
+            "taxon": null,
+            "entity_id": "entity_ab8918e675cd26d0fc86bf51",
+            "type": "CELL"
+          },
+          {
+            "name": "Bmal1",
+            "taxon": null,
+            "entity_id": "entity_f281025981f2632b409865e8",
+            "type": "GENE"
+          },
+          {
+            "name": "colorectal cancer sensitivity to oxaliplatin",
+            "taxon": null,
+            "entity_id": "entity_48e28d3698d5f0648242bd74",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f10",
+        "doc_id": 5824985,
+        "finding_id": "f10",
+        "statement": "Bariatric surgery was strongly associated with resolution of pre-existing T2DM (HR 9.29, 95% CI 6.84-12.62) compared with matched obese patients without surgery.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 15,
+            "text": "This weight loss is accompanied by substantial improvements in pre-existing T2DM and hypertension, as well as a reduced risk of incident T2DM, hypertension, angina, MI, and obstructive sleep apnoea.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 10,
+            "text": "Strong associations were found between bariatric surgery and the resolution of T2DM, with a HR of 9.29 (95% CI 6.84-12.62), and between bariatric surgery and the resolution of hypertension, with a HR of 5.64 (95% CI 2.65-11.99).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "type 2 diabetes mellitus",
+            "taxon": null,
+            "entity_id": "entity_5b91dc33ca61a3b25dd26768",
+            "type": "DISEASE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f15",
+        "doc_id": 5824985,
+        "finding_id": "f15",
+        "statement": "Mortality estimates showed no protective association with bariatric surgery overall compared with matched obese patients without surgery (HR 0.97, 95% CI 0.66-1.43).",
+        "direction": "DECREASE",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 12,
+            "text": "Effect estimates for mortality found no protective association with bariatric surgery overall, with a HR of 0.97 (95% CI 0.66-1.43).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "mortality",
+            "taxon": null,
+            "entity_id": "entity_6ef2c3894a84d2986d3ebbac",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f11",
+        "doc_id": 5824985,
+        "finding_id": "f11",
+        "statement": "Bariatric surgery was strongly associated with resolution of pre-existing hypertension (HR 5.64, 95% CI 2.65-11.99) compared with matched obese patients without surgery.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 10,
+            "text": "Strong associations were found between bariatric surgery and the resolution of T2DM, with a HR of 9.29 (95% CI 6.84-12.62), and between bariatric surgery and the resolution of hypertension, with a HR of 5.64 (95% CI 2.65-11.99).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 15,
+            "text": "This weight loss is accompanied by substantial improvements in pre-existing T2DM and hypertension, as well as a reduced risk of incident T2DM, hypertension, angina, MI, and obstructive sleep apnoea.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "hypertension",
+            "taxon": null,
+            "entity_id": "entity_526933a181b08cbe425e44e0",
+            "type": "DISEASE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:756887:f8",
+        "doc_id": 756887,
+        "finding_id": "f8",
+        "statement": "Cancer survivors showed higher colorectal cancer screening rates than both control groups. The sentence's statistical-significance qualification specifically refers to breast cancer screening.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 756887,
+            "sentence_id": 1,
+            "text": "The study is a cross-sectional analysis of 15,556 adults ≥30 years old who participated in the 2001, 2005, and 2007 Korean National Health and Nutrition Examination Surveys (KNHANES).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 756887,
+            "sentence_id": 4,
+            "text": "Cancer survivors showed higher screening rates for all four cancer sites compared with both control groups, but breast cancer screening was only statistically significant after adjusting gender, age, marital status, education, income, working status, health insurance, smoking and drinking status, and self-reported health status.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 756887,
+            "sentence_id": 2,
+            "text": "The prevalence of breast, cervical, gastric, and colorectal cancer screening examinations according to national guidelines was assessed and compared to two control groups.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 756887,
+            "sentence_id": 0,
+            "text": "This study aimed to describe cancer screening rates for second primary cancer among cancer survivors in Korea, and to compare these rates with those of two control groups: individuals without a history of cancer but with other chronic diseases, and individuals without a history of cancer and without other chronic diseases.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 756887,
+            "sentence_id": 3,
+            "text": "Screening rates among cancer survivors were 48.5, 54.7, 34.7, and 28.6% for breast, cervical, gastric, and colorectal cancer screening, respectively.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer survivors",
+            "taxon": null,
+            "entity_id": "entity_090236ec79b9e0cf2deeb0cf",
+            "type": "POPULATION"
+          },
+          {
+            "name": "individuals without a history of cancer and without other chronic diseases",
+            "taxon": null,
+            "entity_id": "entity_3abb7c648aa652fce344e0c1",
+            "type": "POPULATION"
+          },
+          {
+            "name": "breast cancer screening",
+            "taxon": null,
+            "entity_id": "entity_3414f4bea91ace59f0d24271",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "colorectal cancer screening",
+            "taxon": null,
+            "entity_id": "entity_122dbdd139418d59d804d177",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "individuals without a history of cancer but with other chronic diseases",
+            "taxon": null,
+            "entity_id": "entity_25f63abf8e2b72ca53452687",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43220289:f3",
+        "doc_id": 43220289,
+        "finding_id": "f3",
+        "statement": "After bariatric surgery, depressive symptoms improved significantly, with peak improvement at 1 year; the improvement was largely maintained.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 43220289,
+            "sentence_id": 7,
+            "text": "Statistical analysis revealed significant improvements in depressive symptoms, physical dimension of quality of life, and self-esteem with peak improvements 1 year after surgery.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 5,
+            "text": "By standardized questionnaires prior to (T1) and 1 year (T2), 2 years (T3), and 4 years (T4) after surgery, 148 patients (47 males (31.8 %), 101 females (68.2 %), mean age 38.8 ± 10.2 years) were assessed.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 8,
+            "text": "These improvements were largely maintained.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "148 patients",
+            "taxon": null,
+            "entity_id": "entity_faf30044622b5e780a92fa25",
+            "type": "POPULATION"
+          },
+          {
+            "name": "standardized questionnaires",
+            "taxon": null,
+            "entity_id": "entity_9c044659943a0a04c6c45425",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_5aa8ae9a63dcfa9a18b9954b",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7627167:f5",
+        "doc_id": 7627167,
+        "finding_id": "f5",
+        "statement": "The effectiveness of the brief cognitive behavioral group intervention among bariatric surgery candidates did not differ according to gender.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "INTERACTION",
+        "evidence": [
+          {
+            "doc_id": 7627167,
+            "sentence_id": 5,
+            "text": "RESULTS The results suggested significant reductions in both binge eating behaviors and cognitions and binge eating episodes after the group intervention.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7627167,
+            "sentence_id": 6,
+            "text": "The intervention's effectiveness did not differ according to gender or ethnicity (black versus white).   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7627167,
+            "sentence_id": 0,
+            "text": "BACKGROUND The objective of this study was to evaluate the effectiveness of a brief, 4-session cognitive behavioral, group psychotherapy for binge eating among bariatric surgery candidates at an academic medical center.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7627167,
+            "sentence_id": 3,
+            "text": "METHODS A total of 243 bariatric surgery candidates completed a brief cognitive behavioral group treatment for binge eating behaviors and were administered the Binge Eating Scale and reported the number of weekly binge eating episodes at the initial psychological evaluation and again after the group sessions.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7627167,
+            "sentence_id": 4,
+            "text": "The study used a pre-post intervention design.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "brief cognitive behavioral group treatment",
+            "taxon": null,
+            "entity_id": "entity_6abe9b039c8e2bb10d3ba0b4",
+            "type": "OTHER"
+          },
+          {
+            "name": "bariatric surgery candidates",
+            "taxon": null,
+            "entity_id": "entity_8ed123dada175e66a32618d1",
+            "type": "POPULATION"
+          },
+          {
+            "name": "gender",
+            "taxon": null,
+            "entity_id": "entity_9f6113157dcb55a668f747ea",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43220289:f5",
+        "doc_id": 43220289,
+        "finding_id": "f5",
+        "statement": "After bariatric surgery, self-esteem improved significantly, with peak improvement at 1 year; the improvement was largely maintained.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 43220289,
+            "sentence_id": 7,
+            "text": "Statistical analysis revealed significant improvements in depressive symptoms, physical dimension of quality of life, and self-esteem with peak improvements 1 year after surgery.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 8,
+            "text": "These improvements were largely maintained.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 5,
+            "text": "By standardized questionnaires prior to (T1) and 1 year (T2), 2 years (T3), and 4 years (T4) after surgery, 148 patients (47 males (31.8 %), 101 females (68.2 %), mean age 38.8 ± 10.2 years) were assessed.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "self-esteem",
+            "taxon": null,
+            "entity_id": "entity_e9de60a13824549ab6d9625f",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "standardized questionnaires",
+            "taxon": null,
+            "entity_id": "entity_9c044659943a0a04c6c45425",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "148 patients",
+            "taxon": null,
+            "entity_id": "entity_faf30044622b5e780a92fa25",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f9",
+        "doc_id": 5824985,
+        "finding_id": "f9",
+        "statement": "Bariatric surgery was associated with reduced risk of incident obstructive sleep apnoea compared with matched obese patients without surgery (HR 0.55, 95% CI 0.40-0.87).",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 9,
+            "text": "Protective hazard ratios (HRs) were detected for bariatric surgery for incident T2DM, 0.68 (95% CI 0.55-0.83); hypertension, 0.35 (95% CI 0.27-0.45); angina, 0.59 (95% CI 0.40-0.87);MI, 0.28 (95% CI 0.10-0.74); and obstructive sleep apnoea, 0.55 (95% CI 0.40-0.87).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 5,
+            "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 15,
+            "text": "This weight loss is accompanied by substantial improvements in pre-existing T2DM and hypertension, as well as a reduced risk of incident T2DM, hypertension, angina, MI, and obstructive sleep apnoea.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "obstructive sleep apnoea",
+            "taxon": null,
+            "entity_id": "entity_2aff8ffc6187f58099a3e6ea",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7165938:f3",
+        "doc_id": 7165938,
+        "finding_id": "f3",
+        "statement": "Bmal1 overexpression increased sensitivity to oxaliplatin in HCT116, THC8307 and HT29 colorectal cancer cell lines.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 7165938,
+            "sentence_id": 4,
+            "text": "MTT and colony formation assays were performed to determine the sensitivity of colorectal cancer cells to oxaliplatin.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7165938,
+            "sentence_id": 8,
+            "text": "RESULTS Bmal1 overexpression inhibited colorectal cancer cell proliferation and increased colorectal cancer sensitivity to oxaliplatin in three colorectal cancer cell lines and HCT116 cells model in vivo.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7165938,
+            "sentence_id": 2,
+            "text": "EXPERIMENTAL DESIGN Three colorectal cancer cell lines, HCT116, THC8307 and HT29, were used.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "THC8307",
+            "taxon": null,
+            "entity_id": "entity_f265eee781c84440c279e3bc",
+            "type": "CELL"
+          },
+          {
+            "name": "HCT116",
+            "taxon": null,
+            "entity_id": "entity_ab8918e675cd26d0fc86bf51",
+            "type": "CELL"
+          },
+          {
+            "name": "colorectal cancer sensitivity to oxaliplatin",
+            "taxon": null,
+            "entity_id": "entity_48e28d3698d5f0648242bd74",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Bmal1",
+            "taxon": null,
+            "entity_id": "entity_f281025981f2632b409865e8",
+            "type": "GENE"
+          },
+          {
+            "name": "HT29",
+            "taxon": null,
+            "entity_id": "entity_5578650013ff71647d26e645",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f2",
+        "doc_id": 5824985,
+        "finding_id": "f2",
+        "statement": "Following rapid initial weight loss, bariatric surgery patients sustained slower weight loss to the end of 4 y.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 8,
+            "text": "Slower weight loss was sustained to the end of 4 y. Gastric bypass (6.56 kg/mo) and sleeve gastrectomy (6.29 kg/mo) were associated with greater initial weight reduction than gastric banding (2.77 kg/mo).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 7,
+            "text": "Bariatric surgery patients exhibited rapid weight loss for the first four postoperative months, at a rate of 4.98 kg/mo (95% CI 4.88-5.08).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 6,
+            "text": "Weight measures were available for 3,847 patients between 1 and 4 mo, 2,884 patients between 5 and 12 mo, and 2,258 patients between 13 and 48 mo post-procedure.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 14,
+            "text": "CONCLUSIONS Bariatric surgery as delivered in the UK healthcare system is associated with dramatic weight loss, sustained at least 4 y after surgery.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29022271:f4",
+        "doc_id": 29022271,
+        "finding_id": "f4",
+        "statement": "Psychosocial factors have significant potential to affect co-morbidity improvement and or resolution as long-term outcomes of bariatric surgery.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 29022271,
+            "sentence_id": 0,
+            "text": "Psychosocial factors have significant potential to affect long-term outcomes of bariatric surgery, including emotional adjustment, adherence to the recommended postoperative lifestyle regimen, weight loss outcomes, and co-morbidity improvement and or resolution.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Psychosocial factors",
+            "taxon": null,
+            "entity_id": "entity_da8e7765f08fede734531f20",
+            "type": "OTHER"
+          },
+          {
+            "name": "co-morbidity improvement and or resolution",
+            "taxon": null,
+            "entity_id": "entity_7d3d74923c158fe96bf02852",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29022271:f2",
+        "doc_id": 29022271,
+        "finding_id": "f2",
+        "statement": "Psychosocial factors have significant potential to affect adherence to the recommended postoperative lifestyle regimen as a long-term outcome of bariatric surgery.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 29022271,
+            "sentence_id": 0,
+            "text": "Psychosocial factors have significant potential to affect long-term outcomes of bariatric surgery, including emotional adjustment, adherence to the recommended postoperative lifestyle regimen, weight loss outcomes, and co-morbidity improvement and or resolution.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adherence to the recommended postoperative lifestyle regimen",
+            "taxon": null,
+            "entity_id": "entity_56b99d5257324f7774f1a812",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "Psychosocial factors",
+            "taxon": null,
+            "entity_id": "entity_da8e7765f08fede734531f20",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18872233:f9",
+        "doc_id": 18872233,
+        "finding_id": "f9",
+        "statement": "Bariatric surgery was consistently associated with postoperative decreases in the severity of depressive symptoms, with decreases of 40%-70% reported across 6 studies.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 18872233,
+            "sentence_id": 9,
+            "text": "Bariatric surgery was, however, consistently associated with postoperative decreases in the prevalence of depression (7 studies; 8%-74% decrease) and the severity of depressive symptoms (6 studies; 40%-70% decrease).   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_c1a03959e941c21c80825bcf",
+            "type": "OTHER"
+          },
+          {
+            "name": "depressive symptoms",
+            "taxon": null,
+            "entity_id": "entity_9e988887f3af0efff27df88d",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43220289:f4",
+        "doc_id": 43220289,
+        "finding_id": "f4",
+        "statement": "After bariatric surgery, the physical dimension of quality of life improved significantly, with peak improvement at 1 year; the improvement was largely maintained.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 43220289,
+            "sentence_id": 7,
+            "text": "Statistical analysis revealed significant improvements in depressive symptoms, physical dimension of quality of life, and self-esteem with peak improvements 1 year after surgery.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 8,
+            "text": "These improvements were largely maintained.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 5,
+            "text": "By standardized questionnaires prior to (T1) and 1 year (T2), 2 years (T3), and 4 years (T4) after surgery, 148 patients (47 males (31.8 %), 101 females (68.2 %), mean age 38.8 ± 10.2 years) were assessed.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "148 patients",
+            "taxon": null,
+            "entity_id": "entity_faf30044622b5e780a92fa25",
+            "type": "POPULATION"
+          },
+          {
+            "name": "physical dimension of quality of life",
+            "taxon": null,
+            "entity_id": "entity_8c94bbbd62a588ca764afc30",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "standardized questionnaires",
+            "taxon": null,
+            "entity_id": "entity_9c044659943a0a04c6c45425",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43220289:f9",
+        "doc_id": 43220289,
+        "finding_id": "f9",
+        "statement": "During follow-up after bariatric surgery, psychological improvements showed a slow but not significant decline over time, parallel to weight regain.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 43220289,
+            "sentence_id": 7,
+            "text": "Statistical analysis revealed significant improvements in depressive symptoms, physical dimension of quality of life, and self-esteem with peak improvements 1 year after surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 5,
+            "text": "By standardized questionnaires prior to (T1) and 1 year (T2), 2 years (T3), and 4 years (T4) after surgery, 148 patients (47 males (31.8 %), 101 females (68.2 %), mean age 38.8 ± 10.2 years) were assessed.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 11,
+            "text": "However, parallel to weight regain, psychological improvements showed a slow but not significant decline over time.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 43220289,
+            "sentence_id": 10,
+            "text": "Corresponding to the considerable weight loss after bariatric surgery, important aspects of mental health improved significantly during the 4-year follow-up period.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "weight regain",
+            "taxon": null,
+            "entity_id": "entity_f981ac5ced0675ec9dccb4b6",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "148 patients",
+            "taxon": null,
+            "entity_id": "entity_faf30044622b5e780a92fa25",
+            "type": "POPULATION"
+          },
+          {
+            "name": "psychological improvements",
+            "taxon": null,
+            "entity_id": "entity_c97fd67d601ee02e8db1d282",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "standardized questionnaires",
+            "taxon": null,
+            "entity_id": "entity_9c044659943a0a04c6c45425",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40949706:f7",
+        "doc_id": 40949706,
+        "finding_id": "f7",
+        "statement": "Personality disorders may be negatively associated with weight loss after bariatric surgery; 7 out of 14 studies reported a negative association.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 40949706,
+            "sentence_id": 4,
+            "text": "Articles were screened for bariatric surgery and weight loss if they included a preoperative predictor of weight loss: body mass index (BMI), preoperative weight loss, eating disorders, or psychiatric disorder/substance abuse.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 6,
+            "text": "Factors that may be positively associated with weight loss after surgery include mandatory preoperative weight loss (7 of 14 studies with positive association).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 3,
+            "text": "We performed a literature search of PubMed® and the Cochrane Database of Reviews of Effectiveness between 1988 and April 2010.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 7,
+            "text": "Factors that may be negatively associated with weight loss include preoperative BMI (37 out of 62 studies with negative association), super-obesity (24 out of 33 studies), and personality disorders (7 out of 14 studies).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "personality disorders",
+            "taxon": null,
+            "entity_id": "entity_b8fc34183c6689a8888bf935",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40949706:f6",
+        "doc_id": 40949706,
+        "finding_id": "f6",
+        "statement": "Super-obesity may be negatively associated with weight loss after bariatric surgery; 24 out of 33 studies reported a negative association.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 40949706,
+            "sentence_id": 6,
+            "text": "Factors that may be positively associated with weight loss after surgery include mandatory preoperative weight loss (7 of 14 studies with positive association).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 4,
+            "text": "Articles were screened for bariatric surgery and weight loss if they included a preoperative predictor of weight loss: body mass index (BMI), preoperative weight loss, eating disorders, or psychiatric disorder/substance abuse.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 7,
+            "text": "Factors that may be negatively associated with weight loss include preoperative BMI (37 out of 62 studies with negative association), super-obesity (24 out of 33 studies), and personality disorders (7 out of 14 studies).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 3,
+            "text": "We performed a literature search of PubMed® and the Cochrane Database of Reviews of Effectiveness between 1988 and April 2010.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "super-obesity",
+            "taxon": null,
+            "entity_id": "entity_8e28197432f71f4119c6bdcb",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40949706:f5",
+        "doc_id": 40949706,
+        "finding_id": "f5",
+        "statement": "Preoperative BMI may be negatively associated with weight loss after bariatric surgery; 37 out of 62 studies reported a negative association.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 40949706,
+            "sentence_id": 3,
+            "text": "We performed a literature search of PubMed® and the Cochrane Database of Reviews of Effectiveness between 1988 and April 2010.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 7,
+            "text": "Factors that may be negatively associated with weight loss include preoperative BMI (37 out of 62 studies with negative association), super-obesity (24 out of 33 studies), and personality disorders (7 out of 14 studies).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 4,
+            "text": "Articles were screened for bariatric surgery and weight loss if they included a preoperative predictor of weight loss: body mass index (BMI), preoperative weight loss, eating disorders, or psychiatric disorder/substance abuse.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 6,
+            "text": "Factors that may be positively associated with weight loss after surgery include mandatory preoperative weight loss (7 of 14 studies with positive association).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "preoperative BMI",
+            "taxon": null,
+            "entity_id": "entity_07af6dd133909ea2a9ba130a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3590806:f1",
+        "doc_id": 3590806,
+        "finding_id": "f1",
+        "statement": "NRIP2 was identified by retroviral library screening of enriched colorectal cancer colosphere cells as a novel interactor of the Wnt pathway in colorectal cancer initiating cells.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "INTERACTION",
+        "evidence": [
+          {
+            "doc_id": 3590806,
+            "sentence_id": 4,
+            "text": "METHODS Via retroviral library screening, we identified Nuclear Receptor-Interacting Protein 2 (NRIP2) as a novel interactor of the Wnt pathway from enriched colorectal cancer colosphere cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3590806,
+            "sentence_id": 16,
+            "text": "CONCLUSIONS NRIP2 is a novel interactor of the Wnt pathway in colorectal cancer initiating cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Nuclear Receptor-Interacting Protein 2",
+            "taxon": null,
+            "entity_id": "entity_b927d0b40acf483281f9fc52",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "Wnt pathway",
+            "taxon": null,
+            "entity_id": "entity_30725341c37d48e426df7c21",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Colorectal cancer initiating cells",
+            "taxon": null,
+            "entity_id": "entity_8c3a7e8f86a9c48be833b6e0",
+            "type": "CELL"
+          },
+          {
+            "name": "enriched colorectal cancer colosphere cells",
+            "taxon": null,
+            "entity_id": "entity_0c105fec9b170fe39f6ab4fc",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7627167:f6",
+        "doc_id": 7627167,
+        "finding_id": "f6",
+        "statement": "The effectiveness of the brief cognitive behavioral group intervention among bariatric surgery candidates did not differ according to ethnicity in the black versus white comparison.",
+        "direction": "UNSPECIFIED",
+        "polarity": "NEGATED",
+        "relation_category": "INTERACTION",
+        "evidence": [
+          {
+            "doc_id": 7627167,
+            "sentence_id": 5,
+            "text": "RESULTS The results suggested significant reductions in both binge eating behaviors and cognitions and binge eating episodes after the group intervention.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7627167,
+            "sentence_id": 4,
+            "text": "The study used a pre-post intervention design.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7627167,
+            "sentence_id": 3,
+            "text": "METHODS A total of 243 bariatric surgery candidates completed a brief cognitive behavioral group treatment for binge eating behaviors and were administered the Binge Eating Scale and reported the number of weekly binge eating episodes at the initial psychological evaluation and again after the group sessions.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7627167,
+            "sentence_id": 6,
+            "text": "The intervention's effectiveness did not differ according to gender or ethnicity (black versus white).   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7627167,
+            "sentence_id": 0,
+            "text": "BACKGROUND The objective of this study was to evaluate the effectiveness of a brief, 4-session cognitive behavioral, group psychotherapy for binge eating among bariatric surgery candidates at an academic medical center.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "brief cognitive behavioral group treatment",
+            "taxon": null,
+            "entity_id": "entity_6abe9b039c8e2bb10d3ba0b4",
+            "type": "OTHER"
+          },
+          {
+            "name": "ethnicity",
+            "taxon": null,
+            "entity_id": "entity_c95b45ebfb673fde415d972d",
+            "type": "OTHER"
+          },
+          {
+            "name": "bariatric surgery candidates",
+            "taxon": null,
+            "entity_id": "entity_8ed123dada175e66a32618d1",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40949706:f4",
+        "doc_id": 40949706,
+        "finding_id": "f4",
+        "statement": "Mandatory preoperative weight loss may be positively associated with weight loss after bariatric surgery; 7 of 14 studies reported a positive association.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 40949706,
+            "sentence_id": 3,
+            "text": "We performed a literature search of PubMed® and the Cochrane Database of Reviews of Effectiveness between 1988 and April 2010.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 6,
+            "text": "Factors that may be positively associated with weight loss after surgery include mandatory preoperative weight loss (7 of 14 studies with positive association).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40949706,
+            "sentence_id": 4,
+            "text": "Articles were screened for bariatric surgery and weight loss if they included a preoperative predictor of weight loss: body mass index (BMI), preoperative weight loss, eating disorders, or psychiatric disorder/substance abuse.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mandatory preoperative weight loss",
+            "taxon": null,
+            "entity_id": "entity_0c2c6262642c6dd3bbaf2343",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5824985:f1",
+        "doc_id": 5824985,
+        "finding_id": "f1",
+        "statement": "Bariatric surgery patients exhibited rapid weight loss during the first four postoperative months, at 4.98 kg/mo (95% CI 4.88-5.08).",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 5824985,
+            "sentence_id": 4,
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 3,
+            "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 7,
+            "text": "Bariatric surgery patients exhibited rapid weight loss for the first four postoperative months, at a rate of 4.98 kg/mo (95% CI 4.88-5.08).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5824985,
+            "sentence_id": 6,
+            "text": "Weight measures were available for 3,847 patients between 1 and 4 mo, 2,884 patients between 5 and 12 mo, and 2,258 patients between 13 and 48 mo post-procedure.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_b392d548e11f7e3d4b5bec05",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "weight loss",
+            "taxon": null,
+            "entity_id": "entity_dda7343a446fc3622d56c175",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7165938:f9",
+        "doc_id": 7165938,
+        "finding_id": "f9",
+        "statement": "Bmal1 may represent a new therapeutic target in colorectal cancer.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 7165938,
+            "sentence_id": 12,
+            "text": "CONCLUSION Bmal1 shows the potential as a novel prognostic biomarker and may represent a new therapeutic target in colorectal cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Bmal1",
+            "taxon": null,
+            "entity_id": "entity_f281025981f2632b409865e8",
+            "type": "GENE"
+          },
+          {
+            "name": "colorectal cancer",
+            "taxon": null,
+            "entity_id": "entity_05defb2a40112c717998ccc7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7165938:f8",
+        "doc_id": 7165938,
+        "finding_id": "f8",
+        "statement": "Bmal1 shows potential as a novel prognostic biomarker in colorectal cancer.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 7165938,
+            "sentence_id": 12,
+            "text": "CONCLUSION Bmal1 shows the potential as a novel prognostic biomarker and may represent a new therapeutic target in colorectal cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Bmal1",
+            "taxon": null,
+            "entity_id": "entity_f281025981f2632b409865e8",
+            "type": "GENE"
+          },
+          {
+            "name": "colorectal cancer",
+            "taxon": null,
+            "entity_id": "entity_05defb2a40112c717998ccc7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3590806:f4",
+        "doc_id": 3590806,
+        "finding_id": "f4",
+        "statement": "Silencing of NRIP2 attenuated Wnt activity in colorectal cancer cells.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3590806,
+            "sentence_id": 11,
+            "text": "Reinforced expression of NRIP2 increased Wnt activity, while silencing of NRIP2 attenuated Wnt activity.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3590806,
+            "sentence_id": 6,
+            "text": "NRIP2 overexpressed and knockdown colorectal cancer cells were produced to study the role of NRIP2 in Wnt pathway.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Nuclear Receptor-Interacting Protein 2",
+            "taxon": null,
+            "entity_id": "entity_b927d0b40acf483281f9fc52",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "Wnt pathway",
+            "taxon": null,
+            "entity_id": "entity_30725341c37d48e426df7c21",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "colorectal cancer cells",
+            "taxon": null,
+            "entity_id": "entity_7fe726bd0f01043792efc532",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18872233:f3",
+        "doc_id": 18872233,
+        "finding_id": "f3",
+        "statement": "Among patients seeking and undergoing bariatric surgery, depression was one of the most common mental health conditions, with a random-effects prevalence estimate of 19% (95% CI, 14%-25%).",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 18872233,
+            "sentence_id": 10,
+            "text": "CONCLUSIONS AND RELEVANCE Mental health conditions are common among bariatric surgery patients-in particular, depression and binge eating disorder.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 6,
+            "text": "Among patients seeking and undergoing bariatric surgery, the most common mental health conditions, based on random-effects estimates of prevalence, were depression (19% [95% CI, 14%-25%]) and binge eating disorder (17% [95% CI, 13%-21%]).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 5,
+            "text": "FINDINGS We identified 68 publications meeting inclusion criteria: 59 reporting the prevalence of preoperative mental health conditions (65,363 patients) and 27 reporting associations between preoperative mental health conditions and postoperative outcomes (50,182 patients).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "patients seeking and undergoing bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_0824c4e188216d4ecd86e95e",
+            "type": "POPULATION"
+          },
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "binge eating disorder",
+            "taxon": null,
+            "entity_id": "entity_9581e2752cefda8773dcb398",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7165938:f2",
+        "doc_id": 7165938,
+        "finding_id": "f2",
+        "statement": "Bmal1 overexpression inhibited colorectal cancer cell proliferation in the HCT116 cells model in vivo.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 7165938,
+            "sentence_id": 8,
+            "text": "RESULTS Bmal1 overexpression inhibited colorectal cancer cell proliferation and increased colorectal cancer sensitivity to oxaliplatin in three colorectal cancer cell lines and HCT116 cells model in vivo.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7165938,
+            "sentence_id": 3,
+            "text": "The Bmal1-mediated control of colorectal cancer cell proliferation was tested in vitro and in vivo.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "colorectal cancer cell proliferation",
+            "taxon": null,
+            "entity_id": "entity_943da4ef19ea54e41c9436dd",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Bmal1",
+            "taxon": null,
+            "entity_id": "entity_f281025981f2632b409865e8",
+            "type": "GENE"
+          },
+          {
+            "name": "HCT116",
+            "taxon": null,
+            "entity_id": "entity_ab8918e675cd26d0fc86bf51",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:18872233:f4",
+        "doc_id": 18872233,
+        "finding_id": "f4",
+        "statement": "Among patients seeking and undergoing bariatric surgery, binge eating disorder was one of the most common mental health conditions, with a random-effects prevalence estimate of 17% (95% CI, 13%-21%).",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 18872233,
+            "sentence_id": 6,
+            "text": "Among patients seeking and undergoing bariatric surgery, the most common mental health conditions, based on random-effects estimates of prevalence, were depression (19% [95% CI, 14%-25%]) and binge eating disorder (17% [95% CI, 13%-21%]).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 10,
+            "text": "CONCLUSIONS AND RELEVANCE Mental health conditions are common among bariatric surgery patients-in particular, depression and binge eating disorder.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 18872233,
+            "sentence_id": 5,
+            "text": "FINDINGS We identified 68 publications meeting inclusion criteria: 59 reporting the prevalence of preoperative mental health conditions (65,363 patients) and 27 reporting associations between preoperative mental health conditions and postoperative outcomes (50,182 patients).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "depression",
+            "taxon": null,
+            "entity_id": "entity_34ab1d458392c744ae4f579b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "binge eating disorder",
+            "taxon": null,
+            "entity_id": "entity_9581e2752cefda8773dcb398",
+            "type": "DISEASE"
+          },
+          {
+            "name": "patients seeking and undergoing bariatric surgery",
+            "taxon": null,
+            "entity_id": "entity_0824c4e188216d4ecd86e95e",
+            "type": "POPULATION"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:11",
+        "sentence_id": 11,
+        "text": "No association was detected between bariatric surgery and fractures, cancer, or stroke.",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.045076370239258
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18872233:12",
+        "sentence_id": 12,
+        "text": "Moderate-quality evidence supports an association between bariatric surgery and lower rates of depression postoperatively.",
+        "doc_id": 18872233,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.52676773071289
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:0",
+        "sentence_id": 0,
+        "text": "BACKGROUND Bariatric surgery is becoming a more widespread treatment for obesity.",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.283435344696045
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7165938:8",
+        "sentence_id": 8,
+        "text": "RESULTS Bmal1 overexpression inhibited colorectal cancer cell proliferation and increased colorectal cancer sensitivity to oxaliplatin in three colorectal cancer cell lines and HCT116 cells model in vivo.",
+        "doc_id": 7165938,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.176180839538574
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:7",
+        "sentence_id": 7,
+        "text": "Bariatric surgery patients exhibited rapid weight loss for the first four postoperative months, at a rate of 4.98 kg/mo (95% CI 4.88-5.08).",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.174427032470703
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:19071857:0",
+        "sentence_id": 0,
+        "text": "Pre-operative psychological assessment is recommended by international guidelines for bariatric surgery candidates.",
+        "doc_id": 19071857,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.868854522705078
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18872233:2",
+        "sentence_id": 2,
+        "text": "OBJECTIVE To determine the prevalence of mental health conditions among bariatric surgery candidates and recipients, to evaluate the association between preoperative mental health conditions and health outcomes following bariatric surgery, and to evaluate the association between surgery and the clinical course of mental health conditions.   \n",
+        "doc_id": 18872233,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.862207412719727
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:10",
+        "sentence_id": 10,
+        "text": "Strong associations were found between bariatric surgery and the resolution of T2DM, with a HR of 9.29 (95% CI 6.84-12.62), and between bariatric surgery and the resolution of hypertension, with a HR of 5.64 (95% CI 2.65-11.99).",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.849428176879883
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7627167:8",
+        "sentence_id": 8,
+        "text": "Given the potential influence of binge eating on outcomes, bariatric surgery programs could benefit by treating binge eating before surgery.",
+        "doc_id": 7627167,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.80153751373291
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43220289:3",
+        "sentence_id": 3,
+        "text": "However, the long-term impact of bariatric surgery on psychological and psychosocial functioning is largely unclear.",
+        "doc_id": 43220289,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.678772926330566
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:14",
+        "sentence_id": 14,
+        "text": "CONCLUSIONS Bariatric surgery as delivered in the UK healthcare system is associated with dramatic weight loss, sustained at least 4 y after surgery.",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.666447639465332
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40949706:2",
+        "sentence_id": 2,
+        "text": "Our objective was to identify preoperative psychosocial factors associated with weight loss following bariatric surgery.",
+        "doc_id": 40949706,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.498929023742676
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:756887:3",
+        "sentence_id": 3,
+        "text": "Screening rates among cancer survivors were 48.5, 54.7, 34.7, and 28.6% for breast, cervical, gastric, and colorectal cancer screening, respectively.",
+        "doc_id": 756887,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.36160945892334
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43220289:1",
+        "sentence_id": 1,
+        "text": "Bariatric surgery is the most effective treatment not only with regard to weight loss but also with obesity-associated illnesses.",
+        "doc_id": 43220289,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.32851505279541
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:4",
+        "sentence_id": 4,
+        "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.177304744720459
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7627167:7",
+        "sentence_id": 7,
+        "text": "CONCLUSION A brief cognitive behavioral intervention can reduce binge eating behaviors among bariatric surgery candidates.",
+        "doc_id": 7627167,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.166810989379883
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43220289:2",
+        "sentence_id": 2,
+        "text": "Health-related psychological and psychosocial variables have been increasingly considered as important outcome variables of bariatric surgery.",
+        "doc_id": 43220289,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.166810989379883
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:16",
+        "sentence_id": 16,
+        "text": "Widening the availability of bariatric surgery could lead to substantial health benefits for many people who are morbidly obese.",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.166810989379883
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18872233:0",
+        "sentence_id": 0,
+        "text": "IMPORTANCE Bariatric surgery is associated with sustained weight loss and improved physical health status for severely obese individuals.",
+        "doc_id": 18872233,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.166810989379883
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3590806:1",
+        "sentence_id": 1,
+        "text": "Colorectal cancer initiating cells (CCICs) are a small subpopulation responsible for malignant behaviors of colorectal cancer.",
+        "doc_id": 3590806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.059523582458496
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:12",
+        "sentence_id": 12,
+        "text": "Effect estimates for mortality found no protective association with bariatric surgery overall, with a HR of 0.97 (95% CI 0.66-1.43).",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.013164520263672
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18872233:10",
+        "sentence_id": 10,
+        "text": "CONCLUSIONS AND RELEVANCE Mental health conditions are common among bariatric surgery patients-in particular, depression and binge eating disorder.",
+        "doc_id": 18872233,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.013164520263672
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5824985:2",
+        "sentence_id": 2,
+        "text": "The objective of this study was to measure the association between bariatric surgery, weight, body mass index, and obesity-related co-morbidities.   \n",
+        "doc_id": 5824985,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.013164520263672
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40949706:9",
+        "sentence_id": 9,
+        "text": "Further studies are necessary to investigate whether preoperative factors can predict a clinically meaningful difference in weight loss after bariatric surgery.",
+        "doc_id": 40949706,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.727750301361084
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29022271:1",
+        "sentence_id": 1,
+        "text": "Thus, it is recommended that bariatric behavioral health clinicians with specialized knowledge and experience be involved in the evaluation and care of patients both before and after surgery.",
+        "doc_id": 29022271,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.727750301361084
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29022271:4",
+        "sentence_id": 4,
+        "text": "This document outlines recommendations for the psychosocial evaluation of bariatric surgery patients, appropriate qualifications of those conducting these evaluations, communication of evaluation results and suggested treatment plan, and the extension of behavioral healthcare of the bariatric patient to the entire span of the surgical and postsurgical process.",
+        "doc_id": 29022271,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.6367387771606445
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7627167:1",
+        "sentence_id": 1,
+        "text": "Binge eating behaviors have been linked to poorer outcomes among bariatric surgery patients, and binge eating disorder have be considered a contraindication in surgery programs, some of which have mandated preoperative binge eating treatment.",
+        "doc_id": 7627167,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.478021621704102
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43220289:10",
+        "sentence_id": 10,
+        "text": "Corresponding to the considerable weight loss after bariatric surgery, important aspects of mental health improved significantly during the 4-year follow-up period.",
+        "doc_id": 43220289,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.468202590942383
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18872233:1",
+        "sentence_id": 1,
+        "text": "Mental health conditions may be common among patients seeking bariatric surgery; however, the prevalence of these conditions and whether they are associated with postoperative outcomes remains unknown.   \n",
+        "doc_id": 18872233,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.468202590942383
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7627167:0",
+        "sentence_id": 0,
+        "text": "BACKGROUND The objective of this study was to evaluate the effectiveness of a brief, 4-session cognitive behavioral, group psychotherapy for binge eating among bariatric surgery candidates at an academic medical center.",
+        "doc_id": 7627167,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.231157302856445
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7627167:2",
+        "sentence_id": 2,
+        "text": "However, no previous studies have examined whether a preoperative binge eating intervention could successfully reduce binge eating behaviors among severely obese bariatric surgery candidates.   \n",
+        "doc_id": 7627167,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.120177745819092
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18872233:9",
+        "sentence_id": 9,
+        "text": "Bariatric surgery was, however, consistently associated with postoperative decreases in the prevalence of depression (7 studies; 8%-74% decrease) and the severity of depressive symptoms (6 studies; 40%-70% decrease).   \n",
+        "doc_id": 18872233,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.120177745819092
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3590806:16",
+        "sentence_id": 16,
+        "text": "CONCLUSIONS NRIP2 is a novel interactor of the Wnt pathway in colorectal cancer initiating cells.",
+        "doc_id": 3590806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.869507789611816
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7165938:3",
+        "sentence_id": 3,
+        "text": "The Bmal1-mediated control of colorectal cancer cell proliferation was tested in vitro and in vivo.",
+        "doc_id": 7165938,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.869507789611816
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3590806:0",
+        "sentence_id": 0,
+        "text": "BACKGROUND Colorectal cancer remains one of the most common malignant tumors worldwide.",
+        "doc_id": 3590806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.869507789611816
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40949706:4",
+        "sentence_id": 4,
+        "text": "Articles were screened for bariatric surgery and weight loss if they included a preoperative predictor of weight loss: body mass index (BMI), preoperative weight loss, eating disorders, or psychiatric disorder/substance abuse.",
+        "doc_id": 40949706,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.813802719116211
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29022271:0",
+        "sentence_id": 0,
+        "text": "Psychosocial factors have significant potential to affect long-term outcomes of bariatric surgery, including emotional adjustment, adherence to the recommended postoperative lifestyle regimen, weight loss outcomes, and co-morbidity improvement and or resolution.",
+        "doc_id": 29022271,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.71966552734375
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7165938:2",
+        "sentence_id": 2,
+        "text": "EXPERIMENTAL DESIGN Three colorectal cancer cell lines, HCT116, THC8307 and HT29, were used.",
+        "doc_id": 7165938,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.607257843017578
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7165938:4",
+        "sentence_id": 4,
+        "text": "MTT and colony formation assays were performed to determine the sensitivity of colorectal cancer cells to oxaliplatin.",
+        "doc_id": 7165938,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.607257843017578
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3590806:6",
+        "sentence_id": 6,
+        "text": "NRIP2 overexpressed and knockdown colorectal cancer cells were produced to study the role of NRIP2 in Wnt pathway.",
+        "doc_id": 3590806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.486447334289551
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7165938:1",
+        "sentence_id": 1,
+        "text": "The aim of this study was to explore the effect of Bmal1 on oxaliplatin sensitivity and to determine its clinical significance in colorectal cancer.   ",
+        "doc_id": 7165938,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.486447334289551
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7165938:12",
+        "sentence_id": 12,
+        "text": "CONCLUSION Bmal1 shows the potential as a novel prognostic biomarker and may represent a new therapeutic target in colorectal cancer.",
+        "doc_id": 7165938,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.3718109130859375
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3590806:10",
+        "sentence_id": 10,
+        "text": "RESULTS NRIP2 was significantly up-regulated in CCICs from both cell lines and primary colorectal cancer tissues.",
+        "doc_id": 3590806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.3718109130859375
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:18872233:6",
+        "sentence_id": 6,
+        "text": "Among patients seeking and undergoing bariatric surgery, the most common mental health conditions, based on random-effects estimates of prevalence, were depression (19% [95% CI, 14%-25%]) and binge eating disorder (17% [95% CI, 13%-21%]).",
+        "doc_id": 18872233,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.299291133880615
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

@@ -1,0 +1,1720 @@
+{
+  "id": 466,
+  "claim": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.",
+  "gold_label": "CONTRADICT",
+  "gold_evidence": {
+    "22544171": [
+      {
+        "sentences": [
+          0,
+          4,
+          5
+        ],
+        "label": "CONTRADICT"
+      }
+    ]
+  },
+  "paper_hit_at_1": false,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 3,
+  "finding_gold_sentences_hit": 3,
+  "direct_sentence_gold_hits": 2,
+  "retrieval": {
+    "query_text": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.",
+    "lucene_query": "\"Genomic\" OR \"sequences\" OR \"involved\" OR \"alternative\" OR \"splicing\" OR \"responsible\" OR \"Hutchinson\" OR \"Gilford\" OR \"progeria\" OR \"syndrome\" OR \"HGPS\" OR \"abundant\" OR \"progerinonly\" OR \"allele\" OR \"Lmna\" OR \"knock\" OR \"models\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 34747208,
+        "score": 2.0,
+        "title": "Lamin A-dependent nuclear defects in human aging."
+      },
+      {
+        "rank": 2,
+        "doc_id": 22544171,
+        "score": 1.7976054430121047,
+        "title": "Reversal of the cellular phenotype in the premature aging disease Hutchinson-Gilford progeria syndrome"
+      },
+      {
+        "rank": 3,
+        "doc_id": 14178995,
+        "score": 1.6445532859025835,
+        "title": "Summary"
+      },
+      {
+        "rank": 4,
+        "doc_id": 834336,
+        "score": 1.5937595695002034,
+        "title": "Compound heterozygous ZMPSTE24 mutations reduce prelamin A processing and result in a severe progeroid phenotype."
+      },
+      {
+        "rank": 5,
+        "doc_id": 7468449,
+        "score": 1.2698767484813875,
+        "title": "A beginning of the end: new insights into the functional organization of telomeres"
+      },
+      {
+        "rank": 6,
+        "doc_id": 15692098,
+        "score": 1.1239578295256454,
+        "title": "Hutchinson-Gilford progeria syndrome: review of the phenotype"
+      },
+      {
+        "rank": 7,
+        "doc_id": 17775228,
+        "score": 0.8018065696123241,
+        "title": "Loss of imprinting in colorectal cancer linked to hypomethylation of H19 and IGF2."
+      },
+      {
+        "rank": 8,
+        "doc_id": 1332250,
+        "score": 0.7288205907335461,
+        "title": "The First Myriapod Genome Sequence Reveals Conservative Arthropod Gene Content and Genome Organisation in the Centipede Strigamia maritima "
+      },
+      {
+        "rank": 9,
+        "doc_id": 13958154,
+        "score": 0.701959413684279,
+        "title": "RNA sequencing identifies dysregulation of the human pancreatic islet transcriptome by the saturated fatty acid palmitate."
+      },
+      {
+        "rank": 10,
+        "doc_id": 4378885,
+        "score": 0.7009034655280508,
+        "title": "Understanding mechanisms underlying human gene expression variation with RNA sequencing"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:34747208:f1",
+        "doc_id": 34747208,
+        "finding_id": "f1",
+        "statement": "Mutations in the nuclear structural protein lamin A cause the premature aging syndrome Hutchinson-Gilford progeria (HGPS).",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 34747208,
+            "sentence_id": 0,
+            "text": "Mutations in the nuclear structural protein lamin A cause the premature aging syndrome Hutchinson-Gilford progeria (HGPS).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lamin A",
+            "taxon": null,
+            "entity_id": "entity_53eda8d4e1b74cbd6d86f3a9",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "Hutchinson-Gilford progeria",
+            "taxon": null,
+            "entity_id": "entity_fd1ec3980a8cd3b2cba10374",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:834336:f1",
+        "doc_id": 834336,
+        "finding_id": "f1",
+        "statement": "Hutchinson–Gilford progeria syndrome is an extremely rare but devastating disorder that mimics premature aging.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 834336,
+            "sentence_id": 0,
+            "text": "Hutchinson–Gilford progeria syndrome (HGPS; OMIM 176670) is an extremely rare but devastating disorder that mimics premature aging.1–3 Affected children appear normal at birth but typically develop failure to thrive in the first two years.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson–Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_7fa67f481c9f9ae22ab6900e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "premature aging",
+            "taxon": null,
+            "entity_id": "entity_b982356c7e425ff96a00eac6",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f1",
+        "doc_id": 22544171,
+        "finding_id": "f1",
+        "statement": "Hutchinson-Gilford progeria syndrome is a childhood premature aging disease caused by a spontaneous point mutation in lamin A.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 0,
+            "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "spontaneous point mutation in lamin A",
+            "taxon": null,
+            "entity_id": "entity_f628cf8c3b0d9fc34ffd78e5",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14178995:f1",
+        "doc_id": 14178995,
+        "finding_id": "f1",
+        "statement": "Hutchinson-Gilford progeria syndrome arises from accumulation of farnesylated prelamin A because of defects in the lamin A maturation pathway.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 14178995,
+            "sentence_id": 0,
+            "text": "The genetic diseases Hutchinson-Gilford progeria syndrome (HGPS) and restrictive dermopathy (RD) arise from accumulation of farnesylated prelamin A because of defects in the lamin A maturation pathway.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "farnesylated prelamin A",
+            "taxon": null,
+            "entity_id": "entity_066914e596d6c9ace09cf1e7",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "lamin A maturation pathway",
+            "taxon": null,
+            "entity_id": "entity_7826e4c6a263105187362b2d",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7468449:f9",
+        "doc_id": 7468449,
+        "finding_id": "f9",
+        "statement": "The association of ITLs with telomere stability and their requirement for functional lamin A/C suggest a mechanistic link between cellular aging, described as replicative senescence induced by telomere shortening, and organismal aging modeled by Hutchinson Gilford Progeria Syndrome.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 7468449,
+            "sentence_id": 5,
+            "text": "These structures are also dependent on association of lamin A/C, a canonical component of the nucleoskeleton that is mutated in myriad human diseases, including human segmental progeroid syndromes.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7468449,
+            "sentence_id": 6,
+            "text": "Since ITLs are associated with telomere stability and require functional lamin A/C, our study suggests a mechanistic link between cellular aging (replicative senescence induced by telomere shortening) and organismal aging (modeled by Hutchinson Gilford Progeria Syndrome).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7468449,
+            "sentence_id": 4,
+            "text": "In particular, we have recently described that t-loops form in a TRF2-dependent manner at interstitial telomere repeat sequences, which we termed interstitial telomere loops (ITLs).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lamin A/C",
+            "taxon": null,
+            "entity_id": "entity_b4e15d79735507dde61df490",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "Hutchinson Gilford Progeria Syndrome",
+            "taxon": null,
+            "entity_id": "entity_dd679b70ddf648e07286a43c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "cellular aging",
+            "taxon": null,
+            "entity_id": "entity_4aebf5bf9d4f434ead32e03a",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "telomere stability",
+            "taxon": null,
+            "entity_id": "entity_00cc96c8d825cea376c8e6f2",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "interstitial telomere loops",
+            "taxon": null,
+            "entity_id": "entity_a25c2bb0c3bafb5933d6e0eb",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "organismal aging",
+            "taxon": null,
+            "entity_id": "entity_01d18baca07f56f16c3b510d",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f2",
+        "doc_id": 22544171,
+        "finding_id": "f2",
+        "statement": "The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 1,
+            "text": "The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope structure.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 0,
+            "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "spontaneous point mutation in lamin A",
+            "taxon": null,
+            "entity_id": "entity_f628cf8c3b0d9fc34ffd78e5",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "aberrant cryptic splice site in LMNA pre-mRNA",
+            "taxon": null,
+            "entity_id": "entity_4dba9ed6a45266cf70ea3c07",
+            "type": "RNA"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f3",
+        "doc_id": 22544171,
+        "finding_id": "f3",
+        "statement": "Activation of an aberrant cryptic splice site in LMNA pre-mRNA by the HGPS mutation leads to synthesis of a truncated lamin A protein.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 1,
+            "text": "The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope structure.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 0,
+            "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "truncated lamin A protein",
+            "taxon": null,
+            "entity_id": "entity_70bb105c5ec880dedf62c5a8",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "aberrant cryptic splice site in LMNA pre-mRNA",
+            "taxon": null,
+            "entity_id": "entity_4dba9ed6a45266cf70ea3c07",
+            "type": "RNA"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f7",
+        "doc_id": 22544171,
+        "finding_id": "f7",
+        "statement": "Correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site can efficiently eliminate mutant LMNA mRNA in cells from individuals with HGPS.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 4,
+            "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 2,
+            "text": "Here we show that the cellular disease phenotype is reversible in cells from individuals with HGPS.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "modified oligonucleotide targeted to the activated cryptic splice site",
+            "taxon": null,
+            "entity_id": "entity_ee70da0ea8c5e9d77407caad",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "mutant LMNA mRNA",
+            "taxon": null,
+            "entity_id": "entity_f67fce3e1c73d52f0c673230",
+            "type": "RNA"
+          },
+          {
+            "name": "correction of the aberrant splicing event",
+            "taxon": null,
+            "entity_id": "entity_f3956ecb0dfaebd6c3afc091",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17775228:f8",
+        "doc_id": 17775228,
+        "finding_id": "f8",
+        "statement": "The authors suggest that an alternative model for LOI would involve a transcriptional repressor acting on the normally silent maternal allele of IGF2.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 17775228,
+            "sentence_id": 4,
+            "text": "These data suggest that hypomethylation is a mechanism for LOI, that the popular IGF2-H19 enhancer competition model for IGF2 imprinting does not apply to the human colon, and that an alternative model for LOI would involve a transcriptional repressor acting on the normally silent maternal allele of IGF2.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17775228,
+            "sentence_id": 3,
+            "text": "This hypomethylation is found in both colorectal cancers and normal mucosa from the same patients, and in cell lines with somatic cell knockout of DNA methyltransferases DNMT1 and DNMT3B.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 17775228,
+            "sentence_id": 2,
+            "text": "Here we show that this mechanism does not apply to colorectal cancers, which show hypomethylation of the H19 DMR as well as a DMR upstream of exon 3 of IGF2.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "normally silent maternal allele of IGF2",
+            "taxon": null,
+            "entity_id": "entity_0bfc515206b32d8843a6402e",
+            "type": "OTHER"
+          },
+          {
+            "name": "loss of imprinting",
+            "taxon": null,
+            "entity_id": "entity_62fbec57f63438e4929112cf",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "a transcriptional repressor",
+            "taxon": null,
+            "entity_id": "entity_f1e8fc1c5b5b2f7ce093f8a9",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15692098:f30",
+        "doc_id": 15692098,
+        "finding_id": "f30",
+        "statement": "Of 34 LMNA mutations found in progeria patients, 26 were classical p. G608G mutations (76%).",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 15692098,
+            "sentence_id": 20,
+            "text": "Of 34 LMNA mutations found in progeria patients, there were 26 classical p.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 15692098,
+            "sentence_id": 21,
+            "text": "G608G mutations (76%).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "p. G608G mutations",
+            "taxon": null,
+            "entity_id": "entity_90111b837a70cc1a7011d94e",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "LMNA",
+            "taxon": null,
+            "entity_id": "entity_862ccbe3f82b06a0f6e87d2f",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15692098:f23",
+        "doc_id": 15692098,
+        "finding_id": "f23",
+        "statement": "In non-classical progeria, growth can be less retarded than in classical HGPS.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15692098,
+            "sentence_id": 17,
+            "text": "Patients can be subdivided in patients with classical HGPS, which follows an autosomal dominant pattern of inheritance, (almost) all cases representing spontaneous mutations, and in non-classical progeria, in whom growth can be less retarded, scalp hair remains present for a longer time, lipodystrophy is more slowly progressive, osteolysis is more expressed except in the face, and survival well into adulthood is not uncommon.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "growth delay",
+            "taxon": null,
+            "entity_id": "entity_385a5afdc9f3f742a9b4465c",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "non-classical progeria",
+            "taxon": null,
+            "entity_id": "entity_ff3f35f2f09f6405230583e4",
+            "type": "DISEASE"
+          },
+          {
+            "name": "classical HGPS",
+            "taxon": null,
+            "entity_id": "entity_50476e9bce142215dd3a31b3",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15692098:f25",
+        "doc_id": 15692098,
+        "finding_id": "f25",
+        "statement": "Lipodystrophy is more slowly progressive in non-classical progeria than in classical HGPS.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15692098,
+            "sentence_id": 17,
+            "text": "Patients can be subdivided in patients with classical HGPS, which follows an autosomal dominant pattern of inheritance, (almost) all cases representing spontaneous mutations, and in non-classical progeria, in whom growth can be less retarded, scalp hair remains present for a longer time, lipodystrophy is more slowly progressive, osteolysis is more expressed except in the face, and survival well into adulthood is not uncommon.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lipodystrophy",
+            "taxon": null,
+            "entity_id": "entity_16fcfdb2c185895f0259f5c3",
+            "type": "DISEASE"
+          },
+          {
+            "name": "classical HGPS",
+            "taxon": null,
+            "entity_id": "entity_50476e9bce142215dd3a31b3",
+            "type": "DISEASE"
+          },
+          {
+            "name": "non-classical progeria",
+            "taxon": null,
+            "entity_id": "entity_ff3f35f2f09f6405230583e4",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15692098:f26",
+        "doc_id": 15692098,
+        "finding_id": "f26",
+        "statement": "Osteolysis is more expressed in non-classical progeria than in classical HGPS, except in the face.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15692098,
+            "sentence_id": 17,
+            "text": "Patients can be subdivided in patients with classical HGPS, which follows an autosomal dominant pattern of inheritance, (almost) all cases representing spontaneous mutations, and in non-classical progeria, in whom growth can be less retarded, scalp hair remains present for a longer time, lipodystrophy is more slowly progressive, osteolysis is more expressed except in the face, and survival well into adulthood is not uncommon.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "osteolysis",
+            "taxon": null,
+            "entity_id": "entity_d88383138af731c16bd73e51",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "classical HGPS",
+            "taxon": null,
+            "entity_id": "entity_50476e9bce142215dd3a31b3",
+            "type": "DISEASE"
+          },
+          {
+            "name": "non-classical progeria",
+            "taxon": null,
+            "entity_id": "entity_ff3f35f2f09f6405230583e4",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:834336:f5",
+        "doc_id": 834336,
+        "finding_id": "f5",
+        "statement": "De novo heterozygous mutations in LMNA have been identified in the majority of HGPS patients, implicating a genetic cause despite the mainly sporadic occurrence of HGPS.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 834336,
+            "sentence_id": 3,
+            "text": "HGPS is mainly sporadic in occurrence, but a genetic cause has now been implicated following the identification of de novo heterozygous mutations in the LMNA gene in the majority of HGPS patients.4,5 A single family showing autosomal recessive inheritance of homozygous LMNA mutations has also been reported.6  LMNA encodes lamins A and C, components of the nuclear lamina, a meshwork underlying the nuclear envelope that serves as a structural support and is also thought to contribute to chromatin organisation and the regulation of gene expression.7,8 Interestingly, mutations in LMNA have recently been associated with at least eight inherited disorders, known as laminopathies, with differential dystrophic effects on a variety of tissues including muscle, neurones, skin, bone, and adipose tissue (reviewed in Mounkes et al 9).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson–Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_7fa67f481c9f9ae22ab6900e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "LMNA",
+            "taxon": null,
+            "entity_id": "entity_77f77279daebf75a41179183",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15692098:f24",
+        "doc_id": 15692098,
+        "finding_id": "f24",
+        "statement": "In non-classical progeria, scalp hair remains present for a longer time than in classical HGPS.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15692098,
+            "sentence_id": 17,
+            "text": "Patients can be subdivided in patients with classical HGPS, which follows an autosomal dominant pattern of inheritance, (almost) all cases representing spontaneous mutations, and in non-classical progeria, in whom growth can be less retarded, scalp hair remains present for a longer time, lipodystrophy is more slowly progressive, osteolysis is more expressed except in the face, and survival well into adulthood is not uncommon.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "classical HGPS",
+            "taxon": null,
+            "entity_id": "entity_50476e9bce142215dd3a31b3",
+            "type": "DISEASE"
+          },
+          {
+            "name": "scalp hair",
+            "taxon": null,
+            "entity_id": "entity_0b684de4dbd93f812f00545e",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "non-classical progeria",
+            "taxon": null,
+            "entity_id": "entity_ff3f35f2f09f6405230583e4",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:834336:f6",
+        "doc_id": 834336,
+        "finding_id": "f6",
+        "statement": "In the HGPS context, a single family showing autosomal recessive inheritance of homozygous LMNA mutations has been reported.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 834336,
+            "sentence_id": 3,
+            "text": "HGPS is mainly sporadic in occurrence, but a genetic cause has now been implicated following the identification of de novo heterozygous mutations in the LMNA gene in the majority of HGPS patients.4,5 A single family showing autosomal recessive inheritance of homozygous LMNA mutations has also been reported.6  LMNA encodes lamins A and C, components of the nuclear lamina, a meshwork underlying the nuclear envelope that serves as a structural support and is also thought to contribute to chromatin organisation and the regulation of gene expression.7,8 Interestingly, mutations in LMNA have recently been associated with at least eight inherited disorders, known as laminopathies, with differential dystrophic effects on a variety of tissues including muscle, neurones, skin, bone, and adipose tissue (reviewed in Mounkes et al 9).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson–Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_7fa67f481c9f9ae22ab6900e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "LMNA",
+            "taxon": null,
+            "entity_id": "entity_77f77279daebf75a41179183",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:34747208:f6",
+        "doc_id": 34747208,
+        "finding_id": "f6",
+        "statement": "Constitutive activation of the cryptic splice site in lamin A causes HGPS.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 34747208,
+            "sentence_id": 4,
+            "text": "Age-related nuclear defects are caused by sporadic use, in healthy individuals, of the same cryptic splice site in lamin A whose constitutive activation causes HGPS.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson-Gilford progeria",
+            "taxon": null,
+            "entity_id": "entity_fd1ec3980a8cd3b2cba10374",
+            "type": "DISEASE"
+          },
+          {
+            "name": "cryptic splice site in lamin A",
+            "taxon": null,
+            "entity_id": "entity_8a2858e8932473dee6d42d4e",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1332250:f9",
+        "doc_id": 1332250,
+        "finding_id": "f9",
+        "statement": "For some genes, S. maritima has evolved paralogues to generate coding sequence diversity, where insects use alternate splicing.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 1332250,
+            "sentence_id": 8,
+            "text": "For some genes S. maritima has evolved paralogues to generate coding sequence diversity, where insects use alternate splicing.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1332250,
+            "sentence_id": 3,
+            "text": "We present an analysis of the genome of the centipede Strigamia maritima.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "insects",
+            "taxon": null,
+            "entity_id": "entity_19f377e4998570b5d83d8fcd",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "paralogues",
+            "taxon": "s. maritima",
+            "entity_id": "entity_a51ae5a453b50b9e43e50097",
+            "type": "GENE"
+          },
+          {
+            "name": "coding sequence diversity",
+            "taxon": null,
+            "entity_id": "entity_1ac4584fc88b44cd53f44209",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Strigamia maritima",
+            "taxon": null,
+            "entity_id": "entity_ffdcac5ceaffb92698c9ed7a",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:13958154:f11",
+        "doc_id": 13958154,
+        "finding_id": "f11",
+        "statement": "Palmitate shifted alternative splicing of 3,525 transcripts.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 13958154,
+            "sentence_id": 9,
+            "text": "Palmitate modified expression of 17 splicing factors and shifted alternative splicing of 3,525 transcripts.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "transcripts",
+            "taxon": null,
+            "entity_id": "entity_73484f31b68a634b670ebb2d",
+            "type": "RNA"
+          },
+          {
+            "name": "palmitate",
+            "taxon": null,
+            "entity_id": "entity_cce2e214d8670d88a7adab01",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4378885:f6",
+        "doc_id": 4378885,
+        "finding_id": "f6",
+        "statement": "The authors interpret their results as illustrating the power of high-throughput sequencing for the joint analysis of variation in transcription, splicing and allele-specific expression across individuals.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 4378885,
+            "sentence_id": 6,
+            "text": "Our results illustrate the power of high-throughput sequencing for the joint analysis of variation in transcription, splicing and allele-specific expression across individuals.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "allele-specific expression",
+            "taxon": null,
+            "entity_id": "entity_90790a8bcd57db381ef8cca8",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "splicing",
+            "taxon": null,
+            "entity_id": "entity_0b21a50eca74c2f5cbe2a1ab",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "transcription",
+            "taxon": null,
+            "entity_id": "entity_8a8f8145daf098e1f45120ca",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "high-throughput sequencing",
+            "taxon": null,
+            "entity_id": "entity_f3ede438c25b8961e9b12b3b",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f11",
+        "doc_id": 22544171,
+        "finding_id": "f11",
+        "statement": "Upon splicing correction, cellular levels of lamina-associated proteins are rescued in HGPS fibroblasts.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 5,
+            "text": "Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 4,
+            "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lamina-associated proteins",
+            "taxon": null,
+            "entity_id": "entity_37e0e9bf1b9ee4bb26a0f906",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "correction of the aberrant splicing event",
+            "taxon": null,
+            "entity_id": "entity_f3956ecb0dfaebd6c3afc091",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "modified oligonucleotide targeted to the activated cryptic splice site",
+            "taxon": null,
+            "entity_id": "entity_ee70da0ea8c5e9d77407caad",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Fibroblasts from individuals with HGPS",
+            "taxon": null,
+            "entity_id": "entity_29bf8192c128bad000081afb",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f12",
+        "doc_id": 22544171,
+        "finding_id": "f12",
+        "statement": "Upon splicing correction, defects in heterochromatin-specific histone modifications are corrected in HGPS fibroblasts.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 4,
+            "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 5,
+            "text": "Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "correction of the aberrant splicing event",
+            "taxon": null,
+            "entity_id": "entity_f3956ecb0dfaebd6c3afc091",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "modified oligonucleotide targeted to the activated cryptic splice site",
+            "taxon": null,
+            "entity_id": "entity_ee70da0ea8c5e9d77407caad",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "heterochromatin-specific histone modifications",
+            "taxon": null,
+            "entity_id": "entity_cdd8d949c84e0d9ba28396fd",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Fibroblasts from individuals with HGPS",
+            "taxon": null,
+            "entity_id": "entity_29bf8192c128bad000081afb",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f13",
+        "doc_id": 22544171,
+        "finding_id": "f13",
+        "statement": "Upon splicing correction, proper expression of several misregulated genes is reestablished in HGPS fibroblasts.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 4,
+            "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 5,
+            "text": "Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "modified oligonucleotide targeted to the activated cryptic splice site",
+            "taxon": null,
+            "entity_id": "entity_ee70da0ea8c5e9d77407caad",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "several misregulated genes",
+            "taxon": null,
+            "entity_id": "entity_27ecdb21b1924f98296a1bb2",
+            "type": "GENE"
+          },
+          {
+            "name": "correction of the aberrant splicing event",
+            "taxon": null,
+            "entity_id": "entity_f3956ecb0dfaebd6c3afc091",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Fibroblasts from individuals with HGPS",
+            "taxon": null,
+            "entity_id": "entity_29bf8192c128bad000081afb",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f10",
+        "doc_id": 22544171,
+        "finding_id": "f10",
+        "statement": "Upon splicing correction, the aberrant nuclear distribution of lamina-associated proteins is rescued in HGPS fibroblasts.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 5,
+            "text": "Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 4,
+            "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "modified oligonucleotide targeted to the activated cryptic splice site",
+            "taxon": null,
+            "entity_id": "entity_ee70da0ea8c5e9d77407caad",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "lamina-associated proteins",
+            "taxon": null,
+            "entity_id": "entity_37e0e9bf1b9ee4bb26a0f906",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "correction of the aberrant splicing event",
+            "taxon": null,
+            "entity_id": "entity_f3956ecb0dfaebd6c3afc091",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Fibroblasts from individuals with HGPS",
+            "taxon": null,
+            "entity_id": "entity_29bf8192c128bad000081afb",
+            "type": "CELL"
+          },
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15692098:f29",
+        "doc_id": 15692098,
+        "finding_id": "f29",
+        "statement": "HGPS is caused by abnormally formed Lamin A, arising either directly from a mutated LMNA gene or through abnormal posttranslational processing associated with ZMPSTE24 gene mutations.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 15692098,
+            "sentence_id": 19,
+            "text": "The cause of HGPS is an abnormally formed Lamin A, either directly by a mutated LMNA gene, or through abnormal posttranslational processing (ZMPSTE24 gene mutations).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Lamin A",
+            "taxon": null,
+            "entity_id": "entity_008b0a91d5ac6f6d6b1bd39c",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "ZMPSTE24",
+            "taxon": null,
+            "entity_id": "entity_d0e0d03f79c3b00fc54419ce",
+            "type": "GENE"
+          },
+          {
+            "name": "LMNA",
+            "taxon": null,
+            "entity_id": "entity_862ccbe3f82b06a0f6e87d2f",
+            "type": "GENE"
+          },
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:834336:f15",
+        "doc_id": 834336,
+        "finding_id": "f15",
+        "statement": "HGPS has phenotypic similarities to several other laminopathies, particularly atypical Werner’s syndrome and mandibuloacral dysplasia.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 834336,
+            "sentence_id": 5,
+            "text": "HGPS has phenotypic similarities to several other laminopathies, in particular the atypical Werner’s syndrome11 and mandibuloacral dysplasia (MAD; OMIM 248370 and 608612).12 These diseases are associated with lipodystrophy,3,13 which is the most prominent feature of another laminopathy, familial partial lipodystrophy of the Dunnigan variety (OMIM 151660).14 MAD has been further classified as two …",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "atypical Werner’s syndrome",
+            "taxon": null,
+            "entity_id": "entity_de0e4cb41eeb2fcaa5008b68",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Hutchinson–Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_7fa67f481c9f9ae22ab6900e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "mandibuloacral dysplasia",
+            "taxon": null,
+            "entity_id": "entity_247454e67b3e0086b600a70b",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1332250:f10",
+        "doc_id": 1332250,
+        "finding_id": "f10",
+        "statement": "In Drosophila, the Dscam gene generates more than 100,000 alternate splice forms.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 1332250,
+            "sentence_id": 9,
+            "text": "This is most striking for the Dscam gene, which in Drosophila generates more than 100,000 alternate splice forms, but in S. maritima is encoded by over 100 paralogues.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Drosophila",
+            "taxon": null,
+            "entity_id": "entity_3c12415564c113fff5ce4c33",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "Dscam gene",
+            "taxon": null,
+            "entity_id": "entity_566372d10007d47a92df3259",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:34747208:f2",
+        "doc_id": 34747208,
+        "finding_id": "f2",
+        "statement": "The same molecular mechanism responsible for HGPS is active in healthy cells.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 34747208,
+            "sentence_id": 2,
+            "text": "We show that the same molecular mechanism responsible for HGPS is active in healthy cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson-Gilford progeria",
+            "taxon": null,
+            "entity_id": "entity_fd1ec3980a8cd3b2cba10374",
+            "type": "DISEASE"
+          },
+          {
+            "name": "molecular mechanism responsible for HGPS",
+            "taxon": null,
+            "entity_id": "entity_d08af2bd8d2a35cf64a14b9d",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "healthy cells",
+            "taxon": null,
+            "entity_id": "entity_53bc3f9de959f6ef4956937f",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:834336:f7",
+        "doc_id": 834336,
+        "finding_id": "f7",
+        "statement": "LMNA encodes lamins A and C.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 834336,
+            "sentence_id": 3,
+            "text": "HGPS is mainly sporadic in occurrence, but a genetic cause has now been implicated following the identification of de novo heterozygous mutations in the LMNA gene in the majority of HGPS patients.4,5 A single family showing autosomal recessive inheritance of homozygous LMNA mutations has also been reported.6  LMNA encodes lamins A and C, components of the nuclear lamina, a meshwork underlying the nuclear envelope that serves as a structural support and is also thought to contribute to chromatin organisation and the regulation of gene expression.7,8 Interestingly, mutations in LMNA have recently been associated with at least eight inherited disorders, known as laminopathies, with differential dystrophic effects on a variety of tissues including muscle, neurones, skin, bone, and adipose tissue (reviewed in Mounkes et al 9).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "LMNA",
+            "taxon": null,
+            "entity_id": "entity_77f77279daebf75a41179183",
+            "type": "GENE"
+          },
+          {
+            "name": "lamins A and C",
+            "taxon": null,
+            "entity_id": "entity_3408381973bfa923fabbf38b",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f8",
+        "doc_id": 22544171,
+        "finding_id": "f8",
+        "statement": "Correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site can efficiently eliminate mutant lamin A protein in cells from individuals with HGPS.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 4,
+            "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 2,
+            "text": "Here we show that the cellular disease phenotype is reversible in cells from individuals with HGPS.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "mutant lamin A protein",
+            "taxon": null,
+            "entity_id": "entity_12f7475e05a525742a4dba50",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "correction of the aberrant splicing event",
+            "taxon": null,
+            "entity_id": "entity_f3956ecb0dfaebd6c3afc091",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "modified oligonucleotide targeted to the activated cryptic splice site",
+            "taxon": null,
+            "entity_id": "entity_ee70da0ea8c5e9d77407caad",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f9",
+        "doc_id": 22544171,
+        "finding_id": "f9",
+        "statement": "Upon correction of the aberrant splicing event using the targeted modified oligonucleotide, HGPS fibroblasts assume normal nuclear morphology.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 5,
+            "text": "Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 4,
+            "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "correction of the aberrant splicing event",
+            "taxon": null,
+            "entity_id": "entity_f3956ecb0dfaebd6c3afc091",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "modified oligonucleotide targeted to the activated cryptic splice site",
+            "taxon": null,
+            "entity_id": "entity_ee70da0ea8c5e9d77407caad",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Hutchinson-Gilford progeria syndrome",
+            "taxon": null,
+            "entity_id": "entity_a8202b538acfbb8dae698f9e",
+            "type": "DISEASE"
+          },
+          {
+            "name": "nuclear morphology",
+            "taxon": null,
+            "entity_id": "entity_bd39c356f11976a034e5b01a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Fibroblasts from individuals with HGPS",
+            "taxon": null,
+            "entity_id": "entity_29bf8192c128bad000081afb",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14178995:f3",
+        "doc_id": 14178995,
+        "finding_id": "f3",
+        "statement": "In HGPS and RD fibroblasts, DNA damage checkpoints are persistently activated because of compromised genomic integrity.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 14178995,
+            "sentence_id": 3,
+            "text": "Here we present evidence that in HGPS and RD fibroblasts, DNA damage checkpoints are persistently activated because of the compromise in genomic integrity.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "HGPS and RD fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_1985d27e84113a7f026c57c4",
+            "type": "CELL"
+          },
+          {
+            "name": "genomic integrity",
+            "taxon": null,
+            "entity_id": "entity_5c5a3c9360e0e8aad4291f53",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "DNA damage checkpoints",
+            "taxon": null,
+            "entity_id": "entity_4c28bee78eeaff7370f3a978",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22544171:f4",
+        "doc_id": 22544171,
+        "finding_id": "f4",
+        "statement": "Activation of the aberrant cryptic splice site by the HGPS mutation leads to a reduction in wild-type lamin A concomitant with synthesis of a truncated lamin A protein.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 22544171,
+            "sentence_id": 1,
+            "text": "The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope structure.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22544171,
+            "sentence_id": 0,
+            "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "aberrant cryptic splice site in LMNA pre-mRNA",
+            "taxon": null,
+            "entity_id": "entity_4dba9ed6a45266cf70ea3c07",
+            "type": "RNA"
+          },
+          {
+            "name": "wild-type lamin A",
+            "taxon": null,
+            "entity_id": "entity_908042e783c1578ccab70ba0",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "truncated lamin A protein",
+            "taxon": null,
+            "entity_id": "entity_70bb105c5ec880dedf62c5a8",
+            "type": "PROTEIN"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:34747208:0",
+        "sentence_id": 0,
+        "text": "Mutations in the nuclear structural protein lamin A cause the premature aging syndrome Hutchinson-Gilford progeria (HGPS).",
+        "doc_id": 34747208,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 19.545791625976562
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:22544171:0",
+        "sentence_id": 0,
+        "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus.",
+        "doc_id": 22544171,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 19.038013458251953
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14178995:0",
+        "sentence_id": 0,
+        "text": "The genetic diseases Hutchinson-Gilford progeria syndrome (HGPS) and restrictive dermopathy (RD) arise from accumulation of farnesylated prelamin A because of defects in the lamin A maturation pathway.",
+        "doc_id": 14178995,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 16.514522552490234
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:834336:0",
+        "sentence_id": 0,
+        "text": "Hutchinson–Gilford progeria syndrome (HGPS; OMIM 176670) is an extremely rare but devastating disorder that mimics premature aging.1–3 Affected children appear normal at birth but typically develop failure to thrive in the first two years.",
+        "doc_id": 834336,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 14.028160095214844
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15692098:0",
+        "sentence_id": 0,
+        "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a rare but well known entity characterized by extreme short stature, low body weight, early loss of hair, lipodystrophy, scleroderma, decreased joint mobility, osteolysis, and facial features that resemble aged persons.",
+        "doc_id": 15692098,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 13.519308090209961
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7468449:6",
+        "sentence_id": 6,
+        "text": "Since ITLs are associated with telomere stability and require functional lamin A/C, our study suggests a mechanistic link between cellular aging (replicative senescence induced by telomere shortening) and organismal aging (modeled by Hutchinson Gilford Progeria Syndrome).",
+        "doc_id": 7468449,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 12.220344543457031
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15692098:20",
+        "sentence_id": 20,
+        "text": "Of 34 LMNA mutations found in progeria patients, there were 26 classical p.",
+        "doc_id": 15692098,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.292837142944336
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:22544171:1",
+        "sentence_id": 1,
+        "text": "The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope structure.",
+        "doc_id": 22544171,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.95553207397461
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15692098:19",
+        "sentence_id": 19,
+        "text": "The cause of HGPS is an abnormally formed Lamin A, either directly by a mutated LMNA gene, or through abnormal posttranslational processing (ZMPSTE24 gene mutations).",
+        "doc_id": 15692098,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.637248516082764
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:22544171:4",
+        "sentence_id": 4,
+        "text": "The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site.",
+        "doc_id": 22544171,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.120486259460449
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1332250:8",
+        "sentence_id": 8,
+        "text": "For some genes S. maritima has evolved paralogues to generate coding sequence diversity, where insects use alternate splicing.",
+        "doc_id": 1332250,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.03300666809082
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4378885:6",
+        "sentence_id": 6,
+        "text": "Our results illustrate the power of high-throughput sequencing for the joint analysis of variation in transcription, splicing and allele-specific expression across individuals.",
+        "doc_id": 4378885,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.916595458984375
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17775228:4",
+        "sentence_id": 4,
+        "text": "These data suggest that hypomethylation is a mechanism for LOI, that the popular IGF2-H19 enhancer competition model for IGF2 imprinting does not apply to the human colon, and that an alternative model for LOI would involve a transcriptional repressor acting on the normally silent maternal allele of IGF2.",
+        "doc_id": 17775228,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.872333526611328
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:13958154:9",
+        "sentence_id": 9,
+        "text": "Palmitate modified expression of 17 splicing factors and shifted alternative splicing of 3,525 transcripts.",
+        "doc_id": 13958154,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.65289306640625
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:834336:3",
+        "sentence_id": 3,
+        "text": "HGPS is mainly sporadic in occurrence, but a genetic cause has now been implicated following the identification of de novo heterozygous mutations in the LMNA gene in the majority of HGPS patients.4,5 A single family showing autosomal recessive inheritance of homozygous LMNA mutations has also been reported.6  LMNA encodes lamins A and C, components of the nuclear lamina, a meshwork underlying the nuclear envelope that serves as a structural support and is also thought to contribute to chromatin organisation and the regulation of gene expression.7,8 Interestingly, mutations in LMNA have recently been associated with at least eight inherited disorders, known as laminopathies, with differential dystrophic effects on a variety of tissues including muscle, neurones, skin, bone, and adipose tissue (reviewed in Mounkes et al 9).",
+        "doc_id": 834336,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.273571491241455
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4378885:5",
+        "sentence_id": 5,
+        "text": "We demonstrate that eQTLs near genes generally act by a mechanism involving allele-specific expression, and that variation that influences the inclusion of an exon is enriched within and near the consensus splice sites.",
+        "doc_id": 4378885,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.082218170166016
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:34747208:2",
+        "sentence_id": 2,
+        "text": "We show that the same molecular mechanism responsible for HGPS is active in healthy cells.",
+        "doc_id": 34747208,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.06110954284668
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:34747208:4",
+        "sentence_id": 4,
+        "text": "Age-related nuclear defects are caused by sporadic use, in healthy individuals, of the same cryptic splice site in lamin A whose constitutive activation causes HGPS.",
+        "doc_id": 34747208,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.84980583190918
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14178995:3",
+        "sentence_id": 3,
+        "text": "Here we present evidence that in HGPS and RD fibroblasts, DNA damage checkpoints are persistently activated because of the compromise in genomic integrity.",
+        "doc_id": 14178995,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.496799468994141
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14178995:7",
+        "sentence_id": 7,
+        "text": "Since DNA damage accumulation is an important contributor to the symptoms of HGPS, our results call into question the possibility of treatment of HGPS with FTIs alone.",
+        "doc_id": 14178995,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.905993938446045
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1332250:2",
+        "sentence_id": 2,
+        "text": "Myriapoda is the only arthropod class not represented by a sequenced genome.",
+        "doc_id": 1332250,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.877843856811523
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

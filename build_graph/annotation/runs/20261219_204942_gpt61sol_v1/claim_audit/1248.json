@@ -1,0 +1,56 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1248,
+  "model_review": {
+    "claim_id": 1248,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句0的核心证据：儿童远端前臂骨折的发生率在青春期生长突增前后达到峰值。f1明确记录了人群、骨折部位、发生率峰值与青春期生长突增的时间关系，并保留了可能机制的推测性质，而非仅将该句作为背景引用。f6和f7还保留了原文的性别分层峰值年龄（男孩11—14岁、女孩8—11岁）。标注忠实限定于远端前臂骨折，没有将证据扩大为所有骨折。",
+    "finding_refs": [
+      {
+        "doc_id": 7209559,
+        "finding_id": "f1"
+      },
+      {
+        "doc_id": 7209559,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 7209559,
+        "finding_id": "f7"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "儿童远端前臂骨折发生率在青春期生长突增前后达到峰值。",
+      "身体活动增加及骨骼快速生长期间钙需求增加所致的暂时性皮质骨量不足，仅作为可能机制提出。",
+      "男孩的发生率峰值和最大增幅出现在11—14岁。",
+      "女孩的发生率峰值和最大增幅出现在8—11岁。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 7209559,
+      "gold_groups": [
+        [
+          0
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 7954,
+    "completion_tokens": 372,
+    "total_tokens": 8326
+  },
+  "api_seconds": 5.75,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

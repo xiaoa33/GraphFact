@@ -1,0 +1,50 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1158,
+  "model_review": {
+    "claim_id": 1158,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了与该主张相关的核心证据。f4明确记录：新诊断2型糖尿病患者接受单次结构化教育项目后，在三年随访时，其生活方式及其他生物医学结局与常规护理组无差异。虽然金标准句13仅列为背景句，但其关键结论已实质体现在f4的陈述、比较对象及条件中，并非仅引用句号。f5还保留了部分健康信念持续改善的限定，避免将生活方式结局无差异误解为项目对所有结局均无益处。本判断针对证据覆盖，不将三年结果泛化为所有时间点均无效。",
+    "finding_refs": [
+      {
+        "doc_id": 12584053,
+        "finding_id": "f4"
+      },
+      {
+        "doc_id": 12584053,
+        "finding_id": "f5"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "研究对象为新诊断2型糖尿病患者，干预为单次、六小时的结构化团体教育项目，对照为常规护理。",
+      "三年随访时，干预组与常规护理组的生活方式及其他生物医学结局无差异。",
+      "干预组在五项健康信念中的四项上，12个月时观察到的显著获益持续至三年（P<0.01），与生活方式结局无差异的结果并存。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 12584053,
+      "gold_groups": [
+        [
+          13
+        ]
+      ],
+      "any_complete_result_group": false,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f4"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 6232,
+    "completion_tokens": 384,
+    "total_tokens": 6616
+  },
+  "api_seconds": 5.453,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

@@ -1,0 +1,19 @@
+import json,sqlite3
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent;BASE=ROOT.parent
+c=json.loads((BASE/'validation_20'/'case_286.json').read_text(encoding='utf-8'));r=c['retrieval'];f=next(f for f in r['findings'] if f['doc_id']==4709641 and f['finding_id']=='f5')
+dbpath=BASE/'kg_ready'/'bundle'/'graph.sqlite';db=sqlite3.connect('file:'+dbpath.as_posix()+'?mode=ro',uri=True)
+props=json.loads(db.execute('SELECT props_json FROM nodes WHERE id=?',('scifact_v1_2dad77882e:F:4709641:f5',)).fetchone()[0]);original=json.loads(props['raw_json']);db.close()
+answerpath=ROOT/'answers'/'286.json';answer=json.loads(answerpath.read_text(encoding='utf-8')) if answerpath.exists() else None
+lines=['# 命题286：从知识图谱检索到研究发现、实体和原文证据','','## 输入','',c['claim'],'','中文：把人iPSC来源神经元中的ApoE4通过基因编辑转为ApoE3，能改善ApoE4相关病理表现。','','输入检索函数的只有命题文本。原标签、正确论文编号、标准证据句号和事后核看记录均不传入检索。','','## 1. 生成词面查询','','程序用正则拆出英文/数字词，去掉通用停用词，构造OR查询；不调用GPT、DeepSeek或向量嵌入。Neo4j全文索引使用english分析器。','',r['lucene_query'],'','在Sentence.text与Finding.statement分别检索前100项：','','```cypher',"CALL db.index.fulltext.queryNodes('finding_text', $query, {limit:100})",'YIELD node, score','RETURN node.id, node.doc_id, node.statement, score','ORDER BY score DESC;','```','','Sentence索引同理，名称为sentence_text。不是先指定论文4709641再查。','','## 2. 合并论文排序','','对每路结果，将检索分数除以该路最高分；同一论文在每路只取其最高分，两路相加。保留前10篇论文。','', '| 排名 | 论文 | 合并分数 | 标题 |','|---|---|---|---|']
+for p in r['ranked_papers'][:3]:lines.append(f"| {p['rank']} | {p['doc_id']} | {p['score']:.6f} | {p['title']} |")
+lines+=['','分数2.0只是两路归一分数之和，不是100%概率或置信度。','','## 3. 找到研究发现','','保留全文检索命中、且论文在前10中的最多50条Finding。本例首条是4709641/f5：','',f['statement'],'','| 字段 | 值 |','|---|---|',f"| relation_category | {f['relation_category']} |",f"| direction | {f['direction']} |",f"| polarity | {f['polarity']} |",'','这表示“改善/降低病理表现”这一作用被肯定陈述；不是ApoE4本身的所有作用都降低，也不能只凭方向码回答。','','原始标注字段（保留分组、比较、测量等）：','','```json',json.dumps(original,ensure_ascii=False,indent=2),'```','','## 4. 沿图关系读取实体','','图路径：Finding → REFERENCES → SourceEntity → RESOLVES_TO → Entity。','', '```cypher','MATCH (f:Finding) WHERE f.id IN $retrieved_finding_ids','MATCH (f)-[:REFERENCES]->(s:SourceEntity)-[:RESOLVES_TO]->(e:Entity)','RETURN f.id, s.name, e.entity_id, e.name, e.entity_type, e.taxon;','```','','这里的retrieved_finding_ids来自前一步检索返回的节点，不是标准答案。','','| 实体 | 类型 | 已明确的物种 |','|---|---|---|']
+for e in f['entities']:lines.append(f"| {e['name']} | {e['type']} | {e['taxon'] or '未确定，保留空值'} |")
+lines+=['','这张表列的是f5实际REFERENCES关联的实体。ApoE3出现在发现文本中，未出现在f5这一组显式实体引用中；不能把文本提及等同于已建立实体边。原始字段可继续追溯具体转换状态。','','## 5. 沿图关系回溯原文','','```cypher','MATCH (f:Finding) WHERE f.id IN $retrieved_finding_ids','MATCH (f)-[r:EVIDENCED_BY]->(s:Sentence)','RETURN f.id, s.doc_id, s.sentence_id, s.text, r.roles_json;','```','','本例f5关联以下句子；句号从0开始：','']
+for e in f['evidence']:lines += [f"### 论文{e['doc_id']}句{e['sentence_id']} · {', '.join(e['roles'])}",e['text'],'']
+lines+=['直接结果句3说“rescued these phenotypes”，上下文句1说明指tau磷酸化、Aβ与神经元退变；句2说明人/小鼠差异。因此保留上下文比只拿一句孤立摘要更容易核对适用范围。','','## 6. 原来的验证如何评分','','先完成以上检索，再载入标准答案。命题286的标准论文是4709641、标准句3，所以论文@1命中、Finding证据命中、标准句全部覆盖。其他命题不一定命中；全体原结果仍保留14/16。','','这一步不让GPT输出真伪，也不等于人工确认全部图谱正确。','','## 7. 本轮增加DeepSeek作答','','固定以上盲检结果，将已返回的全部Finding、相关实体、去重原句和论文排序发送给DeepSeek。调用方通过字段白名单构造请求；不发送gold_label、gold_evidence、核看意见。关闭思考，不启用联网或额外检索。','']
+if answer:
+    lines+=['实际模型输出：','','```json',json.dumps(answer['answer'],ensure_ascii=False,indent=2),'```','',f"接口返回型号：{answer['model_returned']}；用量：{json.dumps(answer['usage'],ensure_ascii=False)}；引用ID检查：{answer['citation_validation']}。",'']
+lines+=['输入见requests/286.json，完整原始响应见responses/286_attempt1.json，解析结果见answers/286.json。没有靠正确答案定向补查再交给模型。','','这证明本例从图谱到可引用回答的流程可运行；若要量化“图结构本身比纯文本检索多贡献多少”，仍需同模型的纯文本检索对照。']
+(ROOT/'命题286完整流程.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+print(json.dumps({'claim_id':286,'original_finding_subject':original.get('subject'),'walkthrough':str(ROOT/'命题286完整流程.md')},ensure_ascii=False))

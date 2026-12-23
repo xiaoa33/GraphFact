@@ -1,0 +1,101 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 1403,
+  "model_review": {
+    "claim_id": 1403,
+    "coverage": "COMPLETE",
+    "explanation": "结构化标注完整保留了与该主张相关、但方向相反的证据。文献38355793的f9明确记录：在小鼠异种移植肿瘤模型中，局部给予靶向A20的siRNA显著抑制实体瘤生长，而不是加速肿瘤进展；f6–f8也保留了体外生长减慢、G1/S阻滞及凋亡增加的结果。文献33370的f9和f10保留了靶向A20降低胶质母细胞瘤干细胞致瘤潜能、提高携带人胶质瘤异种移植物小鼠生存的结果，其敲低方法在f2和f3中明确为慢病毒介导的shRNA，未被混同为siRNA。因此，证据虽反驳主张，覆盖仍属完整。",
+    "finding_refs": [
+      {
+        "doc_id": 38355793,
+        "finding_id": "f9"
+      },
+      {
+        "doc_id": 38355793,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 38355793,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 38355793,
+        "finding_id": "f8"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f9"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f10"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f2"
+      },
+      {
+        "doc_id": 33370,
+        "finding_id": "f3"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "局部给予A20 siRNA显著抑制小鼠异种移植模型中的实体瘤生长。",
+      "体外siRNA抑制A20表达降低胶质瘤细胞生长速率，引起G1/S阻滞并增加凋亡。",
+      "靶向A20降低胶质母细胞瘤干细胞的致瘤潜能，并提高携带人胶质瘤异种移植物小鼠的生存。",
+      "文献33370使用慢病毒介导的shRNA敲低A20，与文献38355793的siRNA干预保持区分。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 33370,
+      "gold_groups": [
+        [
+          6
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f9",
+        "f10"
+      ]
+    },
+    {
+      "doc_id": 38355793,
+      "gold_groups": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f2",
+        "f6",
+        "f7",
+        "f8",
+        "f9",
+        "f10",
+        "f11"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "CONTRADICT"
+  ],
+  "usage": {
+    "prompt_tokens": 15255,
+    "completion_tokens": 552,
+    "total_tokens": 15807
+  },
+  "api_seconds": 6.625,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

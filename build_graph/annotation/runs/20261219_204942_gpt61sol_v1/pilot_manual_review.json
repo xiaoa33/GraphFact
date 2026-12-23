@@ -1,0 +1,29 @@
+{
+  "review_type": "Assistant source comparison of pilot outputs; separate from the scheduled 50-claim model audit",
+  "pilot_doc_ids": [4709641, 13734012, 4983],
+  "structural_status": "3/3 validated",
+  "checked_claims": [
+    {
+      "claim_id": 58,
+      "doc_id": 4709641,
+      "finding_refs": ["f1"],
+      "gold_sentence_ids": [1],
+      "coverage": "KEY_FACTS_PRESERVED",
+      "notes": "命题声称tau磷酸化降低；f1保留原文的升高、人源iPSC神经元条件及句1出处，可以作为反驳依据。未在模型抽取输入中提供命题或标签。"
+    },
+    {
+      "claim_id": 2,
+      "doc_id": 13734012,
+      "finding_refs": ["f1"],
+      "gold_sentence_ids": [4],
+      "coverage": "KEY_FACTS_PRESERVED",
+      "notes": "命题声称英国每五百万人1例；f1保留493/百万人、95%CI 282—801、32441份样本中16份阳性、英国来源和句4出处。"
+    }
+  ],
+  "broken_sentence_case": {
+    "doc_id": 4983,
+    "finding_refs": ["f5", "f6", "f7"],
+    "notes": "跨句数值1.4±0.24对1.15±0.09、10.9±0.6对22.9±3.0、24.0±4.44对33.1±0.6及对应P值保留，引用原句6—11。离散程度使用UNSPECIFIED_PLUS_MINUS，保留TEXT_QUALITY标记。"
+  },
+  "limitations": "These pilot checks are not a full-corpus semantic accuracy estimate, an exhaustive annotation review, or the scheduled 50-claim audit."
+}

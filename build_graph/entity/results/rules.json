@@ -1,0 +1,31 @@
+{
+  "name_normalization": "Unicode NFC + trim/collapse whitespace; preserve case, punctuation, Greek letters, digits and mutation positions",
+  "taxon_surface_map": {
+    "human": "Homo sapiens",
+    "humans": "Homo sapiens",
+    "homo sapiens": "Homo sapiens",
+    "mouse": "Mus musculus",
+    "mice": "Mus musculus",
+    "mus musculus": "Mus musculus",
+    "rat": "Rattus norvegicus",
+    "rats": "Rattus norvegicus",
+    "rattus norvegicus": "Rattus norvegicus"
+  },
+  "taxon_source": "Only entity.organism_text; no species inferred from host, disease or common sense",
+  "species_sensitive_types": [
+    "CELL",
+    "GENE",
+    "GENETIC_VARIANT",
+    "GENE_OR_PROTEIN",
+    "PROTEIN",
+    "RNA"
+  ],
+  "document_scoped_types": [
+    "OTHER",
+    "POPULATION"
+  ],
+  "alias_rule": "Preserve annotated aliases and generate candidate groups; do not automatically merge different primary names. Aliases can be context-specific shorthand rather than global identity.",
+  "casefold_role": "Candidate generation only, except explicit taxon spelling map",
+  "ambiguity_rule": "AMBIGUOUS_ENTITY forces document scope",
+  "global_id": "sha256(type, scope, normalized primary-name component) first 20 hex; not an external ontology ID"
+}

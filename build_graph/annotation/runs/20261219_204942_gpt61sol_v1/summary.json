@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-20T20:10:55+08:00",
+  "model": "gpt-6.1-sol",
+  "total_documents": 5183,
+  "validated_documents": 5183,
+  "failed_documents": 0,
+  "not_yet_processed": 0,
+  "finding_count": 48275,
+  "extraction_status_counts": {
+    "COMPLETED": 5164,
+    "NO_ASSERTIONS": 9,
+    "UNUSABLE": 10
+  },
+  "documents_with_warnings": 1307,
+  "response_count_including_retries_and_audits": 5794,
+  "reported_usage_sum": {
+    "prompt_tokens": 40393296,
+    "completion_tokens": 38877385,
+    "total_tokens": 79270681
+  },
+  "note": "Schema/reference validation is not a semantic accuracy guarantee. Provider prices were not assumed."
+}

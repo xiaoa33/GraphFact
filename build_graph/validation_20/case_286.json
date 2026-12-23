@@ -1,0 +1,2038 @@
+{
+  "id": 286,
+  "claim": "Converting apoE4 to apoE3 by gene editing prevents the pathology associated with apoE4 in human iPSCderived neurons.",
+  "gold_label": "SUPPORT",
+  "gold_evidence": {
+    "4709641": [
+      {
+        "sentences": [
+          3
+        ],
+        "label": "SUPPORT"
+      }
+    ]
+  },
+  "paper_hit_at_1": true,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 1,
+  "finding_gold_sentences_hit": 1,
+  "direct_sentence_gold_hits": 1,
+  "retrieval": {
+    "query_text": "Converting apoE4 to apoE3 by gene editing prevents the pathology associated with apoE4 in human iPSCderived neurons.",
+    "lucene_query": "\"Converting\" OR \"apoE4\" OR \"apoE3\" OR \"gene\" OR \"editing\" OR \"prevents\" OR \"pathology\" OR \"associated\" OR \"apoE4\" OR \"human\" OR \"iPSCderived\" OR \"neurons\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 4709641,
+        "score": 2.0,
+        "title": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector"
+      },
+      {
+        "rank": 2,
+        "doc_id": 15347087,
+        "score": 0.7257237995406596,
+        "title": "Amyloid accumulation is a late event in sporadic Alzheimer's disease-like pathology in nontransgenic rats"
+      },
+      {
+        "rank": 3,
+        "doc_id": 47018050,
+        "score": 0.5326436693522714,
+        "title": "CRISPR–Cas9 genome editing induces a p53-mediated DNA damage response"
+      },
+      {
+        "rank": 4,
+        "doc_id": 5953485,
+        "score": 0.47532547620115895,
+        "title": "ADAR1 Forms a Complex with Dicer to Promote MicroRNA Processing and RNA-Induced Gene Silencing"
+      },
+      {
+        "rank": 5,
+        "doc_id": 13969173,
+        "score": 0.4616192817931525,
+        "title": "Direct conversion of patient fibroblasts demonstrates non-cell autonomous toxicity of astrocytes to motor neurons in familial and sporadic ALS."
+      },
+      {
+        "rank": 6,
+        "doc_id": 36474,
+        "score": 0.46111912676906397,
+        "title": "Efficient targeting of expressed and silent genes in human ESCs and iPSCs using zinc-finger nucleases"
+      },
+      {
+        "rank": 7,
+        "doc_id": 4405194,
+        "score": 0.4606955419232751,
+        "title": "Induction of human neuronal cells by defined transcription factors"
+      },
+      {
+        "rank": 8,
+        "doc_id": 7581911,
+        "score": 0.4362049068918561,
+        "title": "Human embryonic stem cells with biological and epigenetic characteristics similar to those of mouse ESCs."
+      },
+      {
+        "rank": 9,
+        "doc_id": 5922085,
+        "score": 0.4249172301891613,
+        "title": "Virus-Plus-Susceptibility Gene Interaction Determines Crohn's Disease Gene Atg16L1 Phenotypes in Intestine"
+      },
+      {
+        "rank": 10,
+        "doc_id": 1964163,
+        "score": 0.4151595845247604,
+        "title": "Brain-Specific Phosphorylation of MeCP2 Regulates Activity-Dependent Bdnf Transcription, Dendritic Growth, and Spine Maturation"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f5",
+        "doc_id": 4709641,
+        "finding_id": "f5",
+        "statement": "Converting ApoE4 to ApoE3 by gene editing rescued the ApoE4-associated phenotypes of elevated tau phosphorylation, increased Aβ production, and GABAergic neuron degeneration in human iPSC-derived neurons.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 2,
+            "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 3,
+            "text": "Converting ApoE4 to ApoE3 by gene editing rescued these phenotypes, indicating the specific effects of ApoE4.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "GABAergic neuron degeneration",
+            "taxon": null,
+            "entity_id": "entity_4670cf593b6bebdaf342db30",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "amyloid-β",
+            "taxon": null,
+            "entity_id": "entity_4fe43293941ccd2d0359c690",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "tau",
+            "taxon": null,
+            "entity_id": "entity_4804f735ab2164b8c012ddc1",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "gene editing",
+            "taxon": null,
+            "entity_id": "entity_a714abb46fd2dda837eff836",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f8",
+        "doc_id": 4709641,
+        "finding_id": "f8",
+        "statement": "The similar behavior of APOE-lacking and ApoE3-expressing neurons, together with recapitulation of pathological phenotypes after introduction of ApoE4 expression, suggests a gain of toxic effects from ApoE4.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 4,
+            "text": "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "APOE",
+            "taxon": null,
+            "entity_id": "entity_85f28c67c2860e76b396c45b",
+            "type": "GENE"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "detrimental effects",
+            "taxon": null,
+            "entity_id": "entity_0c254422551b0246d79054c3",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "ApoE3",
+            "taxon": null,
+            "entity_id": "entity_0118b375f4ea1df2a0f63c89",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f3",
+        "doc_id": 4709641,
+        "finding_id": "f3",
+        "statement": "ApoE4 increased Aβ production in human neurons.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 2,
+            "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "amyloid-β",
+            "taxon": null,
+            "entity_id": "entity_4fe43293941ccd2d0359c690",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f2",
+        "doc_id": 4709641,
+        "finding_id": "f2",
+        "statement": "Human iPSC-derived neurons expressing ApoE4 displayed GABAergic neuron degeneration.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "GABAergic neuron degeneration",
+            "taxon": null,
+            "entity_id": "entity_4670cf593b6bebdaf342db30",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f10",
+        "doc_id": 4709641,
+        "finding_id": "f10",
+        "statement": "The authors interpret the amelioration of detrimental effects in ApoE4-expressing neurons as showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 5,
+            "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "small-molecule structure corrector",
+            "taxon": null,
+            "entity_id": "entity_aad8f36ebd17c2fddc288694",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "Alzheimer's disease",
+            "taxon": null,
+            "entity_id": "entity_6f6c94ce00a43ad788d59f43",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f4",
+        "doc_id": 4709641,
+        "finding_id": "f4",
+        "statement": "ApoE4 did not increase Aβ production in mouse neurons.",
+        "direction": "INCREASE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 2,
+            "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "amyloid-β",
+            "taxon": null,
+            "entity_id": "entity_4fe43293941ccd2d0359c690",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f7",
+        "doc_id": 4709641,
+        "finding_id": "f7",
+        "statement": "Introduction of ApoE4 expression into neurons lacking APOE recapitulated the pathological phenotypes of elevated tau phosphorylation, increased Aβ production, and GABAergic neuron degeneration.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 4,
+            "text": "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 2,
+            "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "tau",
+            "taxon": null,
+            "entity_id": "entity_4804f735ab2164b8c012ddc1",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "amyloid-β",
+            "taxon": null,
+            "entity_id": "entity_4fe43293941ccd2d0359c690",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "APOE",
+            "taxon": null,
+            "entity_id": "entity_85f28c67c2860e76b396c45b",
+            "type": "GENE"
+          },
+          {
+            "name": "GABAergic neuron degeneration",
+            "taxon": null,
+            "entity_id": "entity_4670cf593b6bebdaf342db30",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f9",
+        "doc_id": 4709641,
+        "finding_id": "f9",
+        "statement": "Treatment of ApoE4-expressing human iPSC-derived neurons with a small-molecule structure corrector ameliorated the detrimental effects.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 5,
+            "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "small-molecule structure corrector",
+            "taxon": null,
+            "entity_id": "entity_aad8f36ebd17c2fddc288694",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "detrimental effects",
+            "taxon": null,
+            "entity_id": "entity_0c254422551b0246d79054c3",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f1",
+        "doc_id": 4709641,
+        "finding_id": "f1",
+        "statement": "Human iPSC-derived neurons expressing ApoE4 had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β peptides.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "apolipoprotein E4",
+            "taxon": null,
+            "entity_id": "entity_638f03f6944c911ac4bbdd08",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "amyloid-β",
+            "taxon": null,
+            "entity_id": "entity_4fe43293941ccd2d0359c690",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "tau",
+            "taxon": null,
+            "entity_id": "entity_4804f735ab2164b8c012ddc1",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4709641:f6",
+        "doc_id": 4709641,
+        "finding_id": "f6",
+        "statement": "Neurons that lacked APOE behaved similarly to neurons expressing ApoE3.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 4709641,
+            "sentence_id": 4,
+            "text": "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4709641,
+            "sentence_id": 1,
+            "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "human neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_d1a1c11f9ce6e698d38cbc3a",
+            "type": "CELL"
+          },
+          {
+            "name": "ApoE3",
+            "taxon": null,
+            "entity_id": "entity_0118b375f4ea1df2a0f63c89",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "APOE",
+            "taxon": null,
+            "entity_id": "entity_85f28c67c2860e76b396c45b",
+            "type": "GENE"
+          },
+          {
+            "name": "induced pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_705a7f8765f76c530ef555c4",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15347087:f6",
+        "doc_id": 15347087,
+        "finding_id": "f6",
+        "statement": "The authors identified variants of genes described as strongly associated with the risk of either late-onset or early-onset AD, including App, Apoe4, Bace1, Psen1, Psen2, and Picalm; individual variants and their onset-specific associations were not specified.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 15347087,
+            "sentence_id": 4,
+            "text": "We identified the variants of the genes that are strongly associated with the risk of either late-onset or early-onset AD, including App, Apoe4, Bace1, Psen1, Psen2, and Picalm.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "App",
+            "taxon": null,
+            "entity_id": "entity_2dd0fc4d516d4eaef47f957c",
+            "type": "GENE"
+          },
+          {
+            "name": "Picalm",
+            "taxon": null,
+            "entity_id": "entity_721254765cf285fb0b8fb9b0",
+            "type": "GENE"
+          },
+          {
+            "name": "Alzheimer's disease",
+            "taxon": null,
+            "entity_id": "entity_6f6c94ce00a43ad788d59f43",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Apoe4",
+            "taxon": null,
+            "entity_id": "entity_073b6e218741c3107b4ba442",
+            "type": "GENE"
+          },
+          {
+            "name": "variants of the genes",
+            "taxon": null,
+            "entity_id": "entity_0afbcb5fe2a6281a1f4e8182",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "Bace1",
+            "taxon": null,
+            "entity_id": "entity_34a2b61b01017b54969d0846",
+            "type": "GENE"
+          },
+          {
+            "name": "Psen1",
+            "taxon": null,
+            "entity_id": "entity_2a9e7ba9f0bad63adcf26767",
+            "type": "GENE"
+          },
+          {
+            "name": "Psen2",
+            "taxon": null,
+            "entity_id": "entity_6e8430d49b2f0a5045e39783",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:47018050:f4",
+        "doc_id": 47018050,
+        "finding_id": "f4",
+        "statement": "Inhibition of p53 prevents the DNA damage response associated with CRISPR–Cas9 genome editing in immortalized human retinal pigment epithelial cells.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 47018050,
+            "sentence_id": 1,
+            "text": "Inhibition of p53 prevents the damage response and increases the rate of homologous recombination from a donor template.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 47018050,
+            "sentence_id": 0,
+            "text": "Here, we report that genome editing by CRISPR–Cas9 induces a p53-mediated DNA damage response and cell cycle arrest in immortalized human retinal pigment epithelial cells, leading to a selection against cells with a functional p53 pathway.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "DNA damage response",
+            "taxon": null,
+            "entity_id": "entity_4efd553b51087ff47dc4e84d",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "CRISPR–Cas9",
+            "taxon": null,
+            "entity_id": "entity_015c39d9ceb49bc5c0406722",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "p53",
+            "taxon": null,
+            "entity_id": "entity_3cac9fef7c9bd287edccf6b0",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "immortalized human retinal pigment epithelial cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_05d292dbb2855d16d6e8258d",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7581911:f8",
+        "doc_id": 7581911,
+        "finding_id": "f8",
+        "statement": "In contrast to conventional human ESCs, epigenetically converted human ESCs have a gene expression profile highly similar to that of mouse ESCs.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 7581911,
+            "sentence_id": 2,
+            "text": "This was achieved by ectopic induction of Oct4, Klf4, and Klf2 factors combined with LIF and inhibitors of glycogen synthase kinase 3beta (GSK3beta) and mitogen-activated protein kinase (ERK1/2) pathway.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7581911,
+            "sentence_id": 4,
+            "text": "In contrast to conventional human ESCs, these epigenetically converted cells have growth properties, an X-chromosome activation state (XaXa), a gene expression profile, and a signaling pathway dependence that are highly similar to those of mouse ESCs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7581911,
+            "sentence_id": 1,
+            "text": "Here we rewire the identity of conventional human ESCs into a more immature state that extensively shares defining features with pluripotent mouse ESCs.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Oct4",
+            "taxon": null,
+            "entity_id": "entity_3cf93c9a2c6309e2bc7e244f",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "human ESCs",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_8a037a9be5fe6a223656bb71",
+            "type": "CELL"
+          },
+          {
+            "name": "Klf2",
+            "taxon": null,
+            "entity_id": "entity_80d15ea964636120ca647bfe",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "epigenetically converted cells",
+            "taxon": null,
+            "entity_id": "entity_c96e3226f29b5f179427cb10",
+            "type": "CELL"
+          },
+          {
+            "name": "mouse ESCs",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_6a9af40ecf970d2b01893394",
+            "type": "CELL"
+          },
+          {
+            "name": "glycogen synthase kinase 3beta",
+            "taxon": null,
+            "entity_id": "entity_8fc6e7ad5b6164ca643ff98d",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "LIF",
+            "taxon": null,
+            "entity_id": "entity_819287f17e89ea2e394f1da7",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "mitogen-activated protein kinase (ERK1/2) pathway",
+            "taxon": null,
+            "entity_id": "entity_ab46db79a6e9b2ab9261b6bb",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Klf4",
+            "taxon": null,
+            "entity_id": "entity_aa5889964d4401ccc87b4b0e",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:13969173:f3",
+        "doc_id": 13969173,
+        "finding_id": "f3",
+        "statement": "A rapid, highly reproducible method converts adult human fibroblasts from living ALS patients to induced neuronal progenitor cells.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 13969173,
+            "sentence_id": 4,
+            "text": "We now report a rapid, highly reproducible method to convert adult human fibroblasts from living ALS patients to induced neuronal progenitor cells and subsequent differentiation into astrocytes (i-astrocytes).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "amyotrophic lateral sclerosis",
+            "taxon": null,
+            "entity_id": "entity_9a671f3d6bcb0e5c741ac61d",
+            "type": "DISEASE"
+          },
+          {
+            "name": "adult human fibroblasts",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_c830007de7c409842f76b907",
+            "type": "CELL"
+          },
+          {
+            "name": "induced neuronal progenitor cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_52a2fd11264a05077444fb6d",
+            "type": "CELL"
+          },
+          {
+            "name": "a rapid, highly reproducible method",
+            "taxon": null,
+            "entity_id": "entity_4804e033695685c1e45e06a6",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:36474:f1",
+        "doc_id": 36474,
+        "finding_id": "f1",
+        "statement": "Zinc-finger nuclease–mediated genome editing enabled highly efficient targeting of three genes in human pluripotent cells.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 36474,
+            "sentence_id": 2,
+            "text": "Here we report the highly efficient targeting of three genes in human pluripotent cells using zinc-finger nuclease (ZFN)–mediated genome editing.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "human pluripotent cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_651c4256eea68cc0a528d5fc",
+            "type": "CELL"
+          },
+          {
+            "name": "zinc-finger nuclease",
+            "taxon": null,
+            "entity_id": "entity_fab2afa628be6731a7ab14dd",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "three genes",
+            "taxon": null,
+            "entity_id": "entity_3831481588fca30c6bc81cc1",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5953485:f1",
+        "doc_id": 5953485,
+        "finding_id": "f1",
+        "statement": "Adenosine deaminases acting on RNA (ADARs) are involved in RNA editing that converts adenosine residues to inosine specifically in double-stranded RNAs.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 5953485,
+            "sentence_id": 0,
+            "text": "Adenosine deaminases acting on RNA (ADARs) are involved in RNA editing that converts adenosine residues to inosine specifically in double-stranded RNAs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "RNA editing",
+            "taxon": null,
+            "entity_id": "entity_651f131153a98e616791e43d",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Adenosine deaminases acting on RNA",
+            "taxon": null,
+            "entity_id": "entity_d7ba490df7949a2a5bfc21bb",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:47018050:f6",
+        "doc_id": 47018050,
+        "finding_id": "f6",
+        "statement": "CRISPR–Cas9-induced DNA damage triggers p53 to limit the efficiency of gene editing in immortalized human retinal pigment epithelial cells.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 47018050,
+            "sentence_id": 3,
+            "text": "CRISPR–Cas9-induced DNA damage triggers p53 to limit the efficiency of gene editing in immortalized human retinal pigment epithelial cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CRISPR–Cas9",
+            "taxon": null,
+            "entity_id": "entity_015c39d9ceb49bc5c0406722",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "immortalized human retinal pigment epithelial cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_05d292dbb2855d16d6e8258d",
+            "type": "CELL"
+          },
+          {
+            "name": "p53",
+            "taxon": null,
+            "entity_id": "entity_3cac9fef7c9bd287edccf6b0",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "efficiency of genome editing",
+            "taxon": null,
+            "entity_id": "entity_1c94440b5020d39ef5d2537d",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "DNA damage",
+            "taxon": null,
+            "entity_id": "entity_37dd64047842ee5f0ad76a31",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4405194:f7",
+        "doc_id": 4405194,
+        "finding_id": "f7",
+        "statement": "The authors conclude that non-neural human somatic cells, as well as pluripotent stem cells, can be converted directly into neurons by lineage-determining transcription factors.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 4405194,
+            "sentence_id": 3,
+            "text": "When combined with the basic helix-loop-helix transcription factor NeuroD1, these factors could also convert fetal and postnatal human fibroblasts into iN cells showing typical neuronal morphologies and expressing multiple neuronal markers, even after downregulation of the exogenous transcription factors.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4405194,
+            "sentence_id": 2,
+            "text": "Here we show that the same three factors can generate functional neurons from human pluripotent stem cells as early as 6 days after transgene activation.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4405194,
+            "sentence_id": 5,
+            "text": "Our data demonstrate that non-neural human somatic cells, as well as pluripotent stem cells, can be converted directly into neurons by lineage-determining transcription factors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "human pluripotent stem cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_f53394a8ec598b03fbb36083",
+            "type": "CELL"
+          },
+          {
+            "name": "lineage-specific factors",
+            "taxon": null,
+            "entity_id": "entity_24376699f6052a4145d42c34",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "non-neural human somatic cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_80f102ce677a50446ca4d82a",
+            "type": "CELL"
+          },
+          {
+            "name": "neurons",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_ebcd894b06a036ee27059db0",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1964163:f11",
+        "doc_id": 1964163,
+        "finding_id": "f11",
+        "statement": "Disruption of the neuronal activity–MeCP2 phosphorylation–gene expression process in individuals with mutations in MeCP2 may underlie the neural-specific pathology of RTT.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 1964163,
+            "sentence_id": 5,
+            "text": "These findings suggest that, by triggering MeCP2 phosphorylation, neuronal activity regulates a program of gene expression that mediates nervous system maturation and that disruption of this process in individuals with mutations in MeCP2 may underlie the neural-specific pathology of RTT.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1964163,
+            "sentence_id": 2,
+            "text": "Here, we show that neuronal activity and subsequent calcium influx trigger the de novo phosphorylation of MeCP2 at serine 421 (S421) by a CaMKII-dependent mechanism.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1964163,
+            "sentence_id": 4,
+            "text": "Significantly, we find that S421 phosphorylation controls the ability of MeCP2 to regulate dendritic patterning, spine morphogenesis, and the activity-dependent induction of Bdnf transcription.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1964163,
+            "sentence_id": 3,
+            "text": "MeCP2 S421 phosphorylation is induced selectively in the brain in response to physiological stimuli.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "MECP2",
+            "taxon": null,
+            "entity_id": "entity_22cab192e6ea95fa25ac6816",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "neuronal activity",
+            "taxon": null,
+            "entity_id": "entity_98be0241f853614c4d3c5c08",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "nervous system maturation",
+            "taxon": null,
+            "entity_id": "entity_c7831f539922bd12704aeb4e",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "program of gene expression",
+            "taxon": null,
+            "entity_id": "entity_9714b40d58afb60845d84295",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "neural-specific pathology of RTT",
+            "taxon": null,
+            "entity_id": "entity_d1af9a29981fe678d56c8297",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4405194:f4",
+        "doc_id": 4405194,
+        "finding_id": "f4",
+        "statement": "Brn2, Ascl1 and Myt1l combined with NeuroD1 could convert fetal and postnatal human fibroblasts into iN cells showing typical neuronal morphologies and expressing multiple neuronal markers, even after downregulation of the exogenous transcription factors.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 4405194,
+            "sentence_id": 3,
+            "text": "When combined with the basic helix-loop-helix transcription factor NeuroD1, these factors could also convert fetal and postnatal human fibroblasts into iN cells showing typical neuronal morphologies and expressing multiple neuronal markers, even after downregulation of the exogenous transcription factors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4405194,
+            "sentence_id": 2,
+            "text": "Here we show that the same three factors can generate functional neurons from human pluripotent stem cells as early as 6 days after transgene activation.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4405194,
+            "sentence_id": 1,
+            "text": "We recently observed that forced expression of a combination of three transcription factors, Brn2 (also known as Pou3f2), Ascl1 and Myt1l, can efficiently convert mouse fibroblasts into functional induced neuronal (iN) cells.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Ascl1",
+            "taxon": null,
+            "entity_id": "entity_13682955bcca461b6c37c2f9",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "Myt1l",
+            "taxon": null,
+            "entity_id": "entity_5e15081e08a481592327fd34",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "NeuroD1",
+            "taxon": null,
+            "entity_id": "entity_0b10c82cedb76efaef6a2892",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "fetal and postnatal human fibroblasts",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_ac66b691d90eb902bc183a2f",
+            "type": "CELL"
+          },
+          {
+            "name": "Brn2",
+            "taxon": null,
+            "entity_id": "entity_0aebe2ae8df6b72b4ce64abb",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "induced neuronal (iN) cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_2355a5cfb7840f261c130da1",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5922085:f6",
+        "doc_id": 5922085,
+        "finding_id": "f6",
+        "statement": "Treatment with broad spectrum antibiotics prevented the pathologies triggered by the virus-plus-Atg16L1-mutation interaction in mice.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 5922085,
+            "sentence_id": 1,
+            "text": "Here we demonstrate that an interaction between a specific virus infection and a mutation in the Crohn's disease susceptibility gene Atg16L1 induces intestinal pathologies in mice.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5922085,
+            "sentence_id": 3,
+            "text": "Further, the response to injury induced by the toxic substance dextran sodium sulfate was fundamentally altered to include pathologies resembling aspects of Crohn's disease.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 5922085,
+            "sentence_id": 4,
+            "text": "These pathologies triggered by virus-plus-susceptibility gene interaction were dependent on TNFalpha and IFNgamma and were prevented by treatment with broad spectrum antibiotics.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Atg16L1",
+            "taxon": null,
+            "entity_id": "entity_50d688614108fbdde34197cd",
+            "type": "GENE"
+          },
+          {
+            "name": "broad spectrum antibiotics",
+            "taxon": null,
+            "entity_id": "entity_e14e0fbc8223f18e5dcc6775",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "specific virus infection",
+            "taxon": null,
+            "entity_id": "entity_4ed52801e4791b5eb9076b87",
+            "type": "OTHER"
+          },
+          {
+            "name": "pathologies resembling aspects of Crohn's disease",
+            "taxon": null,
+            "entity_id": "entity_903d5dcd9706ce35a203e45a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "intestinal pathologies",
+            "taxon": null,
+            "entity_id": "entity_b1bb19727ef0b57d863d2ffd",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7581911:f6",
+        "doc_id": 7581911,
+        "finding_id": "f6",
+        "statement": "In contrast to conventional human ESCs, epigenetically converted human ESCs have growth properties highly similar to those of mouse ESCs.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 7581911,
+            "sentence_id": 1,
+            "text": "Here we rewire the identity of conventional human ESCs into a more immature state that extensively shares defining features with pluripotent mouse ESCs.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7581911,
+            "sentence_id": 2,
+            "text": "This was achieved by ectopic induction of Oct4, Klf4, and Klf2 factors combined with LIF and inhibitors of glycogen synthase kinase 3beta (GSK3beta) and mitogen-activated protein kinase (ERK1/2) pathway.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7581911,
+            "sentence_id": 4,
+            "text": "In contrast to conventional human ESCs, these epigenetically converted cells have growth properties, an X-chromosome activation state (XaXa), a gene expression profile, and a signaling pathway dependence that are highly similar to those of mouse ESCs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "epigenetically converted cells",
+            "taxon": null,
+            "entity_id": "entity_c96e3226f29b5f179427cb10",
+            "type": "CELL"
+          },
+          {
+            "name": "Klf4",
+            "taxon": null,
+            "entity_id": "entity_aa5889964d4401ccc87b4b0e",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "LIF",
+            "taxon": null,
+            "entity_id": "entity_819287f17e89ea2e394f1da7",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "human ESCs",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_8a037a9be5fe6a223656bb71",
+            "type": "CELL"
+          },
+          {
+            "name": "mouse ESCs",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_6a9af40ecf970d2b01893394",
+            "type": "CELL"
+          },
+          {
+            "name": "glycogen synthase kinase 3beta",
+            "taxon": null,
+            "entity_id": "entity_8fc6e7ad5b6164ca643ff98d",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "mitogen-activated protein kinase (ERK1/2) pathway",
+            "taxon": null,
+            "entity_id": "entity_ab46db79a6e9b2ab9261b6bb",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Oct4",
+            "taxon": null,
+            "entity_id": "entity_3cf93c9a2c6309e2bc7e244f",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "Klf2",
+            "taxon": null,
+            "entity_id": "entity_80d15ea964636120ca647bfe",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7581911:f9",
+        "doc_id": 7581911,
+        "finding_id": "f9",
+        "statement": "In contrast to conventional human ESCs, epigenetically converted human ESCs have signaling pathway dependence highly similar to that of mouse ESCs.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 7581911,
+            "sentence_id": 1,
+            "text": "Here we rewire the identity of conventional human ESCs into a more immature state that extensively shares defining features with pluripotent mouse ESCs.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7581911,
+            "sentence_id": 4,
+            "text": "In contrast to conventional human ESCs, these epigenetically converted cells have growth properties, an X-chromosome activation state (XaXa), a gene expression profile, and a signaling pathway dependence that are highly similar to those of mouse ESCs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7581911,
+            "sentence_id": 2,
+            "text": "This was achieved by ectopic induction of Oct4, Klf4, and Klf2 factors combined with LIF and inhibitors of glycogen synthase kinase 3beta (GSK3beta) and mitogen-activated protein kinase (ERK1/2) pathway.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mitogen-activated protein kinase (ERK1/2) pathway",
+            "taxon": null,
+            "entity_id": "entity_ab46db79a6e9b2ab9261b6bb",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Oct4",
+            "taxon": null,
+            "entity_id": "entity_3cf93c9a2c6309e2bc7e244f",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "epigenetically converted cells",
+            "taxon": null,
+            "entity_id": "entity_c96e3226f29b5f179427cb10",
+            "type": "CELL"
+          },
+          {
+            "name": "glycogen synthase kinase 3beta",
+            "taxon": null,
+            "entity_id": "entity_8fc6e7ad5b6164ca643ff98d",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "LIF",
+            "taxon": null,
+            "entity_id": "entity_819287f17e89ea2e394f1da7",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "human ESCs",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_8a037a9be5fe6a223656bb71",
+            "type": "CELL"
+          },
+          {
+            "name": "Klf2",
+            "taxon": null,
+            "entity_id": "entity_80d15ea964636120ca647bfe",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "mouse ESCs",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_6a9af40ecf970d2b01893394",
+            "type": "CELL"
+          },
+          {
+            "name": "Klf4",
+            "taxon": null,
+            "entity_id": "entity_aa5889964d4401ccc87b4b0e",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:47018050:f2",
+        "doc_id": 47018050,
+        "finding_id": "f2",
+        "statement": "Genome editing by CRISPR–Cas9 induces cell cycle arrest in immortalized human retinal pigment epithelial cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 47018050,
+            "sentence_id": 0,
+            "text": "Here, we report that genome editing by CRISPR–Cas9 induces a p53-mediated DNA damage response and cell cycle arrest in immortalized human retinal pigment epithelial cells, leading to a selection against cells with a functional p53 pathway.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "immortalized human retinal pigment epithelial cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_05d292dbb2855d16d6e8258d",
+            "type": "CELL"
+          },
+          {
+            "name": "CRISPR–Cas9",
+            "taxon": null,
+            "entity_id": "entity_015c39d9ceb49bc5c0406722",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "cell cycle arrest",
+            "taxon": null,
+            "entity_id": "entity_2c749f289e02e09a62475e03",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:7581911:f7",
+        "doc_id": 7581911,
+        "finding_id": "f7",
+        "statement": "In contrast to conventional human ESCs, epigenetically converted human ESCs have an X-chromosome activation state (XaXa) highly similar to that of mouse ESCs.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 7581911,
+            "sentence_id": 4,
+            "text": "In contrast to conventional human ESCs, these epigenetically converted cells have growth properties, an X-chromosome activation state (XaXa), a gene expression profile, and a signaling pathway dependence that are highly similar to those of mouse ESCs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7581911,
+            "sentence_id": 1,
+            "text": "Here we rewire the identity of conventional human ESCs into a more immature state that extensively shares defining features with pluripotent mouse ESCs.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 7581911,
+            "sentence_id": 2,
+            "text": "This was achieved by ectopic induction of Oct4, Klf4, and Klf2 factors combined with LIF and inhibitors of glycogen synthase kinase 3beta (GSK3beta) and mitogen-activated protein kinase (ERK1/2) pathway.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Oct4",
+            "taxon": null,
+            "entity_id": "entity_3cf93c9a2c6309e2bc7e244f",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "mouse ESCs",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_6a9af40ecf970d2b01893394",
+            "type": "CELL"
+          },
+          {
+            "name": "LIF",
+            "taxon": null,
+            "entity_id": "entity_819287f17e89ea2e394f1da7",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "Klf2",
+            "taxon": null,
+            "entity_id": "entity_80d15ea964636120ca647bfe",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "mitogen-activated protein kinase (ERK1/2) pathway",
+            "taxon": null,
+            "entity_id": "entity_ab46db79a6e9b2ab9261b6bb",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Klf4",
+            "taxon": null,
+            "entity_id": "entity_aa5889964d4401ccc87b4b0e",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "epigenetically converted cells",
+            "taxon": null,
+            "entity_id": "entity_c96e3226f29b5f179427cb10",
+            "type": "CELL"
+          },
+          {
+            "name": "human ESCs",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_8a037a9be5fe6a223656bb71",
+            "type": "CELL"
+          },
+          {
+            "name": "glycogen synthase kinase 3beta",
+            "taxon": null,
+            "entity_id": "entity_8fc6e7ad5b6164ca643ff98d",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4405194:f2",
+        "doc_id": 4405194,
+        "finding_id": "f2",
+        "statement": "Forced expression of the combination of Brn2 (also known as Pou3f2), Ascl1 and Myt1l can efficiently convert mouse fibroblasts into functional induced neuronal (iN) cells.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 4405194,
+            "sentence_id": 1,
+            "text": "We recently observed that forced expression of a combination of three transcription factors, Brn2 (also known as Pou3f2), Ascl1 and Myt1l, can efficiently convert mouse fibroblasts into functional induced neuronal (iN) cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mouse fibroblasts",
+            "taxon": "Mus musculus",
+            "entity_id": "entity_620987ba42539e211ce4ec48",
+            "type": "CELL"
+          },
+          {
+            "name": "Brn2",
+            "taxon": null,
+            "entity_id": "entity_0aebe2ae8df6b72b4ce64abb",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "Myt1l",
+            "taxon": null,
+            "entity_id": "entity_5e15081e08a481592327fd34",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "induced neuronal (iN) cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_2355a5cfb7840f261c130da1",
+            "type": "CELL"
+          },
+          {
+            "name": "Ascl1",
+            "taxon": null,
+            "entity_id": "entity_13682955bcca461b6c37c2f9",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:47018050:f1",
+        "doc_id": 47018050,
+        "finding_id": "f1",
+        "statement": "Genome editing by CRISPR–Cas9 induces a p53-mediated DNA damage response in immortalized human retinal pigment epithelial cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 47018050,
+            "sentence_id": 0,
+            "text": "Here, we report that genome editing by CRISPR–Cas9 induces a p53-mediated DNA damage response and cell cycle arrest in immortalized human retinal pigment epithelial cells, leading to a selection against cells with a functional p53 pathway.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CRISPR–Cas9",
+            "taxon": null,
+            "entity_id": "entity_015c39d9ceb49bc5c0406722",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "p53",
+            "taxon": null,
+            "entity_id": "entity_3cac9fef7c9bd287edccf6b0",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "immortalized human retinal pigment epithelial cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_05d292dbb2855d16d6e8258d",
+            "type": "CELL"
+          },
+          {
+            "name": "DNA damage response",
+            "taxon": null,
+            "entity_id": "entity_4efd553b51087ff47dc4e84d",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:15347087:f9",
+        "doc_id": 15347087,
+        "finding_id": "f9",
+        "statement": "Multiple age-associated pathological processes may precede toxic amyloid accumulation in the sporadic form of AD.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 15347087,
+            "sentence_id": 7,
+            "text": "It is possible that multiple age-associated pathological processes may precede the toxic amyloid accumulation, which in turn triggers the final stage of the sporadic form of AD and becomes a hallmark event of the disease.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "multiple age-associated pathological processes",
+            "taxon": null,
+            "entity_id": "entity_21ae3d9f05f1ead89aa88ec5",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Alzheimer's disease",
+            "taxon": null,
+            "entity_id": "entity_6f6c94ce00a43ad788d59f43",
+            "type": "DISEASE"
+          },
+          {
+            "name": "toxic amyloid accumulation",
+            "taxon": null,
+            "entity_id": "entity_fd48f99227f64c5dfb92d6ed",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5922085:f1",
+        "doc_id": 5922085,
+        "finding_id": "f1",
+        "statement": "An interaction between a specific virus infection and a mutation in the Crohn's disease susceptibility gene Atg16L1 induces intestinal pathologies in mice.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 5922085,
+            "sentence_id": 1,
+            "text": "Here we demonstrate that an interaction between a specific virus infection and a mutation in the Crohn's disease susceptibility gene Atg16L1 induces intestinal pathologies in mice.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "specific virus infection",
+            "taxon": null,
+            "entity_id": "entity_4ed52801e4791b5eb9076b87",
+            "type": "OTHER"
+          },
+          {
+            "name": "Atg16L1",
+            "taxon": null,
+            "entity_id": "entity_50d688614108fbdde34197cd",
+            "type": "GENE"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "intestinal pathologies",
+            "taxon": null,
+            "entity_id": "entity_b1bb19727ef0b57d863d2ffd",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:47018050:f5",
+        "doc_id": 47018050,
+        "finding_id": "f5",
+        "statement": "Inhibition of p53 increases the rate of homologous recombination from a donor template in the context of CRISPR–Cas9 genome editing in immortalized human retinal pigment epithelial cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 47018050,
+            "sentence_id": 0,
+            "text": "Here, we report that genome editing by CRISPR–Cas9 induces a p53-mediated DNA damage response and cell cycle arrest in immortalized human retinal pigment epithelial cells, leading to a selection against cells with a functional p53 pathway.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 47018050,
+            "sentence_id": 1,
+            "text": "Inhibition of p53 prevents the damage response and increases the rate of homologous recombination from a donor template.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "homologous recombination",
+            "taxon": null,
+            "entity_id": "entity_6feeb732e243a62dae44c927",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "donor template",
+            "taxon": null,
+            "entity_id": "entity_4c99fe2ab6700186ac714ca4",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "p53",
+            "taxon": null,
+            "entity_id": "entity_3cac9fef7c9bd287edccf6b0",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "immortalized human retinal pigment epithelial cells",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_05d292dbb2855d16d6e8258d",
+            "type": "CELL"
+          },
+          {
+            "name": "CRISPR–Cas9",
+            "taxon": null,
+            "entity_id": "entity_015c39d9ceb49bc5c0406722",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5953485:f5",
+        "doc_id": 5953485,
+        "finding_id": "f5",
+        "statement": "ADAR1 differentiates its RNA editing function through formation of an ADAR1/ADAR1 homodimer, in contrast to the Dicer/ADAR1 heterodimer associated with its RNAi function.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 5953485,
+            "sentence_id": 3,
+            "text": "ADAR1 differentiates its functions in RNA editing and RNAi by the formation of either ADAR1/ADAR1 homodimer or Dicer/ADAR1 heterodimer complexes, respectively.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Dicer/ADAR1 heterodimer complexes",
+            "taxon": null,
+            "entity_id": "entity_d5fdb2058bfa4bf509221936",
+            "type": "OTHER"
+          },
+          {
+            "name": "ADAR1/ADAR1 homodimer",
+            "taxon": null,
+            "entity_id": "entity_c39cf13d1522cf16d2ba64de",
+            "type": "OTHER"
+          },
+          {
+            "name": "RNA editing",
+            "taxon": null,
+            "entity_id": "entity_651f131153a98e616791e43d",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:3",
+        "sentence_id": 3,
+        "text": "Converting ApoE4 to ApoE3 by gene editing rescued these phenotypes, indicating the specific effects of ApoE4.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 25.91004180908203
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:4",
+        "sentence_id": 4,
+        "text": "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 18.886964797973633
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:2",
+        "sentence_id": 2,
+        "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 15.129335403442383
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:5",
+        "sentence_id": 5,
+        "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 13.545734405517578
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4709641:1",
+        "sentence_id": 1,
+        "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+        "doc_id": 4709641,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 12.013492584228516
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:15347087:4",
+        "sentence_id": 4,
+        "text": "We identified the variants of the genes that are strongly associated with the risk of either late-onset or early-onset AD, including App, Apoe4, Bace1, Psen1, Psen2, and Picalm.",
+        "doc_id": 15347087,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.035894393920898
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5953485:0",
+        "sentence_id": 0,
+        "text": "Adenosine deaminases acting on RNA (ADARs) are involved in RNA editing that converts adenosine residues to inosine specifically in double-stranded RNAs.",
+        "doc_id": 5953485,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.954802513122559
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4405194:5",
+        "sentence_id": 5,
+        "text": "Our data demonstrate that non-neural human somatic cells, as well as pluripotent stem cells, can be converted directly into neurons by lineage-determining transcription factors.",
+        "doc_id": 4405194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.859579086303711
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:47018050:3",
+        "sentence_id": 3,
+        "text": "CRISPR–Cas9-induced DNA damage triggers p53 to limit the efficiency of gene editing in immortalized human retinal pigment epithelial cells.",
+        "doc_id": 47018050,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.743004322052002
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5922085:4",
+        "sentence_id": 4,
+        "text": "These pathologies triggered by virus-plus-susceptibility gene interaction were dependent on TNFalpha and IFNgamma and were prevented by treatment with broad spectrum antibiotics.",
+        "doc_id": 5922085,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.674386501312256
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:36474:2",
+        "sentence_id": 2,
+        "text": "Here we report the highly efficient targeting of three genes in human pluripotent cells using zinc-finger nuclease (ZFN)–mediated genome editing.",
+        "doc_id": 36474,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.482765197753906
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:13969173:4",
+        "sentence_id": 4,
+        "text": "We now report a rapid, highly reproducible method to convert adult human fibroblasts from living ALS patients to induced neuronal progenitor cells and subsequent differentiation into astrocytes (i-astrocytes).",
+        "doc_id": 13969173,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.382574081420898
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4405194:3",
+        "sentence_id": 3,
+        "text": "When combined with the basic helix-loop-helix transcription factor NeuroD1, these factors could also convert fetal and postnatal human fibroblasts into iN cells showing typical neuronal morphologies and expressing multiple neuronal markers, even after downregulation of the exogenous transcription factors.",
+        "doc_id": 4405194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.347485542297363
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1964163:5",
+        "sentence_id": 5,
+        "text": "These findings suggest that, by triggering MeCP2 phosphorylation, neuronal activity regulates a program of gene expression that mediates nervous system maturation and that disruption of this process in individuals with mutations in MeCP2 may underlie the neural-specific pathology of RTT.",
+        "doc_id": 1964163,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.6995391845703125
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:7581911:4",
+        "sentence_id": 4,
+        "text": "In contrast to conventional human ESCs, these epigenetically converted cells have growth properties, an X-chromosome activation state (XaXa), a gene expression profile, and a signaling pathway dependence that are highly similar to those of mouse ESCs.",
+        "doc_id": 7581911,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.647331714630127
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4405194:1",
+        "sentence_id": 1,
+        "text": "We recently observed that forced expression of a combination of three transcription factors, Brn2 (also known as Pou3f2), Ascl1 and Myt1l, can efficiently convert mouse fibroblasts into functional induced neuronal (iN) cells.",
+        "doc_id": 4405194,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.138803958892822
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

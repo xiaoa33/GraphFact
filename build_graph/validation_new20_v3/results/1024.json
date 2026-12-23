@@ -1,0 +1,3660 @@
+{
+  "id": 1024,
+  "claim": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
+    "ranked_papers": [
+      {
+        "doc_id": 5373138,
+        "score": 1.2828228558916623,
+        "lexical_score": 39.6269180254521,
+        "entity_match_score": 5.557599964478119,
+        "title": "3D Chromosome Regulatory Landscape of Human Pluripotent Cells.",
+        "rank": 1
+      },
+      {
+        "doc_id": 140874,
+        "score": 0.9428924979877691,
+        "lexical_score": 24.039465251143156,
+        "entity_match_score": 6.607422088976797,
+        "title": "CTCF binding at the H19 imprinting control region mediates maternally inherited higher-order chromatin conformation to restrict enhancer access to Igf2.",
+        "rank": 2
+      },
+      {
+        "doc_id": 24995939,
+        "score": 0.933220328203944,
+        "lexical_score": 23.656186971991268,
+        "entity_match_score": 6.607422088976797,
+        "title": "Specific sites in the C terminus of CTCF interact with the SA2 subunit of the cohesin complex and are required for cohesin-dependent insulation activity.",
+        "rank": 3
+      },
+      {
+        "doc_id": 8494570,
+        "score": 0.908049886584738,
+        "lexical_score": 22.658759945282558,
+        "entity_match_score": 6.607422088976797,
+        "title": "Characterization of constitutive CTCF/cohesin loci: a possible role in establishing topological domains in mammalian genomes",
+        "rank": 4
+      },
+      {
+        "doc_id": 14530534,
+        "score": 0.7771122403073383,
+        "lexical_score": 17.470104569802402,
+        "entity_match_score": 6.607422088976797,
+        "title": "Comprehensive Identification and Annotation of Cell Type-Specific and Ubiquitous CTCF-Binding Sites in the Human Genome",
+        "rank": 5
+      },
+      {
+        "doc_id": 4421547,
+        "score": 0.7368342431462657,
+        "lexical_score": 15.874011678071183,
+        "entity_match_score": 6.607422088976797,
+        "title": "CTCF mediates methylation-sensitive enhancer-blocking activity at the H19/Igf2 locus.",
+        "rank": 6
+      },
+      {
+        "doc_id": 6401675,
+        "score": 0.7319150939722621,
+        "lexical_score": 15.679080956997975,
+        "entity_match_score": 6.607422088976797,
+        "title": "Transposable elements have rewired the core regulatory network of human embryonic stem cells",
+        "rank": 7
+      },
+      {
+        "doc_id": 41852733,
+        "score": 0.6228586712366735,
+        "lexical_score": 13.474571380394526,
+        "entity_match_score": 5.557599964478119,
+        "title": "Order of intron removal influences multiple splice outcomes, including a two-exon skip, in a COL5A1 acceptor-site mutation that results in abnormal pro-alpha1(V) N-propeptides and Ehlers-Danlos syndrome type I.",
+        "rank": 8
+      },
+      {
+        "doc_id": 6957332,
+        "score": 0.6113578958453068,
+        "lexical_score": 8.375462012694014,
+        "entity_match_score": 7.860185057472165,
+        "title": "The diagnosis and management of gastro-oesophageal reflux in infants.",
+        "rank": 9
+      },
+      {
+        "doc_id": 25479072,
+        "score": 0.5892987097224363,
+        "lexical_score": 12.14469353653252,
+        "entity_match_score": 5.557599964478119,
+        "title": "Efficient T cell activation requires an optimal dwell-time of interaction between the TCR and the pMHC complex",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "140874:0": {
+        "node_id": "scifact_v1_2dad77882e:S:140874:0",
+        "doc_id": 140874,
+        "sentence_id": 0,
+        "text": "It is thought that the H19 imprinting control region (ICR) directs the silencing of the maternally inherited Igf2 allele through a CTCF-dependent chromatin insulator.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "140874/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "140874:2"
+        ],
+        "score": 0.45914233040084185,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "140874:1": {
+        "node_id": "scifact_v1_2dad77882e:S:140874:1",
+        "doc_id": 140874,
+        "sentence_id": 1,
+        "text": "The ICR has been shown to interact physically with a silencer region in Igf2, differentially methylated region (DMR)1, but the role of CTCF in this chromatin loop and whether it restricts the physical access of distal enhancers to Igf2 is not known.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "140874:0",
+          "140874:2",
+          "140874:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "140874:2": {
+        "node_id": "scifact_v1_2dad77882e:S:140874:2",
+        "doc_id": 140874,
+        "sentence_id": 2,
+        "text": "We performed systematic chromosome conformation capture analyses in the Igf2/H19 region over >160 kb, identifying sequences that interact physically with the distal enhancers and the ICR.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "140874/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "140874:0",
+          "140874:3",
+          "140874:4"
+        ],
+        "score": 0.075,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "140874:3": {
+        "node_id": "scifact_v1_2dad77882e:S:140874:3",
+        "doc_id": 140874,
+        "sentence_id": 3,
+        "text": "We found that, on the paternal chromosome, enhancers interact with the Igf2 promoters but that, on the maternal allele, this is prevented by CTCF binding within the H19 ICR.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "140874/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "140874:2",
+          "140874:4",
+          "140874:5"
+        ],
+        "score": 0.5926390380839267,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "140874:4": {
+        "node_id": "scifact_v1_2dad77882e:S:140874:4",
+        "doc_id": 140874,
+        "sentence_id": 4,
+        "text": "CTCF binding in the maternal ICR regulates its interaction with matrix attachment region (MAR)3 and DMR1 at Igf2, thus forming a tight loop around the maternal Igf2 locus, which may contribute to its silencing.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "140874:2",
+          "140874:3",
+          "140874:5"
+        ],
+        "score": 0.31823960104115645,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "140874:5": {
+        "node_id": "scifact_v1_2dad77882e:S:140874:5",
+        "doc_id": 140874,
+        "sentence_id": 5,
+        "text": "Mutation of CTCF binding sites in the H19 ICR leads to loss of CTCF binding and de novo methylation of a CTCF target site within Igf2 DMR1, showing that CTCF can coordinate regional epigenetic marks.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "140874/f9": [
+            "result_sentence_ids"
+          ],
+          "140874/f10": [
+            "result_sentence_ids"
+          ],
+          "140874/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "140874:3",
+          "140874:4"
+        ],
+        "score": 1.0987257734228317,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "140874:6": {
+        "node_id": "scifact_v1_2dad77882e:S:140874:6",
+        "doc_id": 140874,
+        "sentence_id": 6,
+        "text": "This systematic chromosome conformation capture analysis of an imprinting cluster reveals that CTCF has a critical role in the epigenetic regulation of higher-order chromatin structure and gene silencing over considerable distances in the genome.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "140874:4",
+          "140874:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4421547:0": {
+        "node_id": "scifact_v1_2dad77882e:S:4421547:0",
+        "doc_id": 4421547,
+        "sentence_id": 0,
+        "text": "The Insulin-like growth factor 2 (Igf2) and H19 genes are imprinted, resulting in silencing of the maternal and paternal alleles, respectively.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4421547/f1": [
+            "result_sentence_ids"
+          ],
+          "4421547/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4421547:1": {
+        "node_id": "scifact_v1_2dad77882e:S:4421547:1",
+        "doc_id": 4421547,
+        "sentence_id": 1,
+        "text": "This event is dependent upon an imprinted-control region two kilobases upstream of H19 (refs 1, 2).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4421547:0"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4421547:2": {
+        "node_id": "scifact_v1_2dad77882e:S:4421547:2",
+        "doc_id": 4421547,
+        "sentence_id": 2,
+        "text": "On the paternal chromosome this element is methylated and required for the silencing of H19 (refs 2-4).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4421547:0"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4421547:5": {
+        "node_id": "scifact_v1_2dad77882e:S:4421547:5",
+        "doc_id": 4421547,
+        "sentence_id": 5,
+        "text": "This enhancer-blocking activity would then be lost when the region was methylated, thereby allowing expression of Igf2 paternally.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4421547:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4421547:6": {
+        "node_id": "scifact_v1_2dad77882e:S:4421547:6",
+        "doc_id": 4421547,
+        "sentence_id": 6,
+        "text": "Here we show, using transgenic mice and tissue culture, that the unmethylated imprinted-control regions from mouse and human H19 exhibit enhancer-blocking activity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4421547:7",
+          "4421547:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "4421547:7": {
+        "node_id": "scifact_v1_2dad77882e:S:4421547:7",
+        "doc_id": 4421547,
+        "sentence_id": 7,
+        "text": "Furthermore, we show that CTCF, a zinc finger protein implicated in vertebrate boundary function, binds to several sites in the unmethylated imprinted-control region that are essential for enhancer blocking.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4421547/f8": [
+            "result_sentence_ids"
+          ],
+          "4421547/f10": [
+            "context_sentence_ids"
+          ],
+          "4421547/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4421547:8"
+        ],
+        "score": 0.5343214916342673,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4421547:8": {
+        "node_id": "scifact_v1_2dad77882e:S:4421547:8",
+        "doc_id": 4421547,
+        "sentence_id": 8,
+        "text": "Consistent with our model, CTCF binding is abolished by DNA methylation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "4421547/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4421547:7"
+        ],
+        "score": 0.4966326239298269,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "4421547:9": {
+        "node_id": "scifact_v1_2dad77882e:S:4421547:9",
+        "doc_id": 4421547,
+        "sentence_id": 9,
+        "text": "This is the first example, to our knowledge, of a regulated chromatin boundary in vertebrates.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "4421547:7",
+          "4421547:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5373138:0": {
+        "node_id": "scifact_v1_2dad77882e:S:5373138:0",
+        "doc_id": 5373138,
+        "sentence_id": 0,
+        "text": "In this study, we describe the 3D chromosome regulatory landscape of human naive and primed embryonic stem cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5373138/f1": [
+            "context_sentence_ids"
+          ],
+          "5373138/f2": [
+            "context_sentence_ids"
+          ],
+          "5373138/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5373138:1",
+          "5373138:2"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5373138:1": {
+        "node_id": "scifact_v1_2dad77882e:S:5373138:1",
+        "doc_id": 5373138,
+        "sentence_id": 1,
+        "text": "To devise this map, we identified transcriptional enhancers and insulators in these cells and placed them within the context of cohesin-associated CTCF-CTCF loops using cohesin ChIA-PET data.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5373138/f1": [
+            "result_sentence_ids"
+          ],
+          "5373138/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5373138:0",
+          "5373138:2",
+          "5373138:3"
+        ],
+        "score": 0.7705011677565757,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5373138:2": {
+        "node_id": "scifact_v1_2dad77882e:S:5373138:2",
+        "doc_id": 5373138,
+        "sentence_id": 2,
+        "text": "The CTCF-CTCF loops we identified form a chromosomal framework of insulated neighborhoods, which in turn form topologically associating domains (TADs) that are largely preserved during the transition between the naive and primed states.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5373138/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5373138:0",
+          "5373138:1",
+          "5373138:3",
+          "5373138:4"
+        ],
+        "score": 0.6058023432862246,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5373138:3": {
+        "node_id": "scifact_v1_2dad77882e:S:5373138:3",
+        "doc_id": 5373138,
+        "sentence_id": 3,
+        "text": "Regulatory changes in enhancer-promoter interactions occur within insulated neighborhoods during cell state transition.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5373138/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5373138:1",
+          "5373138:2",
+          "5373138:4"
+        ],
+        "score": 0.6575592067402921,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5373138:4": {
+        "node_id": "scifact_v1_2dad77882e:S:5373138:4",
+        "doc_id": 5373138,
+        "sentence_id": 4,
+        "text": "The CTCF anchor regions we identified are conserved across species, influence gene expression, and are a frequent site of mutations in cancer cells, underscoring their functional importance in cellular regulation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5373138/f8": [
+            "result_sentence_ids"
+          ],
+          "5373138/f6": [
+            "result_sentence_ids"
+          ],
+          "5373138/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5373138:2",
+          "5373138:3"
+        ],
+        "score": 1.25,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5373138:5": {
+        "node_id": "scifact_v1_2dad77882e:S:5373138:5",
+        "doc_id": 5373138,
+        "sentence_id": 5,
+        "text": "These 3D regulatory maps of human pluripotent cells therefore provide a foundation for future interrogation of the relationships between chromosome structure and gene control in development and disease.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5373138:3",
+          "5373138:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "6401675:0": {
+        "node_id": "scifact_v1_2dad77882e:S:6401675:0",
+        "doc_id": 6401675,
+        "sentence_id": 0,
+        "text": "Detection of new genomic control elements is critical in understanding transcriptional regulatory networks in their entirety.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6401675:1",
+          "6401675:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "6401675:1": {
+        "node_id": "scifact_v1_2dad77882e:S:6401675:1",
+        "doc_id": 6401675,
+        "sentence_id": 1,
+        "text": "We studied the genome-wide binding locations of three key regulatory proteins (POU5F1, also known as OCT4; NANOG; and CTCF) in human and mouse embryonic stem cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6401675/f2": [
+            "context_sentence_ids"
+          ],
+          "6401675/f1": [
+            "context_sentence_ids"
+          ],
+          "6401675/f4": [
+            "context_sentence_ids"
+          ],
+          "6401675/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6401675:2",
+          "6401675:3"
+        ],
+        "score": 0.29632566274836747,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6401675:2": {
+        "node_id": "scifact_v1_2dad77882e:S:6401675:2",
+        "doc_id": 6401675,
+        "sentence_id": 2,
+        "text": "In contrast to CTCF, we found that the binding profiles of OCT4 and NANOG are markedly different, with only ∼5% of the regions being homologously occupied.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6401675/f1": [
+            "result_sentence_ids"
+          ],
+          "6401675/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6401675:1",
+          "6401675:3",
+          "6401675:4"
+        ],
+        "score": 0.40087183468757215,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6401675:3": {
+        "node_id": "scifact_v1_2dad77882e:S:6401675:3",
+        "doc_id": 6401675,
+        "sentence_id": 3,
+        "text": "We show that transposable elements contributed up to 25% of the bound sites in humans and mice and have wired new genes into the core regulatory network of embryonic stem cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6401675/f2": [
+            "result_sentence_ids"
+          ],
+          "6401675/f4": [
+            "context_sentence_ids"
+          ],
+          "6401675/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6401675:1",
+          "6401675:2",
+          "6401675:4"
+        ],
+        "score": 0.2663965778822398,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6401675:4": {
+        "node_id": "scifact_v1_2dad77882e:S:6401675:4",
+        "doc_id": 6401675,
+        "sentence_id": 4,
+        "text": "These data indicate that species-specific transposable elements have substantially altered the transcriptional circuitry of pluripotent stem cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6401675/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6401675:2",
+          "6401675:3"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6957332:0": {
+        "node_id": "scifact_v1_2dad77882e:S:6957332:0",
+        "doc_id": 6957332,
+        "sentence_id": 0,
+        "text": "Gastro-oesophageal reflux (GOR) and gastro-oesophageal reflux disease (GORD) occur frequently during the first months of life.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6957332/f1": [
+            "result_sentence_ids"
+          ],
+          "6957332/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6957332:1",
+          "6957332:2"
+        ],
+        "score": 0.5447219767772532,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6957332:1": {
+        "node_id": "scifact_v1_2dad77882e:S:6957332:1",
+        "doc_id": 6957332,
+        "sentence_id": 1,
+        "text": "Gastro-oesophageal reflux may be a primary gastro-intestinal motility disorder, but it may also be secondary to other conditions such as cow's milk protein allergy.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6957332/f3": [
+            "result_sentence_ids"
+          ],
+          "6957332/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6957332:0",
+          "6957332:2"
+        ],
+        "score": 0.11666666666666667,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6957332:2": {
+        "node_id": "scifact_v1_2dad77882e:S:6957332:2",
+        "doc_id": 6957332,
+        "sentence_id": 2,
+        "text": "Objective diagnosis can be difficult because there may be absence of correlation between history, results of pH monitoring and histology.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6957332/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6957332:0",
+          "6957332:1"
+        ],
+        "score": 0.11666666666666667,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6957332:3": {
+        "node_id": "scifact_v1_2dad77882e:S:6957332:3",
+        "doc_id": 6957332,
+        "sentence_id": 3,
+        "text": "Severe GORD may cause minor symptoms, and minor GOR may cause severe symptoms.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6957332:1",
+          "6957332:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "6957332:4": {
+        "node_id": "scifact_v1_2dad77882e:S:6957332:4",
+        "doc_id": 6957332,
+        "sentence_id": 4,
+        "text": "Several different therapeutic interventions exist.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6957332:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "8494570:0": {
+        "node_id": "scifact_v1_2dad77882e:S:8494570:0",
+        "doc_id": 8494570,
+        "sentence_id": 0,
+        "text": "BACKGROUND Recent studies suggested that human/mammalian genomes are divided into large, discrete domains that are units of chromosome organization.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8494570:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "8494570:1": {
+        "node_id": "scifact_v1_2dad77882e:S:8494570:1",
+        "doc_id": 8494570,
+        "sentence_id": 1,
+        "text": "CTCF, a CCCTC binding factor, has a diverse role in genome regulation including transcriptional regulation, chromosome-boundary insulation, DNA replication, and chromatin packaging.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8494570:2",
+          "8494570:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "8494570:2": {
+        "node_id": "scifact_v1_2dad77882e:S:8494570:2",
+        "doc_id": 8494570,
+        "sentence_id": 2,
+        "text": "It remains unclear whether a subset of CTCF binding sites plays a functional role in establishing/maintaining chromatin topological domains.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8494570:3",
+          "8494570:4"
+        ],
+        "score": 0.52197072961408,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8494570:3": {
+        "node_id": "scifact_v1_2dad77882e:S:8494570:3",
+        "doc_id": 8494570,
+        "sentence_id": 3,
+        "text": "RESULTS We systematically analysed the genomic, transcriptomic and epigenetic profiles of the CTCF binding sites in 56 human cell lines from ENCODE.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8494570/f8": [
+            "context_sentence_ids"
+          ],
+          "8494570/f4": [
+            "context_sentence_ids"
+          ],
+          "8494570/f7": [
+            "context_sentence_ids"
+          ],
+          "8494570/f5": [
+            "context_sentence_ids"
+          ],
+          "8494570/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8494570:2",
+          "8494570:4",
+          "8494570:5"
+        ],
+        "score": 0.5348115491010338,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "8494570:4": {
+        "node_id": "scifact_v1_2dad77882e:S:8494570:4",
+        "doc_id": 8494570,
+        "sentence_id": 4,
+        "text": "We identified ~24,000 CTCF sites (referred to as constitutive sites) that were bound in more than 90% of the cell lines.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8494570/f8": [
+            "context_sentence_ids"
+          ],
+          "8494570/f4": [
+            "context_sentence_ids"
+          ],
+          "8494570/f7": [
+            "context_sentence_ids"
+          ],
+          "8494570/f5": [
+            "context_sentence_ids"
+          ],
+          "8494570/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8494570:2",
+          "8494570:3",
+          "8494570:5"
+        ],
+        "score": 0.5654815603999127,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8494570:5": {
+        "node_id": "scifact_v1_2dad77882e:S:8494570:5",
+        "doc_id": 8494570,
+        "sentence_id": 5,
+        "text": "Our analysis revealed: 1) constitutive CTCF loci were located in constitutive open chromatin and often co-localized with constitutive cohesin loci; 2) most constitutive CTCF loci were distant from transcription start sites and lacked CpG islands but were enriched with the full-spectrum CTCF motifs: a recently reported 33/34-mer and two other potentially novel (22/26-mer); 3) more importantly, most constitutive CTCF loci were present in CTCF-mediated chromatin interactions detected by ChIA-PET and these pair-wise interactions occurred predominantly within, but not between, topological domains identified by Hi-C.   CONCLUSIONS Our results suggest that the constitutive CTCF sites may play a role in organizing/maintaining the recently identified topological domains that are common across most human cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8494570/f8": [
+            "result_sentence_ids"
+          ],
+          "8494570/f4": [
+            "result_sentence_ids"
+          ],
+          "8494570/f7": [
+            "result_sentence_ids"
+          ],
+          "8494570/f5": [
+            "result_sentence_ids"
+          ],
+          "8494570/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8494570:3",
+          "8494570:4"
+        ],
+        "score": 0.7182462226673544,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14530534:0": {
+        "node_id": "scifact_v1_2dad77882e:S:14530534:0",
+        "doc_id": 14530534,
+        "sentence_id": 0,
+        "text": "Chromatin insulators are DNA elements that regulate the level of gene expression either by preventing gene silencing through the maintenance of heterochromatin boundaries or by preventing gene activation by blocking interactions between enhancers and promoters.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14530534:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14530534:1": {
+        "node_id": "scifact_v1_2dad77882e:S:14530534:1",
+        "doc_id": 14530534,
+        "sentence_id": 1,
+        "text": "CCCTC-binding factor (CTCF), a ubiquitously expressed 11-zinc-finger DNA-binding protein, is the only protein implicated in the establishment of insulators in vertebrates.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14530534/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14530534:3"
+        ],
+        "score": 0.4141423304008418,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14530534:2": {
+        "node_id": "scifact_v1_2dad77882e:S:14530534:2",
+        "doc_id": 14530534,
+        "sentence_id": 2,
+        "text": "While CTCF has been implicated in diverse regulatory functions, CTCF has only been studied in a limited number of cell types across human genome.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14530534:1",
+          "14530534:3",
+          "14530534:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14530534:3": {
+        "node_id": "scifact_v1_2dad77882e:S:14530534:3",
+        "doc_id": 14530534,
+        "sentence_id": 3,
+        "text": "Thus, it is not clear whether the identified cell type-specific differences in CTCF-binding sites are functionally significant.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14530534:1",
+          "14530534:4",
+          "14530534:5"
+        ],
+        "score": 0.5235317079724168,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14530534:4": {
+        "node_id": "scifact_v1_2dad77882e:S:14530534:4",
+        "doc_id": 14530534,
+        "sentence_id": 4,
+        "text": "Here, we identify and characterize cell type-specific and ubiquitous CTCF-binding sites in the human genome across 38 cell types designated by the Encyclopedia of DNA Elements (ENCODE) consortium.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14530534/f5": [
+            "context_sentence_ids"
+          ],
+          "14530534/f4": [
+            "context_sentence_ids"
+          ],
+          "14530534/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14530534:3",
+          "14530534:5",
+          "14530534:6"
+        ],
+        "score": 0.5393214916342672,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14530534:5": {
+        "node_id": "scifact_v1_2dad77882e:S:14530534:5",
+        "doc_id": 14530534,
+        "sentence_id": 5,
+        "text": "These cell type-specific and ubiquitous CTCF-binding sites show uniquely versatile transcriptional functions and characteristic chromatin features.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14530534/f5": [
+            "result_sentence_ids"
+          ],
+          "14530534/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14530534:3",
+          "14530534:4",
+          "14530534:6"
+        ],
+        "score": 0.632938078189433,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14530534:6": {
+        "node_id": "scifact_v1_2dad77882e:S:14530534:6",
+        "doc_id": 14530534,
+        "sentence_id": 6,
+        "text": "In addition, we confirm the insulator barrier function of CTCF-binding and explore the novel function of CTCF in DNA replication.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14530534/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14530534:4",
+          "14530534:5"
+        ],
+        "score": 0.5422227458626333,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14530534:7": {
+        "node_id": "scifact_v1_2dad77882e:S:14530534:7",
+        "doc_id": 14530534,
+        "sentence_id": 7,
+        "text": "These results represent a critical step toward the comprehensive and systematic understanding of CTCF-dependent insulators and their versatile roles in the human genome.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14530534:5",
+          "14530534:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24995939:0": {
+        "node_id": "scifact_v1_2dad77882e:S:24995939:0",
+        "doc_id": 24995939,
+        "sentence_id": 0,
+        "text": "Recent studies have shown that the protein CTCF, which plays an important role in insulation and in large-scale organization of chromatin within the eukaryotic nucleus, depends for both activities on recruitment of the cohesin complex.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24995939/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24995939:1"
+        ],
+        "score": 0.5261523934680253,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24995939:1": {
+        "node_id": "scifact_v1_2dad77882e:S:24995939:1",
+        "doc_id": 24995939,
+        "sentence_id": 1,
+        "text": "We show here that the interaction of CTCF with the cohesin complex involves direct contacts between the cohesin subunit SA2 and specific regions of the C-terminal tail of CTCF.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24995939/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24995939:0",
+          "24995939:3"
+        ],
+        "score": 0.4214451831209751,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24995939:2": {
+        "node_id": "scifact_v1_2dad77882e:S:24995939:2",
+        "doc_id": 24995939,
+        "sentence_id": 2,
+        "text": "All other cohesin components are recruited through their interaction with SA2.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24995939:0",
+          "24995939:1",
+          "24995939:3",
+          "24995939:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24995939:3": {
+        "node_id": "scifact_v1_2dad77882e:S:24995939:3",
+        "doc_id": 24995939,
+        "sentence_id": 3,
+        "text": "Expression in vivo of CTCF mutants lacking the C-terminal domain, or with mutations at sites within it required for SA2 binding, disrupts the normal expression profile of the imprinted genes IGF2-H19 and also results in a loss of insulation activity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24995939/f6": [
+            "result_sentence_ids"
+          ],
+          "24995939/f5": [
+            "result_sentence_ids"
+          ],
+          "24995939/f8": [
+            "context_sentence_ids"
+          ],
+          "24995939/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24995939:1",
+          "24995939:4"
+        ],
+        "score": 0.7425255185413558,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24995939:4": {
+        "node_id": "scifact_v1_2dad77882e:S:24995939:4",
+        "doc_id": 24995939,
+        "sentence_id": 4,
+        "text": "Taken together, our results demonstrate that specific sites on the C terminus of CTCF are essential for cohesin binding and insulator function.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24995939/f8": [
+            "result_sentence_ids"
+          ],
+          "24995939/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24995939:3"
+        ],
+        "score": 0.6173115491010338,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24995939:5": {
+        "node_id": "scifact_v1_2dad77882e:S:24995939:5",
+        "doc_id": 24995939,
+        "sentence_id": 5,
+        "text": "The only direct interaction between CTCF and cohesin involves contact with SA2, which is external to the cohesin ring.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24995939:3",
+          "24995939:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24995939:6": {
+        "node_id": "scifact_v1_2dad77882e:S:24995939:6",
+        "doc_id": 24995939,
+        "sentence_id": 6,
+        "text": "This suggests that in recruiting cohesin to CTCF, SA2 could bind first and the ring could assemble subsequently.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24995939:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "25479072:0": {
+        "node_id": "scifact_v1_2dad77882e:S:25479072:0",
+        "doc_id": 25479072,
+        "sentence_id": 0,
+        "text": "Cytotoxic T cell (CTL) activation by antigen requires the specific detection of peptide–major histo-compatibility class I (pMHC) molecules on the target-cell surface by the T cell receptor (TCR).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25479072/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25479072:1",
+          "25479072:2"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25479072:1": {
+        "node_id": "scifact_v1_2dad77882e:S:25479072:1",
+        "doc_id": 25479072,
+        "sentence_id": 1,
+        "text": "We examined the effect of mutations in the antigen-binding site of a Kb-restricted TCR on T cell activation, antigen binding and dissociation from antigen.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25479072/f4": [
+            "context_sentence_ids"
+          ],
+          "25479072/f2": [
+            "context_sentence_ids"
+          ],
+          "25479072/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25479072:0",
+          "25479072:2",
+          "25479072:3"
+        ],
+        "score": 0.32595045030137726,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25479072:2": {
+        "node_id": "scifact_v1_2dad77882e:S:25479072:2",
+        "doc_id": 25479072,
+        "sentence_id": 2,
+        "text": "These parameters were also examined for variants derived from a Kd-restricted peptide that was recognized by a CTL clone.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25479072/f4": [
+            "context_sentence_ids"
+          ],
+          "25479072/f2": [
+            "context_sentence_ids"
+          ],
+          "25479072/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25479072:0",
+          "25479072:1",
+          "25479072:3",
+          "25479072:4"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25479072:3": {
+        "node_id": "scifact_v1_2dad77882e:S:25479072:3",
+        "doc_id": 25479072,
+        "sentence_id": 3,
+        "text": "Using these two independent systems, we show that T cell activation can be impaired by mutations that either decrease or increase the binding half-life of the TCR-pMHC interaction.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25479072/f4": [
+            "context_sentence_ids"
+          ],
+          "25479072/f2": [
+            "result_sentence_ids"
+          ],
+          "25479072/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25479072:1",
+          "25479072:2",
+          "25479072:4",
+          "25479072:5"
+        ],
+        "score": 0.25944038023158633,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25479072:4": {
+        "node_id": "scifact_v1_2dad77882e:S:25479072:4",
+        "doc_id": 25479072,
+        "sentence_id": 4,
+        "text": "Our data indicate that efficient T cell activation occurs within an optimal dwell-time range of TCR-pMHC interaction.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25479072/f4": [
+            "result_sentence_ids"
+          ],
+          "25479072/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25479072:2",
+          "25479072:3",
+          "25479072:5"
+        ],
+        "score": 0.48444663433621316,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "25479072:5": {
+        "node_id": "scifact_v1_2dad77882e:S:25479072:5",
+        "doc_id": 25479072,
+        "sentence_id": 5,
+        "text": "This restricted dwell-time range is consistent with the exclusion of either extremely low or high affinity T cells from the expanded population during immune responses.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "25479072/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "25479072:3",
+          "25479072:4"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "41852733:0": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:0",
+        "doc_id": 41852733,
+        "sentence_id": 0,
+        "text": "Ehlers-Danlos syndrome (EDS) type I (the classical variety) is a dominantly inherited, genetically heterogeneous connective-tissue disorder.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "41852733:1": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:1",
+        "doc_id": 41852733,
+        "sentence_id": 1,
+        "text": "Mutations in the COL5A1 and COL5A2 genes, which encode type V collagen, have been identified in several individuals.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:3"
+        ],
+        "score": 0.19622557538838842,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "41852733:2": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:2",
+        "doc_id": 41852733,
+        "sentence_id": 2,
+        "text": "Most mutations affect either the triple-helical domain of the protein or the expression of one COL5A1 allele.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:1",
+          "41852733:3",
+          "41852733:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "41852733:3": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:3",
+        "doc_id": 41852733,
+        "sentence_id": 3,
+        "text": "We identified a novel splice-acceptor mutation (IVS4-2A-->G) in the N-propeptide-encoding region of COL5A1, in one patient with EDS type I. The outcome of this mutation was complex: In the major product, both exons 5 and 6 were skipped; other products included a small amount in which only exon 5 was skipped and an even smaller amount in which cryptic acceptor sites within exon 5 were used.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "41852733/f8": [
+            "context_sentence_ids"
+          ],
+          "41852733/f13": [
+            "context_sentence_ids"
+          ],
+          "41852733/f6": [
+            "context_sentence_ids"
+          ],
+          "41852733/f9": [
+            "context_sentence_ids"
+          ],
+          "41852733/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:1",
+          "41852733:4"
+        ],
+        "score": 0.4409553635846759,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "41852733:4": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:4",
+        "doc_id": 41852733,
+        "sentence_id": 4,
+        "text": "All products were in frame.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "41852733/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:3",
+          "41852733:6"
+        ],
+        "score": 0.11875000000000001,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "41852733:5": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:5",
+        "doc_id": 41852733,
+        "sentence_id": 5,
+        "text": "Pro-alpha1(V) chains with abnormal N-propeptides were secreted and were incorporated into extracellular matrix, and the mutation resulted in dramatic alterations in collagen fibril structure.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:3",
+          "41852733:4",
+          "41852733:6",
+          "41852733:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "41852733:6": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:6",
+        "doc_id": 41852733,
+        "sentence_id": 6,
+        "text": "The two-exon skip occurred in transcripts in which intron 5 was removed rapidly relative to introns 4 and 6, leaving a large (270 nt) composite exon that can be skipped in its entirety.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "41852733/f13": [
+            "context_sentence_ids"
+          ],
+          "41852733/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:4",
+          "41852733:7",
+          "41852733:8"
+        ],
+        "score": 0.2669099898398407,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "41852733:7": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:7",
+        "doc_id": 41852733,
+        "sentence_id": 7,
+        "text": "The transcripts in which only exon 5 was skipped were derived from those in which intron 6 was removed prior to intron 5.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "41852733/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:6",
+          "41852733:8",
+          "41852733:9"
+        ],
+        "score": 0.01875,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "41852733:8": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:8",
+        "doc_id": 41852733,
+        "sentence_id": 8,
+        "text": "The use of cryptic acceptor sites in exon 5 occurred in transcripts in which intron 4 was removed subsequent to introns 5 and 6.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "41852733/f8": [
+            "result_sentence_ids"
+          ],
+          "41852733/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:6",
+          "41852733:7",
+          "41852733:9"
+        ],
+        "score": 0.45457457855408234,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "41852733:9": {
+        "node_id": "scifact_v1_2dad77882e:S:41852733:9",
+        "doc_id": 41852733,
+        "sentence_id": 9,
+        "text": "These findings suggest that the order of intron removal plays an important role in the outcome of splice-site mutations and provide a model that explains why multiple products derive from a mutation at a single splice site.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "41852733/f13": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "41852733:7",
+          "41852733:8"
+        ],
+        "score": 0.4986692916108456,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      }
+    },
+    "context": {
+      "claim": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
+      "papers": [
+        {
+          "doc_id": 5373138,
+          "title": "3D Chromosome Regulatory Landscape of Human Pluripotent Cells.",
+          "rank": 1
+        },
+        {
+          "doc_id": 140874,
+          "title": "CTCF binding at the H19 imprinting control region mediates maternally inherited higher-order chromatin conformation to restrict enhancer access to Igf2.",
+          "rank": 2
+        },
+        {
+          "doc_id": 24995939,
+          "title": "Specific sites in the C terminus of CTCF interact with the SA2 subunit of the cohesin complex and are required for cohesin-dependent insulation activity.",
+          "rank": 3
+        },
+        {
+          "doc_id": 8494570,
+          "title": "Characterization of constitutive CTCF/cohesin loci: a possible role in establishing topological domains in mammalian genomes",
+          "rank": 4
+        },
+        {
+          "doc_id": 14530534,
+          "title": "Comprehensive Identification and Annotation of Cell Type-Specific and Ubiquitous CTCF-Binding Sites in the Human Genome",
+          "rank": 5
+        },
+        {
+          "doc_id": 4421547,
+          "title": "CTCF mediates methylation-sensitive enhancer-blocking activity at the H19/Igf2 locus.",
+          "rank": 6
+        },
+        {
+          "doc_id": 6401675,
+          "title": "Transposable elements have rewired the core regulatory network of human embryonic stem cells",
+          "rank": 7
+        },
+        {
+          "doc_id": 41852733,
+          "title": "Order of intron removal influences multiple splice outcomes, including a two-exon skip, in a COL5A1 acceptor-site mutation that results in abnormal pro-alpha1(V) N-propeptides and Ehlers-Danlos syndrome type I.",
+          "rank": 8
+        },
+        {
+          "doc_id": 6957332,
+          "title": "The diagnosis and management of gastro-oesophageal reflux in infants.",
+          "rank": 9
+        },
+        {
+          "doc_id": 25479072,
+          "title": "Efficient T cell activation requires an optimal dwell-time of interaction between the TCR and the pMHC complex",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "5373138:2": {
+          "node_id": "scifact_v1_2dad77882e:S:5373138:2",
+          "doc_id": 5373138,
+          "sentence_id": 2,
+          "text": "The CTCF-CTCF loops we identified form a chromosomal framework of insulated neighborhoods, which in turn form topologically associating domains (TADs) that are largely preserved during the transition between the naive and primed states.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5373138:3": {
+          "node_id": "scifact_v1_2dad77882e:S:5373138:3",
+          "doc_id": 5373138,
+          "sentence_id": 3,
+          "text": "Regulatory changes in enhancer-promoter interactions occur within insulated neighborhoods during cell state transition.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5373138:4": {
+          "node_id": "scifact_v1_2dad77882e:S:5373138:4",
+          "doc_id": 5373138,
+          "sentence_id": 4,
+          "text": "The CTCF anchor regions we identified are conserved across species, influence gene expression, and are a frequent site of mutations in cancer cells, underscoring their functional importance in cellular regulation.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "5373138/f8": [
+              "result_sentence_ids"
+            ],
+            "5373138/f6": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5373138:5": {
+          "node_id": "scifact_v1_2dad77882e:S:5373138:5",
+          "doc_id": 5373138,
+          "sentence_id": 5,
+          "text": "These 3D regulatory maps of human pluripotent cells therefore provide a foundation for future interrogation of the relationships between chromosome structure and gene control in development and disease.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "140874:3": {
+          "node_id": "scifact_v1_2dad77882e:S:140874:3",
+          "doc_id": 140874,
+          "sentence_id": 3,
+          "text": "We found that, on the paternal chromosome, enhancers interact with the Igf2 promoters but that, on the maternal allele, this is prevented by CTCF binding within the H19 ICR.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "140874:4": {
+          "node_id": "scifact_v1_2dad77882e:S:140874:4",
+          "doc_id": 140874,
+          "sentence_id": 4,
+          "text": "CTCF binding in the maternal ICR regulates its interaction with matrix attachment region (MAR)3 and DMR1 at Igf2, thus forming a tight loop around the maternal Igf2 locus, which may contribute to its silencing.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "140874:5": {
+          "node_id": "scifact_v1_2dad77882e:S:140874:5",
+          "doc_id": 140874,
+          "sentence_id": 5,
+          "text": "Mutation of CTCF binding sites in the H19 ICR leads to loss of CTCF binding and de novo methylation of a CTCF target site within Igf2 DMR1, showing that CTCF can coordinate regional epigenetic marks.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "140874/f9": [
+              "result_sentence_ids"
+            ],
+            "140874/f10": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "140874:6": {
+          "node_id": "scifact_v1_2dad77882e:S:140874:6",
+          "doc_id": 140874,
+          "sentence_id": 6,
+          "text": "This systematic chromosome conformation capture analysis of an imprinting cluster reveals that CTCF has a critical role in the epigenetic regulation of higher-order chromatin structure and gene silencing over considerable distances in the genome.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24995939:1": {
+          "node_id": "scifact_v1_2dad77882e:S:24995939:1",
+          "doc_id": 24995939,
+          "sentence_id": 1,
+          "text": "We show here that the interaction of CTCF with the cohesin complex involves direct contacts between the cohesin subunit SA2 and specific regions of the C-terminal tail of CTCF.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24995939:2": {
+          "node_id": "scifact_v1_2dad77882e:S:24995939:2",
+          "doc_id": 24995939,
+          "sentence_id": 2,
+          "text": "All other cohesin components are recruited through their interaction with SA2.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24995939:3": {
+          "node_id": "scifact_v1_2dad77882e:S:24995939:3",
+          "doc_id": 24995939,
+          "sentence_id": 3,
+          "text": "Expression in vivo of CTCF mutants lacking the C-terminal domain, or with mutations at sites within it required for SA2 binding, disrupts the normal expression profile of the imprinted genes IGF2-H19 and also results in a loss of insulation activity.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "24995939/f6": [
+              "result_sentence_ids"
+            ],
+            "24995939/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24995939:4": {
+          "node_id": "scifact_v1_2dad77882e:S:24995939:4",
+          "doc_id": 24995939,
+          "sentence_id": 4,
+          "text": "Taken together, our results demonstrate that specific sites on the C terminus of CTCF are essential for cohesin binding and insulator function.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24995939:5": {
+          "node_id": "scifact_v1_2dad77882e:S:24995939:5",
+          "doc_id": 24995939,
+          "sentence_id": 5,
+          "text": "The only direct interaction between CTCF and cohesin involves contact with SA2, which is external to the cohesin ring.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8494570:3": {
+          "node_id": "scifact_v1_2dad77882e:S:8494570:3",
+          "doc_id": 8494570,
+          "sentence_id": 3,
+          "text": "RESULTS We systematically analysed the genomic, transcriptomic and epigenetic profiles of the CTCF binding sites in 56 human cell lines from ENCODE.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "8494570/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8494570:4": {
+          "node_id": "scifact_v1_2dad77882e:S:8494570:4",
+          "doc_id": 8494570,
+          "sentence_id": 4,
+          "text": "We identified ~24,000 CTCF sites (referred to as constitutive sites) that were bound in more than 90% of the cell lines.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "8494570/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8494570:5": {
+          "node_id": "scifact_v1_2dad77882e:S:8494570:5",
+          "doc_id": 8494570,
+          "sentence_id": 5,
+          "text": "Our analysis revealed: 1) constitutive CTCF loci were located in constitutive open chromatin and often co-localized with constitutive cohesin loci; 2) most constitutive CTCF loci were distant from transcription start sites and lacked CpG islands but were enriched with the full-spectrum CTCF motifs: a recently reported 33/34-mer and two other potentially novel (22/26-mer); 3) more importantly, most constitutive CTCF loci were present in CTCF-mediated chromatin interactions detected by ChIA-PET and these pair-wise interactions occurred predominantly within, but not between, topological domains identified by Hi-C.   CONCLUSIONS Our results suggest that the constitutive CTCF sites may play a role in organizing/maintaining the recently identified topological domains that are common across most human cells.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "8494570/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14530534:3": {
+          "node_id": "scifact_v1_2dad77882e:S:14530534:3",
+          "doc_id": 14530534,
+          "sentence_id": 3,
+          "text": "Thus, it is not clear whether the identified cell type-specific differences in CTCF-binding sites are functionally significant.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14530534:4": {
+          "node_id": "scifact_v1_2dad77882e:S:14530534:4",
+          "doc_id": 14530534,
+          "sentence_id": 4,
+          "text": "Here, we identify and characterize cell type-specific and ubiquitous CTCF-binding sites in the human genome across 38 cell types designated by the Encyclopedia of DNA Elements (ENCODE) consortium.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "14530534/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14530534:5": {
+          "node_id": "scifact_v1_2dad77882e:S:14530534:5",
+          "doc_id": 14530534,
+          "sentence_id": 5,
+          "text": "These cell type-specific and ubiquitous CTCF-binding sites show uniquely versatile transcriptional functions and characteristic chromatin features.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "14530534/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14530534:6": {
+          "node_id": "scifact_v1_2dad77882e:S:14530534:6",
+          "doc_id": 14530534,
+          "sentence_id": 6,
+          "text": "In addition, we confirm the insulator barrier function of CTCF-binding and explore the novel function of CTCF in DNA replication.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14530534:7": {
+          "node_id": "scifact_v1_2dad77882e:S:14530534:7",
+          "doc_id": 14530534,
+          "sentence_id": 7,
+          "text": "These results represent a critical step toward the comprehensive and systematic understanding of CTCF-dependent insulators and their versatile roles in the human genome.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4421547:5": {
+          "node_id": "scifact_v1_2dad77882e:S:4421547:5",
+          "doc_id": 4421547,
+          "sentence_id": 5,
+          "text": "This enhancer-blocking activity would then be lost when the region was methylated, thereby allowing expression of Igf2 paternally.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4421547:6": {
+          "node_id": "scifact_v1_2dad77882e:S:4421547:6",
+          "doc_id": 4421547,
+          "sentence_id": 6,
+          "text": "Here we show, using transgenic mice and tissue culture, that the unmethylated imprinted-control regions from mouse and human H19 exhibit enhancer-blocking activity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4421547:7": {
+          "node_id": "scifact_v1_2dad77882e:S:4421547:7",
+          "doc_id": 4421547,
+          "sentence_id": 7,
+          "text": "Furthermore, we show that CTCF, a zinc finger protein implicated in vertebrate boundary function, binds to several sites in the unmethylated imprinted-control region that are essential for enhancer blocking.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "4421547/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4421547:8": {
+          "node_id": "scifact_v1_2dad77882e:S:4421547:8",
+          "doc_id": 4421547,
+          "sentence_id": 8,
+          "text": "Consistent with our model, CTCF binding is abolished by DNA methylation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4421547:9": {
+          "node_id": "scifact_v1_2dad77882e:S:4421547:9",
+          "doc_id": 4421547,
+          "sentence_id": 9,
+          "text": "This is the first example, to our knowledge, of a regulated chromatin boundary in vertebrates.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6401675:0": {
+          "node_id": "scifact_v1_2dad77882e:S:6401675:0",
+          "doc_id": 6401675,
+          "sentence_id": 0,
+          "text": "Detection of new genomic control elements is critical in understanding transcriptional regulatory networks in their entirety.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6401675:1": {
+          "node_id": "scifact_v1_2dad77882e:S:6401675:1",
+          "doc_id": 6401675,
+          "sentence_id": 1,
+          "text": "We studied the genome-wide binding locations of three key regulatory proteins (POU5F1, also known as OCT4; NANOG; and CTCF) in human and mouse embryonic stem cells.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "6401675/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6401675:2": {
+          "node_id": "scifact_v1_2dad77882e:S:6401675:2",
+          "doc_id": 6401675,
+          "sentence_id": 2,
+          "text": "In contrast to CTCF, we found that the binding profiles of OCT4 and NANOG are markedly different, with only ∼5% of the regions being homologously occupied.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6401675:3": {
+          "node_id": "scifact_v1_2dad77882e:S:6401675:3",
+          "doc_id": 6401675,
+          "sentence_id": 3,
+          "text": "We show that transposable elements contributed up to 25% of the bound sites in humans and mice and have wired new genes into the core regulatory network of embryonic stem cells.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "6401675/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6401675:4": {
+          "node_id": "scifact_v1_2dad77882e:S:6401675:4",
+          "doc_id": 6401675,
+          "sentence_id": 4,
+          "text": "These data indicate that species-specific transposable elements have substantially altered the transcriptional circuitry of pluripotent stem cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:7": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:7",
+          "doc_id": 41852733,
+          "sentence_id": 7,
+          "text": "The transcripts in which only exon 5 was skipped were derived from those in which intron 6 was removed prior to intron 5.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:8": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:8",
+          "doc_id": 41852733,
+          "sentence_id": 8,
+          "text": "The use of cryptic acceptor sites in exon 5 occurred in transcripts in which intron 4 was removed subsequent to introns 5 and 6.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "41852733/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:9": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:9",
+          "doc_id": 41852733,
+          "sentence_id": 9,
+          "text": "These findings suggest that the order of intron removal plays an important role in the outcome of splice-site mutations and provide a model that explains why multiple products derive from a mutation at a single splice site.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6957332:0": {
+          "node_id": "scifact_v1_2dad77882e:S:6957332:0",
+          "doc_id": 6957332,
+          "sentence_id": 0,
+          "text": "Gastro-oesophageal reflux (GOR) and gastro-oesophageal reflux disease (GORD) occur frequently during the first months of life.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "6957332/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6957332:1": {
+          "node_id": "scifact_v1_2dad77882e:S:6957332:1",
+          "doc_id": 6957332,
+          "sentence_id": 1,
+          "text": "Gastro-oesophageal reflux may be a primary gastro-intestinal motility disorder, but it may also be secondary to other conditions such as cow's milk protein allergy.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6957332:2": {
+          "node_id": "scifact_v1_2dad77882e:S:6957332:2",
+          "doc_id": 6957332,
+          "sentence_id": 2,
+          "text": "Objective diagnosis can be difficult because there may be absence of correlation between history, results of pH monitoring and histology.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25479072:2": {
+          "node_id": "scifact_v1_2dad77882e:S:25479072:2",
+          "doc_id": 25479072,
+          "sentence_id": 2,
+          "text": "These parameters were also examined for variants derived from a Kd-restricted peptide that was recognized by a CTL clone.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25479072/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25479072:3": {
+          "node_id": "scifact_v1_2dad77882e:S:25479072:3",
+          "doc_id": 25479072,
+          "sentence_id": 3,
+          "text": "Using these two independent systems, we show that T cell activation can be impaired by mutations that either decrease or increase the binding half-life of the TCR-pMHC interaction.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25479072/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25479072:4": {
+          "node_id": "scifact_v1_2dad77882e:S:25479072:4",
+          "doc_id": 25479072,
+          "sentence_id": 4,
+          "text": "Our data indicate that efficient T cell activation occurs within an optimal dwell-time range of TCR-pMHC interaction.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25479072/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25479072:5": {
+          "node_id": "scifact_v1_2dad77882e:S:25479072:5",
+          "doc_id": 25479072,
+          "sentence_id": 5,
+          "text": "This restricted dwell-time range is consistent with the exclusion of either extremely low or high affinity T cells from the expanded population during immune responses.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5373138:0": {
+          "node_id": "scifact_v1_2dad77882e:S:5373138:0",
+          "doc_id": 5373138,
+          "sentence_id": 0,
+          "text": "In this study, we describe the 3D chromosome regulatory landscape of human naive and primed embryonic stem cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5373138:1": {
+          "node_id": "scifact_v1_2dad77882e:S:5373138:1",
+          "doc_id": 5373138,
+          "sentence_id": 1,
+          "text": "To devise this map, we identified transcriptional enhancers and insulators in these cells and placed them within the context of cohesin-associated CTCF-CTCF loops using cohesin ChIA-PET data.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24995939:6": {
+          "node_id": "scifact_v1_2dad77882e:S:24995939:6",
+          "doc_id": 24995939,
+          "sentence_id": 6,
+          "text": "This suggests that in recruiting cohesin to CTCF, SA2 could bind first and the ring could assemble subsequently.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "140874:1": {
+          "node_id": "scifact_v1_2dad77882e:S:140874:1",
+          "doc_id": 140874,
+          "sentence_id": 1,
+          "text": "The ICR has been shown to interact physically with a silencer region in Igf2, differentially methylated region (DMR)1, but the role of CTCF in this chromatin loop and whether it restricts the physical access of distal enhancers to Igf2 is not known.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "140874:2": {
+          "node_id": "scifact_v1_2dad77882e:S:140874:2",
+          "doc_id": 140874,
+          "sentence_id": 2,
+          "text": "We performed systematic chromosome conformation capture analyses in the Igf2/H19 region over >160 kb, identifying sequences that interact physically with the distal enhancers and the ICR.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8494570:2": {
+          "node_id": "scifact_v1_2dad77882e:S:8494570:2",
+          "doc_id": 8494570,
+          "sentence_id": 2,
+          "text": "It remains unclear whether a subset of CTCF binding sites plays a functional role in establishing/maintaining chromatin topological domains.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14530534:2": {
+          "node_id": "scifact_v1_2dad77882e:S:14530534:2",
+          "doc_id": 14530534,
+          "sentence_id": 2,
+          "text": "While CTCF has been implicated in diverse regulatory functions, CTCF has only been studied in a limited number of cell types across human genome.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8494570:1": {
+          "node_id": "scifact_v1_2dad77882e:S:8494570:1",
+          "doc_id": 8494570,
+          "sentence_id": 1,
+          "text": "CTCF, a CCCTC binding factor, has a diverse role in genome regulation including transcriptional regulation, chromosome-boundary insulation, DNA replication, and chromatin packaging.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24995939:0": {
+          "node_id": "scifact_v1_2dad77882e:S:24995939:0",
+          "doc_id": 24995939,
+          "sentence_id": 0,
+          "text": "Recent studies have shown that the protein CTCF, which plays an important role in insulation and in large-scale organization of chromatin within the eukaryotic nucleus, depends for both activities on recruitment of the cohesin complex.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14530534:1": {
+          "node_id": "scifact_v1_2dad77882e:S:14530534:1",
+          "doc_id": 14530534,
+          "sentence_id": 1,
+          "text": "CCCTC-binding factor (CTCF), a ubiquitously expressed 11-zinc-finger DNA-binding protein, is the only protein implicated in the establishment of insulators in vertebrates.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8494570:0": {
+          "node_id": "scifact_v1_2dad77882e:S:8494570:0",
+          "doc_id": 8494570,
+          "sentence_id": 0,
+          "text": "BACKGROUND Recent studies suggested that human/mammalian genomes are divided into large, discrete domains that are units of chromosome organization.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "140874:0": {
+          "node_id": "scifact_v1_2dad77882e:S:140874:0",
+          "doc_id": 140874,
+          "sentence_id": 0,
+          "text": "It is thought that the H19 imprinting control region (ICR) directs the silencing of the maternally inherited Igf2 allele through a CTCF-dependent chromatin insulator.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:6": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:6",
+          "doc_id": 41852733,
+          "sentence_id": 6,
+          "text": "The two-exon skip occurred in transcripts in which intron 5 was removed rapidly relative to introns 4 and 6, leaving a large (270 nt) composite exon that can be skipped in its entirety.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:1": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:1",
+          "doc_id": 41852733,
+          "sentence_id": 1,
+          "text": "Mutations in the COL5A1 and COL5A2 genes, which encode type V collagen, have been identified in several individuals.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:2": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:2",
+          "doc_id": 41852733,
+          "sentence_id": 2,
+          "text": "Most mutations affect either the triple-helical domain of the protein or the expression of one COL5A1 allele.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:3": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:3",
+          "doc_id": 41852733,
+          "sentence_id": 3,
+          "text": "We identified a novel splice-acceptor mutation (IVS4-2A-->G) in the N-propeptide-encoding region of COL5A1, in one patient with EDS type I. The outcome of this mutation was complex: In the major product, both exons 5 and 6 were skipped; other products included a small amount in which only exon 5 was skipped and an even smaller amount in which cryptic acceptor sites within exon 5 were used.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "41852733/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:4": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:4",
+          "doc_id": 41852733,
+          "sentence_id": 4,
+          "text": "All products were in frame.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:5": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:5",
+          "doc_id": 41852733,
+          "sentence_id": 5,
+          "text": "Pro-alpha1(V) chains with abnormal N-propeptides were secreted and were incorporated into extracellular matrix, and the mutation resulted in dramatic alterations in collagen fibril structure.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14530534:0": {
+          "node_id": "scifact_v1_2dad77882e:S:14530534:0",
+          "doc_id": 14530534,
+          "sentence_id": 0,
+          "text": "Chromatin insulators are DNA elements that regulate the level of gene expression either by preventing gene silencing through the maintenance of heterochromatin boundaries or by preventing gene activation by blocking interactions between enhancers and promoters.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25479072:0": {
+          "node_id": "scifact_v1_2dad77882e:S:25479072:0",
+          "doc_id": 25479072,
+          "sentence_id": 0,
+          "text": "Cytotoxic T cell (CTL) activation by antigen requires the specific detection of peptide–major histo-compatibility class I (pMHC) molecules on the target-cell surface by the T cell receptor (TCR).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "25479072:1": {
+          "node_id": "scifact_v1_2dad77882e:S:25479072:1",
+          "doc_id": 25479072,
+          "sentence_id": 1,
+          "text": "We examined the effect of mutations in the antigen-binding site of a Kb-restricted TCR on T cell activation, antigen binding and dissociation from antigen.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "25479072/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "41852733:0": {
+          "node_id": "scifact_v1_2dad77882e:S:41852733:0",
+          "doc_id": 41852733,
+          "sentence_id": 0,
+          "text": "Ehlers-Danlos syndrome (EDS) type I (the classical variety) is a dominantly inherited, genetically heterogeneous connective-tissue disorder.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4421547:0": {
+          "node_id": "scifact_v1_2dad77882e:S:4421547:0",
+          "doc_id": 4421547,
+          "sentence_id": 0,
+          "text": "The Insulin-like growth factor 2 (Igf2) and H19 genes are imprinted, resulting in silencing of the maternal and paternal alleles, respectively.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "4421547:1": {
+          "node_id": "scifact_v1_2dad77882e:S:4421547:1",
+          "doc_id": 4421547,
+          "sentence_id": 1,
+          "text": "This event is dependent upon an imprinted-control region two kilobases upstream of H19 (refs 1, 2).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "4421547:2": {
+          "node_id": "scifact_v1_2dad77882e:S:4421547:2",
+          "doc_id": 4421547,
+          "sentence_id": 2,
+          "text": "On the paternal chromosome this element is methylated and required for the silencing of H19 (refs 2-4).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6957332:3": {
+          "node_id": "scifact_v1_2dad77882e:S:6957332:3",
+          "doc_id": 6957332,
+          "sentence_id": 3,
+          "text": "Severe GORD may cause minor symptoms, and minor GOR may cause severe symptoms.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6957332:4": {
+          "node_id": "scifact_v1_2dad77882e:S:6957332:4",
+          "doc_id": 6957332,
+          "sentence_id": 4,
+          "text": "Several different therapeutic interventions exist.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "5373138/f8": {
+          "doc_id": 5373138,
+          "statement": "The identified CTCF anchor regions are a frequent site of mutations in cancer cells.",
+          "relation_category": "LOCATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "mutations in cancer cells",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "the identified CTCF anchor regions",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_bbbbcc7c5f12de299e6372c4",
+            "entity_ce190f9a14806f027d36bba4",
+            "entity_941f33bcafe6068bb0ba1354"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "5373138:4"
+          ]
+        },
+        "140874/f9": {
+          "doc_id": 140874,
+          "statement": "Mutation of CTCF binding sites in the H19 ICR leads to de novo methylation of a CTCF target site within Igf2 DMR1.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "mutation of CTCF binding sites in the H19 ICR",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "MUTATION",
+                "aspect": null,
+                "state_text": "Mutation of CTCF binding sites in the H19 ICR"
+              }
+            ]
+          },
+          "object": {
+            "text": "de novo methylation of a CTCF target site within Igf2 DMR1",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B5",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_27fbc801efbb4ddb3ef784ca",
+            "entity_41a9fc709599bdb752e5a277"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "140874:5"
+          ]
+        },
+        "24995939/f6": {
+          "doc_id": 24995939,
+          "statement": "Expression in vivo of CTCF mutants lacking the C-terminal domain, or bearing mutations at sites within it required for SA2 binding, results in a loss of insulation activity.",
+          "relation_category": "EFFECT",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "expression of CTCF mutants lacking the C-terminal domain or with mutations at sites within it required for SA2 binding",
+            "combination": "ANY_OF",
+            "states": [
+              {
+                "operation": "MUTATION",
+                "aspect": "expression",
+                "state_text": "mutants lacking the C-terminal domain"
+              },
+              {
+                "operation": "MUTATION",
+                "aspect": "expression",
+                "state_text": "mutants with mutations at sites within the C-terminal domain required for SA2 binding"
+              }
+            ]
+          },
+          "object": {
+            "text": "insulation activity",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B8",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_51e4d9703aa746bcf8775c91",
+            "entity_a19918c7f464f9868c3edf35",
+            "entity_6650646c09046098b8758c39"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "24995939:3"
+          ]
+        },
+        "8494570/f8": {
+          "doc_id": 8494570,
+          "statement": "The ChIA-PET-detected pair-wise CTCF-mediated chromatin interactions involving constitutive CTCF loci occurred predominantly within, but not between, topological domains identified by Hi-C.",
+          "relation_category": "LOCATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "COMPUTATIONAL",
+          "subject": {
+            "text": "pair-wise CTCF-mediated chromatin interactions involving constitutive CTCF loci",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "spatial distribution",
+                "state_text": "pair-wise interactions involving constitutive CTCF loci detected by ChIA-PET"
+              }
+            ]
+          },
+          "object": {
+            "text": "within topological domains identified by Hi-C",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "within-domain location",
+                "state_text": "identified by Hi-C"
+              }
+            ]
+          },
+          "condition_ref": "B11",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_2eacea19d6a195c8d0eb79a8",
+            "entity_06ff89ba9c81ceec9e1c5762",
+            "entity_0ca64505d82641fd7bf13657",
+            "entity_1266ca638adbe68cfd60d3f5",
+            "entity_b9ca37435b557d1eadc237a1",
+            "entity_d167db0ede1704b828e7117b"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "8494570:3",
+            "8494570:5",
+            "8494570:4"
+          ]
+        },
+        "14530534/f5": {
+          "doc_id": 14530534,
+          "statement": "The cell type-specific and ubiquitous CTCF-binding sites identified in the human genome across 38 ENCODE-designated cell types show characteristic chromatin features.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "cell type-specific and ubiquitous CTCF-binding sites",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "cell type-specific and ubiquitous"
+              }
+            ]
+          },
+          "object": {
+            "text": "characteristic chromatin features",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "characteristic"
+              }
+            ]
+          },
+          "condition_ref": "B14",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_8b70f49d7862f2fab1c91a27",
+            "entity_cae6c3449ba94865893db7e4",
+            "entity_9affa7b4a7032bce42d63043"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "14530534:4",
+            "14530534:5"
+          ]
+        },
+        "4421547/f8": {
+          "doc_id": 4421547,
+          "statement": "CTCF binds to several sites in the unmethylated imprinted-control region that are essential for enhancer blocking.",
+          "relation_category": "INTERACTION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "CTCF",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "several sites in the unmethylated imprinted-control region",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "several sites in the unmethylated imprinted-control region"
+              }
+            ]
+          },
+          "condition_ref": "B18",
+          "comparison_ref": "C7",
+          "entity_ids": [
+            "entity_7e02714c7215ba3d6842641f",
+            "entity_0eca6af929bc2058cf407a28",
+            "entity_946cbe08ae789b8aacdf8862",
+            "entity_53902abba21b1c45caa38b33"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "4421547:7"
+          ]
+        },
+        "6401675/f2": {
+          "doc_id": 6401675,
+          "statement": "Transposable elements contributed up to 25% of the bound sites in humans and mice.",
+          "relation_category": "COMPOSITION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "Transposable elements",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "Bound sites in humans and mice",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "contribution to bound sites",
+                "state_text": "in humans and mice"
+              }
+            ]
+          },
+          "condition_ref": "B21",
+          "comparison_ref": "C8",
+          "entity_ids": [
+            "entity_7a1408cf2267d72455a20241",
+            "entity_43b3fb65e1539aef68a5fdda",
+            "entity_16f6a2b87f6464a03aa0a9b6"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "6401675:3",
+            "6401675:1"
+          ]
+        },
+        "41852733/f8": {
+          "doc_id": 41852733,
+          "statement": "For the COL5A1 IVS4-2A-->G mutation, use of cryptic acceptor sites in exon 5 occurred in transcripts in which intron 4 was removed subsequent to introns 5 and 6; these products were present in an even smaller amount than the products with only exon 5 skipped.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "removal of intron 4 subsequent to introns 5 and 6",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "order of removal",
+                "state_text": "intron 4 was removed subsequent to introns 5 and 6"
+              }
+            ]
+          },
+          "object": {
+            "text": "use of cryptic acceptor sites in exon 5",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B25",
+          "comparison_ref": "C10",
+          "entity_ids": [
+            "entity_c06bff24fc494f434810cb8e",
+            "entity_0d204a5e17e00196c5ca5ddf",
+            "entity_ebd50845d57cb6d01adf7c24",
+            "entity_a7d804e4961e21026da01ce7"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "41852733:3",
+            "41852733:8"
+          ]
+        },
+        "6957332/f1": {
+          "doc_id": 6957332,
+          "statement": "Gastro-oesophageal reflux occurs frequently during the first months of life.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "Gastro-oesophageal reflux",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "frequent occurrence",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B29",
+          "comparison_ref": "C11",
+          "entity_ids": [
+            "entity_d71ae4cdd9b406416ac2daec",
+            "entity_d77c003c6a0873f81d0daa2e"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "6957332:0"
+          ]
+        },
+        "25479072/f4": {
+          "doc_id": 25479072,
+          "statement": "The data indicate that efficient T cell activation occurs within an optimal dwell-time range of TCR-pMHC interaction.",
+          "relation_category": "ASSOCIATION",
+          "direction": "NON_MONOTONIC",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "efficient T cell activation",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "efficiency",
+                "state_text": "efficient T cell activation"
+              }
+            ]
+          },
+          "object": {
+            "text": "an optimal dwell-time range of TCR-pMHC interaction",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "dwell-time",
+                "state_text": "an optimal dwell-time range"
+              }
+            ]
+          },
+          "condition_ref": "B32",
+          "comparison_ref": "C12",
+          "entity_ids": [
+            "entity_465d37385430bf3eca57b7b3",
+            "entity_c7b3f3dcb85fcf580f8100e2",
+            "entity_0816f0dcbb926c55c8838255",
+            "entity_531b6894e8f3e9f626b5aa0e"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "25479072:1",
+            "25479072:4",
+            "25479072:2",
+            "25479072:3"
+          ]
+        },
+        "5373138/f6": {
+          "doc_id": 5373138,
+          "statement": "The identified CTCF anchor regions are conserved across species.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "the identified CTCF anchor regions",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "identified"
+              }
+            ]
+          },
+          "object": {
+            "text": "conservation of the identified CTCF anchor regions across species",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "conservation across species",
+                "state_text": "conserved"
+              }
+            ]
+          },
+          "condition_ref": "B2",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_ce190f9a14806f027d36bba4"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "5373138:4"
+          ]
+        },
+        "140874/f10": {
+          "doc_id": 140874,
+          "statement": "The loss of CTCF binding and de novo methylation of a CTCF target site within Igf2 DMR1 following mutation of H19 ICR CTCF binding sites show that CTCF can coordinate regional epigenetic marks.",
+          "relation_category": "CAPABILITY",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "CTCF",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "regional epigenetic marks",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B5",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_613dd50b93b05fc9cf27343d",
+            "entity_60c85601a89fe5bef0abd44a"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "140874:5"
+          ]
+        },
+        "24995939/f5": {
+          "doc_id": 24995939,
+          "statement": "Expression in vivo of CTCF mutants lacking the C-terminal domain, or bearing mutations at sites within it required for SA2 binding, disrupts the normal expression profile of the imprinted genes IGF2-H19.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "expression of CTCF mutants lacking the C-terminal domain or with mutations at sites within it required for SA2 binding",
+            "combination": "ANY_OF",
+            "states": [
+              {
+                "operation": "MUTATION",
+                "aspect": "expression",
+                "state_text": "mutants lacking the C-terminal domain"
+              },
+              {
+                "operation": "MUTATION",
+                "aspect": "expression",
+                "state_text": "mutants with mutations at sites within the C-terminal domain required for SA2 binding"
+              }
+            ]
+          },
+          "object": {
+            "text": "the normal expression profile of the imprinted genes IGF2-H19",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "normal expression profile",
+                "state_text": "imprinted genes"
+              }
+            ]
+          },
+          "condition_ref": "B8",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_51e4d9703aa746bcf8775c91",
+            "entity_8a9e90d9cecb88ef9691f8fa",
+            "entity_a19918c7f464f9868c3edf35"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "24995939:3"
+          ]
+        }
+      },
+      "entities": {
+        "entity_bbbbcc7c5f12de299e6372c4": {
+          "name": "cancer cells",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_ce190f9a14806f027d36bba4": {
+          "name": "CTCF anchor regions",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_941f33bcafe6068bb0ba1354": {
+          "name": "mutations",
+          "type": "GENETIC_VARIANT",
+          "taxon": null
+        },
+        "entity_27fbc801efbb4ddb3ef784ca": {
+          "name": "CTCF binding sites in the H19 ICR",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_41a9fc709599bdb752e5a277": {
+          "name": "CTCF target site within Igf2 DMR1",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_51e4d9703aa746bcf8775c91": {
+          "name": "SA2",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_a19918c7f464f9868c3edf35": {
+          "name": "CTCF",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_6650646c09046098b8758c39": {
+          "name": "insulation activity",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_2eacea19d6a195c8d0eb79a8": {
+          "name": "human cell lines",
+          "type": "CELL",
+          "taxon": "Homo sapiens"
+        },
+        "entity_06ff89ba9c81ceec9e1c5762": {
+          "name": "ChIA-PET",
+          "type": "METHOD_OR_TOOL",
+          "taxon": null
+        },
+        "entity_0ca64505d82641fd7bf13657": {
+          "name": "CTCF-mediated chromatin interactions",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": "Homo sapiens"
+        },
+        "entity_1266ca638adbe68cfd60d3f5": {
+          "name": "constitutive CTCF loci",
+          "type": "OTHER",
+          "taxon": "Homo sapiens"
+        },
+        "entity_b9ca37435b557d1eadc237a1": {
+          "name": "topological domains",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_d167db0ede1704b828e7117b": {
+          "name": "Hi-C",
+          "type": "METHOD_OR_TOOL",
+          "taxon": null
+        },
+        "entity_8b70f49d7862f2fab1c91a27": {
+          "name": "chromatin features",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_cae6c3449ba94865893db7e4": {
+          "name": "cell type-specific and ubiquitous CTCF-binding sites",
+          "type": "OTHER",
+          "taxon": "Homo sapiens"
+        },
+        "entity_9affa7b4a7032bce42d63043": {
+          "name": "human genome",
+          "type": "OTHER",
+          "taxon": "Homo sapiens"
+        },
+        "entity_7e02714c7215ba3d6842641f": {
+          "name": "enhancer-blocking activity",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_0eca6af929bc2058cf407a28": {
+          "name": "sites in the unmethylated imprinted-control region",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_946cbe08ae789b8aacdf8862": {
+          "name": "CTCF",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_53902abba21b1c45caa38b33": {
+          "name": "imprinted-control region",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_7a1408cf2267d72455a20241": {
+          "name": "human and mouse embryonic stem cells",
+          "type": "CELL",
+          "taxon": "human and mouse"
+        },
+        "entity_43b3fb65e1539aef68a5fdda": {
+          "name": "transposable elements",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_16f6a2b87f6464a03aa0a9b6": {
+          "name": "bound sites",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_c06bff24fc494f434810cb8e": {
+          "name": "COL5A1",
+          "type": "GENE",
+          "taxon": null
+        },
+        "entity_0d204a5e17e00196c5ca5ddf": {
+          "name": "use of cryptic acceptor sites in exon 5",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_ebd50845d57cb6d01adf7c24": {
+          "name": "IVS4-2A-->G",
+          "type": "GENETIC_VARIANT",
+          "taxon": null
+        },
+        "entity_a7d804e4961e21026da01ce7": {
+          "name": "order of intron removal",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_d71ae4cdd9b406416ac2daec": {
+          "name": "frequently",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_d77c003c6a0873f81d0daa2e": {
+          "name": "Gastro-oesophageal reflux",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_465d37385430bf3eca57b7b3": {
+          "name": "variants derived from a Kd-restricted peptide",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_c7b3f3dcb85fcf580f8100e2": {
+          "name": "TCR-pMHC interaction",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_0816f0dcbb926c55c8838255": {
+          "name": "Kb-restricted TCR",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_531b6894e8f3e9f626b5aa0e": {
+          "name": "T cell activation",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_613dd50b93b05fc9cf27343d": {
+          "name": "regional epigenetic marks",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_60c85601a89fe5bef0abd44a": {
+          "name": "CTCF",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_8a9e90d9cecb88ef9691f8fa": {
+          "name": "IGF2-H19",
+          "type": "GENE",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 5373138,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "cancer cells"
+                ],
+                "text": "cancer cells"
+              }
+            ]
+          }
+        },
+        "B5": {
+          "doc_id": 140874,
+          "value": {}
+        },
+        "B8": {
+          "doc_id": 24995939,
+          "value": {
+            "setting": "IN_VIVO"
+          }
+        },
+        "B11": {
+          "doc_id": 8494570,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "human cell lines"
+                ],
+                "role": "CELL_OR_TISSUE_SOURCE",
+                "species_text": "human"
+              }
+            ],
+            "methods": [
+              {
+                "entity_names": [
+                  "ChIA-PET"
+                ],
+                "text": "ChIA-PET"
+              },
+              {
+                "entity_names": [
+                  "Hi-C"
+                ],
+                "text": "Hi-C"
+              }
+            ],
+            "other": [
+              {
+                "entity_names": [
+                  "constitutive CTCF loci"
+                ],
+                "text": "bound in more than 90% of the cell lines"
+              }
+            ],
+            "setting": "IN_SILICO"
+          }
+        },
+        "B14": {
+          "doc_id": 14530534,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "text": "38 cell types designated by the Encyclopedia of DNA Elements (ENCODE) consortium"
+              }
+            ],
+            "other": [
+              {
+                "entity_names": [
+                  "human genome"
+                ],
+                "text": "in the human genome"
+              }
+            ]
+          }
+        },
+        "B18": {
+          "doc_id": 4421547,
+          "value": {
+            "other": [
+              {
+                "entity_names": [
+                  "imprinted-control region"
+                ],
+                "text": "unmethylated imprinted-control region"
+              }
+            ]
+          }
+        },
+        "B21": {
+          "doc_id": 6401675,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "human and mouse embryonic stem cells"
+                ],
+                "role": "CELL_OR_TISSUE_SOURCE",
+                "species_text": "humans and mice"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "human and mouse embryonic stem cells"
+                ],
+                "text": "human and mouse embryonic stem cells"
+              }
+            ]
+          }
+        },
+        "B25": {
+          "doc_id": 41852733,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "COL5A1",
+                  "IVS4-2A-->G"
+                ],
+                "text": "a novel splice-acceptor mutation (IVS4-2A-->G) in the N-propeptide-encoding region of COL5A1"
+              }
+            ]
+          }
+        },
+        "B29": {
+          "doc_id": 6957332,
+          "value": {
+            "timing": [
+              {
+                "kind": "AGE_OR_STAGE",
+                "text": "during the first months of life"
+              }
+            ]
+          }
+        },
+        "B32": {
+          "doc_id": 25479072,
+          "value": {
+            "other": [
+              {
+                "entity_names": [
+                  "Kb-restricted TCR"
+                ],
+                "text": "mutations in the antigen-binding site of a Kb-restricted TCR"
+              },
+              {
+                "entity_names": [
+                  "variants derived from a Kd-restricted peptide"
+                ],
+                "text": "variants derived from a Kd-restricted peptide that was recognized by a CTL clone"
+              }
+            ]
+          }
+        },
+        "B2": {
+          "doc_id": 5373138,
+          "value": {
+            "other": [
+              {
+                "text": "across species"
+              }
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 5373138,
+          "value": {}
+        },
+        "C2": {
+          "doc_id": 140874,
+          "value": {}
+        },
+        "C3": {
+          "doc_id": 24995939,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 8494570,
+          "value": {
+            "kind": "OTHER",
+            "reference_entity_names": [
+              "topological domains"
+            ],
+            "reference_text": "between topological domains identified by Hi-C"
+          }
+        },
+        "C6": {
+          "doc_id": 14530534,
+          "value": {}
+        },
+        "C7": {
+          "doc_id": 4421547,
+          "value": {}
+        },
+        "C8": {
+          "doc_id": 6401675,
+          "value": {}
+        },
+        "C10": {
+          "doc_id": 41852733,
+          "value": {}
+        },
+        "C11": {
+          "doc_id": 6957332,
+          "value": {}
+        },
+        "C12": {
+          "doc_id": 25479072,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47502,
+      "candidate_sentences": 68,
+      "final_sentences": 68,
+      "findings_in_context": 13,
+      "candidate_blocks": 46,
+      "accepted_seeds": 28,
+      "budget_rejected_blocks": 0,
+      "dropped_blocks": [],
+      "metadata_dropped": [
+        "8494570/f4",
+        "14530534/f4",
+        "4421547/f10",
+        "6401675/f1",
+        "41852733/f13",
+        "6957332/f2",
+        "25479072/f2"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

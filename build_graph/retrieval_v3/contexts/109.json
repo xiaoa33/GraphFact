@@ -1,0 +1,1965 @@
+{
+  "claim": "An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.",
+  "papers": [
+    {
+      "doc_id": 4319174,
+      "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis",
+      "rank": 1
+    },
+    {
+      "doc_id": 29381091,
+      "title": "Brown and white adipose tissues: intrinsic differences in gene expression and response to cold exposure in mice",
+      "rank": 2
+    },
+    {
+      "doc_id": 43192375,
+      "title": "Obesity induces a phenotypic switch in adipose tissue macrophage polarization.",
+      "rank": 3
+    },
+    {
+      "doc_id": 970012,
+      "title": "Cold Exposure Promotes Atherosclerotic Plaque Growth and Instability via UCP1-Dependent Lipolysis",
+      "rank": 4
+    },
+    {
+      "doc_id": 20532591,
+      "title": "Tracking adipogenesis during white adipose tissue development, expansion and regeneration",
+      "rank": 5
+    },
+    {
+      "doc_id": 36838958,
+      "title": "Sestrin2 inhibits uncoupling protein 1 expression through suppressing reactive oxygen species.",
+      "rank": 6
+    },
+    {
+      "doc_id": 25687558,
+      "title": "Diminished sympathetic nervous system activity in genetically obese (ob/ob) mouse.",
+      "rank": 7
+    },
+    {
+      "doc_id": 11428884,
+      "title": "Lipoatrophy and severe metabolic disturbance in mice with fat-specific deletion of PPARγ.",
+      "rank": 8
+    },
+    {
+      "doc_id": 8477699,
+      "title": "Metabolic Reprograming in Macrophage Polarization",
+      "rank": 9
+    },
+    {
+      "doc_id": 14865329,
+      "title": "Brown Fat and Browning for the Treatment of Obesity and Related Metabolic Disorders",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "4319174:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:3",
+      "doc_id": 4319174,
+      "sentence_id": 3,
+      "text": "However, the precise nature of all the cell types involved in this efferent loop is not well established.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:4",
+      "doc_id": 4319174,
+      "sentence_id": 4,
+      "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4319174/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:5",
+      "doc_id": 4319174,
+      "sentence_id": 5,
+      "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4319174/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:6",
+      "doc_id": 4319174,
+      "sentence_id": 6,
+      "text": "Absence of alternatively activated macrophages impaired metabolic adaptations to cold, whereas administration of IL-4 increased thermogenic gene expression, fatty acid mobilization and energy expenditure, all in a macrophage-dependent manner.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:7": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:7",
+      "doc_id": 4319174,
+      "sentence_id": 7,
+      "text": "Thus, we have discovered a role for alternatively activated macrophages in the orchestration of an important mammalian stress response, the response to cold.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29381091:0": {
+      "node_id": "scifact_v1_2dad77882e:S:29381091:0",
+      "doc_id": 29381091,
+      "sentence_id": 0,
+      "text": "Brown adipocytes dissipate energy, whereas white adipocytes are an energy storage site.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29381091:1": {
+      "node_id": "scifact_v1_2dad77882e:S:29381091:1",
+      "doc_id": 29381091,
+      "sentence_id": 1,
+      "text": "We explored the plasticity of different white adipose tissue depots in acquiring a brown phenotype by cold exposure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29381091:2": {
+      "node_id": "scifact_v1_2dad77882e:S:29381091:2",
+      "doc_id": 29381091,
+      "sentence_id": 2,
+      "text": "By comparing cold-induced genes in white fat to those enriched in brown compared with white fat, at thermoneutrality we defined a \"brite\" transcription signature.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "29381091/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29381091:3": {
+      "node_id": "scifact_v1_2dad77882e:S:29381091:3",
+      "doc_id": 29381091,
+      "sentence_id": 3,
+      "text": "We identified the genes, pathways, and promoter regulatory motifs associated with \"browning,\" as these represent novel targets for understanding this process.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:0": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:0",
+      "doc_id": 43192375,
+      "sentence_id": 0,
+      "text": "Adipose tissue macrophages (ATMs) infiltrate adipose tissue during obesity and contribute to insulin resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:1": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:1",
+      "doc_id": 43192375,
+      "sentence_id": 1,
+      "text": "We hypothesized that macrophages migrating to adipose tissue upon high-fat feeding may differ from those that reside there under normal diet conditions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:2": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:2",
+      "doc_id": 43192375,
+      "sentence_id": 2,
+      "text": "To this end, we found a novel F4/80(+)CD11c(+) population of ATMs in adipose tissue of obese mice that was not seen in lean mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:2": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:2",
+      "doc_id": 970012,
+      "sentence_id": 2,
+      "text": "In two genetic mouse knockout models (apolipoprotein E(-/-) [ApoE(-/-)] and LDL receptor(-/-) [Ldlr(-/-)] mice), persistent cold exposure stimulated atherosclerotic plaque growth by increasing lipid deposition.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:3": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:3",
+      "doc_id": 970012,
+      "sentence_id": 3,
+      "text": "Furthermore, marked increase of inflammatory cells and plaque-associated microvessels were detected in the cold-acclimated ApoE(-/-) and Ldlr(-/-) mice, leading to plaque instability.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:4": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:4",
+      "doc_id": 970012,
+      "sentence_id": 4,
+      "text": "Deletion of uncoupling protein 1 (UCP1), a key mitochondrial protein involved in thermogenesis in brown adipose tissue (BAT), in the ApoE(-/-) strain completely protected mice from the cold-induced atherosclerotic lesions.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "970012/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:5": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:5",
+      "doc_id": 970012,
+      "sentence_id": 5,
+      "text": "Cold acclimation markedly reduced plasma levels of adiponectin, and systemic delivery of adiponectin protected ApoE(-/-) mice from plaque development.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:6": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:6",
+      "doc_id": 970012,
+      "sentence_id": 6,
+      "text": "These findings provide mechanistic insights on low-temperature-associated cardiovascular risks.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20532591:1": {
+      "node_id": "scifact_v1_2dad77882e:S:20532591:1",
+      "doc_id": 20532591,
+      "sentence_id": 1,
+      "text": "We developed a system for the inducible, permanent labeling of mature adipocytes that we called the AdipoChaser mouse.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "20532591/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20532591:2": {
+      "node_id": "scifact_v1_2dad77882e:S:20532591:2",
+      "doc_id": 20532591,
+      "sentence_id": 2,
+      "text": "We monitored adipogenesis during development, high-fat diet (HFD) feeding and cold exposure.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "20532591/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20532591:3": {
+      "node_id": "scifact_v1_2dad77882e:S:20532591:3",
+      "doc_id": 20532591,
+      "sentence_id": 3,
+      "text": "During cold-induced 'browning' of subcutaneous fat, most 'beige' adipocytes stem from de novo–differentiated adipocytes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "20532591/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20532591:4": {
+      "node_id": "scifact_v1_2dad77882e:S:20532591:4",
+      "doc_id": 20532591,
+      "sentence_id": 4,
+      "text": "During HFD feeding, epididymal fat initiates adipogenesis after 4 weeks, whereas subcutaneous fat undergoes hypertrophy for a period of up to 12 weeks.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20532591:5": {
+      "node_id": "scifact_v1_2dad77882e:S:20532591:5",
+      "doc_id": 20532591,
+      "sentence_id": 5,
+      "text": "Gonadal fat develops postnatally, whereas subcutaneous fat develops between embryonic days 14 and 18.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:3": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:3",
+      "doc_id": 36838958,
+      "sentence_id": 3,
+      "text": "Despite this significance, there is currently a limited understanding of how Ucp1 expression is physiologically regulated at the molecular level.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:4": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:4",
+      "doc_id": 36838958,
+      "sentence_id": 4,
+      "text": "Here, we describe the involvement of Sestrin2 and reactive oxygen species (ROS) in regulation of Ucp1 expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:5": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:5",
+      "doc_id": 36838958,
+      "sentence_id": 5,
+      "text": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited both basal and cold-induced Ucp1 expression in interscapular BAT, culminating in decreased thermogenesis and increased fat accumulation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "36838958/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:6": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:6",
+      "doc_id": 36838958,
+      "sentence_id": 6,
+      "text": "Endogenous Sestrin2 is also important for suppressing Ucp1 expression because BAT from Sestrin2(-/-) mice exhibited a highly elevated level of Ucp1 expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:7": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:7",
+      "doc_id": 36838958,
+      "sentence_id": 7,
+      "text": "The redox-inactive mutant of Sestrin2 was incapable of regulating Ucp1 expression, suggesting that Sestrin2 inhibits Ucp1 expression primarily through reducing ROS accumulation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25687558:0": {
+      "node_id": "scifact_v1_2dad77882e:S:25687558:0",
+      "doc_id": 25687558,
+      "sentence_id": 0,
+      "text": "The genetically obese (ob/ob) mouse exhibits defective thermoregulatory responses to cold exposure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25687558:1": {
+      "node_id": "scifact_v1_2dad77882e:S:25687558:1",
+      "doc_id": 25687558,
+      "sentence_id": 1,
+      "text": "Pathophysiological explanations for this phenomenon have focused on abnormalities in intracellular metabolism or insensitivity of peripheral tissues to the thermogenic effects of catecholamines.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25687558:2": {
+      "node_id": "scifact_v1_2dad77882e:S:25687558:2",
+      "doc_id": 25687558,
+      "sentence_id": 2,
+      "text": "Because the sympathetic nervous system (SNS) is subject to feedback regulation, a peripheral impairment in thermogenesis should be associated with a compensatory increase in SNS activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11428884:1": {
+      "node_id": "scifact_v1_2dad77882e:S:11428884:1",
+      "doc_id": 11428884,
+      "sentence_id": 1,
+      "text": "The nuclear receptor peroxisome proliferator-activated receptor gamma (PPARγ) is considered the master regulator of adipocyte differentiation and function.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11428884:2": {
+      "node_id": "scifact_v1_2dad77882e:S:11428884:2",
+      "doc_id": 11428884,
+      "sentence_id": 2,
+      "text": "Although its cell-autonomous role in adipogenesis has been clearly demonstrated in cell culture, previous fat-specific knockouts of the murine PPARγ gene did not demonstrate a dramatic phenotype in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11428884:3": {
+      "node_id": "scifact_v1_2dad77882e:S:11428884:3",
+      "doc_id": 11428884,
+      "sentence_id": 3,
+      "text": "Here, using Adipoq-Cre mice to drive adipose-specific recombination, we report a unique fat-specific PPARγ knockout (PPARγ FKO) mouse model with almost no visible brown and white adipose tissue at age 3 mo.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11428884/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11428884:4": {
+      "node_id": "scifact_v1_2dad77882e:S:11428884:4",
+      "doc_id": 11428884,
+      "sentence_id": 4,
+      "text": "As a consequence, PPARγ FKO mice had hugely enlarged pancreatic islets, massive fatty livers, and dramatically elevated levels of blood glucose and serum insulin accompanied by extreme insulin resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11428884:5": {
+      "node_id": "scifact_v1_2dad77882e:S:11428884:5",
+      "doc_id": 11428884,
+      "sentence_id": 5,
+      "text": "PPARγ FKO mice also exhibited delayed hair coat formation associated with absence of dermal fat, disrupted mammary gland development with loss of mammary fat pads, and high bone mass with loss of bone marrow fat, indicating the critical roles of adipose PPARγ in these tissues.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:5": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:5",
+      "doc_id": 8477699,
+      "sentence_id": 5,
+      "text": "Metabolic intermediates, however, are not just a source of energy but can be directly implicated in a particular macrophage phenotype.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:6": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:6",
+      "doc_id": 8477699,
+      "sentence_id": 6,
+      "text": "In M1 macrophages, the Krebs cycle intermediate succinate regulates HIF1α, which is responsible for driving the sustained production of the pro-inflammatory cytokine IL1β.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:7": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:7",
+      "doc_id": 8477699,
+      "sentence_id": 7,
+      "text": "In M2 macrophages, the sedoheptulose kinase carbohydrate kinase-like protein is critical for regulating the pentose phosphate pathway.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:8": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:8",
+      "doc_id": 8477699,
+      "sentence_id": 8,
+      "text": "The potential to target these events and impact on disease is an exciting prospect.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14865329:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14865329:2",
+      "doc_id": 14865329,
+      "sentence_id": 2,
+      "text": "Brown fat expansion and/or activation results in increased energy expenditure and a negative energy balance in mice and limits weight gain.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14865329:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14865329:3",
+      "doc_id": 14865329,
+      "sentence_id": 3,
+      "text": "Brown fat is also able to utilize blood glucose and lipid and results in improved glucose metabolism and blood lipid independent of weight loss.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14865329:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14865329:4",
+      "doc_id": 14865329,
+      "sentence_id": 4,
+      "text": "Prolonged cold exposure and beta adrenergic agonists can induce browning of white adipose tissue.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14865329:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14865329:5",
+      "doc_id": 14865329,
+      "sentence_id": 5,
+      "text": "The inducible brown adipocyte, beige adipocyte evolving by thermogenic activation of white adipose tissue have different origin and molecular signature from classical brown adipocytes but share the characteristics of high mitochondria content, UCP1 expression and thermogenic capacity when activated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14865329:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14865329:6",
+      "doc_id": 14865329,
+      "sentence_id": 6,
+      "text": "Increasing browning may also be an efficient way to increase whole brown fat activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29381091:4": {
+      "node_id": "scifact_v1_2dad77882e:S:29381091:4",
+      "doc_id": 29381091,
+      "sentence_id": 4,
+      "text": "For example, neuregulin 4 was more highly expressed in brown adipose tissue and upregulated in white fat upon cold exposure, and cell studies showed that it is a neurite outgrowth-promoting adipokine, indicative of a role in increasing adipose tissue innervation in response to cold.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "29381091/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29381091:5": {
+      "node_id": "scifact_v1_2dad77882e:S:29381091:5",
+      "doc_id": 29381091,
+      "sentence_id": 5,
+      "text": "A cell culture system that allows us to reproduce the differential properties of the discrete adipose depots was developed to study depot-specific differences at an in vitro level.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29381091:6": {
+      "node_id": "scifact_v1_2dad77882e:S:29381091:6",
+      "doc_id": 29381091,
+      "sentence_id": 6,
+      "text": "The key transcriptional events underpinning white adipose tissue to brown transition are important, as they represent an attractive proposition to overcome the detrimental effects associated with metabolic disorders, including obesity and type 2 diabetes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:0",
+      "doc_id": 4319174,
+      "sentence_id": 0,
+      "text": "All homeotherms use thermogenesis to maintain their core body temperature, ensuring that cellular functions and physiological processes can continue in cold environments.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4319174:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:1",
+      "doc_id": 4319174,
+      "sentence_id": 1,
+      "text": "In the prevailing model of thermogenesis, when the hypothalamus senses cold temperatures it triggers sympathetic discharge, resulting in the release of noradrenaline in brown adipose tissue and white adipose tissue.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "4319174:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4319174:2",
+      "doc_id": 4319174,
+      "sentence_id": 2,
+      "text": "Acting via the β(3)-adrenergic receptors, noradrenaline induces lipolysis in white adipocytes, whereas it stimulates the expression of thermogenic genes, such as PPAR-γ coactivator 1a (Ppargc1a), uncoupling protein 1 (Ucp1) and acyl-CoA synthetase long-chain family member 1 (Acsl1), in brown adipocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14865329:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14865329:7",
+      "doc_id": 14865329,
+      "sentence_id": 7,
+      "text": "Recent human studies have shown possibilities that findings in mice can be reproduced in human, making brown fat a good candidate organ to treat obesity and its related disorders.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:2": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:2",
+      "doc_id": 8477699,
+      "sentence_id": 2,
+      "text": "Whether the macrophage obtains its energy through glycolysis or through oxidative metabolism can give rise to different phenotypes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:3": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:3",
+      "doc_id": 8477699,
+      "sentence_id": 3,
+      "text": "Classically activated or M1 macrophages are key players of the first line of defense against bacterial infections and are known to obtain energy through glycolysis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:4": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:4",
+      "doc_id": 8477699,
+      "sentence_id": 4,
+      "text": "Alternatively activated or M2 macrophages on the other hand are involved in tissue repair and wound healing and use oxidative metabolism to fuel their longer-term functions.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "8477699/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20532591:0": {
+      "node_id": "scifact_v1_2dad77882e:S:20532591:0",
+      "doc_id": 20532591,
+      "sentence_id": 0,
+      "text": "White adipose tissue displays high plasticity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:3": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:3",
+      "doc_id": 43192375,
+      "sentence_id": 3,
+      "text": "ATMs from lean mice expressed many genes characteristic of M2 or \"alternatively activated\" macrophages, including Ym1, arginase 1, and Il10.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:4": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:4",
+      "doc_id": 43192375,
+      "sentence_id": 4,
+      "text": "Diet-induced obesity decreased expression of these genes in ATMs while increasing expression of genes such as those encoding TNF-alpha and iNOS that are characteristic of M1 or \"classically activated\" macrophages.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:5": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:5",
+      "doc_id": 43192375,
+      "sentence_id": 5,
+      "text": "Interestingly, ATMs from obese C-C motif chemokine receptor 2-KO (Ccr2-KO) mice express M2 markers at levels similar to those from lean mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:0": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:0",
+      "doc_id": 36838958,
+      "sentence_id": 0,
+      "text": "Uncoupling protein 1 (Ucp1), which is localized in the mitochondrial inner membrane of mammalian brown adipose tissue (BAT), generates heat by uncoupling oxidative phosphorylation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:1": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:1",
+      "doc_id": 36838958,
+      "sentence_id": 1,
+      "text": "Upon cold exposure or nutritional abundance, sympathetic neurons stimulate BAT to express Ucp1 to induce energy dissipation and thermogenesis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:2": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:2",
+      "doc_id": 36838958,
+      "sentence_id": 2,
+      "text": "Accordingly, increased Ucp1 expression reduces obesity in mice and is correlated with leanness in humans.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:0": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:0",
+      "doc_id": 970012,
+      "sentence_id": 0,
+      "text": "Molecular mechanisms underlying the cold-associated high cardiovascular risk remain unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "970012:1": {
+      "node_id": "scifact_v1_2dad77882e:S:970012:1",
+      "doc_id": 970012,
+      "sentence_id": 1,
+      "text": "Here, we show that the cold-triggered food-intake-independent lipolysis significantly increased plasma levels of small low-density lipoprotein (LDL) remnants, leading to accelerated development of atherosclerotic lesions in mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25687558:3": {
+      "node_id": "scifact_v1_2dad77882e:S:25687558:3",
+      "doc_id": 25687558,
+      "sentence_id": 3,
+      "text": "To examine SNS activity in the ob/ob mouse, norepinephrine (NE) turnover was measured in heart and interscapular brown adipose tissue (IBAT) of ob/ob and lean mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25687558:4": {
+      "node_id": "scifact_v1_2dad77882e:S:25687558:4",
+      "doc_id": 25687558,
+      "sentence_id": 4,
+      "text": "The results from studies utilizing radiolabeled NE or inhibition of NE biosynthesis with alpha-methyl-p-tyrosine to measure NE turnover demonstrated reductions in SNS activity of 33-56% in heart and of 45-73% in IBAT in ob/ob mice at ambient temperature (22 degrees C) compared with measurements in lean controls.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25687558:5": {
+      "node_id": "scifact_v1_2dad77882e:S:25687558:5",
+      "doc_id": 25687558,
+      "sentence_id": 5,
+      "text": "During cold exposure (4 degrees C) NE turnover increased in heart and IBAT to a similar extent in both ob/ob and lean mice, but NE turnover rates in heart, and probably in IBAT as well, remained lower in the obese mice than in the lean despite the gradual development of hypothermia in the ob/ob mice during this period.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "25687558/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11428884:6": {
+      "node_id": "scifact_v1_2dad77882e:S:11428884:6",
+      "doc_id": 11428884,
+      "sentence_id": 6,
+      "text": "Together, our data reveal the necessity of fat PPARγ in adipose formation, whole-body metabolic homeostasis, and normal development of fat-containing tissues.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:6": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:6",
+      "doc_id": 43192375,
+      "sentence_id": 6,
+      "text": "The antiinflammatory cytokine IL-10, which was overexpressed in ATMs from lean mice, protected adipocytes from TNF-alpha-induced insulin resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43192375:7": {
+      "node_id": "scifact_v1_2dad77882e:S:43192375:7",
+      "doc_id": 43192375,
+      "sentence_id": 7,
+      "text": "Thus, diet-induced obesity leads to a shift in the activation state of ATMs from an M2-polarized state in lean animals that may protect adipocytes from inflammation to an M1 proinflammatory state that contributes to insulin resistance.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "43192375/f11": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25687558:6": {
+      "node_id": "scifact_v1_2dad77882e:S:25687558:6",
+      "doc_id": 25687558,
+      "sentence_id": 6,
+      "text": "Administration of naltrexone, a long-acting opiate antagonist, failed to reverse the suppression of SNS activity observed in the ob/ob mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "25687558:7": {
+      "node_id": "scifact_v1_2dad77882e:S:25687558:7",
+      "doc_id": 25687558,
+      "sentence_id": 7,
+      "text": "These data indicate that diminished SNS activity in ob/ob mice may be an additional factor contributing to the defective thermogenesis characteristic of these animals.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:8": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:8",
+      "doc_id": 36838958,
+      "sentence_id": 8,
+      "text": "Consistently, ROS-suppressing antioxidant chemicals, such as butylated hydroxyanisole and N-acetylcysteine, inhibited cold- or cAMP-induced Ucp1 expression as well.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:9": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:9",
+      "doc_id": 36838958,
+      "sentence_id": 9,
+      "text": "p38 MAPK, a signaling mediator required for cAMP-induced Ucp1 expression, was inhibited by either Sestrin2 overexpression or antioxidant treatments.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "36838958:10": {
+      "node_id": "scifact_v1_2dad77882e:S:36838958:10",
+      "doc_id": 36838958,
+      "sentence_id": 10,
+      "text": "Taken together, these results suggest that Sestrin2 and antioxidants inhibit Ucp1 expression through suppressing ROS-mediated p38 MAPK activation, implying a critical role of ROS in proper BAT metabolism.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:0": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:0",
+      "doc_id": 8477699,
+      "sentence_id": 0,
+      "text": "Studying the metabolism of immune cells in recent years has emphasized the tight link existing between the metabolic state and the phenotype of these cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "8477699:1": {
+      "node_id": "scifact_v1_2dad77882e:S:8477699:1",
+      "doc_id": 8477699,
+      "sentence_id": 1,
+      "text": "Macrophages in particular are a good example of this phenomenon.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11428884:0": {
+      "node_id": "scifact_v1_2dad77882e:S:11428884:0",
+      "doc_id": 11428884,
+      "sentence_id": 0,
+      "text": "Adipose tissue is an important metabolic organ, the dysfunction of which is associated with the development of obesity, diabetes mellitus, and cardiovascular disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "14865329:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14865329:0",
+      "doc_id": 14865329,
+      "sentence_id": 0,
+      "text": "Brown fat is a specialized fat depot that can increase energy expenditure and produce heat.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14865329:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14865329:1",
+      "doc_id": 14865329,
+      "sentence_id": 1,
+      "text": "After the recent discovery of the presence of active brown fat in human adults and novel transcription factors controlling brown adipocyte differentiation, the field of the study of brown fat has gained great interest and is rapidly growing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "20532591:6": {
+      "node_id": "scifact_v1_2dad77882e:S:20532591:6",
+      "doc_id": 20532591,
+      "sentence_id": 6,
+      "text": "Our results highlight the extensive differences in adipogenic potential in various fat depots.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "4319174/f4": {
+      "doc_id": 4319174,
+      "statement": "Catecholamines secreted by alternatively activated adipose tissue macrophages induce thermogenic gene expression in brown adipose tissue in the reported mouse response to cold.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "macrophage-secreted catecholamines",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "secreted by alternatively activated adipose tissue macrophages"
+          }
+        ]
+      },
+      "object": {
+        "text": "thermogenic gene expression in brown adipose tissue",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_c109aca248705b94a41216dd",
+        "entity_41de5b1a44eb9dc8e81cd53a",
+        "entity_3717a073cbecbd4cefd41622",
+        "entity_1176b2a50ba7ad902d5e1d94",
+        "entity_b0f0ad814c65ad089a02faef",
+        "entity_15175b52aeef86654313b58c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4319174:5",
+        "4319174:4"
+      ]
+    },
+    "29381091/f4": {
+      "doc_id": 29381091,
+      "statement": "Neuregulin 4 was more highly expressed in brown adipose tissue than in white fat.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "brown adipose tissue",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "neuregulin 4 expression",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_cb550f1b16e0e738f1fa83c1",
+        "entity_fd7651157d594346b6486c81",
+        "entity_1caaf7439aa0780460462d04"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "29381091:4",
+        "29381091:2"
+      ]
+    },
+    "43192375/f11": {
+      "doc_id": 43192375,
+      "statement": "The M2-polarized state of ATMs in lean animals may protect adipocytes from inflammation.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "M2-polarized ATMs in lean animals",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "activation state",
+            "state_text": "M2-polarized state in lean animals"
+          }
+        ]
+      },
+      "object": {
+        "text": "adipocyte protection from inflammation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B11",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_915f2f44877faeb0b5dc4c19",
+        "entity_e8b2d7afd1702782087761be"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "43192375:7"
+      ]
+    },
+    "970012/f8": {
+      "doc_id": 970012,
+      "statement": "Deletion of uncoupling protein 1 (UCP1) in the ApoE(-/-) strain completely protected mice from cold-induced atherosclerotic lesions.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "deletion of uncoupling protein 1 (UCP1)",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKOUT",
+            "aspect": null,
+            "state_text": "Deletion of uncoupling protein 1 (UCP1)"
+          }
+        ]
+      },
+      "object": {
+        "text": "cold-induced atherosclerotic lesions",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "cold-induced"
+          }
+        ]
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_51a292791590a8a85bfb7c97",
+        "entity_91438a0da8ed2c528910072e",
+        "entity_15175b52aeef86654313b58c",
+        "entity_eadbbf421c8a9813b4c995a2",
+        "entity_6491bc4bbed4232fae988fa5"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "970012:4"
+      ]
+    },
+    "20532591/f3": {
+      "doc_id": 20532591,
+      "statement": "During cold-induced 'browning' of subcutaneous fat, most 'beige' adipocytes stem from de novo–differentiated adipocytes.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "most 'beige' adipocytes",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "origin",
+            "state_text": "most 'beige' adipocytes"
+          }
+        ]
+      },
+      "object": {
+        "text": "de novo–differentiated adipocytes",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "de novo–differentiated"
+          }
+        ]
+      },
+      "condition_ref": "B20",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_aaf918ede4f2fc0c49717999",
+        "entity_0f58a7656aa40a7c6adfb67d",
+        "entity_167336d4d2d5e8edd31688b4",
+        "entity_c91b511d7d2ad3efd344d3e6",
+        "entity_dd55aa3bbbe4c04f3ccbdc94"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "20532591:2",
+        "20532591:1",
+        "20532591:3"
+      ]
+    },
+    "36838958/f2": {
+      "doc_id": 36838958,
+      "statement": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited cold-induced Ucp1 expression in interscapular BAT.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "transgenic overexpression of Sestrin2 in adipose tissues",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OVEREXPRESSION",
+            "aspect": null,
+            "state_text": "Transgenic overexpression in adipose tissues"
+          }
+        ]
+      },
+      "object": {
+        "text": "cold-induced Ucp1 expression in interscapular BAT",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "cold-induced"
+          }
+        ]
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_43dd4fbab30aba67fefb28a2",
+        "entity_2a49af3228852c9258130f5d",
+        "entity_374c7c52f68ca3c8d4e34965",
+        "entity_bc21a4a9a1401a0ffed43ba3"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "36838958:5"
+      ]
+    },
+    "25687558/f5": {
+      "doc_id": 25687558,
+      "statement": "During cold exposure (4 degrees C), NE turnover in IBAT increased to a similar extent in ob/ob and lean mice.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "cold exposure (4 degrees C)",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "EXPOSURE",
+            "aspect": null,
+            "state_text": "4 degrees C"
+          }
+        ]
+      },
+      "object": {
+        "text": "NE turnover in IBAT",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B29",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_4f66278358c3fe21db954208",
+        "entity_68d0ce491d2576a2d47ebae3",
+        "entity_9bf65b6d5690d51de07672cb",
+        "entity_a9244ef6cf3324df11ce1350",
+        "entity_d387b5f043ed0529c9c4617f"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "25687558:5"
+      ]
+    },
+    "11428884/f5": {
+      "doc_id": 11428884,
+      "statement": "The fat-specific PPARγ knockout mouse model generated using Adipoq-Cre mice had almost no visible brown and white adipose tissue at age 3 mo.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "fat-specific PPARγ knockout",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "KNOCKOUT",
+            "aspect": null,
+            "state_text": "fat-specific PPARγ knockout (PPARγ FKO)"
+          }
+        ]
+      },
+      "object": {
+        "text": "almost no visible brown and white adipose tissue",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "visible tissue",
+            "state_text": "almost no visible"
+          },
+          {
+            "operation": null,
+            "aspect": "visible tissue",
+            "state_text": "almost no visible"
+          }
+        ]
+      },
+      "condition_ref": "B33",
+      "comparison_ref": "C14",
+      "entity_ids": [
+        "entity_1176b2a50ba7ad902d5e1d94",
+        "entity_51460229b45418df9f4c7309",
+        "entity_791a922fdb4b6cbc3be79d15",
+        "entity_854b73ea54f3b7d3be753642",
+        "entity_1caaf7439aa0780460462d04"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "11428884:3"
+      ]
+    },
+    "8477699/f5": {
+      "doc_id": 8477699,
+      "statement": "Alternatively activated or M2 macrophages are involved in tissue repair.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "alternatively activated or M2 macrophages",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "Alternatively activated"
+          }
+        ]
+      },
+      "object": {
+        "text": "tissue repair",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B36",
+      "comparison_ref": "C15",
+      "entity_ids": [
+        "entity_932e33e79d3a4e79bfc4e6cb",
+        "entity_350870031c55fee65890f002"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "8477699:4"
+      ]
+    }
+  },
+  "entities": {
+    "entity_c109aca248705b94a41216dd": {
+      "name": "catecholamines",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_41de5b1a44eb9dc8e81cd53a": {
+      "name": "thermogenic gene expression",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_3717a073cbecbd4cefd41622": {
+      "name": "cold temperature",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_1176b2a50ba7ad902d5e1d94": {
+      "name": "brown adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_b0f0ad814c65ad089a02faef": {
+      "name": "adipose tissue macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_15175b52aeef86654313b58c": {
+      "name": "mice",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_cb550f1b16e0e738f1fa83c1": {
+      "name": "neuregulin 4",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_fd7651157d594346b6486c81": {
+      "name": "brown fat",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_1caaf7439aa0780460462d04": {
+      "name": "white adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_915f2f44877faeb0b5dc4c19": {
+      "name": "Adipose tissue macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_e8b2d7afd1702782087761be": {
+      "name": "adipocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_51a292791590a8a85bfb7c97": {
+      "name": "cold exposure",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_91438a0da8ed2c528910072e": {
+      "name": "atherosclerotic lesions",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_eadbbf421c8a9813b4c995a2": {
+      "name": "apolipoprotein E(-/-)",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_6491bc4bbed4232fae988fa5": {
+      "name": "uncoupling protein 1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_aaf918ede4f2fc0c49717999": {
+      "name": "de novo–differentiated adipocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_0f58a7656aa40a7c6adfb67d": {
+      "name": "cold exposure",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_167336d4d2d5e8edd31688b4": {
+      "name": "'beige' adipocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_c91b511d7d2ad3efd344d3e6": {
+      "name": "AdipoChaser mouse",
+      "type": "METHOD_OR_TOOL",
+      "taxon": "Mus musculus"
+    },
+    "entity_dd55aa3bbbe4c04f3ccbdc94": {
+      "name": "subcutaneous fat",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_43dd4fbab30aba67fefb28a2": {
+      "name": "Sestrin2",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_2a49af3228852c9258130f5d": {
+      "name": "adipose tissues",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_374c7c52f68ca3c8d4e34965": {
+      "name": "Uncoupling protein 1",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_bc21a4a9a1401a0ffed43ba3": {
+      "name": "interscapular BAT",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_4f66278358c3fe21db954208": {
+      "name": "interscapular brown adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_68d0ce491d2576a2d47ebae3": {
+      "name": "norepinephrine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_9bf65b6d5690d51de07672cb": {
+      "name": "cold exposure",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_a9244ef6cf3324df11ce1350": {
+      "name": "lean mice",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_d387b5f043ed0529c9c4617f": {
+      "name": "genetically obese (ob/ob) mouse",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_51460229b45418df9f4c7309": {
+      "name": "fat-specific PPARγ knockout",
+      "type": "GENETIC_VARIANT",
+      "taxon": "Mus musculus"
+    },
+    "entity_791a922fdb4b6cbc3be79d15": {
+      "name": "Adipoq-Cre mice",
+      "type": "ORGANISM",
+      "taxon": "Mus musculus"
+    },
+    "entity_854b73ea54f3b7d3be753642": {
+      "name": "peroxisome proliferator-activated receptor gamma",
+      "type": "GENE",
+      "taxon": "Mus musculus"
+    },
+    "entity_932e33e79d3a4e79bfc4e6cb": {
+      "name": "M2 macrophages",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_350870031c55fee65890f002": {
+      "name": "tissue repair",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 4319174,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "brown adipose tissue"
+            ],
+            "text": "brown adipose tissue"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "adipose tissue macrophages"
+            ],
+            "text": "adipose tissue macrophages"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "cold temperature"
+            ],
+            "text": "Exposure to cold temperature"
+          }
+        ]
+      }
+    },
+    "B6": {
+      "doc_id": 29381091,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "brown fat"
+            ],
+            "text": "brown adipose tissue"
+          }
+        ]
+      }
+    },
+    "B11": {
+      "doc_id": 43192375,
+      "value": {
+        "background_conditions": [
+          {
+            "text": "lean animals"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "adipocytes"
+            ],
+            "text": "adipocytes"
+          }
+        ]
+      }
+    },
+    "B16": {
+      "doc_id": 970012,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice",
+              "apolipoprotein E(-/-)"
+            ],
+            "role": "HOST",
+            "species_text": "mice",
+            "strain_or_genotype_text": "ApoE(-/-)"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "cold exposure"
+            ],
+            "text": "cold-induced"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B20": {
+      "doc_id": 20532591,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "subcutaneous fat"
+            ],
+            "text": "subcutaneous fat"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "AdipoChaser mouse"
+            ],
+            "role": "HOST",
+            "species_text": "mouse"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "cold exposure"
+            ],
+            "text": "cold exposure"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "AdipoChaser mouse"
+            ],
+            "text": "AdipoChaser mouse"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "subcutaneous fat"
+            ],
+            "text": "During cold-induced 'browning' of subcutaneous fat"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B25": {
+      "doc_id": 36838958,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "adipose tissues"
+            ],
+            "text": "adipose tissues"
+          },
+          {
+            "entity_names": [
+              "interscapular BAT"
+            ],
+            "text": "interscapular BAT"
+          }
+        ],
+        "environment": [
+          {
+            "text": "cold-induced"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B29": {
+      "doc_id": 25687558,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "interscapular brown adipose tissue"
+            ],
+            "text": "IBAT"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "genetically obese (ob/ob) mouse",
+              "lean mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": "ob/ob and lean"
+          }
+        ],
+        "environment": [
+          {
+            "entity_names": [
+              "cold exposure"
+            ],
+            "text": "cold exposure (4 degrees C)"
+          }
+        ],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "kind": "OUTCOME_WINDOW",
+            "text": "During cold exposure"
+          }
+        ]
+      }
+    },
+    "B33": {
+      "doc_id": 11428884,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "fat-specific PPARγ knockout",
+              "Adipoq-Cre mice"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "mice",
+            "strain_or_genotype_text": "fat-specific PPARγ knockout (PPARγ FKO)"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "Adipoq-Cre mice"
+            ],
+            "text": "using Adipoq-Cre mice to drive adipose-specific recombination"
+          }
+        ],
+        "setting": "IN_VIVO",
+        "timing": [
+          {
+            "kind": "AGE_OR_STAGE",
+            "text": "at age 3 mo"
+          }
+        ]
+      }
+    },
+    "B36": {
+      "doc_id": 8477699,
+      "value": {}
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 4319174,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 29381091,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "white adipose tissue"
+        ],
+        "reference_text": "white fat"
+      }
+    },
+    "C4": {
+      "doc_id": 43192375,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 970012,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 20532591,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 36838958,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 25687558,
+      "value": {}
+    },
+    "C14": {
+      "doc_id": 11428884,
+      "value": {}
+    },
+    "C15": {
+      "doc_id": 8477699,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

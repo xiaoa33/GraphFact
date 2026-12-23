@@ -1,0 +1,1 @@
+{"status": "PASSED", "cases": 40, "model_api_calls": 0, "backends_checked": ["sqlite"], "rules_equivalent_to_frozen_v3": true, "candidate_and_final_sentence_sets_equal": true, "elapsed_seconds": 84.48}

@@ -1,0 +1,1863 @@
+{
+  "claim": "Bariatric surgery has a positive impact on mental health.",
+  "papers": [
+    {
+      "doc_id": 18872233,
+      "title": "Mental Health Conditions Among Patients Seeking and Undergoing Bariatric Surgery: A Meta-analysis.",
+      "rank": 1
+    },
+    {
+      "doc_id": 43220289,
+      "title": "Psychological Outcome 4 Years after Restrictive Bariatric Surgery",
+      "rank": 2
+    },
+    {
+      "doc_id": 40949706,
+      "title": "Preoperative Predictors of Weight Loss Following Bariatric Surgery: Systematic Review",
+      "rank": 3
+    },
+    {
+      "doc_id": 29022271,
+      "title": "Recommendations for the presurgical psychosocial evaluation of bariatric surgery patients.",
+      "rank": 4
+    },
+    {
+      "doc_id": 5824985,
+      "title": "Bariatric Surgery in the United Kingdom: A Cohort Study of Weight Loss and Clinical Outcomes in Routine Clinical Care.",
+      "rank": 5
+    },
+    {
+      "doc_id": 19071857,
+      "title": "Mental Health Support Provided Throughout the Bariatric Surgery Clinical Pathway in French Specialized Care Centers for Obesity",
+      "rank": 6
+    },
+    {
+      "doc_id": 10463997,
+      "title": "Defective regulation of adipose tissue autophagy in obesity",
+      "rank": 7
+    },
+    {
+      "doc_id": 20491205,
+      "title": "Prison health care: a review of the literature.",
+      "rank": 8
+    },
+    {
+      "doc_id": 21957231,
+      "title": "Pain catastrophizing and general health status in a large Dutch community sample.",
+      "rank": 9
+    },
+    {
+      "doc_id": 20606520,
+      "title": "Long-term survival, quality of life, and quality-adjusted life-years among critically ill elderly patients.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "18872233:8": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:8",
+      "doc_id": 18872233,
+      "sentence_id": 8,
+      "text": "Neither depression nor binge eating disorder was consistently associated with differences in weight outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:9": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:9",
+      "doc_id": 18872233,
+      "sentence_id": 9,
+      "text": "Bariatric surgery was, however, consistently associated with postoperative decreases in the prevalence of depression (7 studies; 8%-74% decrease) and the severity of depressive symptoms (6 studies; 40%-70% decrease).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:10": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:10",
+      "doc_id": 18872233,
+      "sentence_id": 10,
+      "text": "CONCLUSIONS AND RELEVANCE Mental health conditions are common among bariatric surgery patients-in particular, depression and binge eating disorder.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "18872233/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:11": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:11",
+      "doc_id": 18872233,
+      "sentence_id": 11,
+      "text": "There is inconsistent evidence regarding the association between preoperative mental health conditions and postoperative weight loss.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:12": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:12",
+      "doc_id": 18872233,
+      "sentence_id": 12,
+      "text": "Moderate-quality evidence supports an association between bariatric surgery and lower rates of depression postoperatively.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:8": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:8",
+      "doc_id": 43220289,
+      "sentence_id": 8,
+      "text": "These improvements were largely maintained.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:9": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:9",
+      "doc_id": 43220289,
+      "sentence_id": 9,
+      "text": "Significant correlations between weight loss and improvements in depression, physical aspects of HRQOL (T2, T3, and T4), and self-esteem (T3) were observed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:10": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:10",
+      "doc_id": 43220289,
+      "sentence_id": 10,
+      "text": "Corresponding to the considerable weight loss after bariatric surgery, important aspects of mental health improved significantly during the 4-year follow-up period.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "43220289/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:11": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:11",
+      "doc_id": 43220289,
+      "sentence_id": 11,
+      "text": "However, parallel to weight regain, psychological improvements showed a slow but not significant decline over time.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "43220289/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:0": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:0",
+      "doc_id": 40949706,
+      "sentence_id": 0,
+      "text": "Obesity affects 32% of adults in the USA.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:1": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:1",
+      "doc_id": 40949706,
+      "sentence_id": 1,
+      "text": "Surgery generates substantial weight loss, but 20–30% fails to achieve successful weight loss.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:2": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:2",
+      "doc_id": 40949706,
+      "sentence_id": 2,
+      "text": "Our objective was to identify preoperative psychosocial factors associated with weight loss following bariatric surgery.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:3": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:3",
+      "doc_id": 40949706,
+      "sentence_id": 3,
+      "text": "We performed a literature search of PubMed® and the Cochrane Database of Reviews of Effectiveness between 1988 and April 2010.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "40949706/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:4": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:4",
+      "doc_id": 40949706,
+      "sentence_id": 4,
+      "text": "Articles were screened for bariatric surgery and weight loss if they included a preoperative predictor of weight loss: body mass index (BMI), preoperative weight loss, eating disorders, or psychiatric disorder/substance abuse.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "40949706/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29022271:0": {
+      "node_id": "scifact_v1_2dad77882e:S:29022271:0",
+      "doc_id": 29022271,
+      "sentence_id": 0,
+      "text": "Psychosocial factors have significant potential to affect long-term outcomes of bariatric surgery, including emotional adjustment, adherence to the recommended postoperative lifestyle regimen, weight loss outcomes, and co-morbidity improvement and or resolution.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "29022271/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29022271:1": {
+      "node_id": "scifact_v1_2dad77882e:S:29022271:1",
+      "doc_id": 29022271,
+      "sentence_id": 1,
+      "text": "Thus, it is recommended that bariatric behavioral health clinicians with specialized knowledge and experience be involved in the evaluation and care of patients both before and after surgery.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "29022271/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29022271:2": {
+      "node_id": "scifact_v1_2dad77882e:S:29022271:2",
+      "doc_id": 29022271,
+      "sentence_id": 2,
+      "text": "The evaluating clinician plays a number of important roles in the multidisciplinary treatment of the bariatric patient.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29022271:3": {
+      "node_id": "scifact_v1_2dad77882e:S:29022271:3",
+      "doc_id": 29022271,
+      "sentence_id": 3,
+      "text": "Central among these is the role of identifying factors that may pose challenges to optimal surgical outcome and providing recommendations to the patient and bariatric team on how to address these issues.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:9",
+      "doc_id": 5824985,
+      "sentence_id": 9,
+      "text": "Protective hazard ratios (HRs) were detected for bariatric surgery for incident T2DM, 0.68 (95% CI 0.55-0.83); hypertension, 0.35 (95% CI 0.27-0.45); angina, 0.59 (95% CI 0.40-0.87);MI, 0.28 (95% CI 0.10-0.74); and obstructive sleep apnoea, 0.55 (95% CI 0.40-0.87).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:10": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:10",
+      "doc_id": 5824985,
+      "sentence_id": 10,
+      "text": "Strong associations were found between bariatric surgery and the resolution of T2DM, with a HR of 9.29 (95% CI 6.84-12.62), and between bariatric surgery and the resolution of hypertension, with a HR of 5.64 (95% CI 2.65-11.99).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:11": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:11",
+      "doc_id": 5824985,
+      "sentence_id": 11,
+      "text": "No association was detected between bariatric surgery and fractures, cancer, or stroke.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5824985/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:12": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:12",
+      "doc_id": 5824985,
+      "sentence_id": 12,
+      "text": "Effect estimates for mortality found no protective association with bariatric surgery overall, with a HR of 0.97 (95% CI 0.66-1.43).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:13": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:13",
+      "doc_id": 5824985,
+      "sentence_id": 13,
+      "text": "The data used were recorded for the management of patients in primary care and may be subject to inaccuracy, which would tend to lead to underestimates of true relative effect sizes.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:0": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:0",
+      "doc_id": 19071857,
+      "sentence_id": 0,
+      "text": "Pre-operative psychological assessment is recommended by international guidelines for bariatric surgery candidates.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "19071857/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:1": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:1",
+      "doc_id": 19071857,
+      "sentence_id": 1,
+      "text": "Thereby, service teams caring for bariatric patients should include at least one mental health provider (e.g., a psychologist or psychiatrist).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:2": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:2",
+      "doc_id": 19071857,
+      "sentence_id": 2,
+      "text": "The objective of this study was to evaluate the psychology and psychiatry resources and practices in the 37 specialized obesity centers (CSOs) created by the French Ministry of Health.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10463997:7": {
+      "node_id": "scifact_v1_2dad77882e:S:10463997:7",
+      "doc_id": 10463997,
+      "sentence_id": 7,
+      "text": "Upon caloric restriction, autophagy increased in the lean mice, whereas it decreased in the obese mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10463997:8": {
+      "node_id": "scifact_v1_2dad77882e:S:10463997:8",
+      "doc_id": 10463997,
+      "sentence_id": 8,
+      "text": "The reintroduction of ad libitum feeding was sufficient to rapidly reduce autophagy in the lean mice and increase autophagy in the obese mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10463997:9": {
+      "node_id": "scifact_v1_2dad77882e:S:10463997:9",
+      "doc_id": 10463997,
+      "sentence_id": 9,
+      "text": "In the second part of the study, autophagy was evaluated in the subcutaneous adipose tissue of nine obese-non-diabetic and six obese-diabetic subjects undergoing bariatric surgery for body mass reduction.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10463997/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10463997:10": {
+      "node_id": "scifact_v1_2dad77882e:S:10463997:10",
+      "doc_id": 10463997,
+      "sentence_id": 10,
+      "text": "Specimens were collected during the surgery and approximately 1 year later.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10463997/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10463997:11": {
+      "node_id": "scifact_v1_2dad77882e:S:10463997:11",
+      "doc_id": 10463997,
+      "sentence_id": 11,
+      "text": "Markers of systemic inflammation, such as tumor necrosis factor-1α, interleukin (IL)-6 and IL-1β were evaluated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20491205:0": {
+      "node_id": "scifact_v1_2dad77882e:S:20491205:0",
+      "doc_id": 20491205,
+      "sentence_id": 0,
+      "text": "The prison population is increasing and the health problems of prisoners are considerable.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20491205:1": {
+      "node_id": "scifact_v1_2dad77882e:S:20491205:1",
+      "doc_id": 20491205,
+      "sentence_id": 1,
+      "text": "Prison is designed with punishment, correction and rehabilitation to the community in mind and these goals may conflict with the aims of health care.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20491205:2": {
+      "node_id": "scifact_v1_2dad77882e:S:20491205:2",
+      "doc_id": 20491205,
+      "sentence_id": 2,
+      "text": "A literature review showed that the main issues in prison health care are mental health, substance abuse and communicable diseases.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20491205:3": {
+      "node_id": "scifact_v1_2dad77882e:S:20491205:3",
+      "doc_id": 20491205,
+      "sentence_id": 3,
+      "text": "Women prisoners and older prisoners have needs which are distinct from other prisoners.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20491205:4": {
+      "node_id": "scifact_v1_2dad77882e:S:20491205:4",
+      "doc_id": 20491205,
+      "sentence_id": 4,
+      "text": "Health promotion and the health of the community outside prisons are desirable aims of prison health care.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21957231:1": {
+      "node_id": "scifact_v1_2dad77882e:S:21957231:1",
+      "doc_id": 21957231,
+      "sentence_id": 1,
+      "text": "For exploratory reasons this study partly replicated previous studies of the factor structure, reliability, and validity of the Pain Catastrophizing Scale (PCS).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21957231:2": {
+      "node_id": "scifact_v1_2dad77882e:S:21957231:2",
+      "doc_id": 21957231,
+      "sentence_id": 2,
+      "text": "Results demonstrated that across different pain subgroups, catastrophizing uniquely contributed variance to the prediction of the various aspects of general health status beyond the variance explained by pain intensity, age, gender, and chronicity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21957231:3": {
+      "node_id": "scifact_v1_2dad77882e:S:21957231:3",
+      "doc_id": 21957231,
+      "sentence_id": 3,
+      "text": "Across subgroups strongest associations were found between catastrophizing and mental health, general health perception, social functioning, and vitality.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21957231:4": {
+      "node_id": "scifact_v1_2dad77882e:S:21957231:4",
+      "doc_id": 21957231,
+      "sentence_id": 4,
+      "text": "Furthermore, the association between catastrophizing and the various aspects of general health status was not moderated by the chronicity of the pain.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21957231:5": {
+      "node_id": "scifact_v1_2dad77882e:S:21957231:5",
+      "doc_id": 21957231,
+      "sentence_id": 5,
+      "text": "Results of the confirmatory factor analysis statistically confirmed a three-factor model of the PCS, which was invariant across different subgroups of people with musculoskeletal pain.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20606520:9": {
+      "node_id": "scifact_v1_2dad77882e:S:20606520:9",
+      "doc_id": 20606520,
+      "sentence_id": 9,
+      "text": "QOL was assessed with EQ-5D and RAND-36 measures from 10 months to 7 yrs after discharge.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20606520:10": {
+      "node_id": "scifact_v1_2dad77882e:S:20606520:10",
+      "doc_id": 20606520,
+      "sentence_id": 10,
+      "text": "The majority (88%) of the elderly survivors assessed their present health state as good or satisfactory; 66% found it to be similar or better than 12 months earlier, and 48% similar or better than their preadmission state.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20606520:11": {
+      "node_id": "scifact_v1_2dad77882e:S:20606520:11",
+      "doc_id": 20606520,
+      "sentence_id": 11,
+      "text": "QOL measures by RAND-36 revealed that aging decreased their competencies most in physical functioning, physical role limitations, and vitality, but the elderly had better values in mental health than the controls.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20606520:12": {
+      "node_id": "scifact_v1_2dad77882e:S:20606520:12",
+      "doc_id": 20606520,
+      "sentence_id": 12,
+      "text": "However, QALYs of the elderly respondents were 21% to 35% lower than the mean QALY minus 2 sd units of the age- and gender-adjusted general population.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20606520:13": {
+      "node_id": "scifact_v1_2dad77882e:S:20606520:13",
+      "doc_id": 20606520,
+      "sentence_id": 13,
+      "text": "CONCLUSIONS High age alone is not a valid reason to refuse intensive care, but the benefits perceived by intensive care seem to decrease with aging, if reflected as QALYs.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:0": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:0",
+      "doc_id": 18872233,
+      "sentence_id": 0,
+      "text": "IMPORTANCE Bariatric surgery is associated with sustained weight loss and improved physical health status for severely obese individuals.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:1": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:1",
+      "doc_id": 18872233,
+      "sentence_id": 1,
+      "text": "Mental health conditions may be common among patients seeking bariatric surgery; however, the prevalence of these conditions and whether they are associated with postoperative outcomes remains unknown.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:2": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:2",
+      "doc_id": 18872233,
+      "sentence_id": 2,
+      "text": "OBJECTIVE To determine the prevalence of mental health conditions among bariatric surgery candidates and recipients, to evaluate the association between preoperative mental health conditions and health outcomes following bariatric surgery, and to evaluate the association between surgery and the clinical course of mental health conditions.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:3": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:3",
+      "doc_id": 18872233,
+      "sentence_id": 3,
+      "text": "DATA SOURCES We searched PubMed, MEDLINE on OVID, and PsycINFO for studies published between January 1988 and November 2015.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:4": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:4",
+      "doc_id": 18872233,
+      "sentence_id": 4,
+      "text": "Study quality was assessed using an adapted tool for risk of bias; quality of evidence was rated based on GRADE (Grading of Recommendations Assessment, Development and Evaluation) criteria.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:5": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:5",
+      "doc_id": 18872233,
+      "sentence_id": 5,
+      "text": "FINDINGS We identified 68 publications meeting inclusion criteria: 59 reporting the prevalence of preoperative mental health conditions (65,363 patients) and 27 reporting associations between preoperative mental health conditions and postoperative outcomes (50,182 patients).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "18872233/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:6": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:6",
+      "doc_id": 18872233,
+      "sentence_id": 6,
+      "text": "Among patients seeking and undergoing bariatric surgery, the most common mental health conditions, based on random-effects estimates of prevalence, were depression (19% [95% CI, 14%-25%]) and binge eating disorder (17% [95% CI, 13%-21%]).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "18872233/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18872233:7": {
+      "node_id": "scifact_v1_2dad77882e:S:18872233:7",
+      "doc_id": 18872233,
+      "sentence_id": 7,
+      "text": "There was conflicting evidence regarding the association between preoperative mental health conditions and postoperative weight loss.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:1": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:1",
+      "doc_id": 43220289,
+      "sentence_id": 1,
+      "text": "Bariatric surgery is the most effective treatment not only with regard to weight loss but also with obesity-associated illnesses.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:2": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:2",
+      "doc_id": 43220289,
+      "sentence_id": 2,
+      "text": "Health-related psychological and psychosocial variables have been increasingly considered as important outcome variables of bariatric surgery.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:3": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:3",
+      "doc_id": 43220289,
+      "sentence_id": 3,
+      "text": "However, the long-term impact of bariatric surgery on psychological and psychosocial functioning is largely unclear.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:4": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:4",
+      "doc_id": 43220289,
+      "sentence_id": 4,
+      "text": "The aim of this study was to evaluate the relationship between the course of weight and psychological variables including depression, anxiety, health-related quality of life (HRQOL), and self-esteem up to 4 years after obesity surgery.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:5": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:5",
+      "doc_id": 43220289,
+      "sentence_id": 5,
+      "text": "By standardized questionnaires prior to (T1) and 1 year (T2), 2 years (T3), and 4 years (T4) after surgery, 148 patients (47 males (31.8 %), 101 females (68.2 %), mean age 38.8 ± 10.2 years) were assessed.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "43220289/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:0": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:0",
+      "doc_id": 43220289,
+      "sentence_id": 0,
+      "text": "Extreme obesity is associated with severe psychiatric and somatic comorbidity and impairment of psychosocial functioning.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:14": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:14",
+      "doc_id": 5824985,
+      "sentence_id": 14,
+      "text": "CONCLUSIONS Bariatric surgery as delivered in the UK healthcare system is associated with dramatic weight loss, sustained at least 4 y after surgery.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:15": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:15",
+      "doc_id": 5824985,
+      "sentence_id": 15,
+      "text": "This weight loss is accompanied by substantial improvements in pre-existing T2DM and hypertension, as well as a reduced risk of incident T2DM, hypertension, angina, MI, and obstructive sleep apnoea.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:16": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:16",
+      "doc_id": 5824985,
+      "sentence_id": 16,
+      "text": "Widening the availability of bariatric surgery could lead to substantial health benefits for many people who are morbidly obese.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:3": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:3",
+      "doc_id": 19071857,
+      "sentence_id": 3,
+      "text": "CSO coordinators were contacted by e-mail to collect general information on the centers (e.g., number of bariatric operations).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:0",
+      "doc_id": 5824985,
+      "sentence_id": 0,
+      "text": "BACKGROUND Bariatric surgery is becoming a more widespread treatment for obesity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "5824985:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:1",
+      "doc_id": 5824985,
+      "sentence_id": 1,
+      "text": "Comprehensive evidence of the long-term effects of contemporary surgery on a broad range of clinical outcomes in large populations treated in routine clinical practice is lacking.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:2",
+      "doc_id": 5824985,
+      "sentence_id": 2,
+      "text": "The objective of this study was to measure the association between bariatric surgery, weight, body mass index, and obesity-related co-morbidities.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:5": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:5",
+      "doc_id": 40949706,
+      "sentence_id": 5,
+      "text": "One thousand seven titles were reviewed, 534 articles screened, and 115 included in the review.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:6": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:6",
+      "doc_id": 40949706,
+      "sentence_id": 6,
+      "text": "Factors that may be positively associated with weight loss after surgery include mandatory preoperative weight loss (7 of 14 studies with positive association).",
+      "paper_path_verified": true,
+      "finding_links": {
+        "40949706/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:7": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:7",
+      "doc_id": 40949706,
+      "sentence_id": 7,
+      "text": "Factors that may be negatively associated with weight loss include preoperative BMI (37 out of 62 studies with negative association), super-obesity (24 out of 33 studies), and personality disorders (7 out of 14 studies).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:8": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:8",
+      "doc_id": 40949706,
+      "sentence_id": 8,
+      "text": "Meta-analysis revealed a decrease of 10.1% excess weight loss (EWL) for super-obese patients (95% confidence interval (CI) [3.7–16.5%]), though there was significant heterogeneity in the meta-analysis, and an increase of 5.9% EWL for patients with binge eating at 12 months after surgery (95% CI [1.9–9.8%]).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:9": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:9",
+      "doc_id": 40949706,
+      "sentence_id": 9,
+      "text": "Further studies are necessary to investigate whether preoperative factors can predict a clinically meaningful difference in weight loss after bariatric surgery.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "40949706:10": {
+      "node_id": "scifact_v1_2dad77882e:S:40949706:10",
+      "doc_id": 40949706,
+      "sentence_id": 10,
+      "text": "The identification of predictive factors may improve patient selection and help develop interventions targeting specific needs of patients.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:3",
+      "doc_id": 5824985,
+      "sentence_id": 3,
+      "text": "METHODS AND FINDINGS This was an observational retrospective cohort study using data from the United Kingdom Clinical Practice Research Datalink.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5824985/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:4",
+      "doc_id": 5824985,
+      "sentence_id": 4,
+      "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014 were included and matched by propensity score to 3,882 obese patients without surgery.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5824985/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:5",
+      "doc_id": 5824985,
+      "sentence_id": 5,
+      "text": "The main outcome measures were change in weight and body mass index over 4 y; incident diagnoses of type 2 diabetes mellitus (T2DM), hypertension, angina, myocardial infarction (MI), stroke, fractures, obstructive sleep apnoea, and cancer; mortality; and resolution of hypertension and T2DM.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5824985/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5824985:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5824985:6",
+      "doc_id": 5824985,
+      "sentence_id": 6,
+      "text": "Weight measures were available for 3,847 patients between 1 and 4 mo, 2,884 patients between 5 and 12 mo, and 2,258 patients between 13 and 48 mo post-procedure.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:7": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:7",
+      "doc_id": 19071857,
+      "sentence_id": 7,
+      "text": "Most of the psychologists (n = 26/31) and psychiatrists (n = 10/10) stated that they systematically meet new patients only before surgery (56%) or both before and after the operation (30%); however, some psychologists and psychiatrists (14%) do not systematically meet all the patients (before and/or after surgery).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:8": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:8",
+      "doc_id": 19071857,
+      "sentence_id": 8,
+      "text": "Nevertheless, all the professionals provide psychology assessments, and about 75% of them offer a psychological follow-up, indicating a similarity regarding the practices of psychologists and psychiatrists.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:9": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:9",
+      "doc_id": 19071857,
+      "sentence_id": 9,
+      "text": "Our results highlight the place of psychological/psychiatric evaluations in French CSOs and emphasize the absence of mental health providers in several of these services.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:10": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:10",
+      "doc_id": 19071857,
+      "sentence_id": 10,
+      "text": "Post-operative psychological follow-up is not usually provided.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19071857:11": {
+      "node_id": "scifact_v1_2dad77882e:S:19071857:11",
+      "doc_id": 19071857,
+      "sentence_id": 11,
+      "text": "It would be appropriate to create clear recommendations for post-operative psychological or psychiatric long-term follow-up.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "29022271:4": {
+      "node_id": "scifact_v1_2dad77882e:S:29022271:4",
+      "doc_id": 29022271,
+      "sentence_id": 4,
+      "text": "This document outlines recommendations for the psychosocial evaluation of bariatric surgery patients, appropriate qualifications of those conducting these evaluations, communication of evaluation results and suggested treatment plan, and the extension of behavioral healthcare of the bariatric patient to the entire span of the surgical and postsurgical process.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "29022271/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:6": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:6",
+      "doc_id": 43220289,
+      "sentence_id": 6,
+      "text": "On average, participants lost 24.6 % of their initial weight 1 year after surgery, 25.1 % after 2 years, and 22.3 % after 4 years.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "43220289:7": {
+      "node_id": "scifact_v1_2dad77882e:S:43220289:7",
+      "doc_id": 43220289,
+      "sentence_id": 7,
+      "text": "Statistical analysis revealed significant improvements in depressive symptoms, physical dimension of quality of life, and self-esteem with peak improvements 1 year after surgery.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "43220289/f9": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20491205:5": {
+      "node_id": "scifact_v1_2dad77882e:S:20491205:5",
+      "doc_id": 20491205,
+      "sentence_id": 5,
+      "text": "The delivery of effective health care to prisoners is dependent upon partnership between health and prison services and telemedicine is one possible mode of delivery.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20606520:8": {
+      "node_id": "scifact_v1_2dad77882e:S:20606520:8",
+      "doc_id": 20606520,
+      "sentence_id": 8,
+      "text": "All elderly patients with day-1 Sequential Organ Failure (SOFA) scores >15 died during the ICU stay.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "18872233/f3": {
+      "doc_id": 18872233,
+      "statement": "Among patients seeking and undergoing bariatric surgery, depression was one of the most common mental health conditions, with a random-effects prevalence estimate of 19% (95% CI, 14%-25%).",
+      "relation_category": "MEASUREMENT",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "patients seeking and undergoing bariatric surgery",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "prevalence of depression",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_0824c4e188216d4ecd86e95e",
+        "entity_34ab1d458392c744ae4f579b",
+        "entity_9581e2752cefda8773dcb398"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "18872233:10",
+        "18872233:6",
+        "18872233:5"
+      ]
+    },
+    "43220289/f9": {
+      "doc_id": 43220289,
+      "statement": "During follow-up after bariatric surgery, psychological improvements showed a slow but not significant decline over time, parallel to weight regain.",
+      "relation_category": "ASSOCIATION",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "participants after bariatric surgery",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "after bariatric surgery"
+          }
+        ]
+      },
+      "object": {
+        "text": "psychological improvements",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B3",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_f981ac5ced0675ec9dccb4b6",
+        "entity_faf30044622b5e780a92fa25",
+        "entity_c97fd67d601ee02e8db1d282",
+        "entity_9c044659943a0a04c6c45425"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "43220289:7",
+        "43220289:5",
+        "43220289:11",
+        "43220289:10"
+      ]
+    },
+    "40949706/f4": {
+      "doc_id": 40949706,
+      "statement": "Mandatory preoperative weight loss may be positively associated with weight loss after bariatric surgery; 7 of 14 studies reported a positive association.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "mandatory preoperative weight loss",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "mandatory preoperative weight loss"
+          }
+        ]
+      },
+      "object": {
+        "text": "weight loss after surgery",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_0c2c6262642c6dd3bbaf2343",
+        "entity_dda7343a446fc3622d56c175",
+        "entity_b392d548e11f7e3d4b5bec05"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "40949706:3",
+        "40949706:6",
+        "40949706:4"
+      ]
+    },
+    "29022271/f5": {
+      "doc_id": 29022271,
+      "statement": "Bariatric behavioral health clinicians with specialized knowledge and experience are recommended to be involved in the evaluation and care of bariatric surgery patients both before and after surgery.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "bariatric behavioral health clinicians with specialized knowledge and experience",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "with specialized knowledge and experience"
+          }
+        ]
+      },
+      "object": {
+        "text": "evaluation and care of bariatric surgery patients",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B8",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_3ed985d04b3cbf1e8f00f7d2",
+        "entity_dee20d3f42807ab8be51a3ce"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "29022271:1",
+        "29022271:4",
+        "29022271:0"
+      ]
+    },
+    "5824985/f12": {
+      "doc_id": 5824985,
+      "statement": "No association was detected between bariatric surgery and fractures in the matched cohort.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "NEGATED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "bariatric surgery",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "patients with bariatric surgery"
+          }
+        ]
+      },
+      "object": {
+        "text": "fractures",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B10",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_b392d548e11f7e3d4b5bec05",
+        "entity_f7dc0e21146a24a18be9e6fc"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5824985:11",
+        "5824985:5",
+        "5824985:4",
+        "5824985:3"
+      ]
+    },
+    "19071857/f1": {
+      "doc_id": 19071857,
+      "statement": "International guidelines recommend pre-operative psychological assessment for bariatric surgery candidates.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "international guidelines",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "Pre-operative psychological assessment",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B12",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_458ca0c466e4041816920c86",
+        "entity_771e9dfde2fcd006857bff47"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "19071857:0"
+      ]
+    },
+    "10463997/f7": {
+      "doc_id": 10463997,
+      "statement": "In obese subjects undergoing bariatric surgery, body mass reduction led to attenuation of adipose tissue autophagy; specimens were collected during surgery and approximately 1 year later.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "body mass reduction following bariatric surgery",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "subcutaneous adipose tissue autophagy",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B17",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_9e828555fdcf5332632b85e8",
+        "entity_910605d345b37cf5b489a365",
+        "entity_c123fb3bcb3af7f696a7c1eb",
+        "entity_67888ff64950820e1a35c74d",
+        "entity_5d9329ef552836de3e34761f",
+        "entity_2fce8afaf37a6d1fdb5361cc",
+        "entity_332109f8a5d3c8769b705966"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "10463997:9",
+        "10463997:10"
+      ]
+    }
+  },
+  "entities": {
+    "entity_0824c4e188216d4ecd86e95e": {
+      "name": "patients seeking and undergoing bariatric surgery",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_34ab1d458392c744ae4f579b": {
+      "name": "depression",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_9581e2752cefda8773dcb398": {
+      "name": "binge eating disorder",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_f981ac5ced0675ec9dccb4b6": {
+      "name": "weight regain",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_faf30044622b5e780a92fa25": {
+      "name": "148 patients",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_c97fd67d601ee02e8db1d282": {
+      "name": "psychological improvements",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_9c044659943a0a04c6c45425": {
+      "name": "standardized questionnaires",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_0c2c6262642c6dd3bbaf2343": {
+      "name": "mandatory preoperative weight loss",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_dda7343a446fc3622d56c175": {
+      "name": "weight loss",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_b392d548e11f7e3d4b5bec05": {
+      "name": "bariatric surgery",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_3ed985d04b3cbf1e8f00f7d2": {
+      "name": "bariatric behavioral health clinicians",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_dee20d3f42807ab8be51a3ce": {
+      "name": "evaluation and care of patients",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_f7dc0e21146a24a18be9e6fc": {
+      "name": "fractures",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_458ca0c466e4041816920c86": {
+      "name": "Pre-operative psychological assessment",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_771e9dfde2fcd006857bff47": {
+      "name": "international guidelines",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_9e828555fdcf5332632b85e8": {
+      "name": "autophagy",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_910605d345b37cf5b489a365": {
+      "name": "bariatric surgery",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_c123fb3bcb3af7f696a7c1eb": {
+      "name": "humans",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_67888ff64950820e1a35c74d": {
+      "name": "obese-non-diabetic",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_5d9329ef552836de3e34761f": {
+      "name": "body mass reduction",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_2fce8afaf37a6d1fdb5361cc": {
+      "name": "adipose tissue",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_332109f8a5d3c8769b705966": {
+      "name": "obese-diabetic subjects",
+      "type": "POPULATION",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 18872233,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "patients seeking and undergoing bariatric surgery"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "patients seeking and undergoing bariatric surgery"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B3": {
+      "doc_id": 43220289,
+      "value": {
+        "methods": [
+          {
+            "entity_names": [
+              "standardized questionnaires"
+            ],
+            "text": "standardized questionnaires"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "weight regain"
+            ],
+            "text": "parallel to weight regain"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "148 patients"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "148 patients"
+          },
+          {
+            "kind": "SEX",
+            "text": "47 males (31.8 %), 101 females (68.2 %)"
+          },
+          {
+            "kind": "AGE",
+            "text": "mean age 38.8 ± 10.2 years"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "after bariatric surgery",
+            "kind": "FOLLOW_UP",
+            "text": "4-year follow-up period"
+          },
+          {
+            "kind": "OTHER",
+            "text": "over time"
+          }
+        ]
+      }
+    },
+    "B6": {
+      "doc_id": 40949706,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "bariatric surgery"
+            ],
+            "text": "bariatric surgery"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "surgery",
+            "kind": "OUTCOME_WINDOW",
+            "text": "after surgery"
+          }
+        ]
+      }
+    },
+    "B8": {
+      "doc_id": 29022271,
+      "value": {
+        "other": [
+          {
+            "entity_names": [
+              "bariatric behavioral health clinicians"
+            ],
+            "text": "with specialized knowledge and experience"
+          }
+        ],
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "bariatric surgery patients"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "surgery",
+            "kind": "OTHER",
+            "text": "both before and after surgery"
+          }
+        ]
+      }
+    },
+    "B10": {
+      "doc_id": 5824985,
+      "value": {
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "All 3,882 patients registered in the database and with bariatric surgery on or before 31 December 2014"
+          },
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "3,882 obese patients without surgery"
+          },
+          {
+            "kind": "GEOGRAPHY",
+            "text": "United Kingdom"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B12": {
+      "doc_id": 19071857,
+      "value": {
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "bariatric surgery candidates"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "bariatric surgery",
+            "kind": "OTHER",
+            "text": "Pre-operative"
+          }
+        ]
+      }
+    },
+    "B17": {
+      "doc_id": 10463997,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "adipose tissue"
+            ],
+            "text": "subcutaneous adipose tissue"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "bariatric surgery"
+            ],
+            "text": "undergoing bariatric surgery for body mass reduction"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "humans"
+            ],
+            "role": "HOST",
+            "species_text": "humans"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "obese-non-diabetic",
+              "obese-diabetic subjects"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "nine obese-non-diabetic and six obese-diabetic subjects"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "anchor_text": "the surgery",
+            "kind": "FOLLOW_UP",
+            "text": "approximately 1 year later"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 18872233,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 43220289,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 40949706,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 29022271,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 5824985,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_text": "propensity-score-matched obese patients without surgery"
+      }
+    },
+    "C8": {
+      "doc_id": 19071857,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 10463997,
+      "value": {
+        "kind": "WITHIN_GROUP_BASELINE",
+        "reference_text": "Specimens collected during the surgery"
+      }
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

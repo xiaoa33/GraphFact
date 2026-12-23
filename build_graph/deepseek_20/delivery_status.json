@@ -1,0 +1,68 @@
+{
+  "completed": "2026-12-23T11:09:12+08:00",
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "status": "COMPLETED",
+  "graph_rebuilt": false,
+  "retrieval_modified": false,
+  "source_requests_do_not_contain_gold": true,
+  "summary": {
+    "completed": 20,
+    "label_matches_original_gold": 12,
+    "label_match_rate_original_gold": 0.6,
+    "confusion_matrix": {
+      "SUPPORT": {
+        "SUPPORT": 5,
+        "CONTRADICT": 0,
+        "NOINFO": 3
+      },
+      "CONTRADICT": {
+        "SUPPORT": 0,
+        "CONTRADICT": 5,
+        "NOINFO": 3
+      },
+      "NOINFO": {
+        "SUPPORT": 2,
+        "CONTRADICT": 0,
+        "NOINFO": 2
+      }
+    },
+    "citation_references_valid": 20,
+    "claims_citing_a_gold_sentence": 14,
+    "model_usage_all_attempts": {
+      "prompt_tokens": 228221,
+      "completion_tokens": 4669,
+      "total_tokens": 232890,
+      "prompt_cache_hit_tokens": 24576,
+      "prompt_cache_miss_tokens": 203645
+    },
+    "estimated_cost_cny_offpeak": 0.222813,
+    "estimated_cost_cny_peak": 0.445625,
+    "cost_note": "Estimated from all received responses, including validation retries. One disconnected request returned no usage and may have unreported billing; account invoice is authoritative.",
+    "api_calls": 23,
+    "elapsed_seconds": 53.27,
+    "api_request_attempts": 23,
+    "successful_http_responses": 22,
+    "network_failures_without_response": 1,
+    "invalid_reference_responses_retried": 2
+  },
+  "official_pricing_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "official_thinking_mode_source": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
+  "artifacts": [
+    "README.md",
+    "report.json",
+    "run_audit.json",
+    "命题286完整流程.md",
+    "requests/",
+    "responses/",
+    "answers/",
+    "progress.log"
+  ],
+  "limitations": [
+    "Small training sample, not a held-out benchmark.",
+    "Original gold includes suspected mismatch164 and conditional/scope gaps413/466/1042; raw agreement is not definitive factual accuracy.",
+    "NOINFO in the source means absent annotation; the graph may retrieve relevant evidence in other papers.",
+    "Reference existence is programmatically checked; semantic sufficiency is separately reviewed.",
+    "This tests graph-grounded answering; it does not isolate graph benefit over a plain-text retrieval baseline."
+  ]
+}

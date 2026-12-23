@@ -1,0 +1,32 @@
+{
+  "id": "3523e7b7-660a-43c4-8feb-51834124932f",
+  "object": "chat.completion",
+  "created": 1797996613,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"SUPPORT\",\"explanation_zh\":\"大型遗传与生物标志物荟萃分析显示IL6R通路与冠心病存在因果关联，且降低IL-6相关信号可降低心血管风险，支持IL-6信号在动脉粥样硬化性心血管病中的重要作用。\",\"citations\":[{\"finding_id\":\"18199839/f15\",\"doc_id\":18199839,\"sentence_ids\":[11],\"reason_zh\":\"大规模遗传与生物标志物数据支持IL6R通路与冠心病的因果关联。\"},{\"finding_id\":\"18199839/f9\",\"doc_id\":18199839,\"sentence_ids\":[8],\"reason_zh\":\"每继承一个358Ala拷贝，IL-6浓度升高14.6%，显示IL6R变异与IL-6水平相关。\"},{\"finding_id\":\"33118292/f6\",\"doc_id\":33118292,\"sentence_ids\":[5,6],\"reason_zh\":\"抑制IL-6信号（如Tocilizumab）可能降低患者心血管风险。\"}],\"limitations_zh\":[\"证据主要针对冠心病及IL6R信号通路，未直接覆盖全部动脉粥样硬化性心血管疾病表型。\",\"Tocilizumab与天然化合物的心血管获益来自综述性推測，缺乏直接干预试验结果。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 20632,
+    "completion_tokens": 269,
+    "total_tokens": 20901,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 20504
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

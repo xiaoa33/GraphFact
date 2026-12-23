@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETED",
+  "local_retrieval_and_structure_api_calls": 0,
+  "additional_model_requests": 20,
+  "baseline_results_unchanged": true,
+  "viewer_url": "http://127.0.0.1:18765",
+  "graph_checks": {
+    "status": "PASSED",
+    "nodes": 386883,
+    "relationships": 922893,
+    "original_node_counts_unchanged": true,
+    "original_relationship_type_counts_unchanged": true,
+    "added_transition_from": 1,
+    "added_transition_to": 1,
+    "transition_target": "ApoE3"
+  },
+  "model_checks": {
+    "status": "PASSED",
+    "requests": 20,
+    "system_prompt_identical": true,
+    "model_and_generation_settings_identical": true,
+    "same_claims": true,
+    "baseline_report_unchanged": true,
+    "retrieval_frozen_before_paid_requests": true,
+    "citation_references_valid": 20,
+    "no_web_tools": true,
+    "no_response_reasoning_tokens": true,
+    "no_gold_fields_in_request_context": true,
+    "paper_limit": 10,
+    "finding_limit": 50
+  },
+  "comparison": "C:\\Users\\xiamu\\Desktop\\作业\\知识图谱\\code\\build_graph\\deepseek_20_v2\\README.md"
+}

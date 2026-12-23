@@ -1,0 +1,295 @@
+﻿候选组ID,匹配词,分级,原实体数,现实体数,已合并关系数,保留关系数,待定关系数,原因,名称预览（最多10项）
+cand_6f31d335f193be812e3a,a. gambiae,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Anopheles gambiae / Anopheles gambiae Giles
+cand_fcdf4b0baa5e3a25ee55,adcc,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Neutrophil-mediated antibody-dependent cell-mediated cytotoxicity / antibody-dependent cell-mediated cytotoxicity
+cand_adb2f08b9373a954b298,adenine nucleotides,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,adenine nucleotides / total adenine nucleotides
+cand_97ab17b6d63a2ececd49,adolescent females,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,adolescent females / adolescent females
+cand_5a320f06f86622a7be16,adolescents,按规则保留分开,5,5,0,10,0,不同研究人群保留文档范围,adolescents / adolescents / Dutch adolescents / adolescents / adolescents
+cand_e42ed396938537cb70b0,adoptees,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,adoptees / adoptees
+cand_e80c6fc5a22205d756ae,adult females,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,adult females / adult females
+cand_4e67640447b3a6a7cab2,adult population,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,adult population / adult population
+cand_a7e82d4bd0a4732d4455,adults,按规则保留分开,13,13,0,78,0,不同研究人群保留文档范围,adults / adults / adults / adults / adults / adults / adults / adults / adults / adults
+cand_6996f5c6076d95ccea19,aes,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,adverse events / treatment-related adverse events
+cand_1ac402206f8ef9a10594,af,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,chronic atrial fibrillation / atrial fibrillation
+cand_bc2e118e35fde435b558,african american women,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,African American women / African American women
+cand_e03c27bebc771bc8132e,african americans,按规则保留分开,7,7,0,21,0,不同研究人群保留文档范围,African Americans / African Americans / African Americans / African Americans / African Americans / African Americans / African Americans
+cand_e00fd4dfa350feab3334,african-american women,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,African-American women / African-American women
+cand_caaa7b11b78df7104547,alendronate,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,alendronate / Alendronate sodium
+cand_32365867ac13fb63cfd7,algorithms,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,algorithms / clinical algorithms
+cand_8e3b85dd80015f45a0ca,all patients,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,all patients / all patients / All patients
+cand_c52c6aeb01bfb640e9e7,all-cause mortality,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,all-cause mortality / mortality
+cand_32e2a0e9ce929afeacec,alpa,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,alpA / AlpA
+cand_3f9066d631ae8b1055ca,alpb,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,alpB / AlpB
+cand_c72e8e9707cca801af66,alt pathway,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,alternative lengthening of telomeres (ALT) pathway / Alternative lengthening of telomeres
+cand_6f2d7eec8b7f33b3f6a9,americans,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Americans / Americans
+cand_51e068a3607316eb70a9,anti-müllerian hormone,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Anti-Müllerian hormone / Anti-müllerian hormone
+cand_116558e52f732f7a42db,apoe4,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Apoe4 / apolipoprotein E4
+cand_a38d1cdebdb525e556eb,arabidopsis,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,Arabidopsis thaliana / arabidopsis / Arabidopsis
+cand_78449d2d4e4e8a5fbf55,arabidopsis thaliana,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Arabidopsis thaliana / Arabidopsis
+cand_10c4c299f7d41f8dae71,art patients,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,patients receiving antiretroviral treatment (ART) / Chinese HIV-infected patients / ART patients
+cand_853e406372a8b4fe5f0d,arterial compliance,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,central arterial compliance / arterial compliance
+cand_fb904cb6b515eaf2a3fc,ascs,按规则保留分开,2,2,0,1,0,明确不同物种,ASCs / human subcutaneous adipose-derived stem cells
+cand_500145251f8818a7c904,athletes,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,highly trained female cyclists / athletes
+cand_e16831a4b706bcc7e95a,atrial fibrillation,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,chronic atrial fibrillation / atrial fibrillation / Atrial fibrillation
+cand_e31e38873bc6ccaef256,bace1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,β-site amyloid precursor protein-cleaving enzyme 1 / Bace1
+cand_4e4b37c4ba61f7818941,bapwv,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Mean brachial-ankle pulse wave velocity / brachial-ankle pulse wave velocity
+cand_6d365cdc01ced0d0e2a8,bicarbonate,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,bicarbonate / sodium bicarbonate
+cand_1645a824bdf1e12f0692,biofilm formation,按规则保留分开,3,3,0,3,0,明确不同物种,biofilm formation / biofilm formation / biofilm formation
+cand_66f231795996a2dc9318,black,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Black / black
+cand_0a8c2e0c81befa5db811,blacks,按规则保留分开,6,6,0,15,0,不同研究人群保留文档范围,blacks / black / blacks / blacks / blacks / Blacks
+cand_cca955450cb789eb83e9,bleeding,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,bleeding / postoperative bleeding
+cand_316156e8922e4a8e1ab6,bmrb,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,bmrB / BmrB
+cand_f6e5ae8f5fee29ecaf44,bmscs,按规则保留分开,2,2,0,1,0,明确不同物种,murine and human bone marrow-derived mesenchymal stem cells / bone marrow stromal cells/skeletal stem cells
+cand_6a2ef9a5d6e84b051eeb,boys,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,boys / boys / boys / boys
+cand_ca1847747d8a76623b58,breast cancer patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,breast cancer patients / breast cancer patients
+cand_1dafc5d5a1f64c7923f4,burden,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,caregiver burden / burden
+cand_ebface08bf3a0fdf7ca6,cachexia,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Cancer-associated cachexia / cachexia
+cand_c3481b1466fe1fb707a5,cancer invasion,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,ovarian cancer invasion / cancer invasion
+cand_559c6afc50c339e1d652,cancer patients,按规则保留分开,12,12,0,66,0,不同研究人群保留文档范围,cancer patients / cancer patients / cancer patients / cancer patients / cancer patients / cancer patients / cancer patients / cancer patients / cancer patients / cancer patients
+cand_ff007a796362be5c1bb7,cancer survivors,按规则保留分开,9,9,0,36,0,不同研究人群保留文档范围,Cancer survivors / cancer survivors / cancer survivors / cancer survivors / cancer survivors / cancer survivors / cancer survivors / cancer survivors / cancer survivors
+cand_6da821f02f2ad53b01c8,carers,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,family care givers / carers
+cand_c460244c6d7e058f124f,caucasians,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,Caucasians / Caucasians / Caucasians / Caucasians
+cand_3c9738141c864d48f680,cbpa,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,choline-binding protein A / cbpA
+cand_c4cbca9584ec27be2d65,cd9,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,CD9 / CD9
+cand_23ddb743a4bb554673fd,children,按规则保留分开,26,26,0,325,0,不同研究人群保留文档范围,children / children / children / children / children / children / Children / children / children / children
+cand_7d90f018f8d65e58aa99,chinese,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Chinese / Chinese
+cand_e32fb4d4cfd664547946,ciclopirox,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,ciclopirox olamine / ciclopirox
+cand_be9cd31410619b09ad50,cilia,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,cilia / primary cilia
+cand_ed099f4a63eb929d4522,ciliated sensory neurons,按规则保留分开,2,2,0,1,0,明确不同物种,ciliated sensory neurons / ciliated sensory neurons
+cand_7993352bd77d92761b15,clinicians,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,clinicians / local physicians
+cand_359fcae5a2516cd35cea,community nurses,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,community nurses / community nurses
+cand_59d3a707f0864ec495f6,contractile ring,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,actomyosin contractile ring / contractile ring
+cand_ff2643aac853889d200e,control subjects,按规则保留分开,6,6,0,15,0,不同研究人群保留文档范围,control subjects / control subjects / control subjects / control subjects / control subjects / control subjects
+cand_733ccaa991e783a5d4af,controls,按规则保留分开,17,17,0,136,0,不同研究人群保留文档范围,controls / Controls / controls / controls / age matched healthy smokers / controls / controls / controls / controls / controls
+cand_548268ec21b2ad5e4981,conventional cytology,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,cytology / conventional cytology
+cand_ba852b2ce46b36b8ec73,cortex,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,cortex / cerebral cortex
+cand_682f3e03a83337f1701b,critically ill patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,critically ill patients / critically ill patients
+cand_e19c546adbbce924b3ac,cyp18a1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,cytochrome P450 enzyme / Cyp18a1
+cand_da954968aba41d207b74,cytotoxicity assays,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,cytotoxicity assays / complement-dependent cytotoxicity assays
+cand_9920564565421a4668d2,dax1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,DAX1 / Dax1
+cand_abfe1db9055f8ecf11bf,dfoxo,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,dFOXO / dfoxo
+cand_5ec0edb73eaf924fb632,dhr96,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,DHR96 / Drosophila DHR96 nuclear receptor
+cand_3a1f9793cfe90bec7af8,diabetes mellitus,按规则保留分开,4,3,1,5,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,diabetes mellitus / diabetes / Diabetes mellitus / autoimmune diabetes mellitus
+cand_83327cf314191cbe2d14,diabetic patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,diabetic patients / diabetic patients
+cand_dff00cccc1a44d76a6c9,dialysis patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,dialysis patients / dialysis patients
+cand_64aec8fa0c9c3284f4b5,diastolic pressure,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,diastolic pressure / Resting diastolic pressure
+cand_3ce28b416f011f02eb71,diet-induced obesity,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,obesity / diet-induced obesity
+cand_b872b6ab362d2e5bd562,dio2,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,iodothyronine deiodinase 2 / Dio2
+cand_1cb0259360aa8b7ca875,dizygotic twins,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,dizygotic twins / dizygotic twins
+cand_dabbac8fd89df82bd2db,dnmt3a,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Dnmt3a / DNMT3A
+cand_5432cef1d1e1c84ae0dd,dz,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,dizygotic / dizygotic twins
+cand_a6a08411a63285d199e2,east asians,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,East Asians / east Asians
+cand_7692b11ce816b5f5b4cd,ei,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Energy intake / Total energy intake
+cand_b5db7db76b4d5a85cb40,elderly hypertensive patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,elderly hypertensive patients / elderly hypertensive patients
+cand_c8f7110c8caf875943c0,elderly people,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,elderly people / elderly people
+cand_d735e37e1e39e41e9b93,erap1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Endoplasmic reticulum (ER)-associated aminopeptidase (ERAP)1 / ERAP1
+cand_d8b858d69943b7acb3f5,extremely premature infants,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,extremely premature infants / extremely premature infants
+cand_8381e45b1d4e827068f8,family doctors,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,family doctors / Family doctors
+cand_1b0cef40a251bf5ff2df,female patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,female patients / Female patients
+cand_a743a775395d5e5a239a,females,按规则保留分开,10,10,0,45,0,不同研究人群保留文档范围,females / females / females / females / females / Females / females / females / females / females
+cand_557c5a60a872e0486fd8,fidelity,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,DNA replication fidelity / fidelity
+cand_0629d44793b7291d1548,first-degree relatives,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,first-degree relatives / first-degree relatives
+cand_9d77d0402fca78128fdd,fis1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,FIS1 / FIS1
+cand_37ec4d59b68c5e31481d,fkbp51,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,FK506 binding protein-51 / FKBP51
+cand_87950266239d41f610ad,fret,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,fluorescence resonance energy transfer technology / fluorescence resonance energy transfer
+cand_de1142684155eca9f059,fto,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,FTO / FTO
+cand_a48ec59ffe7381d6d7ea,general population,按规则保留分开,10,10,0,45,0,不同研究人群保留文档范围,general population / general population / general population / general population / general population / general population / general population / general population / general population / general population
+cand_4a4cd96abe9c87bd910b,gerbils,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,gerbils / Mongolian gerbils
+cand_65affe1c0d7e7e56c962,girls,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,girls / girls / girls / girls
+cand_4d70818a5c4e0faad0ef,gps,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,general practitioners / Swedish general practitioners
+cand_e6e58a334d613a50bab1,group 2,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,"group 2 / Group 2 / hearing babies acquiring sign language only, not speech / normal volunteers"
+cand_d61ccfd0fa043b1146c1,group a,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,"group A / patients with (group A, n=72)"
+cand_70a1a558f660166c4efa,group b,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,"group B / without (group B, n=66) statins"
+cand_0777d086b4c0244eb614,hclock,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,hCLOCK protein / human Clock
+cand_4637cd4b03cd2d6f16bf,healthy adults,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,healthy adults / healthy adults
+cand_3ea671ed37ed9e452184,healthy controls,按规则保留分开,13,13,0,78,0,不同研究人群保留文档范围,healthy control / healthy controls / healthy controls / healthy controls / healthy adults / healthy controls / healthy controls / healthy controls / healthy subjects / healthy controls
+cand_4a0d0822f21f53f64f08,healthy donors,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,healthy donors / healthy donors
+cand_479eb41e80eb18b32f70,healthy individuals,按规则保留分开,7,7,0,21,0,不同研究人群保留文档范围,healthy individuals / healthy individuals / healthy individuals / healthy individuals / healthy individuals / healthy individuals / healthy individuals
+cand_0bb68dadc3e6adb9d4d8,healthy subjects,按规则保留分开,7,7,0,21,0,不同研究人群保留文档范围,healthy subjects / healthy subjects / healthy subjects / healthy subjects / healthy subjects / healthy subjects / healthy subjects
+cand_46c3e485aea14a42cd69,healthy volunteers,按规则保留分开,8,8,0,28,0,不同研究人群保留文档范围,healthy volunteers / healthy volunteers / healthy volunteers / healthy volunteers / healthy volunteers / healthy volunteers / healthy volunteers / healthy volunteers
+cand_60955a5da2724a02cb9a,hemodialysis patients,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,hemodialysis patients / hemodialysis patients / hemodialysis patients
+cand_6ce2472e18be266e50b5,hepatitis c,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Hepatitis C / hepatitis C infection
+cand_91cdd89ec94d679f7930,high-income countries,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,high-income nations / high-income countries / high-income countries
+cand_d02de5521f0fb66a872f,hispanic,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Hispanic / Hispanic
+cand_09b2e9e61eb688b23484,hispanics,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,Hispanics / Hispanics / Hispanics / Hispanic
+cand_dbf61c23d36df89ffed9,hiv-1 infected individuals,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,HIV-1 infected individuals / HIV-1 infected individuals
+cand_0641d51bae6c645373e3,hiv-infected individuals,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,HIV-infected individuals / HIV-infected individuals
+cand_66be8cc39a98645c213c,hiv-infected patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,HIV-infected patients / HIV-infected patients
+cand_ec1a0143b25837fd2bb4,hiv-infected subjects,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,HIV-infected subjects / HIV-infected subjects
+cand_481395b28eb573658df9,hmlh1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,human Mut L homologue 1 / hMLH1
+cand_62eac85b663a387b14f6,homeless families,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Homeless families / Homeless families
+cand_99ee513ede1800cafa63,hospital length of stay,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,length of stay / hospital length of stay
+cand_3ed35b231ce69861212a,hrde-1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Argonaute protein HRDE-1 / heritable RNAi defective 1
+cand_d9b5beed7da7bbb367b8,human patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,human patients / human patients
+cand_22f8e787e9312c28462d,hydroxyethyl starches,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Hydroxyethyl starches (HES) / hydroxyethyl starches
+cand_3869b5d5659c06668dbf,il-6 mko,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Muscle-specific IL-6 knockout / Skeletal muscle-specific IL-6 knockout (IL-6 MKO) mice
+cand_e7d9356422e62cca795f,il6,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,interleukin 6 / Il6
+cand_944c4f690f6f187175bb,individuals of european descent,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,individuals of European descent / individuals of European descent
+cand_68f257cd2b14e473f729,infants,按规则保留分开,8,8,0,28,0,不同研究人群保留文档范围,infants / infants / infants / infants / infants / infants / infants / Infants
+cand_3ce340d8b092048516d1,infertile women,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,infertile women / Infertile women
+cand_abbe641bd8e41326c327,invasive breast cancer,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,breast cancer / invasive breast cancer
+cand_9e1c1e184c439db327ea,ipf,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,familial idiopathic pulmonary fibrosis / Idiopathic pulmonary fibrosis / idiopathic pulmonary fibrosis
+cand_8dea68d05e51a1be1d1a,islets,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,pancreatic islets / islets
+cand_26253cdaa64ad3d72834,kenyan children,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Kenyan children / Kenyan children
+cand_c11bf371ae3da0f67415,korean men,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Korean men / Korean men
+cand_4c578d8b6bca0bc1856a,korean women,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Korean women / Korean women
+cand_b46daefbdf984634886f,koreans,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,Koreans / Koreans / Koreans
+cand_fdde1efdd62ba621e465,life expectancy,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,life expectancy at birth / life expectancy
+cand_19b1abfe55497ad7d8d4,life expectancy at birth,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,life expectancy at birth / life expectancy
+cand_401abc4191a0f4d2d289,light smokers,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,light smokers / continued light smokers
+cand_6d699a2647a4eabca10f,listeners,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,listeners / Listeners
+cand_72833bbaebde8abe32dc,listeria,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Listeria / Listeria monocytogenes
+cand_b876d450194242a93d47,ltp,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,Long-term potentiation / long-term potentiation / Synaptic long-term potentiation
+cand_4535546c4cb536a14fc9,lung cancer patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,lung cancer patients / lung cancer patients
+cand_8af2b314bb0b48755822,mal,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,maltose-utilization genes / MAL
+cand_f019a855c75cf7f5ac97,malays,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Malays / Malays
+cand_81c1ef897c08748ef755,male patients,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,male patients / Male patients / male patients
+cand_626c25f62d2eedecd467,male physicians,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,male physicians / male physicians
+cand_202ce06b6078031e26b8,male prisoners,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,male prisoners / male prisoners
+cand_29c560d8706f6bec03a4,males,按规则保留分开,14,14,0,91,0,不同研究人群保留文档范围,males / males / males / males / males / males / males / males / males / males
+cand_2f4d4552d9d20ab7b4a8,mbp,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,myelin basic protein / myelin basic protein
+cand_ac1415594c9642996003,mdr-tb patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,MDR-TB patients / MDR-TB patients
+cand_940b0e2b6af757980d1f,medicare beneficiaries,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,Medicare beneficiaries / Medicare beneficiaries / Medicare beneficiaries
+cand_e0199121a398b5845175,medication group,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,medication group / medication group
+cand_6f06a754ef6d18b6501f,membranes,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,plasma membranes / membranes
+cand_80e9753e8c6f9ca1add1,men and women,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,men and women / men and women / men and women
+cand_c962f796ec2745f49f3e,mexican americans,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Mexican Americans / Mexican Americans
+cand_28b7429d05e107a8a342,middle-income countries,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Middle-income countries / middle-income countries
+cand_d65c5dfa6a89aecaa233,mortality from all causes,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,mortality from all causes / mortality
+cand_509ea6e1b58e0d273d37,mother cells,按规则保留分开,2,2,0,1,0,明确不同物种,mother cells / mother cells
+cand_2a11310bff82c2912690,mothers,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,mothers / mothers
+cand_517b5960b8e44a1d8b00,mouse es cells,按规则保留分开,2,2,0,1,0,明确不同物种,mouse ES cells / murine ES cells
+cand_a404f1b4e340f16e3ad3,msna,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,Muscle sympathetic nerve activity / muscle sympathetic nerve activity assessed from multiunit discharges / muscle sympathetic nerve activity
+cand_fb4b411de426e224a7ab,myelin basic protein,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,myelin basic protein / myelin basic protein
+cand_1e9441493947b8b476a8,myocarditis,按规则保留分开,4,3,1,5,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,Myocarditis / autoimmune myocarditis / myocarditis / experimental autoimmune myocarditis
+cand_91d01058c066700cc837,nacl,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,NaCl 0.9% / NaCl
+cand_823bdfd7a9552c3d808c,neurod1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,NEUROD1 / NeuroD1
+cand_94f4819d9d2bbfd7acb7,never smokers,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,never smokers / never smokers / never smokers
+cand_ce415a869f69c8f6b740,new patients,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,new patients / new patients / new patients / new patients
+cand_2d4497957ee37b3c4d64,non-hispanic whites,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,non-Hispanic whites / non-Hispanic whites
+cand_937bb45f1f251baccb5a,non-invasive ventilation,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,ward based non-invasive ventilation / non-invasive ventilation
+cand_1cdfb2d76d652af4d76a,non-smokers,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,non-smoking controls / non-smokers
+cand_fc6312d32237bbc77ba4,nonpregnant controls,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,nonpregnant controls / nonpregnant controls
+cand_81d49ded0e22dc75a239,nonsurvivors,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,nonsurvivors / nonsurvivors
+cand_b008d4e17759e7fa2d41,normal individuals,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,normal individuals / normal individuals
+cand_d0a5f4584fa1bcace994,normal subjects,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,normal subjects / normal subjects
+cand_8627d86aea0df8f3e778,normal-weight children,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,normal-weight children / normal-weight children
+cand_727ae9a40e13bd9fa287,norwegian women,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Norwegian women / Norwegian women
+cand_da0b030fe31bcd41d2e4,npt1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,NA phosphoribosyltransferase / NPT1
+cand_24159fe42b99787afb30,nr1h4,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,NR1H4 / farnesoid X receptor
+cand_00d9b0562cd59e0823f4,nucleosome assembly,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,replication-coupled nucleosome assembly / nucleosome assembly
+cand_b977d45582a00e3444ec,nudt15,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,NUDT15 / MTH2
+cand_de024e933b8bec13782d,obese individuals,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,obese individuals / obese individuals / obese individuals
+cand_73ef905cbb338827d251,obese patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,obese patients / obese patients
+cand_851f33f106fb3719aaab,obese women,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,obese women / obese women
+cand_a0f4c740880fd3ddfead,oct3/4,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Oct3/4 / Oct3/4
+cand_1a048666b2d908429031,older adults,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,older adults / older adults
+cand_6a5fa5a6ceada7e7a410,omega-3 fatty acids,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,omega-3 / omega-3 fatty acids
+cand_5c73169d1782d3df8473,oncologists,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,oncologists / oncologists / oncologists
+cand_cc8b5812ca23043dc6bc,oocyte donors,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,oocyte donors / oocyte donors
+cand_669bf0a235a967df94d6,outflow tract,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,cardiac outflow tract / outflow tract
+cand_13e920cd4bb42f737481,outpatients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,Outpatients / outpatients
+cand_bd6b0f0a7d15e5b2fb7e,overall median survival,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,survival / overall median survival
+cand_8ee0367214a6bba44423,overcrowding,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,residential overcrowding / Overcrowding / overcrowding
+cand_12f4fed43bb518d27df1,parents,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,parents / parents / parents / parents
+cand_45ca9071383537d3da8c,participants,按规则保留分开,6,6,0,15,0,不同研究人群保留文档范围,participants / participants / participants / participants / participants / participants
+cand_ab037c09d7df9a3c7a16,patient,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,patient / patient / patient
+cand_bd8ece5bba10cff1a331,patients,按规则保留分开,26,26,0,325,0,不同研究人群保留文档范围,patients / patients / patients / patients / patients / patients / patients / patients / patients / patients
+cand_fb485157fe6cce50c8b3,patients older than 65 years,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,patients older than 65 years / patients older than 65 years
+cand_884802cf7fc8b0b37fce,patients on dialysis,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,patients on dialysis / patients on dialysis
+cand_39fa5f6dd01954619197,patients with cancer,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,patients with cancer / patients with cancer / patients with cancer
+cand_371dd6fbe3ed5f772b1f,patients with lung cancer,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,patients with lung cancer / patients with lung cancer
+cand_32ca90f6bbdba40fc2b7,pcsk1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,pro-protein convertase PCSK1 / PCSK1
+cand_1ef2120a6b204b84e5cd,pediatric patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,pediatric patients / pediatric patients
+cand_4f3a51cd39db34b13f96,people living with hiv,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,people living with HIV / people living with HIV / people living with HIV
+cand_1672c1b6a52a777ccb05,percent mammographic density,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,percent mammographic density / Mammographic density
+cand_5d2f91b0e55f80044abc,pgr,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,PGR / progesterone receptor
+cand_edea6be96db2e6b1b04c,pharmacists,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,pharmacists / pharmacists
+cand_b1a2e995dfbceaa77318,physicians,按规则保留分开,8,8,0,28,0,不同研究人群保留文档范围,physicians / oncologists / physicians / physicians / physicians / physicians / physicians / physicians
+cand_39c0411c86696d238000,ploidy,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,ploidy / DNA ploidy
+cand_a11847d0cffe7cdf2c96,polyploidy,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,polyploidy / cellular polyploidy / Polyploidy
+cand_715ef1bd85fbfb306492,poor responders,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,poor responders / poor responders / poor responders
+cand_0a5ce7de01ca906e69e6,postmenopausal women,按规则保留分开,14,14,0,91,0,不同研究人群保留文档范围,postmenopausal women / postmenopausal women / postmenopausal women / postmenopausal women / postmenopausal women / postmenopausal women / postmenopausal women / postmenopausal women / postmenopausal women / postmenopausal women
+cand_7c96ba1393f90c634bf9,ppk1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,polyphosphate kinase 1 / ppk1
+cand_8115288fd70d26804596,pre-art patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,HIV-infected patients enrolled in a pre-antiretroviral treatment (pre-ART) program / pre-ART patients
+cand_9d68fb6724a050d2ffe8,pregnant women,按规则保留分开,6,6,0,15,0,不同研究人群保留文档范围,pregnant women / pregnant women / Pregnant women / pregnant women / pregnant women / normotensive pregnant women
+cand_01fc8e988000930f5a17,premenopausal women,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,premenopausal women / premenopausal women / premenopausal women / premenopausal women
+cand_4f9b25f5ad8e951989d6,preterm infants,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,preterm infants / Preterm infants / preterm infants / Preterm infants
+cand_ee52bd96c5711143ebf5,prfa,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,PrfA / prfA
+cand_f56f543f7de9eea472fe,primary care physicians,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,primary care physicians / primary care physicians
+cand_c43d78e719d4cee0d178,prison population,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,prison population / prison population
+cand_0ccd30841bd13670dff8,prisoners,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,Prisoners / prisoners / male prisoners
+cand_457cdff0904c85a61d46,professionals,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,professionals / professionals / professionals
+cand_fe8ce959858a8fc3d44f,psychologists,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,psychologists / psychologists
+cand_1119ae876a78355042b3,pvn,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,paraventricular nucleus of the hypothalamus / paraventricular nucleus
+cand_ab62a25e5903b57408dc,quality of life,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,health-related quality of life / quality of life
+cand_b2e4862e6913f9914fbc,rdr1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Rdr1 / RDR1
+cand_8c56d585566c7705e390,renal failure,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,chronic renal failure / renal failure
+cand_585ee076f5457365ec3f,renal transplant patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,renal transplant patients / renal transplant patients
+cand_94f952b0edfd66127d77,replication stress,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,replication stress / DNA replication stress
+cand_061c8f4528965dab86a5,respondents,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,respondents / respondents
+cand_bd083be242c8a71fbbe7,retention,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Mg retention / retention
+cand_bd59c8c090554898aefe,reverse transcriptase,按规则保留分开,2,2,0,1,0,明确不同物种,reverse transcriptase / reverse transcriptase
+cand_6165806ed419d824cad4,rgs16,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,RGS16 / Rgs16
+cand_49952180748f2ec501a3,rpl38,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,RPL38 / Ribosomal Protein L38 (Rpl38) gene
+cand_16ace39a70980cf19008,rps3,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,RpS3 / RPS3
+cand_9089c015b93dd54cbdb8,rsc3,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,RSC3 / Rsc3
+cand_54d29e7b36dfc8f0b255,rt,按规则保留分开,4,4,0,6,0,明确不同物种,reverse transcriptase / reverse transcriptase / HIV reverse transcriptase / HIV-1 reverse transcriptase
+cand_8fb766c389f89adc24b9,salmonella,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,Salmonella / salmonella / Salmonella enterica
+cand_63038bbfa2507a6f4463,self-reporting healthy men,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,self-reporting healthy men / self-reporting healthy men
+cand_e8a513b67ba7c1be08e5,self-tolerance,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,immunological self-tolerance / self-tolerance
+cand_f978699896b827706f4d,senescence,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,cellular senescence / Cellular senescence / senescence
+cand_a7e50328574536118abf,septic patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,septic patients / septic patients
+cand_6562f7e83adffa6a69e2,sige,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,sigE / sigma E
+cand_9294aff9024d9f7e8810,simple hyperplasia,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,simple hyperplasia / simple hyperplasia without atypia
+cand_6137b6e93d1479e9909e,sir3,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Sir3 / sir3
+cand_fb7a32e6eecbfb6b6b99,smad1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Smad1 / Smad1
+cand_b10647b99ecc5840efb4,smcx,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Smcx / SMCX
+cand_7431e39e54b461016842,snp,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,nitroprusside / sodium nitroprusside
+cand_c95033e4dcd8632e780e,south asians,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,South Asians / people originating from the Indian subcontinent
+cand_a128b6d0ca3fd14bebde,spindle assembly,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,spindle assembly / Mitotic spindle assembly
+cand_af62b4041179ae09dea5,srsf2,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,SRSF2 / SRSF2
+cand_c42267dbe52d3793d62e,sterol regulatory element-binding protein 1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,sterol regulatory element-binding protein 1 / sterol regulatory element-binding protein 1
+cand_735a91f8247a19f86a81,stress fibers,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,actin stress fibers / stress fibers
+cand_39597d613a66fa7cfa5a,striatum,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,corpus striatum / striatum
+cand_985e7164dc6910ba1007,subjects,按规则保留分开,5,5,0,10,0,不同研究人群保留文档范围,subjects / subjects / subjects / subjects / subjects
+cand_ffa20223ab37d38a6f78,survivors,按规则保留分开,6,6,0,15,0,不同研究人群保留文档范围,survivors / survivors / patients / cancer survivors / survivors / survivors
+cand_a6fcdd0b4d772b7acff6,svpa,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,SvpA / svpA
+cand_4424de5f8df25f3e2440,swi6,按规则保留分开,2,2,0,1,0,明确不同物种,Swi6 / Swi6
+cand_bd8bb10e43f54e131e40,syk,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Syk / SYK
+cand_f4ad1a31e0718ed43f03,t1dm,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Type 1 diabetes mellitus / type 1 diabetes
+cand_4650f38294488679ad01,tal (transcription activator-like) effectors,按规则保留分开,3,3,0,3,0,明确不同物种,TAL effectors / TAL (transcription activator-like) effectors / TAL (transcription activator-like) effectors
+cand_5fff3103ff177b44cee4,tatcd,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,tatCd / TatCd
+cand_f7b9628ff9a441af0657,tatcy,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,TatCy / tatCy
+cand_98e0d5e8295e6c785e84,tb patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,patients receiving TB treatment / TB patients
+cand_d7c46da0621e92bc3807,technique,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,technique / simple technique
+cand_7ef25be76766d62f6a3d,the elderly,按规则保留分开,4,4,0,6,0,不同研究人群保留文档范围,the elderly / the elderly / the elderly / the elderly
+cand_397376b635bff34f82fc,the population,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,the population / the population
+cand_8ff694392e3946e53c37,tof1,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Tof1 / TOF1
+cand_ccbae5a7b54f4761999d,tpmt,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,TPMT / thiopurine methyltransferase
+cand_1415cfb2394584e2842e,transformation,按规则保留分开,3,2,1,2,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,cell transformation / transformation / Transformation
+cand_6fc5d03f294e3347f09e,treatment group,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,treatment group / treatment group
+cand_8c77375f5a8c3892077a,treatment-experienced patients,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,treatment-experienced patients / treatment-experienced patients
+cand_a3988b8b74f04e25d507,tumor hypoxia,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Hypoxia / tumor hypoxia
+cand_740e6da3c27b432e35ef,type 2 diabetes,按规则保留分开,4,2,2,4,0,普通非分子名称大小写差异；保留名称中额外限定，不凭包含关系合并,type 2 diabetes / Type 2 diabetes / type 2 diabetes mellitus / Type 2 diabetes mellitus
+cand_5d55fa51f1b348742880,us2,按规则保留分开,2,2,0,1,0,明确不同物种,US2 / US2
+cand_b1c59e94cd2c956aac46,usp9x,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Usp9x / USP9X
+cand_300313bd12e1dc1bdff2,validation cohort,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,validation cohort / validation cohort
+cand_cd99242e574ad2342f7d,variant surface glycoprotein,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,Variant Surface Glycoprotein / variant surface glycoprotein
+cand_78d618aa7a0170ee7d2d,vif,按规则保留分开,3,3,0,3,0,明确不同物种,virion infectivity factor / HIV-1 virion infectivity factor / virion infectivity factor
+cand_f349e3e8966926764eda,virion infectivity factor,按规则保留分开,2,2,0,1,0,明确不同物种,virion infectivity factor / virion infectivity factor
+cand_25b1b82a9553e909fcbb,volunteers,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,volunteers / volunteers
+cand_1d2b8e7ac52e0131a08f,vpu,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,VPU / vpu
+cand_5b90e12167964e98e983,w chromosome,按规则保留分开,2,2,0,1,0,明确不同物种,W chromosome / W chromosome
+cand_34a28fbdb7909c2677dd,well-being,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Well-Being / psychological well-being
+cand_864fc1ca126c9fbbb0df,white,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,white / white / white
+cand_ff497588e00c8fc53d7f,white children,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,white children / white children
+cand_6aaf39433e5a86f7cafc,white women,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,white women / White women
+cand_185d032304328d559471,whites,按规则保留分开,6,6,0,15,0,不同研究人群保留文档范围,whites / whites / whites / whites / whites / white
+cand_f6ca764d677d94cf5e16,women,按规则保留分开,76,76,0,2850,0,不同研究人群保留文档范围,women / women / women / women / women / women / women / women / women / women
+cand_3e7f4536d8673ce6a823,women of reproductive age,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,women of reproductive age / women of reproductive age
+cand_076dcdd24d6b03de69b6,xenopus,按规则保留分开,2,2,0,1,0,保留名称中额外限定，不凭包含关系合并,Xenopus / Xenopus laevis
+cand_1b575985a19cf481d23e,ygbt,按规则保留分开,2,2,0,1,0,基因与蛋白保留区别,ygbT / Cas1
+cand_45ed41b7cd6f7e80dfda,young adults,按规则保留分开,3,3,0,3,0,不同研究人群保留文档范围,young adults / young adults / young adults
+cand_57e10e4755d2e5ad0552,younger adults,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,younger adults / younger adults
+cand_613bf41c1331ddafdf51,youth,按规则保留分开,2,2,0,1,0,不同研究人群保留文档范围,youth / youth
+cand_d7734f153f0f688df109,z chromosome,按规则保留分开,3,3,0,3,0,明确不同物种,Z chromosome / Z chromosome / Z chromosome

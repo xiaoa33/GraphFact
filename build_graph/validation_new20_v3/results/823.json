@@ -1,0 +1,3969 @@
+{
+  "id": 823,
+  "claim": "N348I mutations cause resistance to zidovudine (AZT).",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "N348I mutations cause resistance to zidovudine (AZT).",
+    "ranked_papers": [
+      {
+        "doc_id": 15319019,
+        "score": 1.4892071845908295,
+        "lexical_score": 37.90508774960114,
+        "entity_match_score": 14.62175782627622,
+        "title": "N348I in the Connection Domain of HIV-1 Reverse Transcriptase Confers Zidovudine and Nevirapine Resistance",
+        "rank": 1
+      },
+      {
+        "doc_id": 39443128,
+        "score": 1.189961252276258,
+        "lexical_score": 29.94355058631636,
+        "entity_match_score": 15.027222934384385,
+        "title": "Interferon alpha and zidovudine therapy in adult T-cell leukaemia lymphoma: response and outcome in 15 patients.",
+        "rank": 2
+      },
+      {
+        "doc_id": 2319305,
+        "score": 1.1785302662151114,
+        "lexical_score": 27.149528078738598,
+        "entity_match_score": 13.610156914597741,
+        "title": "N348I in HIV-1 reverse transcriptase can counteract the nevirapine-mediated bias toward RNase H cleavage during plus-strand initiation.",
+        "rank": 3
+      },
+      {
+        "doc_id": 20754359,
+        "score": 0.46741662229069636,
+        "lexical_score": 10.486133303590835,
+        "entity_match_score": 7.16703787691222,
+        "title": "Natural history of adult T-cell leukemia/lymphoma and approaches to therapy",
+        "rank": 4
+      },
+      {
+        "doc_id": 2272614,
+        "score": 0.4056702846792912,
+        "lexical_score": 9.166309140158756,
+        "entity_match_score": 6.15543696523374,
+        "title": "Reduced NF1 expression confers resistance to EGFR inhibition in lung cancer.",
+        "rank": 5
+      },
+      {
+        "doc_id": 5560962,
+        "score": 0.36947389299397027,
+        "lexical_score": 8.397482050899535,
+        "entity_match_score": 5.557599964478119,
+        "title": "Somatic Mutations of the Immunoglobulin Framework Are Generally Required for Broad and Potent HIV-1 Neutralization",
+        "rank": 6
+      },
+      {
+        "doc_id": 3684342,
+        "score": 0.35077114020560135,
+        "lexical_score": 7.08535225150551,
+        "entity_match_score": 6.15543696523374,
+        "title": "LIN28B enhanced tumorigenesis in an autochthonous KRASG12V-driven lung carcinoma mouse model",
+        "rank": 7
+      },
+      {
+        "doc_id": 10494012,
+        "score": 0.34888125860773295,
+        "lexical_score": 7.616916437493757,
+        "entity_match_score": 5.557599964478119,
+        "title": "A primate virus generates transformed human cells by fusion",
+        "rank": 8
+      },
+      {
+        "doc_id": 43311750,
+        "score": 0.3355892705996869,
+        "lexical_score": 12.720540749905773,
+        "entity_match_score": 0.0,
+        "title": "Nephrin mutations cause childhood- and adult-onset focal segmental glomerulosclerosis.",
+        "rank": 9
+      },
+      {
+        "doc_id": 30122260,
+        "score": 0.3340136511881112,
+        "lexical_score": 7.053358473626375,
+        "entity_match_score": 5.557599964478119,
+        "title": "Interplays between ATM/Tel1 and ATR/Mec1 in sensing and signaling DNA double-strand breaks.",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "2272614:0": {
+        "node_id": "scifact_v1_2dad77882e:S:2272614:0",
+        "doc_id": 2272614,
+        "sentence_id": 0,
+        "text": "Activating mutations in the EGF receptor (EGFR) are associated with clinical responsiveness to EGFR tyrosine kinase inhibitors (TKI), such as erlotinib and gefitinib.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2272614/f2": [
+            "context_sentence_ids"
+          ],
+          "2272614/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2272614:1",
+          "2272614:2"
+        ],
+        "score": 0.29931060509727037,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2272614:1": {
+        "node_id": "scifact_v1_2dad77882e:S:2272614:1",
+        "doc_id": 2272614,
+        "sentence_id": 1,
+        "text": "However, resistance eventually arises, often due to a second EGFR mutation, most commonly T790M.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2272614/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2272614:0",
+          "2272614:2"
+        ],
+        "score": 0.546436133567537,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2272614:2": {
+        "node_id": "scifact_v1_2dad77882e:S:2272614:2",
+        "doc_id": 2272614,
+        "sentence_id": 2,
+        "text": "Through a genome-wide siRNA screen in a human lung cancer cell line and analyses of murine mutant EGFR-driven lung adenocarcinomas, we found that erlotinib resistance was associated with reduced expression of neurofibromin, the RAS GTPase-activating protein encoded by the NF1 gene.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2272614/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2272614:0",
+          "2272614:1"
+        ],
+        "score": 0.26322454739885826,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2272614:3": {
+        "node_id": "scifact_v1_2dad77882e:S:2272614:3",
+        "doc_id": 2272614,
+        "sentence_id": 3,
+        "text": "Erlotinib failed to fully inhibit RAS-ERK signaling when neurofibromin levels were reduced.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2272614:1",
+          "2272614:2",
+          "2272614:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2272614:4": {
+        "node_id": "scifact_v1_2dad77882e:S:2272614:4",
+        "doc_id": 2272614,
+        "sentence_id": 4,
+        "text": "Treatment of neurofibromin-deficient lung cancers with a MAP-ERK kinase (MEK) inhibitor restored sensitivity to erlotinib.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2272614:2",
+          "2272614:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2272614:5": {
+        "node_id": "scifact_v1_2dad77882e:S:2272614:5",
+        "doc_id": 2272614,
+        "sentence_id": 5,
+        "text": "Low levels of NF1 expression were associated with primary and acquired resistance of lung adenocarcinomas to EGFR TKIs in patients.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2272614/f6": [
+            "result_sentence_ids"
+          ],
+          "2272614/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.321926902912652,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2272614:6": {
+        "node_id": "scifact_v1_2dad77882e:S:2272614:6",
+        "doc_id": 2272614,
+        "sentence_id": 6,
+        "text": "These findings identify a subgroup of patients with EGFR-mutant lung adenocarcinoma who might benefit from combination therapy with EGFR and MEK inhibitors.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2272614:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2319305:0": {
+        "node_id": "scifact_v1_2dad77882e:S:2319305:0",
+        "doc_id": 2319305,
+        "sentence_id": 0,
+        "text": "Drug resistance-associated mutations in HIV-1 reverse transcriptase (RT) can affect the balance between polymerase and ribonuclease H (RNase H) activities of the enzyme.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2319305/f2": [
+            "context_sentence_ids"
+          ],
+          "2319305/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2319305:1",
+          "2319305:2"
+        ],
+        "score": 0.38940627562747604,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2319305:1": {
+        "node_id": "scifact_v1_2dad77882e:S:2319305:1",
+        "doc_id": 2319305,
+        "sentence_id": 1,
+        "text": "We have recently demonstrated that the N348I mutation in the connection domain causes selective dissociation from RNase H-competent complexes, whereas the functional integrity of the polymerase-competent complex remains largely unaffected.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2319305/f2": [
+            "result_sentence_ids"
+          ],
+          "2319305/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2319305:0",
+          "2319305:2"
+        ],
+        "score": 0.7344335381130581,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2319305:2": {
+        "node_id": "scifact_v1_2dad77882e:S:2319305:2",
+        "doc_id": 2319305,
+        "sentence_id": 2,
+        "text": "N348I has been associated with resistance to the non-nucleoside RT inhibitor (NNRTI), nevirapine; however, a possible mechanism that links changes in RNase H activity to changes in NNRTI susceptibility remains to be established.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2319305/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2319305:0",
+          "2319305:1",
+          "2319305:4"
+        ],
+        "score": 0.5880864691332488,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2319305:3": {
+        "node_id": "scifact_v1_2dad77882e:S:2319305:3",
+        "doc_id": 2319305,
+        "sentence_id": 3,
+        "text": "To address this problem, we consider recent findings suggesting that NNRTIs may affect the orientation of RT on its nucleic acid substrate and increase RNase H activity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2319305:1",
+          "2319305:2",
+          "2319305:4",
+          "2319305:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2319305:4": {
+        "node_id": "scifact_v1_2dad77882e:S:2319305:4",
+        "doc_id": 2319305,
+        "sentence_id": 4,
+        "text": "Here we demonstrate that RNase H-mediated primer removal is indeed more efficient in the presence of NNRTIs; however, the N348I mutant enzyme is able to counteract this effect.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2319305/f11": [
+            "context_sentence_ids"
+          ],
+          "2319305/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2319305:2",
+          "2319305:5",
+          "2319305:6"
+        ],
+        "score": 0.35788808751090545,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2319305:5": {
+        "node_id": "scifact_v1_2dad77882e:S:2319305:5",
+        "doc_id": 2319305,
+        "sentence_id": 5,
+        "text": "Efavirenz, a tight binding inhibitor, restricts the influence of the mutation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2319305/f11": [
+            "context_sentence_ids"
+          ],
+          "2319305/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2319305:4",
+          "2319305:6",
+          "2319305:7"
+        ],
+        "score": 0.26399555833370975,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2319305:6": {
+        "node_id": "scifact_v1_2dad77882e:S:2319305:6",
+        "doc_id": 2319305,
+        "sentence_id": 6,
+        "text": "These findings provide strong evidence to suggest that N348I can thwart the inhibitory effects of nevirapine during initiation of (+)-strand DNA synthesis, which provides a novel mechanism for resistance.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2319305/f11": [
+            "result_sentence_ids"
+          ],
+          "2319305/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2319305:4",
+          "2319305:5",
+          "2319305:7"
+        ],
+        "score": 0.6225989584699696,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2319305:7": {
+        "node_id": "scifact_v1_2dad77882e:S:2319305:7",
+        "doc_id": 2319305,
+        "sentence_id": 7,
+        "text": "The data are in agreement with clinical data, which demonstrate a stronger effect of N348I on susceptibility to nevirapine as compared with efavirenz.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2319305:5",
+          "2319305:6"
+        ],
+        "score": 0.39003353225660214,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3684342:0": {
+        "node_id": "scifact_v1_2dad77882e:S:3684342:0",
+        "doc_id": 3684342,
+        "sentence_id": 0,
+        "text": "LIN28B is a RNA-binding protein regulating predominantly let-7 microRNAs with essential functions in inflammation, wound healing, embryonic stem cells, and cancer.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3684342:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3684342:1": {
+        "node_id": "scifact_v1_2dad77882e:S:3684342:1",
+        "doc_id": 3684342,
+        "sentence_id": 1,
+        "text": "LIN28B expression is associated with tumor initiation, progression, resistance, and poor outcome in several solid cancers, including lung cancer.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3684342/f4": [
+            "result_sentence_ids"
+          ],
+          "3684342/f3": [
+            "result_sentence_ids"
+          ],
+          "3684342/f2": [
+            "result_sentence_ids"
+          ],
+          "3684342/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.3169450524258674,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3684342:2": {
+        "node_id": "scifact_v1_2dad77882e:S:3684342:2",
+        "doc_id": 3684342,
+        "sentence_id": 2,
+        "text": "However, the functional role of LIN28B, especially in non-small cell lung adenocarcinomas, remains elusive.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3684342:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3684342:3": {
+        "node_id": "scifact_v1_2dad77882e:S:3684342:3",
+        "doc_id": 3684342,
+        "sentence_id": 3,
+        "text": "Here, we investigated the effects of LIN28B expression on lung tumorigenesis using LIN28B transgenic overexpression in an autochthonous KRASG12V-driven mouse model.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3684342:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3684342:4": {
+        "node_id": "scifact_v1_2dad77882e:S:3684342:4",
+        "doc_id": 3684342,
+        "sentence_id": 4,
+        "text": "We found that LIN28B overexpression significantly increased the number of CD44+/CD326+ tumor cells, upregulated VEGF-A and miR-21 and promoted tumor angiogenesis and epithelial-to-mesenchymal transition (EMT) accompanied by enhanced AKT phosphorylation and nuclear translocation of c-MYC.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3684342:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3684342:5": {
+        "node_id": "scifact_v1_2dad77882e:S:3684342:5",
+        "doc_id": 3684342,
+        "sentence_id": 5,
+        "text": "Moreover, LIN28B accelerated tumor initiation and enhanced proliferation which led to a shortened overall survival.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3684342:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3684342:6": {
+        "node_id": "scifact_v1_2dad77882e:S:3684342:6",
+        "doc_id": 3684342,
+        "sentence_id": 6,
+        "text": "In addition, we analyzed lung adenocarcinomas of the Cancer Genome Atlas (TCGA) and found LIN28B expression in 24% of KRAS-mutated cases, which underscore the relevance of our model.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3684342/f16": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.2747332118643695,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5560962:0": {
+        "node_id": "scifact_v1_2dad77882e:S:5560962:0",
+        "doc_id": 5560962,
+        "sentence_id": 0,
+        "text": "Broadly neutralizing antibodies (bNAbs) to HIV-1 can prevent infection and are therefore of great importance for HIV-1 vaccine design.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5560962/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5560962:1",
+          "5560962:2"
+        ],
+        "score": 0.024999999999999998,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5560962:1": {
+        "node_id": "scifact_v1_2dad77882e:S:5560962:1",
+        "doc_id": 5560962,
+        "sentence_id": 1,
+        "text": "Notably, bNAbs are highly somatically mutated and generated by a fraction of HIV-1-infected individuals several years after infection.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5560962/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5560962:0",
+          "5560962:2",
+          "5560962:3"
+        ],
+        "score": 0.3036359617289198,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5560962:2": {
+        "node_id": "scifact_v1_2dad77882e:S:5560962:2",
+        "doc_id": 5560962,
+        "sentence_id": 2,
+        "text": "Antibodies typically accumulate mutations in the complementarity determining region (CDR) loops, which usually contact the antigen.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5560962/f8": [
+            "context_sentence_ids"
+          ],
+          "5560962/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5560962:0",
+          "5560962:1",
+          "5560962:3"
+        ],
+        "score": 0.31779436790180227,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5560962:3": {
+        "node_id": "scifact_v1_2dad77882e:S:5560962:3",
+        "doc_id": 5560962,
+        "sentence_id": 3,
+        "text": "The CDR loops are scaffolded by canonical framework regions (FWRs) that are both resistant to and less tolerant of mutations.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "5560962/f7": [
+            "result_sentence_ids"
+          ],
+          "5560962/f8": [
+            "result_sentence_ids"
+          ],
+          "5560962/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5560962:1",
+          "5560962:2",
+          "5560962:5"
+        ],
+        "score": 0.49556286464157195,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5560962:4": {
+        "node_id": "scifact_v1_2dad77882e:S:5560962:4",
+        "doc_id": 5560962,
+        "sentence_id": 4,
+        "text": "Here, we report that in contrast to most antibodies, including those with limited HIV-1 neutralizing activity, most bNAbs require somatic mutations in their FWRs.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5560962:2",
+          "5560962:3",
+          "5560962:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "5560962:5": {
+        "node_id": "scifact_v1_2dad77882e:S:5560962:5",
+        "doc_id": 5560962,
+        "sentence_id": 5,
+        "text": "Structural and functional analyses reveal that somatic mutations in FWR residues enhance breadth and potency by providing increased flexibility and/or direct antigen contact.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5560962:3"
+        ],
+        "score": 0.19141481362133858,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "5560962:6": {
+        "node_id": "scifact_v1_2dad77882e:S:5560962:6",
+        "doc_id": 5560962,
+        "sentence_id": 6,
+        "text": "Thus, in bNAbs, FWRs play an essential role beyond scaffolding the CDR loops and their unusual contribution to potency and breadth should be considered in HIV-1 vaccine design.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "5560962:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10494012:0": {
+        "node_id": "scifact_v1_2dad77882e:S:10494012:0",
+        "doc_id": 10494012,
+        "sentence_id": 0,
+        "text": "Amodel that explains both the origin and sporadic nature of cancer argues that cancer cells are a chance result of events that cause genomic and epigenetic variability.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10494012/f2": [
+            "context_sentence_ids"
+          ],
+          "10494012/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10494012:1",
+          "10494012:2"
+        ],
+        "score": 0.2745246196193275,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10494012:1": {
+        "node_id": "scifact_v1_2dad77882e:S:10494012:1",
+        "doc_id": 10494012,
+        "sentence_id": 1,
+        "text": "The prevailing view is that these events are mutations that affect chromosome segregation or stability.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10494012/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10494012:0",
+          "10494012:2"
+        ],
+        "score": 0.3154417375640026,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10494012:2": {
+        "node_id": "scifact_v1_2dad77882e:S:10494012:2",
+        "doc_id": 10494012,
+        "sentence_id": 2,
+        "text": "However, genomic and epigenetic variability is also triggered by cell fusion, which is often caused by viruses.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10494012/f4": [
+            "result_sentence_ids"
+          ],
+          "10494012/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10494012:0",
+          "10494012:1"
+        ],
+        "score": 0.3047910326384821,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10494012:3": {
+        "node_id": "scifact_v1_2dad77882e:S:10494012:3",
+        "doc_id": 10494012,
+        "sentence_id": 3,
+        "text": "Yet, cells fused by viruses are considered harmless because they die.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10494012:1",
+          "10494012:2",
+          "10494012:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10494012:4": {
+        "node_id": "scifact_v1_2dad77882e:S:10494012:4",
+        "doc_id": 10494012,
+        "sentence_id": 4,
+        "text": "We provide evidence that a primate virus uses both viral and exosomal proteins involved in cell fusion to produce transformed proliferating human cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10494012:2",
+          "10494012:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10494012:5": {
+        "node_id": "scifact_v1_2dad77882e:S:10494012:5",
+        "doc_id": 10494012,
+        "sentence_id": 5,
+        "text": "Although normal cells indeed fail to proliferate after fusion, expression of an oncogene or a mutated tumor suppressor p53 in just one of the fusion partners is sufficient to produce heterogeneous progeny.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "10494012/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.265135292931616,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "10494012:6": {
+        "node_id": "scifact_v1_2dad77882e:S:10494012:6",
+        "doc_id": 10494012,
+        "sentence_id": 6,
+        "text": "We also show that this virus can produce viable oncogenically transformed cells by fusing cells that are otherwise destined to die.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10494012:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "10494012:7": {
+        "node_id": "scifact_v1_2dad77882e:S:10494012:7",
+        "doc_id": 10494012,
+        "sentence_id": 7,
+        "text": "Therefore, we argue that viruses can contribute to carcinogenesis by fusing cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "10494012:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15319019:3": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:3",
+        "doc_id": 15319019,
+        "sentence_id": 3,
+        "text": "The British Columbia Centre for Excellence in HIV/AIDS (the Centre) genotypes clinical isolates up to codon 400 in RT, and our retrospective statistical analyses of the Centre’s database have identified an N348I mutation in the RT connection domain in treatment-experienced individuals.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15319019:4": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:4",
+        "doc_id": 15319019,
+        "sentence_id": 4,
+        "text": "The objective of this multidisciplinary study was to establish the in vivo relevance of this mutation and its role in drug resistance.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15319019:5": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:5",
+        "doc_id": 15319019,
+        "sentence_id": 5,
+        "text": "Methods and Findings The prevalence of N348I in clinical isolates, the time taken for it to emerge under selective drug pressure, and its association with changes in viral load, specific drug treatment, and known drug resistance mutations was analysed from genotypes, viral loads, and treatment histories from the Centre’s database.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15319019/f11": [
+            "context_sentence_ids"
+          ],
+          "15319019/f10": [
+            "context_sentence_ids"
+          ],
+          "15319019/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:7"
+        ],
+        "score": 0.6147917358184322,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15319019:6": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:6",
+        "doc_id": 15319019,
+        "sentence_id": 6,
+        "text": "N348I increased in prevalence from below 1% in 368 treatmentnao ¨ve individuals to 12.1% in 1,009 treatment-experienced patients (p ¼ 7.7 3 10 � 12 ).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:5",
+          "15319019:7",
+          "15319019:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15319019:7": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:7",
+        "doc_id": 15319019,
+        "sentence_id": 7,
+        "text": "N348I appeared early in therapy and was highly associated with thymidine analogue mutations (TAMs) M41L and T215Y/F (p , 0.001), the lamivudine resistance mutations M184V/I (p , 0.001), and non-nucleoside RTI (NNRTI) resistance mutations K103N and Y181C/I (p , 0.001).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15319019/f10": [
+            "result_sentence_ids"
+          ],
+          "15319019/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:5",
+          "15319019:8"
+        ],
+        "score": 0.9201708458136079,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15319019:8": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:8",
+        "doc_id": 15319019,
+        "sentence_id": 8,
+        "text": "The association with TAMs and NNRTI resistance mutations was consistent with the selection of N348I in patients treated with regimens that included both zidovudine and nevirapine (odds ratio 2.62, 95% confidence interval 1.43–4.81).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15319019/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:7"
+        ],
+        "score": 1.1040994491875697,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15319019:9": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:9",
+        "doc_id": 15319019,
+        "sentence_id": 9,
+        "text": "The appearance of N348I was associated with a significant increase in viral load (p , 0.001), which was as large as the viral load increases observed for any of the TAMs.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:11",
+          "15319019:7",
+          "15319019:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15319019:10": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:10",
+        "doc_id": 15319019,
+        "sentence_id": 10,
+        "text": "However, this analysis did not account for the simultaneous selection of other RT or protease inhibitor resistance mutations on viral load.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:11",
+          "15319019:12",
+          "15319019:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15319019:11": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:11",
+        "doc_id": 15319019,
+        "sentence_id": 11,
+        "text": "To delineate the role of this mutation in RT inhibitor resistance, N348I was introduced into HIV-1 molecular clones containing different genetic backbones.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15319019/f14": [
+            "context_sentence_ids"
+          ],
+          "15319019/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:12"
+        ],
+        "score": 0.841251854882204,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15319019:12": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:12",
+        "doc_id": 15319019,
+        "sentence_id": 12,
+        "text": "N348I decreased zidovudine susceptibility 2- to 4-fold in the context of wildtype HIV-1 or when combined with TAMs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15319019/f14": [
+            "result_sentence_ids"
+          ],
+          "15319019/f13": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:11",
+          "15319019:14"
+        ],
+        "score": 1.00011034363587,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15319019:13": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:13",
+        "doc_id": 15319019,
+        "sentence_id": 13,
+        "text": "N348I also decreased susceptibility to nevirapine (7.4fold) and efavirenz (2.5-fold) and significantly potentiated resistance to these drugs when combined with K103N.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:11",
+          "15319019:12",
+          "15319019:14"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15319019:14": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:14",
+        "doc_id": 15319019,
+        "sentence_id": 14,
+        "text": "Biochemical analyses of recombinant RT containing N348I provide supporting evidence for the role of this mutation in zidovudine and NNRTI resistance and give some insight into the molecular mechanism of resistance.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:12"
+        ],
+        "score": 1.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15319019:15": {
+        "node_id": "scifact_v1_2dad77882e:S:15319019:15",
+        "doc_id": 15319019,
+        "sentence_id": 15,
+        "text": "Conclusions",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15319019:14"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "20754359:0": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:0",
+        "doc_id": 20754359,
+        "sentence_id": 0,
+        "text": "After cell-to-cell transmission, HTLV-I increases its viral genome by de novo infection and proliferation of infected cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "20754359/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.1375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "20754359:1": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:1",
+        "doc_id": 20754359,
+        "sentence_id": 1,
+        "text": "Proliferation of infected cells is clonal and persistent in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:0"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "20754359:2": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:2",
+        "doc_id": 20754359,
+        "sentence_id": 2,
+        "text": "During the carrier state, infected cells are selected in vivo by the host's immune system, the genetic and epigenetic environment of proviral integration sites, and other factors.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:0"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "20754359:4": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:4",
+        "doc_id": 20754359,
+        "sentence_id": 4,
+        "text": "Such loss of Tax expression enables ATL cells to escape the host immune system.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "20754359:5": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:5",
+        "doc_id": 20754359,
+        "sentence_id": 5,
+        "text": "On the other hand, ATL cells acquire the ability to proliferate without Tax by intracellular genetic and epigenetic changes.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:6",
+          "20754359:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "20754359:6": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:6",
+        "doc_id": 20754359,
+        "sentence_id": 6,
+        "text": "Despite advances in support and the development of novel treatment agents, the prognosis for ATLL remains poor.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "20754359/f8": [
+            "context_sentence_ids"
+          ],
+          "20754359/f11": [
+            "context_sentence_ids"
+          ],
+          "20754359/f10": [
+            "context_sentence_ids"
+          ],
+          "20754359/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:7",
+          "20754359:8"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "20754359:7": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:7",
+        "doc_id": 20754359,
+        "sentence_id": 7,
+        "text": "A number of therapies, however, do appear to improve prognosis compared to CHOP (VEPA).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "20754359/f8": [
+            "result_sentence_ids"
+          ],
+          "20754359/f11": [
+            "context_sentence_ids"
+          ],
+          "20754359/f10": [
+            "result_sentence_ids"
+          ],
+          "20754359/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:6",
+          "20754359:8"
+        ],
+        "score": 0.1375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "20754359:8": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:8",
+        "doc_id": 20754359,
+        "sentence_id": 8,
+        "text": "These include interferon-α plus zidovudine (probably after 1–2 cycles of CHOP), intensive chemotherapy as in LSG-15 with G-CSF support and Allo-SCT (which includes the potential for cure).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "20754359/f8": [
+            "result_sentence_ids"
+          ],
+          "20754359/f11": [
+            "result_sentence_ids"
+          ],
+          "20754359/f10": [
+            "result_sentence_ids"
+          ],
+          "20754359/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:10",
+          "20754359:6",
+          "20754359:7"
+        ],
+        "score": 0.4581948723905599,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "20754359:9": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:9",
+        "doc_id": 20754359,
+        "sentence_id": 9,
+        "text": "Emerging novel approaches include HDAC inhibitors, monoclonal antibodies, and proteasome inhibitors.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:10",
+          "20754359:11",
+          "20754359:7",
+          "20754359:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "20754359:10": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:10",
+        "doc_id": 20754359,
+        "sentence_id": 10,
+        "text": "Comparison between different therapeutic approaches is complicated by the range of natural history of ATLL, different recruitments of naïve-to-therapy, refractory or relapsed patients, and variations in the reporting of outcome that frequently excludes difficult-to-evaluate patients.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "20754359/f8": [
+            "context_sentence_ids"
+          ],
+          "20754359/f10": [
+            "context_sentence_ids"
+          ],
+          "20754359/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:11",
+          "20754359:12",
+          "20754359:8"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "20754359:11": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:11",
+        "doc_id": 20754359,
+        "sentence_id": 11,
+        "text": "Moreover, results from relatively small proof-of-principle studies have not been extended with randomized, controlled trials.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "20754359/f8": [
+            "context_sentence_ids"
+          ],
+          "20754359/f10": [
+            "context_sentence_ids"
+          ],
+          "20754359/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:10",
+          "20754359:12"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "20754359:12": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:12",
+        "doc_id": 20754359,
+        "sentence_id": 12,
+        "text": "As a result, currently, there is no clear evidence to support the value of any particular treatment approach over others.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "20754359/f8": [
+            "context_sentence_ids"
+          ],
+          "20754359/f10": [
+            "context_sentence_ids"
+          ],
+          "20754359/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:10",
+          "20754359:11"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "20754359:13": {
+        "node_id": "scifact_v1_2dad77882e:S:20754359:13",
+        "doc_id": 20754359,
+        "sentence_id": 13,
+        "text": "To avoid further unnecessary patient suffering and to identify optimal therapy as rapidly as possible, large randomized, controlled trials encompassing multicenter, international collaborations will be necessary.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "20754359:11",
+          "20754359:12"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30122260:0": {
+        "node_id": "scifact_v1_2dad77882e:S:30122260:0",
+        "doc_id": 30122260,
+        "sentence_id": 0,
+        "text": "DNA double-strand breaks (DSBs) are highly hazardous for genome integrity because they have the potential to cause mutations, chromosomal rearrangements and genomic instability.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30122260/f1": [
+            "result_sentence_ids"
+          ],
+          "30122260/f2": [
+            "result_sentence_ids"
+          ],
+          "30122260/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30122260:1",
+          "30122260:2"
+        ],
+        "score": 0.44518227247364295,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30122260:1": {
+        "node_id": "scifact_v1_2dad77882e:S:30122260:1",
+        "doc_id": 30122260,
+        "sentence_id": 1,
+        "text": "The cellular response to DSBs is orchestrated by signal transduction pathways, known as DNA damage checkpoints, which are conserved from yeasts to humans.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30122260/f4": [
+            "result_sentence_ids"
+          ],
+          "30122260/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30122260:0",
+          "30122260:2"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30122260:2": {
+        "node_id": "scifact_v1_2dad77882e:S:30122260:2",
+        "doc_id": 30122260,
+        "sentence_id": 2,
+        "text": "These pathways can sense DNA damage and transduce this information to specific cellular targets, which in turn regulate cell cycle transitions and DNA repair.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "30122260/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30122260:0",
+          "30122260:1"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "30122260:3": {
+        "node_id": "scifact_v1_2dad77882e:S:30122260:3",
+        "doc_id": 30122260,
+        "sentence_id": 3,
+        "text": "The mammalian protein kinases ATM and ATR, as well as their budding yeast corresponding orthologs Tel1 and Mec1, act as master regulators of the checkpoint response to DSBs.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30122260:1",
+          "30122260:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "30122260:4": {
+        "node_id": "scifact_v1_2dad77882e:S:30122260:4",
+        "doc_id": 30122260,
+        "sentence_id": 4,
+        "text": "Here, we review the early steps of DSB processing and the role of DNA-end structures in activating ATM/Tel1 and ATR/Mec1 in an orderly and reciprocal manner.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "30122260:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "39443128:0": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:0",
+        "doc_id": 39443128,
+        "sentence_id": 0,
+        "text": "Adult T-cell leukaemia lymphoma (ATLL) is an aggressive disease caused by the human T-lymphotropic virus 1 (HTLV-I) with a short survival.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39443128/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:1",
+          "39443128:2"
+        ],
+        "score": 0.23876745885230433,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39443128:1": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:1",
+        "doc_id": 39443128,
+        "sentence_id": 1,
+        "text": "Responses to interferon alpha (IFN-alpha) and zidovudine (AZT) have been documented but not with long-term follow-up.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39443128/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:0",
+          "39443128:2"
+        ],
+        "score": 1.0071821195354298,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39443128:2": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:2",
+        "doc_id": 39443128,
+        "sentence_id": 2,
+        "text": "We treated 15 ATLL patients with IFN and AZT.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39443128/f10": [
+            "context_sentence_ids"
+          ],
+          "39443128/f11": [
+            "context_sentence_ids"
+          ],
+          "39443128/f6": [
+            "context_sentence_ids"
+          ],
+          "39443128/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:0",
+          "39443128:1"
+        ],
+        "score": 0.6082467741483302,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39443128:3": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:3",
+        "doc_id": 39443128,
+        "sentence_id": 3,
+        "text": "Eleven patients had acute ATLL, two had lymphoma and two smouldering ATLL, with progression.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:1",
+          "39443128:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "39443128:4": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:4",
+        "doc_id": 39443128,
+        "sentence_id": 4,
+        "text": "The main features were: organomegaly (14), skin lesions (10), high white blood cell (WBC) count (11) and hypercalcaemia (9).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "39443128:7": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:7",
+        "doc_id": 39443128,
+        "sentence_id": 7,
+        "text": "Responses (PR) lasting 2+ to 44+ months were seen in 67%; 26% did not respond (NR) and one patient was not evaluable.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "39443128:8": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:8",
+        "doc_id": 39443128,
+        "sentence_id": 8,
+        "text": "Hypercalcaemia predicted a poor outcome but differences were not significant.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:10",
+          "39443128:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "39443128:9": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:9",
+        "doc_id": 39443128,
+        "sentence_id": 9,
+        "text": "Eight of the 15 patients have died 3-41 months from diagnosis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39443128/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:10"
+        ],
+        "score": 0.175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39443128:10": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:10",
+        "doc_id": 39443128,
+        "sentence_id": 10,
+        "text": "Median survival for the 15 patients was 18 months.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39443128/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:9"
+        ],
+        "score": 0.175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "39443128:11": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:11",
+        "doc_id": 39443128,
+        "sentence_id": 11,
+        "text": "Survival of the NR ranged from 4 to 20 months; six PR patients are alive 8-82 months from diagnosis.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:10",
+          "39443128:13",
+          "39443128:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "39443128:12": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:12",
+        "doc_id": 39443128,
+        "sentence_id": 12,
+        "text": "The differences in survival between NR (median: 6 months) and PR (55% of patients alive at 4 years) were statistically significant (P = 0.002).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "39443128:10",
+          "39443128:13"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "39443128:13": {
+        "node_id": "scifact_v1_2dad77882e:S:39443128:13",
+        "doc_id": 39443128,
+        "sentence_id": 13,
+        "text": "In conclusion, IFN and AZT improves the outcome of ATLL patients and helps maintain responses.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "39443128/f10": [
+            "result_sentence_ids"
+          ],
+          "39443128/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.6435687499098688,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43311750:0": {
+        "node_id": "scifact_v1_2dad77882e:S:43311750:0",
+        "doc_id": 43311750,
+        "sentence_id": 0,
+        "text": "Mutations in the NPHS1 gene cause congenital nephrotic syndrome of the Finnish type presenting before the first 3 months of life.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43311750/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43311750:1"
+        ],
+        "score": 0.46470698506830754,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43311750:1": {
+        "node_id": "scifact_v1_2dad77882e:S:43311750:1",
+        "doc_id": 43311750,
+        "sentence_id": 1,
+        "text": "Recently, NPHS1 mutations have also been identified in childhood-onset steroid-resistant nephrotic syndrome and milder courses of disease, but their role in adults with focal segmental glomerulosclerosis remains unknown.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43311750/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43311750:0",
+          "43311750:3"
+        ],
+        "score": 0.4297492436474888,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43311750:2": {
+        "node_id": "scifact_v1_2dad77882e:S:43311750:2",
+        "doc_id": 43311750,
+        "sentence_id": 2,
+        "text": "Here we developed an in silico scoring matrix to evaluate the pathogenicity of amino-acid substitutions using the biophysical and biochemical difference between wild-type and mutant amino acid, the evolutionary conservation of the amino-acid residue in orthologs, and defined domains, with the addition of contextual information.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43311750:0",
+          "43311750:1",
+          "43311750:3",
+          "43311750:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "43311750:3": {
+        "node_id": "scifact_v1_2dad77882e:S:43311750:3",
+        "doc_id": 43311750,
+        "sentence_id": 3,
+        "text": "Mutation analysis was performed in 97 patients from 89 unrelated families, of which 52 presented with steroid-resistant nephrotic syndrome after 18 years of age.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43311750/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43311750:1",
+          "43311750:4",
+          "43311750:5"
+        ],
+        "score": 0.3560729422941427,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43311750:4": {
+        "node_id": "scifact_v1_2dad77882e:S:43311750:4",
+        "doc_id": 43311750,
+        "sentence_id": 4,
+        "text": "Compound heterozygous or homozygous NPHS1 mutations were identified in five familial and seven sporadic cases, including one patient 27 years old at onset of the disease.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43311750/f5": [
+            "result_sentence_ids"
+          ],
+          "43311750/f6": [
+            "context_sentence_ids"
+          ],
+          "43311750/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43311750:3",
+          "43311750:5",
+          "43311750:6"
+        ],
+        "score": 0.2775772361192433,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43311750:5": {
+        "node_id": "scifact_v1_2dad77882e:S:43311750:5",
+        "doc_id": 43311750,
+        "sentence_id": 5,
+        "text": "Substitutions were classified as 'severe' or 'mild' using this in silico approach.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43311750/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43311750:3",
+          "43311750:4",
+          "43311750:6",
+          "43311750:7"
+        ],
+        "score": 0.016666666666666666,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43311750:6": {
+        "node_id": "scifact_v1_2dad77882e:S:43311750:6",
+        "doc_id": 43311750,
+        "sentence_id": 6,
+        "text": "Our results suggest an earlier onset of the disease in patients with two 'severe' mutations compared to patients with at least one 'mild' mutation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43311750/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43311750:4",
+          "43311750:5",
+          "43311750:7"
+        ],
+        "score": 0.34565552467266225,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "43311750:7": {
+        "node_id": "scifact_v1_2dad77882e:S:43311750:7",
+        "doc_id": 43311750,
+        "sentence_id": 7,
+        "text": "The finding of mutations in a patient with adult-onset focal segmental glomerulosclerosis indicates that NPHS1 analysis could be considered in patients with later onset of the disease.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "43311750/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "43311750:5",
+          "43311750:6"
+        ],
+        "score": 0.27242544506718397,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      }
+    },
+    "context": {
+      "claim": "N348I mutations cause resistance to zidovudine (AZT).",
+      "papers": [
+        {
+          "doc_id": 15319019,
+          "title": "N348I in the Connection Domain of HIV-1 Reverse Transcriptase Confers Zidovudine and Nevirapine Resistance",
+          "rank": 1
+        },
+        {
+          "doc_id": 39443128,
+          "title": "Interferon alpha and zidovudine therapy in adult T-cell leukaemia lymphoma: response and outcome in 15 patients.",
+          "rank": 2
+        },
+        {
+          "doc_id": 2319305,
+          "title": "N348I in HIV-1 reverse transcriptase can counteract the nevirapine-mediated bias toward RNase H cleavage during plus-strand initiation.",
+          "rank": 3
+        },
+        {
+          "doc_id": 20754359,
+          "title": "Natural history of adult T-cell leukemia/lymphoma and approaches to therapy",
+          "rank": 4
+        },
+        {
+          "doc_id": 2272614,
+          "title": "Reduced NF1 expression confers resistance to EGFR inhibition in lung cancer.",
+          "rank": 5
+        },
+        {
+          "doc_id": 5560962,
+          "title": "Somatic Mutations of the Immunoglobulin Framework Are Generally Required for Broad and Potent HIV-1 Neutralization",
+          "rank": 6
+        },
+        {
+          "doc_id": 3684342,
+          "title": "LIN28B enhanced tumorigenesis in an autochthonous KRASG12V-driven lung carcinoma mouse model",
+          "rank": 7
+        },
+        {
+          "doc_id": 10494012,
+          "title": "A primate virus generates transformed human cells by fusion",
+          "rank": 8
+        },
+        {
+          "doc_id": 43311750,
+          "title": "Nephrin mutations cause childhood- and adult-onset focal segmental glomerulosclerosis.",
+          "rank": 9
+        },
+        {
+          "doc_id": 30122260,
+          "title": "Interplays between ATM/Tel1 and ATR/Mec1 in sensing and signaling DNA double-strand breaks.",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "15319019:12": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:12",
+          "doc_id": 15319019,
+          "sentence_id": 12,
+          "text": "N348I decreased zidovudine susceptibility 2- to 4-fold in the context of wildtype HIV-1 or when combined with TAMs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:13": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:13",
+          "doc_id": 15319019,
+          "sentence_id": 13,
+          "text": "N348I also decreased susceptibility to nevirapine (7.4fold) and efavirenz (2.5-fold) and significantly potentiated resistance to these drugs when combined with K103N.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:14": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:14",
+          "doc_id": 15319019,
+          "sentence_id": 14,
+          "text": "Biochemical analyses of recombinant RT containing N348I provide supporting evidence for the role of this mutation in zidovudine and NNRTI resistance and give some insight into the molecular mechanism of resistance.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:15": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:15",
+          "doc_id": 15319019,
+          "sentence_id": 15,
+          "text": "Conclusions",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:0": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:0",
+          "doc_id": 39443128,
+          "sentence_id": 0,
+          "text": "Adult T-cell leukaemia lymphoma (ATLL) is an aggressive disease caused by the human T-lymphotropic virus 1 (HTLV-I) with a short survival.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "39443128/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:1": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:1",
+          "doc_id": 39443128,
+          "sentence_id": 1,
+          "text": "Responses to interferon alpha (IFN-alpha) and zidovudine (AZT) have been documented but not with long-term follow-up.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "39443128/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:2": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:2",
+          "doc_id": 39443128,
+          "sentence_id": 2,
+          "text": "We treated 15 ATLL patients with IFN and AZT.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:3": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:3",
+          "doc_id": 39443128,
+          "sentence_id": 3,
+          "text": "Eleven patients had acute ATLL, two had lymphoma and two smouldering ATLL, with progression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2319305:0": {
+          "node_id": "scifact_v1_2dad77882e:S:2319305:0",
+          "doc_id": 2319305,
+          "sentence_id": 0,
+          "text": "Drug resistance-associated mutations in HIV-1 reverse transcriptase (RT) can affect the balance between polymerase and ribonuclease H (RNase H) activities of the enzyme.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2319305/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2319305:1": {
+          "node_id": "scifact_v1_2dad77882e:S:2319305:1",
+          "doc_id": 2319305,
+          "sentence_id": 1,
+          "text": "We have recently demonstrated that the N348I mutation in the connection domain causes selective dissociation from RNase H-competent complexes, whereas the functional integrity of the polymerase-competent complex remains largely unaffected.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2319305/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2319305:2": {
+          "node_id": "scifact_v1_2dad77882e:S:2319305:2",
+          "doc_id": 2319305,
+          "sentence_id": 2,
+          "text": "N348I has been associated with resistance to the non-nucleoside RT inhibitor (NNRTI), nevirapine; however, a possible mechanism that links changes in RNase H activity to changes in NNRTI susceptibility remains to be established.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2319305:3": {
+          "node_id": "scifact_v1_2dad77882e:S:2319305:3",
+          "doc_id": 2319305,
+          "sentence_id": 3,
+          "text": "To address this problem, we consider recent findings suggesting that NNRTIs may affect the orientation of RT on its nucleic acid substrate and increase RNase H activity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:6": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:6",
+          "doc_id": 20754359,
+          "sentence_id": 6,
+          "text": "Despite advances in support and the development of novel treatment agents, the prognosis for ATLL remains poor.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "20754359/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:7": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:7",
+          "doc_id": 20754359,
+          "sentence_id": 7,
+          "text": "A number of therapies, however, do appear to improve prognosis compared to CHOP (VEPA).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "20754359/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:8": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:8",
+          "doc_id": 20754359,
+          "sentence_id": 8,
+          "text": "These include interferon-α plus zidovudine (probably after 1–2 cycles of CHOP), intensive chemotherapy as in LSG-15 with G-CSF support and Allo-SCT (which includes the potential for cure).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "20754359/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:9": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:9",
+          "doc_id": 20754359,
+          "sentence_id": 9,
+          "text": "Emerging novel approaches include HDAC inhibitors, monoclonal antibodies, and proteasome inhibitors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:10": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:10",
+          "doc_id": 20754359,
+          "sentence_id": 10,
+          "text": "Comparison between different therapeutic approaches is complicated by the range of natural history of ATLL, different recruitments of naïve-to-therapy, refractory or relapsed patients, and variations in the reporting of outcome that frequently excludes difficult-to-evaluate patients.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "20754359/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2272614:0": {
+          "node_id": "scifact_v1_2dad77882e:S:2272614:0",
+          "doc_id": 2272614,
+          "sentence_id": 0,
+          "text": "Activating mutations in the EGF receptor (EGFR) are associated with clinical responsiveness to EGFR tyrosine kinase inhibitors (TKI), such as erlotinib and gefitinib.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2272614/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2272614:1": {
+          "node_id": "scifact_v1_2dad77882e:S:2272614:1",
+          "doc_id": 2272614,
+          "sentence_id": 1,
+          "text": "However, resistance eventually arises, often due to a second EGFR mutation, most commonly T790M.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2272614/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2272614:2": {
+          "node_id": "scifact_v1_2dad77882e:S:2272614:2",
+          "doc_id": 2272614,
+          "sentence_id": 2,
+          "text": "Through a genome-wide siRNA screen in a human lung cancer cell line and analyses of murine mutant EGFR-driven lung adenocarcinomas, we found that erlotinib resistance was associated with reduced expression of neurofibromin, the RAS GTPase-activating protein encoded by the NF1 gene.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2272614:3": {
+          "node_id": "scifact_v1_2dad77882e:S:2272614:3",
+          "doc_id": 2272614,
+          "sentence_id": 3,
+          "text": "Erlotinib failed to fully inhibit RAS-ERK signaling when neurofibromin levels were reduced.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5560962:1": {
+          "node_id": "scifact_v1_2dad77882e:S:5560962:1",
+          "doc_id": 5560962,
+          "sentence_id": 1,
+          "text": "Notably, bNAbs are highly somatically mutated and generated by a fraction of HIV-1-infected individuals several years after infection.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5560962:2": {
+          "node_id": "scifact_v1_2dad77882e:S:5560962:2",
+          "doc_id": 5560962,
+          "sentence_id": 2,
+          "text": "Antibodies typically accumulate mutations in the complementarity determining region (CDR) loops, which usually contact the antigen.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5560962:3": {
+          "node_id": "scifact_v1_2dad77882e:S:5560962:3",
+          "doc_id": 5560962,
+          "sentence_id": 3,
+          "text": "The CDR loops are scaffolded by canonical framework regions (FWRs) that are both resistant to and less tolerant of mutations.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "5560962/f7": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5560962:4": {
+          "node_id": "scifact_v1_2dad77882e:S:5560962:4",
+          "doc_id": 5560962,
+          "sentence_id": 4,
+          "text": "Here, we report that in contrast to most antibodies, including those with limited HIV-1 neutralizing activity, most bNAbs require somatic mutations in their FWRs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5560962:5": {
+          "node_id": "scifact_v1_2dad77882e:S:5560962:5",
+          "doc_id": 5560962,
+          "sentence_id": 5,
+          "text": "Structural and functional analyses reveal that somatic mutations in FWR residues enhance breadth and potency by providing increased flexibility and/or direct antigen contact.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3684342:0": {
+          "node_id": "scifact_v1_2dad77882e:S:3684342:0",
+          "doc_id": 3684342,
+          "sentence_id": 0,
+          "text": "LIN28B is a RNA-binding protein regulating predominantly let-7 microRNAs with essential functions in inflammation, wound healing, embryonic stem cells, and cancer.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3684342:1": {
+          "node_id": "scifact_v1_2dad77882e:S:3684342:1",
+          "doc_id": 3684342,
+          "sentence_id": 1,
+          "text": "LIN28B expression is associated with tumor initiation, progression, resistance, and poor outcome in several solid cancers, including lung cancer.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "3684342/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "3684342:2": {
+          "node_id": "scifact_v1_2dad77882e:S:3684342:2",
+          "doc_id": 3684342,
+          "sentence_id": 2,
+          "text": "However, the functional role of LIN28B, especially in non-small cell lung adenocarcinomas, remains elusive.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3684342:3": {
+          "node_id": "scifact_v1_2dad77882e:S:3684342:3",
+          "doc_id": 3684342,
+          "sentence_id": 3,
+          "text": "Here, we investigated the effects of LIN28B expression on lung tumorigenesis using LIN28B transgenic overexpression in an autochthonous KRASG12V-driven mouse model.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10494012:0": {
+          "node_id": "scifact_v1_2dad77882e:S:10494012:0",
+          "doc_id": 10494012,
+          "sentence_id": 0,
+          "text": "Amodel that explains both the origin and sporadic nature of cancer argues that cancer cells are a chance result of events that cause genomic and epigenetic variability.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "10494012/f2": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10494012:1": {
+          "node_id": "scifact_v1_2dad77882e:S:10494012:1",
+          "doc_id": 10494012,
+          "sentence_id": 1,
+          "text": "The prevailing view is that these events are mutations that affect chromosome segregation or stability.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "10494012/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10494012:2": {
+          "node_id": "scifact_v1_2dad77882e:S:10494012:2",
+          "doc_id": 10494012,
+          "sentence_id": 2,
+          "text": "However, genomic and epigenetic variability is also triggered by cell fusion, which is often caused by viruses.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10494012:3": {
+          "node_id": "scifact_v1_2dad77882e:S:10494012:3",
+          "doc_id": 10494012,
+          "sentence_id": 3,
+          "text": "Yet, cells fused by viruses are considered harmless because they die.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43311750:0": {
+          "node_id": "scifact_v1_2dad77882e:S:43311750:0",
+          "doc_id": 43311750,
+          "sentence_id": 0,
+          "text": "Mutations in the NPHS1 gene cause congenital nephrotic syndrome of the Finnish type presenting before the first 3 months of life.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43311750:1": {
+          "node_id": "scifact_v1_2dad77882e:S:43311750:1",
+          "doc_id": 43311750,
+          "sentence_id": 1,
+          "text": "Recently, NPHS1 mutations have also been identified in childhood-onset steroid-resistant nephrotic syndrome and milder courses of disease, but their role in adults with focal segmental glomerulosclerosis remains unknown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43311750:2": {
+          "node_id": "scifact_v1_2dad77882e:S:43311750:2",
+          "doc_id": 43311750,
+          "sentence_id": 2,
+          "text": "Here we developed an in silico scoring matrix to evaluate the pathogenicity of amino-acid substitutions using the biophysical and biochemical difference between wild-type and mutant amino acid, the evolutionary conservation of the amino-acid residue in orthologs, and defined domains, with the addition of contextual information.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30122260:0": {
+          "node_id": "scifact_v1_2dad77882e:S:30122260:0",
+          "doc_id": 30122260,
+          "sentence_id": 0,
+          "text": "DNA double-strand breaks (DSBs) are highly hazardous for genome integrity because they have the potential to cause mutations, chromosomal rearrangements and genomic instability.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "30122260/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30122260:1": {
+          "node_id": "scifact_v1_2dad77882e:S:30122260:1",
+          "doc_id": 30122260,
+          "sentence_id": 1,
+          "text": "The cellular response to DSBs is orchestrated by signal transduction pathways, known as DNA damage checkpoints, which are conserved from yeasts to humans.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30122260:2": {
+          "node_id": "scifact_v1_2dad77882e:S:30122260:2",
+          "doc_id": 30122260,
+          "sentence_id": 2,
+          "text": "These pathways can sense DNA damage and transduce this information to specific cellular targets, which in turn regulate cell cycle transitions and DNA repair.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:6": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:6",
+          "doc_id": 15319019,
+          "sentence_id": 6,
+          "text": "N348I increased in prevalence from below 1% in 368 treatmentnao ¨ve individuals to 12.1% in 1,009 treatment-experienced patients (p ¼ 7.7 3 10 � 12 ).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:7": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:7",
+          "doc_id": 15319019,
+          "sentence_id": 7,
+          "text": "N348I appeared early in therapy and was highly associated with thymidine analogue mutations (TAMs) M41L and T215Y/F (p , 0.001), the lamivudine resistance mutations M184V/I (p , 0.001), and non-nucleoside RTI (NNRTI) resistance mutations K103N and Y181C/I (p , 0.001).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:8": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:8",
+          "doc_id": 15319019,
+          "sentence_id": 8,
+          "text": "The association with TAMs and NNRTI resistance mutations was consistent with the selection of N348I in patients treated with regimens that included both zidovudine and nevirapine (odds ratio 2.62, 95% confidence interval 1.43–4.81).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "15319019/f11": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:9": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:9",
+          "doc_id": 15319019,
+          "sentence_id": 9,
+          "text": "The appearance of N348I was associated with a significant increase in viral load (p , 0.001), which was as large as the viral load increases observed for any of the TAMs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:10": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:10",
+          "doc_id": 15319019,
+          "sentence_id": 10,
+          "text": "However, this analysis did not account for the simultaneous selection of other RT or protease inhibitor resistance mutations on viral load.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:11": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:11",
+          "doc_id": 15319019,
+          "sentence_id": 11,
+          "text": "To delineate the role of this mutation in RT inhibitor resistance, N348I was introduced into HIV-1 molecular clones containing different genetic backbones.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:5": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:5",
+          "doc_id": 15319019,
+          "sentence_id": 5,
+          "text": "Methods and Findings The prevalence of N348I in clinical isolates, the time taken for it to emerge under selective drug pressure, and its association with changes in viral load, specific drug treatment, and known drug resistance mutations was analysed from genotypes, viral loads, and treatment histories from the Centre’s database.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "15319019/f11": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:11": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:11",
+          "doc_id": 39443128,
+          "sentence_id": 11,
+          "text": "Survival of the NR ranged from 4 to 20 months; six PR patients are alive 8-82 months from diagnosis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:12": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:12",
+          "doc_id": 39443128,
+          "sentence_id": 12,
+          "text": "The differences in survival between NR (median: 6 months) and PR (55% of patients alive at 4 years) were statistically significant (P = 0.002).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:13": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:13",
+          "doc_id": 39443128,
+          "sentence_id": 13,
+          "text": "In conclusion, IFN and AZT improves the outcome of ATLL patients and helps maintain responses.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "2319305:4": {
+          "node_id": "scifact_v1_2dad77882e:S:2319305:4",
+          "doc_id": 2319305,
+          "sentence_id": 4,
+          "text": "Here we demonstrate that RNase H-mediated primer removal is indeed more efficient in the presence of NNRTIs; however, the N348I mutant enzyme is able to counteract this effect.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2319305:5": {
+          "node_id": "scifact_v1_2dad77882e:S:2319305:5",
+          "doc_id": 2319305,
+          "sentence_id": 5,
+          "text": "Efavirenz, a tight binding inhibitor, restricts the influence of the mutation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2319305:6": {
+          "node_id": "scifact_v1_2dad77882e:S:2319305:6",
+          "doc_id": 2319305,
+          "sentence_id": 6,
+          "text": "These findings provide strong evidence to suggest that N348I can thwart the inhibitory effects of nevirapine during initiation of (+)-strand DNA synthesis, which provides a novel mechanism for resistance.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2319305:7": {
+          "node_id": "scifact_v1_2dad77882e:S:2319305:7",
+          "doc_id": 2319305,
+          "sentence_id": 7,
+          "text": "The data are in agreement with clinical data, which demonstrate a stronger effect of N348I on susceptibility to nevirapine as compared with efavirenz.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:3": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:3",
+          "doc_id": 15319019,
+          "sentence_id": 3,
+          "text": "The British Columbia Centre for Excellence in HIV/AIDS (the Centre) genotypes clinical isolates up to codon 400 in RT, and our retrospective statistical analyses of the Centre’s database have identified an N348I mutation in the RT connection domain in treatment-experienced individuals.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15319019:4": {
+          "node_id": "scifact_v1_2dad77882e:S:15319019:4",
+          "doc_id": 15319019,
+          "sentence_id": 4,
+          "text": "The objective of this multidisciplinary study was to establish the in vivo relevance of this mutation and its role in drug resistance.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:4": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:4",
+          "doc_id": 39443128,
+          "sentence_id": 4,
+          "text": "The main features were: organomegaly (14), skin lesions (10), high white blood cell (WBC) count (11) and hypercalcaemia (9).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43311750:3": {
+          "node_id": "scifact_v1_2dad77882e:S:43311750:3",
+          "doc_id": 43311750,
+          "sentence_id": 3,
+          "text": "Mutation analysis was performed in 97 patients from 89 unrelated families, of which 52 presented with steroid-resistant nephrotic syndrome after 18 years of age.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43311750:4": {
+          "node_id": "scifact_v1_2dad77882e:S:43311750:4",
+          "doc_id": 43311750,
+          "sentence_id": 4,
+          "text": "Compound heterozygous or homozygous NPHS1 mutations were identified in five familial and seven sporadic cases, including one patient 27 years old at onset of the disease.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43311750:5": {
+          "node_id": "scifact_v1_2dad77882e:S:43311750:5",
+          "doc_id": 43311750,
+          "sentence_id": 5,
+          "text": "Substitutions were classified as 'severe' or 'mild' using this in silico approach.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43311750:6": {
+          "node_id": "scifact_v1_2dad77882e:S:43311750:6",
+          "doc_id": 43311750,
+          "sentence_id": 6,
+          "text": "Our results suggest an earlier onset of the disease in patients with two 'severe' mutations compared to patients with at least one 'mild' mutation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "43311750:7": {
+          "node_id": "scifact_v1_2dad77882e:S:43311750:7",
+          "doc_id": 43311750,
+          "sentence_id": 7,
+          "text": "The finding of mutations in a patient with adult-onset focal segmental glomerulosclerosis indicates that NPHS1 analysis could be considered in patients with later onset of the disease.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2272614:4": {
+          "node_id": "scifact_v1_2dad77882e:S:2272614:4",
+          "doc_id": 2272614,
+          "sentence_id": 4,
+          "text": "Treatment of neurofibromin-deficient lung cancers with a MAP-ERK kinase (MEK) inhibitor restored sensitivity to erlotinib.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2272614:5": {
+          "node_id": "scifact_v1_2dad77882e:S:2272614:5",
+          "doc_id": 2272614,
+          "sentence_id": 5,
+          "text": "Low levels of NF1 expression were associated with primary and acquired resistance of lung adenocarcinomas to EGFR TKIs in patients.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "2272614:6": {
+          "node_id": "scifact_v1_2dad77882e:S:2272614:6",
+          "doc_id": 2272614,
+          "sentence_id": 6,
+          "text": "These findings identify a subgroup of patients with EGFR-mutant lung adenocarcinoma who might benefit from combination therapy with EGFR and MEK inhibitors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5560962:0": {
+          "node_id": "scifact_v1_2dad77882e:S:5560962:0",
+          "doc_id": 5560962,
+          "sentence_id": 0,
+          "text": "Broadly neutralizing antibodies (bNAbs) to HIV-1 can prevent infection and are therefore of great importance for HIV-1 vaccine design.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10494012:4": {
+          "node_id": "scifact_v1_2dad77882e:S:10494012:4",
+          "doc_id": 10494012,
+          "sentence_id": 4,
+          "text": "We provide evidence that a primate virus uses both viral and exosomal proteins involved in cell fusion to produce transformed proliferating human cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3684342:4": {
+          "node_id": "scifact_v1_2dad77882e:S:3684342:4",
+          "doc_id": 3684342,
+          "sentence_id": 4,
+          "text": "We found that LIN28B overexpression significantly increased the number of CD44+/CD326+ tumor cells, upregulated VEGF-A and miR-21 and promoted tumor angiogenesis and epithelial-to-mesenchymal transition (EMT) accompanied by enhanced AKT phosphorylation and nuclear translocation of c-MYC.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3684342:5": {
+          "node_id": "scifact_v1_2dad77882e:S:3684342:5",
+          "doc_id": 3684342,
+          "sentence_id": 5,
+          "text": "Moreover, LIN28B accelerated tumor initiation and enhanced proliferation which led to a shortened overall survival.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3684342:6": {
+          "node_id": "scifact_v1_2dad77882e:S:3684342:6",
+          "doc_id": 3684342,
+          "sentence_id": 6,
+          "text": "In addition, we analyzed lung adenocarcinomas of the Cancer Genome Atlas (TCGA) and found LIN28B expression in 24% of KRAS-mutated cases, which underscore the relevance of our model.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "10494012:5": {
+          "node_id": "scifact_v1_2dad77882e:S:10494012:5",
+          "doc_id": 10494012,
+          "sentence_id": 5,
+          "text": "Although normal cells indeed fail to proliferate after fusion, expression of an oncogene or a mutated tumor suppressor p53 in just one of the fusion partners is sufficient to produce heterogeneous progeny.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "10494012:6": {
+          "node_id": "scifact_v1_2dad77882e:S:10494012:6",
+          "doc_id": 10494012,
+          "sentence_id": 6,
+          "text": "We also show that this virus can produce viable oncogenically transformed cells by fusing cells that are otherwise destined to die.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "10494012:7": {
+          "node_id": "scifact_v1_2dad77882e:S:10494012:7",
+          "doc_id": 10494012,
+          "sentence_id": 7,
+          "text": "Therefore, we argue that viruses can contribute to carcinogenesis by fusing cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "5560962:6": {
+          "node_id": "scifact_v1_2dad77882e:S:5560962:6",
+          "doc_id": 5560962,
+          "sentence_id": 6,
+          "text": "Thus, in bNAbs, FWRs play an essential role beyond scaffolding the CDR loops and their unusual contribution to potency and breadth should be considered in HIV-1 vaccine design.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:7": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:7",
+          "doc_id": 39443128,
+          "sentence_id": 7,
+          "text": "Responses (PR) lasting 2+ to 44+ months were seen in 67%; 26% did not respond (NR) and one patient was not evaluable.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:8": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:8",
+          "doc_id": 39443128,
+          "sentence_id": 8,
+          "text": "Hypercalcaemia predicted a poor outcome but differences were not significant.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:9": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:9",
+          "doc_id": 39443128,
+          "sentence_id": 9,
+          "text": "Eight of the 15 patients have died 3-41 months from diagnosis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "39443128:10": {
+          "node_id": "scifact_v1_2dad77882e:S:39443128:10",
+          "doc_id": 39443128,
+          "sentence_id": 10,
+          "text": "Median survival for the 15 patients was 18 months.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:0": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:0",
+          "doc_id": 20754359,
+          "sentence_id": 0,
+          "text": "After cell-to-cell transmission, HTLV-I increases its viral genome by de novo infection and proliferation of infected cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "20754359:1": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:1",
+          "doc_id": 20754359,
+          "sentence_id": 1,
+          "text": "Proliferation of infected cells is clonal and persistent in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:2": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:2",
+          "doc_id": 20754359,
+          "sentence_id": 2,
+          "text": "During the carrier state, infected cells are selected in vivo by the host's immune system, the genetic and epigenetic environment of proviral integration sites, and other factors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:5": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:5",
+          "doc_id": 20754359,
+          "sentence_id": 5,
+          "text": "On the other hand, ATL cells acquire the ability to proliferate without Tax by intracellular genetic and epigenetic changes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30122260:3": {
+          "node_id": "scifact_v1_2dad77882e:S:30122260:3",
+          "doc_id": 30122260,
+          "sentence_id": 3,
+          "text": "The mammalian protein kinases ATM and ATR, as well as their budding yeast corresponding orthologs Tel1 and Mec1, act as master regulators of the checkpoint response to DSBs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "30122260:4": {
+          "node_id": "scifact_v1_2dad77882e:S:30122260:4",
+          "doc_id": 30122260,
+          "sentence_id": 4,
+          "text": "Here, we review the early steps of DSB processing and the role of DNA-end structures in activating ATM/Tel1 and ATR/Mec1 in an orderly and reciprocal manner.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:4": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:4",
+          "doc_id": 20754359,
+          "sentence_id": 4,
+          "text": "Such loss of Tax expression enables ATL cells to escape the host immune system.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:11": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:11",
+          "doc_id": 20754359,
+          "sentence_id": 11,
+          "text": "Moreover, results from relatively small proof-of-principle studies have not been extended with randomized, controlled trials.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "20754359/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:12": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:12",
+          "doc_id": 20754359,
+          "sentence_id": 12,
+          "text": "As a result, currently, there is no clear evidence to support the value of any particular treatment approach over others.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "20754359/f8": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "20754359:13": {
+          "node_id": "scifact_v1_2dad77882e:S:20754359:13",
+          "doc_id": 20754359,
+          "sentence_id": 13,
+          "text": "To avoid further unnecessary patient suffering and to identify optimal therapy as rapidly as possible, large randomized, controlled trials encompassing multicenter, international collaborations will be necessary.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "15319019/f11": {
+          "doc_id": 15319019,
+          "statement": "N348I was selected in patients treated with regimens including both zidovudine and nevirapine, with an odds ratio of 2.62 and a 95% confidence interval of 1.43–4.81; the reference regimen was not specified.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "Treatment with regimens including both zidovudine and nevirapine",
+            "combination": "ALL_OF",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": "treatment",
+                "state_text": "included in a regimen with nevirapine"
+              },
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": "treatment",
+                "state_text": "included in a regimen with zidovudine"
+              }
+            ]
+          },
+          "object": {
+            "text": "Selection of N348I",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_04ec87abb77af427fc3c9ff4",
+            "entity_7da225106902e51e1b6b7e37",
+            "entity_d45a4d967e5c2a04e7c9e839",
+            "entity_23b9c58a32efbc5b47f7947b",
+            "entity_d91b6532062abc6447a84d09",
+            "entity_5ec988cf9fb048845d861725"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "15319019:8",
+            "15319019:5"
+          ]
+        },
+        "39443128/f2": {
+          "doc_id": 39443128,
+          "statement": "Responses to interferon alpha and zidovudine had been documented in ATLL, but not with long-term follow-up.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "interferon alpha and zidovudine",
+            "combination": "ALL_OF",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              },
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              }
+            ]
+          },
+          "object": {
+            "text": "documented responses",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B5",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_3d625894da540ebc3890b327",
+            "entity_30ddd28301702e055cb083a7",
+            "entity_499628eda0183a0145482707",
+            "entity_d45a4d967e5c2a04e7c9e839"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "39443128:0",
+            "39443128:1"
+          ]
+        },
+        "2319305/f2": {
+          "doc_id": 2319305,
+          "statement": "Previously demonstrated findings show that the N348I mutation in the connection domain of HIV-1 reverse transcriptase causes selective dissociation from RNase H-competent complexes.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "N348I mutation in the connection domain of HIV-1 reverse transcriptase",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "MUTATION",
+                "aspect": null,
+                "state_text": "N348I mutation in the connection domain"
+              }
+            ]
+          },
+          "object": {
+            "text": "Dissociation from RNase H-competent complexes",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "dissociation",
+                "state_text": "RNase H-competent"
+              }
+            ]
+          },
+          "condition_ref": "B9",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_23b9c58a32efbc5b47f7947b",
+            "entity_a0cbff0228574785ceca9b41"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "2319305:0",
+            "2319305:1"
+          ]
+        },
+        "20754359/f8": {
+          "doc_id": 20754359,
+          "statement": "Interferon-α plus zidovudine, probably after 1–2 cycles of CHOP, appears to improve prognosis compared to CHOP (VEPA), although the review finds no clear evidence supporting any particular treatment approach over others.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "interferon-α plus zidovudine",
+            "combination": "ALL_OF",
+            "states": [
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              },
+              {
+                "operation": "ADMINISTRATION",
+                "aspect": null,
+                "state_text": null
+              }
+            ]
+          },
+          "object": {
+            "text": "prognosis",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B12",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_d45a4d967e5c2a04e7c9e839",
+            "entity_13fac48a93cf54a2a8459111",
+            "entity_3917b64a148349b8be875f02",
+            "entity_3bda365e6fe7880c6b9dd526",
+            "entity_b564a348ece2161949ed7021"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "20754359:11",
+            "20754359:12",
+            "20754359:6",
+            "20754359:7",
+            "20754359:8",
+            "20754359:10"
+          ]
+        },
+        "2272614/f2": {
+          "doc_id": 2272614,
+          "statement": "Resistance to EGFR tyrosine kinase inhibitors eventually arises and is often due to a second EGFR mutation, most commonly T790M.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "a second EGFR mutation, most commonly T790M",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "MUTATION",
+                "aspect": null,
+                "state_text": "a second EGFR mutation, most commonly T790M"
+              }
+            ]
+          },
+          "object": {
+            "text": "resistance to EGFR tyrosine kinase inhibitors",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "resistance to EGFR tyrosine kinase inhibitors",
+                "state_text": "eventually arises"
+              }
+            ]
+          },
+          "condition_ref": "B15",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_442d687c246013aa61a8efa0",
+            "entity_0e2b0857c82e70e42c7f39d6",
+            "entity_b769b121fff36667ff8f87dc",
+            "entity_6e5a0d9b400a8b23a94bc18c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "2272614:1",
+            "2272614:0"
+          ]
+        },
+        "5560962/f7": {
+          "doc_id": 5560962,
+          "statement": "Canonical framework regions are resistant to mutations.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "Canonical framework regions",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "mutations",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B19",
+          "comparison_ref": "C7",
+          "entity_ids": [
+            "entity_3deaee2dd5232c872be1f656",
+            "entity_3568bba6f3f98a58602abba9"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "5560962:3"
+          ]
+        },
+        "3684342/f4": {
+          "doc_id": 3684342,
+          "statement": "LIN28B expression is associated with resistance in several solid cancers, including lung cancer.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "LIN28B expression",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "resistance",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B21",
+          "comparison_ref": "C8",
+          "entity_ids": [
+            "entity_c493cc535ae0f85002591aeb",
+            "entity_442d687c246013aa61a8efa0",
+            "entity_ca4c5860b0fd0d46d439c854",
+            "entity_30ade26025e1edd8fafdee12"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "3684342:1"
+          ]
+        },
+        "10494012/f2": {
+          "doc_id": 10494012,
+          "statement": "The prevailing view attributes the events causing genomic and epigenetic variability to mutations that affect chromosome segregation or stability.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "mutations",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "chromosome segregation or stability",
+            "combination": "ANY_OF",
+            "states": []
+          },
+          "condition_ref": "B23",
+          "comparison_ref": "C9",
+          "entity_ids": [
+            "entity_12c75ee4185c8a91bc40e874",
+            "entity_45784ed47919ef03580261c1",
+            "entity_25d8ddfedc792a12023174d0",
+            "entity_a8f8cf12f3dd8b394a0a669a"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "10494012:1",
+            "10494012:0"
+          ]
+        },
+        "30122260/f1": {
+          "doc_id": 30122260,
+          "statement": "DNA double-strand breaks have the potential to cause mutations.",
+          "relation_category": "CAPABILITY",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "DNA double-strand breaks",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "mutations",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B30",
+          "comparison_ref": "C12",
+          "entity_ids": [
+            "entity_71af0006607956d247f1ca9f",
+            "entity_6cc070f78ce06badfea81854"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "30122260:0"
+          ]
+        }
+      },
+      "entities": {
+        "entity_04ec87abb77af427fc3c9ff4": {
+          "name": "thymidine analogue mutations",
+          "type": "GENETIC_VARIANT",
+          "taxon": "hiv-1"
+        },
+        "entity_7da225106902e51e1b6b7e37": {
+          "name": "the Centre’s database",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_d45a4d967e5c2a04e7c9e839": {
+          "name": "zidovudine",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_23b9c58a32efbc5b47f7947b": {
+          "name": "N348I",
+          "type": "GENETIC_VARIANT",
+          "taxon": "hiv-1"
+        },
+        "entity_d91b6532062abc6447a84d09": {
+          "name": "nevirapine",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_5ec988cf9fb048845d861725": {
+          "name": "non-nucleoside RTI (NNRTI) resistance mutations",
+          "type": "GENETIC_VARIANT",
+          "taxon": "hiv-1"
+        },
+        "entity_3d625894da540ebc3890b327": {
+          "name": "Responses",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_30ddd28301702e055cb083a7": {
+          "name": "Adult T-cell leukaemia lymphoma",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_499628eda0183a0145482707": {
+          "name": "interferon alpha",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_a0cbff0228574785ceca9b41": {
+          "name": "RNase H-competent complexes",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_13fac48a93cf54a2a8459111": {
+          "name": "prognosis",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_3917b64a148349b8be875f02": {
+          "name": "CHOP",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_3bda365e6fe7880c6b9dd526": {
+          "name": "interferon-α",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_b564a348ece2161949ed7021": {
+          "name": "ATLL",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_442d687c246013aa61a8efa0": {
+          "name": "resistance",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_0e2b0857c82e70e42c7f39d6": {
+          "name": "EGFR tyrosine kinase inhibitors",
+          "type": "CHEMICAL",
+          "taxon": null
+        },
+        "entity_b769b121fff36667ff8f87dc": {
+          "name": "T790M",
+          "type": "GENETIC_VARIANT",
+          "taxon": null
+        },
+        "entity_6e5a0d9b400a8b23a94bc18c": {
+          "name": "EGF receptor",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_3deaee2dd5232c872be1f656": {
+          "name": "canonical framework regions",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_3568bba6f3f98a58602abba9": {
+          "name": "mutations",
+          "type": "GENETIC_VARIANT",
+          "taxon": null
+        },
+        "entity_c493cc535ae0f85002591aeb": {
+          "name": "LIN28B",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_ca4c5860b0fd0d46d439c854": {
+          "name": "lung cancer",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_30ade26025e1edd8fafdee12": {
+          "name": "solid cancers",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_12c75ee4185c8a91bc40e874": {
+          "name": "chromosome segregation",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_45784ed47919ef03580261c1": {
+          "name": "genomic and epigenetic variability",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_25d8ddfedc792a12023174d0": {
+          "name": "mutations",
+          "type": "GENETIC_VARIANT",
+          "taxon": null
+        },
+        "entity_a8f8cf12f3dd8b394a0a669a": {
+          "name": "chromosome stability",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_71af0006607956d247f1ca9f": {
+          "name": "mutations",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_6cc070f78ce06badfea81854": {
+          "name": "DNA double-strand breaks",
+          "type": "OTHER",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 15319019,
+          "value": {
+            "administration": [
+              {
+                "entity_name": "zidovudine"
+              },
+              {
+                "entity_name": "nevirapine"
+              }
+            ],
+            "methods": [
+              {
+                "entity_names": [
+                  "the Centre’s database"
+                ],
+                "text": "genotypes, viral loads, and treatment histories from the Centre’s database"
+              }
+            ],
+            "population": [
+              {
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "patients treated with regimens that included both zidovudine and nevirapine"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B5": {
+          "doc_id": 39443128,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "Adult T-cell leukaemia lymphoma"
+                ],
+                "text": "Adult T-cell leukaemia lymphoma (ATLL)"
+              }
+            ]
+          }
+        },
+        "B9": {
+          "doc_id": 2319305,
+          "value": {
+            "other": [
+              {
+                "entity_names": [
+                  "N348I"
+                ],
+                "text": "in the connection domain"
+              }
+            ]
+          }
+        },
+        "B12": {
+          "doc_id": 20754359,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "ATLL"
+                ],
+                "text": "ATLL"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION",
+            "timing": [
+              {
+                "anchor_text": "CHOP",
+                "kind": "OTHER",
+                "text": "probably after 1–2 cycles of CHOP"
+              }
+            ]
+          }
+        },
+        "B15": {
+          "doc_id": 2272614,
+          "value": {
+            "other": [
+              {
+                "entity_names": [
+                  "EGFR tyrosine kinase inhibitors"
+                ],
+                "text": "EGFR tyrosine kinase inhibitors"
+              }
+            ]
+          }
+        },
+        "B19": {
+          "doc_id": 5560962,
+          "value": {}
+        },
+        "B21": {
+          "doc_id": 3684342,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "solid cancers",
+                  "lung cancer"
+                ],
+                "text": "several solid cancers, including lung cancer"
+              }
+            ]
+          }
+        },
+        "B23": {
+          "doc_id": 10494012,
+          "value": {}
+        },
+        "B30": {
+          "doc_id": 30122260,
+          "value": {}
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 15319019,
+          "value": {}
+        },
+        "C2": {
+          "doc_id": 39443128,
+          "value": {}
+        },
+        "C3": {
+          "doc_id": 2319305,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 20754359,
+          "value": {
+            "kind": "BETWEEN_GROUPS",
+            "reference_entity_names": [
+              "CHOP"
+            ],
+            "reference_text": "CHOP (VEPA)"
+          }
+        },
+        "C6": {
+          "doc_id": 2272614,
+          "value": {}
+        },
+        "C7": {
+          "doc_id": 5560962,
+          "value": {}
+        },
+        "C8": {
+          "doc_id": 3684342,
+          "value": {}
+        },
+        "C9": {
+          "doc_id": 10494012,
+          "value": {}
+        },
+        "C12": {
+          "doc_id": 30122260,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47900,
+      "candidate_sentences": 88,
+      "final_sentences": 88,
+      "findings_in_context": 9,
+      "candidate_blocks": 51,
+      "accepted_seeds": 34,
+      "budget_rejected_blocks": 0,
+      "dropped_blocks": [],
+      "metadata_dropped": [
+        "43311750/f2",
+        "15319019/f14",
+        "39443128/f10",
+        "2319305/f3",
+        "20754359/f11",
+        "2272614/f6",
+        "5560962/f8",
+        "3684342/f16",
+        "10494012/f8",
+        "43311750/f1",
+        "30122260/f2"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

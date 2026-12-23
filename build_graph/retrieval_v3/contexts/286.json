@@ -1,0 +1,2018 @@
+{
+  "claim": "Converting apoE4 to apoE3 by gene editing prevents the pathology associated with apoE4 in human iPSCderived neurons.",
+  "papers": [
+    {
+      "doc_id": 4709641,
+      "title": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector",
+      "rank": 1
+    },
+    {
+      "doc_id": 15347087,
+      "title": "Amyloid accumulation is a late event in sporadic Alzheimer's disease-like pathology in nontransgenic rats",
+      "rank": 2
+    },
+    {
+      "doc_id": 13717103,
+      "title": "ALS-FUS pathology revisited: singleton FUS mutations and an unusual case with both a FUS and TARDBP mutation",
+      "rank": 3
+    },
+    {
+      "doc_id": 461550,
+      "title": "Multiplex genome engineering using CRISPR/Cas systems.",
+      "rank": 4
+    },
+    {
+      "doc_id": 5953485,
+      "title": "ADAR1 Forms a Complex with Dicer to Promote MicroRNA Processing and RNA-Induced Gene Silencing",
+      "rank": 5
+    },
+    {
+      "doc_id": 47018050,
+      "title": "CRISPR–Cas9 genome editing induces a p53-mediated DNA damage response",
+      "rank": 6
+    },
+    {
+      "doc_id": 15493354,
+      "title": "Sublime Microglia: Expanding Roles for the Guardians of the CNS",
+      "rank": 7
+    },
+    {
+      "doc_id": 4303075,
+      "title": "Direct conversion of fibroblasts to functional neurons by defined factors",
+      "rank": 8
+    },
+    {
+      "doc_id": 32665136,
+      "title": "Neuroinflammation in spinal cord injury: therapeutic targets for neuroprotection and regeneration.",
+      "rank": 9
+    },
+    {
+      "doc_id": 4405194,
+      "title": "Induction of human neuronal cells by defined transcription factors",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "4709641:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:1",
+      "doc_id": 4709641,
+      "sentence_id": 1,
+      "text": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4709641/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:2",
+      "doc_id": 4709641,
+      "sentence_id": 2,
+      "text": "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4709641/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:3",
+      "doc_id": 4709641,
+      "sentence_id": 3,
+      "text": "Converting ApoE4 to ApoE3 by gene editing rescued these phenotypes, indicating the specific effects of ApoE4.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4709641/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:4",
+      "doc_id": 4709641,
+      "sentence_id": 4,
+      "text": "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:5",
+      "doc_id": 4709641,
+      "sentence_id": 5,
+      "text": "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:2": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:2",
+      "doc_id": 15347087,
+      "sentence_id": 2,
+      "text": "Here, using accelerated-senescence nontransgenic OXYS rats, we confirmed that aggregation of Aβ is a later event in AD-like pathology.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15347087/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:3": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:3",
+      "doc_id": 15347087,
+      "sentence_id": 3,
+      "text": "We showed that an age-dependent increase in the levels of Aβ₁₋₄₂ and extracellular Aβ deposits in the brain of OXYS rats occur later than do synaptic losses, neuronal cell death, mitochondrial structural abnormalities, and hyperphosphorylation of the tau protein.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15347087/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:4": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:4",
+      "doc_id": 15347087,
+      "sentence_id": 4,
+      "text": "We identified the variants of the genes that are strongly associated with the risk of either late-onset or early-onset AD, including App, Apoe4, Bace1, Psen1, Psen2, and Picalm.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15347087/f6": [
+          "result_sentence_ids"
+        ],
+        "15347087/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:5": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:5",
+      "doc_id": 15347087,
+      "sentence_id": 5,
+      "text": "We found that in OXYS rats nonsynonymous SNPs were located only in the genes Casp3 and Sorl1.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15347087/f8": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:6": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:6",
+      "doc_id": 15347087,
+      "sentence_id": 6,
+      "text": "Thus, we present proof that OXYS rats may be a model of sporadic AD.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15347087/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:10": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:10",
+      "doc_id": 13717103,
+      "sentence_id": 10,
+      "text": "The case with both a FUS and TARDBP mutation revealed FUS positive inclusions but no TDP-43 pathology.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:11": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:11",
+      "doc_id": 13717103,
+      "sentence_id": 11,
+      "text": "Instead there were unusual p62 positive, FUS negative neuronal and glial inclusions as well as dot-like neurites.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:12": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:12",
+      "doc_id": 13717103,
+      "sentence_id": 12,
+      "text": "CONCLUSIONS The study confirms cases of ALS-FUS to be mainly a lower motor neuron disease and to have pathology that does not appear to neatly correlate with clinical features or genetics.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:13": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:13",
+      "doc_id": 13717103,
+      "sentence_id": 13,
+      "text": "Furthermore, the case with both a FUS and TARDBP mutation reveals an intriguing pathological profile which at least in part involves a very unusual staining pattern for the ubiquitin-binding protein p62.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "461550:1": {
+      "node_id": "scifact_v1_2dad77882e:S:461550:1",
+      "doc_id": 461550,
+      "sentence_id": 1,
+      "text": "The type II prokaryotic CRISPR (clustered regularly interspaced short palindromic repeats)/Cas adaptive immune system has been shown to facilitate RNA-guided site-specific DNA cleavage.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "461550:2": {
+      "node_id": "scifact_v1_2dad77882e:S:461550:2",
+      "doc_id": 461550,
+      "sentence_id": 2,
+      "text": "We engineered two different type II CRISPR/Cas systems and demonstrate that Cas9 nucleases can be directed by short RNAs to induce precise cleavage at endogenous genomic loci in human and mouse cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "461550:3": {
+      "node_id": "scifact_v1_2dad77882e:S:461550:3",
+      "doc_id": 461550,
+      "sentence_id": 3,
+      "text": "Cas9 can also be converted into a nicking enzyme to facilitate homology-directed repair with minimal mutagenic activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "461550:4": {
+      "node_id": "scifact_v1_2dad77882e:S:461550:4",
+      "doc_id": 461550,
+      "sentence_id": 4,
+      "text": "Lastly, multiple guide sequences can be encoded into a single CRISPR array to enable simultaneous editing of several sites within the mammalian genome, demonstrating easy programmability and wide applicability of the RNA-guided nuclease technology.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "461550/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5953485:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5953485:0",
+      "doc_id": 5953485,
+      "sentence_id": 0,
+      "text": "Adenosine deaminases acting on RNA (ADARs) are involved in RNA editing that converts adenosine residues to inosine specifically in double-stranded RNAs.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5953485/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5953485:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5953485:1",
+      "doc_id": 5953485,
+      "sentence_id": 1,
+      "text": "In this study, we investigated the interaction of the RNA editing mechanism with the RNA interference (RNAi) machinery and found that ADAR1 forms a complex with Dicer through direct protein-protein interaction.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5953485:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5953485:2",
+      "doc_id": 5953485,
+      "sentence_id": 2,
+      "text": "Most importantly, ADAR1 increases the maximum rate (Vmax) of pre-microRNA (miRNA) cleavage by Dicer and facilitates loading of miRNA onto RNA-induced silencing complexes, identifying a new role of ADAR1 in miRNA processing and RNAi mechanisms.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "47018050:1": {
+      "node_id": "scifact_v1_2dad77882e:S:47018050:1",
+      "doc_id": 47018050,
+      "sentence_id": 1,
+      "text": "Inhibition of p53 prevents the damage response and increases the rate of homologous recombination from a donor template.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "47018050/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "47018050:2": {
+      "node_id": "scifact_v1_2dad77882e:S:47018050:2",
+      "doc_id": 47018050,
+      "sentence_id": 2,
+      "text": "These results suggest that p53 inhibition may improve the efficiency of genome editing of untransformed cells and that p53 function should be monitored when developing cell-based therapies utilizing CRISPR–Cas9.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "47018050:3": {
+      "node_id": "scifact_v1_2dad77882e:S:47018050:3",
+      "doc_id": 47018050,
+      "sentence_id": 3,
+      "text": "CRISPR–Cas9-induced DNA damage triggers p53 to limit the efficiency of gene editing in immortalized human retinal pigment epithelial cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15493354:0": {
+      "node_id": "scifact_v1_2dad77882e:S:15493354:0",
+      "doc_id": 15493354,
+      "sentence_id": 0,
+      "text": "Recent findings challenge the concept that microglia solely function in disease states in the central nervous system (CNS).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15493354:1": {
+      "node_id": "scifact_v1_2dad77882e:S:15493354:1",
+      "doc_id": 15493354,
+      "sentence_id": 1,
+      "text": "Rather than simply reacting to CNS injury, infection, or pathology, emerging lines of evidence indicate that microglia sculpt the structure of the CNS, refine neuronal circuitry and network connectivity, and contribute to plasticity.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15493354/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15493354:2": {
+      "node_id": "scifact_v1_2dad77882e:S:15493354:2",
+      "doc_id": 15493354,
+      "sentence_id": 2,
+      "text": "These physiological functions of microglia in the normal CNS begin during development and persist into maturity.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15493354/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15493354:3": {
+      "node_id": "scifact_v1_2dad77882e:S:15493354:3",
+      "doc_id": 15493354,
+      "sentence_id": 3,
+      "text": "Here, we develop a conceptual framework for functions of microglia beyond neuroinflammation and discuss the rich repertoire of signaling and communication motifs in microglia that are critical both in pathology and for the normal physiology of the CNS.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303075:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4303075:2",
+      "doc_id": 4303075,
+      "sentence_id": 2,
+      "text": "This raised the question of whether transcription factors could directly induce other defined somatic cell fates, and not only an undifferentiated state.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303075:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4303075:3",
+      "doc_id": 4303075,
+      "sentence_id": 3,
+      "text": "We hypothesized that combinatorial expression of neural-lineage-specific transcription factors could directly convert fibroblasts into neurons.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4303075/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303075:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4303075:4",
+      "doc_id": 4303075,
+      "sentence_id": 4,
+      "text": "Starting from a pool of nineteen candidate genes, we identified a combination of only three factors, Ascl1, Brn2 (also called Pou3f2) and Myt1l, that suffice to rapidly and efficiently convert mouse embryonic and postnatal fibroblasts into functional neurons in vitro.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4303075/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303075:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4303075:5",
+      "doc_id": 4303075,
+      "sentence_id": 5,
+      "text": "These induced neuronal (iN) cells express multiple neuron-specific proteins, generate action potentials and form functional synapses.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303075:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4303075:6",
+      "doc_id": 4303075,
+      "sentence_id": 6,
+      "text": "Generation of iN cells from non-neural lineages could have important implications for studies of neural development, neurological disease modelling and regenerative medicine.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32665136:0": {
+      "node_id": "scifact_v1_2dad77882e:S:32665136:0",
+      "doc_id": 32665136,
+      "sentence_id": 0,
+      "text": "Traumatic spinal cord injury triggers a complex local inflammatory reaction capable of enhancing repair and exacerbating pathology.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32665136/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32665136:1": {
+      "node_id": "scifact_v1_2dad77882e:S:32665136:1",
+      "doc_id": 32665136,
+      "sentence_id": 1,
+      "text": "The composition and effector potential of the post-injury cellular and molecular immune cascade changes as a function of time and distance from the lesion.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32665136:2": {
+      "node_id": "scifact_v1_2dad77882e:S:32665136:2",
+      "doc_id": 32665136,
+      "sentence_id": 2,
+      "text": "Production along this time-space continuum of cytokines, proteases, and growth factors establishes dynamic environments that lead to the death, damage, repair or growth of affected neurons and glia.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32665136/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4405194:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4405194:3",
+      "doc_id": 4405194,
+      "sentence_id": 3,
+      "text": "When combined with the basic helix-loop-helix transcription factor NeuroD1, these factors could also convert fetal and postnatal human fibroblasts into iN cells showing typical neuronal morphologies and expressing multiple neuronal markers, even after downregulation of the exogenous transcription factors.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4405194/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4405194:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4405194:4",
+      "doc_id": 4405194,
+      "sentence_id": 4,
+      "text": "Importantly, the vast majority of human iN cells were able to generate action potentials and many matured to receive synaptic contacts when co-cultured with primary mouse cortical neurons.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4405194:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4405194:5",
+      "doc_id": 4405194,
+      "sentence_id": 5,
+      "text": "Our data demonstrate that non-neural human somatic cells, as well as pluripotent stem cells, can be converted directly into neurons by lineage-determining transcription factors.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4405194/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4405194:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4405194:6",
+      "doc_id": 4405194,
+      "sentence_id": 6,
+      "text": "These methods may facilitate robust generation of patient-specific human neurons for in vitro disease modelling or future applications in regenerative medicine.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4709641:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4709641:0",
+      "doc_id": 4709641,
+      "sentence_id": 0,
+      "text": "Efforts to develop drugs for Alzheimer's disease (AD) have shown promise in animal studies, only to fail in human trials, suggesting a pressing need to study AD in human model systems.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4405194:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4405194:1",
+      "doc_id": 4405194,
+      "sentence_id": 1,
+      "text": "We recently observed that forced expression of a combination of three transcription factors, Brn2 (also known as Pou3f2), Ascl1 and Myt1l, can efficiently convert mouse fibroblasts into functional induced neuronal (iN) cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4405194:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4405194:2",
+      "doc_id": 4405194,
+      "sentence_id": 2,
+      "text": "Here we show that the same three factors can generate functional neurons from human pluripotent stem cells as early as 6 days after transgene activation.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4405194/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:7": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:7",
+      "doc_id": 13717103,
+      "sentence_id": 7,
+      "text": "RESULTS The neuropathology in all cases revealed basophilic and FUS inclusions in the cord.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:8": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:8",
+      "doc_id": 13717103,
+      "sentence_id": 8,
+      "text": "The density and type of inclusions varied markedly between cases, but did not allow a clear correlation with clinical progression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:9": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:9",
+      "doc_id": 13717103,
+      "sentence_id": 9,
+      "text": "Only one case showed significant motor cortical pathology despite the upper motor neuron clinical features being evident in 4 patients.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13717103/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4405194:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4405194:0",
+      "doc_id": 4405194,
+      "sentence_id": 0,
+      "text": "Somatic cell nuclear transfer, cell fusion, or expression of lineage-specific factors have been shown to induce cell-fate changes in diverse somatic cell types.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:0",
+      "doc_id": 13717103,
+      "sentence_id": 0,
+      "text": "INTRODUCTION Mutations in the FUS gene have been shown to be a rare cause of amyotrophic lateral sclerosis (ALS-FUS) and whilst well documented clinically and genetically there have been relatively few neuropathological studies.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:1",
+      "doc_id": 13717103,
+      "sentence_id": 1,
+      "text": "Recent work suggested a possible correlation between pathological features such as frequency of basophilic inclusions in neurons and rate of clinical decline, other studies have revealed a discrepancy between the upper motor neuron features detected clinically and the associated pathology.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:2",
+      "doc_id": 13717103,
+      "sentence_id": 2,
+      "text": "The purpose of this study was to describe the pathological features associated with more recently discovered FUS mutations and reinvestigate those with well recognised mutations in an attempt to correlate the pathology with mutation and/or clinical phenotype.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:3",
+      "doc_id": 13717103,
+      "sentence_id": 3,
+      "text": "The brains and spinal cords of seven cases of ALS-FUS were examined neuropathologically, including cases with the newly described p.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13717103/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "47018050:0": {
+      "node_id": "scifact_v1_2dad77882e:S:47018050:0",
+      "doc_id": 47018050,
+      "sentence_id": 0,
+      "text": "Here, we report that genome editing by CRISPR–Cas9 induces a p53-mediated DNA damage response and cell cycle arrest in immortalized human retinal pigment epithelial cells, leading to a selection against cells with a functional p53 pathway.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "47018050/f4": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303075:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4303075:1",
+      "doc_id": 4303075,
+      "sentence_id": 1,
+      "text": "Recent work has shown that mouse and human fibroblasts can be reprogrammed to a pluripotent state with a combination of four transcription factors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5953485:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5953485:3",
+      "doc_id": 5953485,
+      "sentence_id": 3,
+      "text": "ADAR1 differentiates its functions in RNA editing and RNAi by the formation of either ADAR1/ADAR1 homodimer or Dicer/ADAR1 heterodimer complexes, respectively.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5953485:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5953485:4",
+      "doc_id": 5953485,
+      "sentence_id": 4,
+      "text": "As expected, the expression of miRNAs is globally inhibited in ADAR1(-/-) mouse embryos, which, in turn, alters the expression of their target genes and might contribute to their embryonic lethal phenotype.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:7": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:7",
+      "doc_id": 15347087,
+      "sentence_id": 7,
+      "text": "It is possible that multiple age-associated pathological processes may precede the toxic amyloid accumulation, which in turn triggers the final stage of the sporadic form of AD and becomes a hallmark event of the disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32665136:3": {
+      "node_id": "scifact_v1_2dad77882e:S:32665136:3",
+      "doc_id": 32665136,
+      "sentence_id": 3,
+      "text": "Microenvironmental cues, therefore, generated by the cells therein, may determine these distinct fates of repair versus pathology.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "32665136/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32665136:4": {
+      "node_id": "scifact_v1_2dad77882e:S:32665136:4",
+      "doc_id": 32665136,
+      "sentence_id": 4,
+      "text": "To harness repair, it is necessary to manipulate the assembly and phenotype of cells that comprise the neuroinflammatory response to injury.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "32665136:5": {
+      "node_id": "scifact_v1_2dad77882e:S:32665136:5",
+      "doc_id": 32665136,
+      "sentence_id": 5,
+      "text": "Here, the potential of the neuroinflammatory response to cause outcomes such as pain, regeneration, and functional recovery is reviewed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:1": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:1",
+      "doc_id": 15347087,
+      "sentence_id": 1,
+      "text": "Nonetheless, it now seems increasingly unlikely that amyloid toxicity is the cause of sporadic AD, which leads to cognitive decline.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "461550:0": {
+      "node_id": "scifact_v1_2dad77882e:S:461550:0",
+      "doc_id": 461550,
+      "sentence_id": 0,
+      "text": "Functional elucidation of causal genetic variants and elements requires precise genome editing technologies.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15347087:0": {
+      "node_id": "scifact_v1_2dad77882e:S:15347087:0",
+      "doc_id": 15347087,
+      "sentence_id": 0,
+      "text": "The amyloid cascade hypothesis posits that deposition of the amyloid β (Aβ) peptide in the brain is a key event in the initiation of Alzheimer's disease (AD).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:4",
+      "doc_id": 13717103,
+      "sentence_id": 4,
+      "text": "K510E mutation and a case with both a known p.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4303075:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4303075:0",
+      "doc_id": 4303075,
+      "sentence_id": 0,
+      "text": "Cellular differentiation and lineage commitment are considered to be robust and irreversible processes during development.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:5",
+      "doc_id": 13717103,
+      "sentence_id": 5,
+      "text": "P525L mutation in the FUS gene and a truncating p.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13717103:6": {
+      "node_id": "scifact_v1_2dad77882e:S:13717103:6",
+      "doc_id": 13717103,
+      "sentence_id": 6,
+      "text": "Y374X mutation in the TARDBP gene.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "4709641/f5": {
+      "doc_id": 4709641,
+      "statement": "Converting ApoE4 to ApoE3 by gene editing rescued the ApoE4-associated phenotypes of elevated tau phosphorylation, increased Aβ production, and GABAergic neuron degeneration in human iPSC-derived neurons.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Conversion of ApoE4 to ApoE3 by gene editing",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "MUTATION",
+            "aspect": null,
+            "state_text": "Converting ApoE4 to ApoE3 by gene editing"
+          }
+        ]
+      },
+      "object": {
+        "text": "ApoE4-associated phenotypes: elevated tau phosphorylation, increased Aβ production, and GABAergic neuron degeneration",
+        "combination": "COMPOSITE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "phosphorylation",
+            "state_text": "higher levels of tau phosphorylation"
+          },
+          {
+            "operation": null,
+            "aspect": "production",
+            "state_text": "increased production"
+          }
+        ]
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_0118b375f4ea1df2a0f63c89",
+        "entity_638f03f6944c911ac4bbdd08",
+        "entity_705a7f8765f76c530ef555c4",
+        "entity_4670cf593b6bebdaf342db30",
+        "entity_4fe43293941ccd2d0359c690",
+        "entity_4804f735ab2164b8c012ddc1",
+        "entity_a714abb46fd2dda837eff836",
+        "entity_d1a1c11f9ce6e698d38cbc3a"
+      ],
+      "transitions": [
+        {
+          "role": "TRANSITION_TO",
+          "entity_id": "entity_0118b375f4ea1df2a0f63c89",
+          "source_name": "ApoE3"
+        },
+        {
+          "role": "TRANSITION_FROM",
+          "entity_id": "entity_638f03f6944c911ac4bbdd08",
+          "source_name": "apolipoprotein E4"
+        }
+      ],
+      "evidence_keys": [
+        "4709641:1",
+        "4709641:2",
+        "4709641:3"
+      ]
+    },
+    "15347087/f6": {
+      "doc_id": 15347087,
+      "statement": "The authors identified variants of genes described as strongly associated with the risk of either late-onset or early-onset AD, including App, Apoe4, Bace1, Psen1, Psen2, and Picalm; individual variants and their onset-specific associations were not specified.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "identified variants of genes including App, Apoe4, Bace1, Psen1, Psen2, and Picalm",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "risk of either late-onset or early-onset AD",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "risk",
+            "state_text": "either late-onset or early-onset AD"
+          }
+        ]
+      },
+      "condition_ref": "B4",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_2dd0fc4d516d4eaef47f957c",
+        "entity_721254765cf285fb0b8fb9b0",
+        "entity_6f6c94ce00a43ad788d59f43",
+        "entity_073b6e218741c3107b4ba442",
+        "entity_0afbcb5fe2a6281a1f4e8182",
+        "entity_34a2b61b01017b54969d0846",
+        "entity_2a9e7ba9f0bad63adcf26767",
+        "entity_6e8430d49b2f0a5045e39783"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "15347087:4"
+      ]
+    },
+    "13717103/f4": {
+      "doc_id": 13717103,
+      "statement": "Only one examined ALS-FUS case showed significant motor cortical pathology, despite upper motor neuron clinical features being evident in four patients.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "examined ALS-FUS cases",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "examined cases"
+          }
+        ]
+      },
+      "object": {
+        "text": "significant motor cortical pathology",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "significant motor cortical pathology"
+          }
+        ]
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_2c112dc4657d03a3e04bb337",
+        "entity_5900d4b4e27af6d48e30916a",
+        "entity_0cae4f15548c71e65555cf61"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13717103:9",
+        "13717103:3"
+      ]
+    },
+    "461550/f5": {
+      "doc_id": 461550,
+      "statement": "Multiple guide sequences encoded into a single CRISPR array can enable simultaneous editing of several sites within the mammalian genome.",
+      "relation_category": "CAPABILITY",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "Multiple guide sequences encoded into a single CRISPR array",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": null,
+            "state_text": "encoded into a single CRISPR array"
+          }
+        ]
+      },
+      "object": {
+        "text": "Simultaneous editing of several sites within the mammalian genome",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B13",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_ff8841b1dc83405474bf9d9a",
+        "entity_bb2ee356fed95db765c960de",
+        "entity_ec55b15090ded5a36a094f82"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "461550:4"
+      ]
+    },
+    "5953485/f1": {
+      "doc_id": 5953485,
+      "statement": "Adenosine deaminases acting on RNA (ADARs) are involved in RNA editing that converts adenosine residues to inosine specifically in double-stranded RNAs.",
+      "relation_category": "OTHER",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Adenosine deaminases acting on RNA (ADARs)",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "RNA editing that converts adenosine residues to inosine",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_651f131153a98e616791e43d",
+        "entity_d7ba490df7949a2a5bfc21bb"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5953485:0"
+      ]
+    },
+    "47018050/f4": {
+      "doc_id": 47018050,
+      "statement": "Inhibition of p53 prevents the DNA damage response associated with CRISPR–Cas9 genome editing in immortalized human retinal pigment epithelial cells.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "inhibition of p53",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "INHIBITION",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "CRISPR–Cas9-induced DNA damage response",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B18",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_4efd553b51087ff47dc4e84d",
+        "entity_015c39d9ceb49bc5c0406722",
+        "entity_3cac9fef7c9bd287edccf6b0",
+        "entity_05d292dbb2855d16d6e8258d"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "47018050:1",
+        "47018050:0"
+      ]
+    },
+    "15493354/f2": {
+      "doc_id": 15493354,
+      "statement": "Emerging lines of evidence indicate that microglia refine neuronal circuitry and network connectivity in the normal CNS, with these physiological functions beginning during development and persisting into maturity.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "microglia",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "neuronal circuitry and network connectivity",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B23",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_a38a02b51c87be83d2a19c0b",
+        "entity_55291d6ee9c304b2a949fa69",
+        "entity_50e184ac437dacec5c4c5d1c",
+        "entity_fc11027280b074c8b2b38324"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "15493354:1",
+        "15493354:2"
+      ]
+    },
+    "4303075/f2": {
+      "doc_id": 4303075,
+      "statement": "Combinatorial expression of Ascl1, Brn2 (also called Pou3f2) and Myt1l suffices to rapidly and efficiently convert mouse embryonic and postnatal fibroblasts into functional neurons in vitro.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "combinatorial expression of Ascl1, Brn2 and Myt1l",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "combinatorial expression"
+          },
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "combinatorial expression"
+          },
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "combinatorial expression"
+          }
+        ]
+      },
+      "object": {
+        "text": "functional neurons converted from mouse embryonic and postnatal fibroblasts",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "functional neurons"
+          }
+        ]
+      },
+      "condition_ref": "B26",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_a115ee717eb08690a2cc0982",
+        "entity_28098e84ce496ac0065d8bb8",
+        "entity_0ea210a353f1f658cec80471",
+        "entity_cf9046f07adabacba762b605",
+        "entity_494993c2fb4050f84a092ea0"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4303075:4",
+        "4303075:3"
+      ]
+    },
+    "32665136/f7": {
+      "doc_id": 32665136,
+      "statement": "Microenvironmental cues generated by cells within the local environment may determine the distinct fates of repair versus pathology after traumatic spinal cord injury.",
+      "relation_category": "EFFECT",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "microenvironmental cues generated by the cells therein",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "generated by the cells therein"
+          }
+        ]
+      },
+      "object": {
+        "text": "distinct fates of repair versus pathology",
+        "combination": "ANY_OF",
+        "states": []
+      },
+      "condition_ref": "B29",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_ba2224dfe4a5caf5f7995b76",
+        "entity_74340dd798c8289b17ef4999",
+        "entity_6e7f4d64aa34908f9360dbeb",
+        "entity_287163be477dc669f3268b79",
+        "entity_3e244b455682e9b0139e11e9",
+        "entity_5c57befcdd2b13c9e7e33d35"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "32665136:0",
+        "32665136:2",
+        "32665136:3"
+      ]
+    },
+    "4405194/f7": {
+      "doc_id": 4405194,
+      "statement": "The authors conclude that non-neural human somatic cells, as well as pluripotent stem cells, can be converted directly into neurons by lineage-determining transcription factors.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "lineage-determining transcription factors",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "lineage-determining transcription factors"
+          }
+        ]
+      },
+      "object": {
+        "text": "direct conversion of non-neural human somatic cells and pluripotent stem cells into neurons",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B34",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_f53394a8ec598b03fbb36083",
+        "entity_24376699f6052a4145d42c34",
+        "entity_80f102ce677a50446ca4d82a",
+        "entity_ebcd894b06a036ee27059db0"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4405194:3",
+        "4405194:2",
+        "4405194:5"
+      ]
+    },
+    "15347087/f8": {
+      "doc_id": 15347087,
+      "statement": "The authors conclude that OXYS rats may be a model of sporadic AD.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "OXYS rats",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "sporadic AD",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "sporadic AD"
+          }
+        ]
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_2cc303c68b0b3560611642be",
+        "entity_6f6c94ce00a43ad788d59f43"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "15347087:3",
+        "15347087:5",
+        "15347087:6",
+        "15347087:4",
+        "15347087:2"
+      ]
+    }
+  },
+  "entities": {
+    "entity_0118b375f4ea1df2a0f63c89": {
+      "name": "ApoE3",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_638f03f6944c911ac4bbdd08": {
+      "name": "apolipoprotein E4",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_705a7f8765f76c530ef555c4": {
+      "name": "induced pluripotent stem cells",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_4670cf593b6bebdaf342db30": {
+      "name": "GABAergic neuron degeneration",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_4fe43293941ccd2d0359c690": {
+      "name": "amyloid-β",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_4804f735ab2164b8c012ddc1": {
+      "name": "tau",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_a714abb46fd2dda837eff836": {
+      "name": "gene editing",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_d1a1c11f9ce6e698d38cbc3a": {
+      "name": "human neurons",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_2dd0fc4d516d4eaef47f957c": {
+      "name": "App",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_721254765cf285fb0b8fb9b0": {
+      "name": "Picalm",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_6f6c94ce00a43ad788d59f43": {
+      "name": "Alzheimer's disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_073b6e218741c3107b4ba442": {
+      "name": "Apoe4",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_0afbcb5fe2a6281a1f4e8182": {
+      "name": "variants of the genes",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_34a2b61b01017b54969d0846": {
+      "name": "Bace1",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_2a9e7ba9f0bad63adcf26767": {
+      "name": "Psen1",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_6e8430d49b2f0a5045e39783": {
+      "name": "Psen2",
+      "type": "GENE",
+      "taxon": null
+    },
+    "entity_2c112dc4657d03a3e04bb337": {
+      "name": "upper motor neuron clinical features",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_5900d4b4e27af6d48e30916a": {
+      "name": "ALS-FUS",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_0cae4f15548c71e65555cf61": {
+      "name": "motor cortical pathology",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_ff8841b1dc83405474bf9d9a": {
+      "name": "simultaneous editing of several sites within the mammalian genome",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_bb2ee356fed95db765c960de": {
+      "name": "multiple guide sequences",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_ec55b15090ded5a36a094f82": {
+      "name": "single CRISPR array",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_651f131153a98e616791e43d": {
+      "name": "RNA editing",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_d7ba490df7949a2a5bfc21bb": {
+      "name": "Adenosine deaminases acting on RNA",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_4efd553b51087ff47dc4e84d": {
+      "name": "DNA damage response",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_015c39d9ceb49bc5c0406722": {
+      "name": "CRISPR–Cas9",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_3cac9fef7c9bd287edccf6b0": {
+      "name": "p53",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_05d292dbb2855d16d6e8258d": {
+      "name": "immortalized human retinal pigment epithelial cells",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_a38a02b51c87be83d2a19c0b": {
+      "name": "network connectivity",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_55291d6ee9c304b2a949fa69": {
+      "name": "microglia",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_50e184ac437dacec5c4c5d1c": {
+      "name": "central nervous system",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_fc11027280b074c8b2b38324": {
+      "name": "neuronal circuitry",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_a115ee717eb08690a2cc0982": {
+      "name": "induced neuronal (iN) cells",
+      "type": "CELL",
+      "taxon": "Mus musculus"
+    },
+    "entity_28098e84ce496ac0065d8bb8": {
+      "name": "mouse embryonic and postnatal fibroblasts",
+      "type": "CELL",
+      "taxon": "Mus musculus"
+    },
+    "entity_0ea210a353f1f658cec80471": {
+      "name": "Ascl1",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_cf9046f07adabacba762b605": {
+      "name": "Myt1l",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_494993c2fb4050f84a092ea0": {
+      "name": "Brn2",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_ba2224dfe4a5caf5f7995b76": {
+      "name": "Microenvironmental cues",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_74340dd798c8289b17ef4999": {
+      "name": "neurons",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_6e7f4d64aa34908f9360dbeb": {
+      "name": "glia",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_287163be477dc669f3268b79": {
+      "name": "repair",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_3e244b455682e9b0139e11e9": {
+      "name": "pathology",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_5c57befcdd2b13c9e7e33d35": {
+      "name": "Traumatic spinal cord injury",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_f53394a8ec598b03fbb36083": {
+      "name": "human pluripotent stem cells",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_24376699f6052a4145d42c34": {
+      "name": "lineage-specific factors",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_80f102ce677a50446ca4d82a": {
+      "name": "non-neural human somatic cells",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_ebcd894b06a036ee27059db0": {
+      "name": "neurons",
+      "type": "CELL",
+      "taxon": "Homo sapiens"
+    },
+    "entity_2cc303c68b0b3560611642be": {
+      "name": "accelerated-senescence nontransgenic OXYS rats",
+      "type": "ORGANISM",
+      "taxon": "Rattus norvegicus"
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 4709641,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "human neurons"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "human neurons",
+              "induced pluripotent stem cells"
+            ],
+            "text": "human neurons derived from induced pluripotent stem cells"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "gene editing"
+            ],
+            "text": "gene editing"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B4": {
+      "doc_id": 15347087,
+      "value": {}
+    },
+    "B9": {
+      "doc_id": 13717103,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "ALS-FUS"
+            ],
+            "text": "ALS-FUS"
+          }
+        ],
+        "methods": [
+          {
+            "text": "examined neuropathologically"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "ALS-FUS"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "seven cases of ALS-FUS"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B13": {
+      "doc_id": 461550,
+      "value": {
+        "anatomical_sites": [
+          {
+            "text": "within the mammalian genome"
+          }
+        ]
+      }
+    },
+    "B16": {
+      "doc_id": 5953485,
+      "value": {}
+    },
+    "B18": {
+      "doc_id": 47018050,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "CRISPR–Cas9"
+            ],
+            "text": "genome editing by CRISPR–Cas9"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "immortalized human retinal pigment epithelial cells"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "immortalized human retinal pigment epithelial cells"
+            ],
+            "text": "immortalized human retinal pigment epithelial cells"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B23": {
+      "doc_id": 15493354,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "central nervous system"
+            ],
+            "text": "CNS"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "central nervous system"
+            ],
+            "text": "normal CNS"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "microglia"
+            ],
+            "text": "microglia"
+          }
+        ],
+        "timing": [
+          {
+            "kind": "AGE_OR_STAGE",
+            "text": "begin during development and persist into maturity"
+          }
+        ]
+      }
+    },
+    "B26": {
+      "doc_id": 4303075,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mouse embryonic and postnatal fibroblasts"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "mouse"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "mouse embryonic and postnatal fibroblasts"
+            ],
+            "text": "mouse embryonic and postnatal fibroblasts"
+          }
+        ],
+        "other": [
+          {
+            "text": "Starting from a pool of nineteen candidate genes"
+          }
+        ],
+        "setting": "IN_VITRO"
+      }
+    },
+    "B29": {
+      "doc_id": 32665136,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Traumatic spinal cord injury"
+            ],
+            "text": "Traumatic spinal cord injury"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "neurons",
+              "glia"
+            ],
+            "text": "affected neurons and glia"
+          }
+        ]
+      }
+    },
+    "B34": {
+      "doc_id": 4405194,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "non-neural human somatic cells",
+              "human pluripotent stem cells"
+            ],
+            "role": "CELL_OR_TISSUE_SOURCE",
+            "species_text": "human"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "non-neural human somatic cells"
+            ],
+            "text": "non-neural human somatic cells"
+          },
+          {
+            "entity_names": [
+              "human pluripotent stem cells"
+            ],
+            "text": "pluripotent stem cells"
+          }
+        ]
+      }
+    },
+    "B5": {
+      "doc_id": 15347087,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "accelerated-senescence nontransgenic OXYS rats"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "rats",
+            "strain_or_genotype_text": "OXYS"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 4709641,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 15347087,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 13717103,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 461550,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 5953485,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 47018050,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 15493354,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 4303075,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 32665136,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 4405194,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

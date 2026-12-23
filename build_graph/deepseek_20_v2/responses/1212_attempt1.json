@@ -1,0 +1,32 @@
+{
+  "id": "8c7c4280-ea21-4520-b886-a9bf20163aa8",
+  "object": "chat.completion",
+  "created": 1797996620,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"NOINFO\",\"explanation_zh\":\"现有证据仅显示HIV慢性感染中单核细胞PD-1/PD-1H上调与免疫激活、IL-10及CD4耗竭相关，以及单核细胞过度活化与炎症相关，但未直接证明这种失调、持续活化对慢性感染造成有害后果。\",\"citations\":[{\"finding_id\":\"5752492/f6\",\"doc_id\":5752492,\"sentence_ids\":[4],\"reason_zh\":\"慢性HIV感染者单核细胞PD-1H过表达与免疫激活相关。\"},{\"finding_id\":\"10648422/f8\",\"doc_id\":10648422,\"sentence_ids\":[3],\"reason_zh\":\"HIV感染者单核细胞PD-1上调与高IL-10相关。\"},{\"finding_id\":\"4427060/f11\",\"doc_id\":4427060,\"sentence_ids\":[5],\"reason_zh\":\"NOD2可能通过单核细胞NF-kB过度活化促克罗恩病易感。\"}],\"limitations_zh\":[\"证据多为相关性或推测性机制，未直接显示单核细胞持续活化导致慢性感染有害结局。\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 20380,
+    "completion_tokens": 241,
+    "total_tokens": 20621,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 20252
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

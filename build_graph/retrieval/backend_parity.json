@@ -1,0 +1,21 @@
+{
+  "status": "PASSED",
+  "records": [
+    {
+      "claim_id": 159,
+      "final_sentences_equal": true,
+      "full_finding_equal": true
+    },
+    {
+      "claim_id": 286,
+      "final_sentences_equal": true,
+      "full_finding_equal": true
+    },
+    {
+      "claim_id": 548,
+      "final_sentences_equal": true,
+      "full_finding_equal": true
+    }
+  ],
+  "model_api_calls": 0
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASSED",
+  "api_calls": 0,
+  "original_entities_mapped": 59007,
+  "raw_source_entities_preserved": 71789,
+  "candidate_pairs_checked": 62764,
+  "candidate_groups_checked": 5080,
+  "new_entities": 58480,
+  "row_by_row_link_preservation": {
+    "entity_mapping.csv": 71789,
+    "finding_entity_links.csv": 168693
+  },
+  "no_explicit_keep_pair_merged": true,
+  "all_round1_hashes_unchanged": true,
+  "regression_examples": {
+    "axon / axons": "MERGE",
+    "serum / Sera": "MERGE",
+    "Gluconeogenesis / gluconeogenesis": "MERGE",
+    "survival / overall survival": "KEEP"
+  }
+}

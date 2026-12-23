@@ -1,0 +1,67 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 810,
+  "model_review": {
+    "claim_id": 810,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准句5的关键证据：将AG-haESCs注入MII期卵母细胞可获得活小鼠，这些小鼠携带haESC所携带的遗传性状，并可发育为具有生育能力的成体。f1进一步交代了AG-haESCs来源于雄源囊胚，f9保留了其作为可遗传操作的受精替代工具的功能。原文摘要并未直接使用“人工精子细胞”这一称谓，标注忠实保留实际细胞类型与实验结果，而未擅自将其等同于真正的精子细胞；这不构成证据覆盖缺失。",
+    "finding_refs": [
+      {
+        "doc_id": 13513790,
+        "finding_id": "f1"
+      },
+      {
+        "doc_id": 13513790,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 13513790,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 13513790,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 13513790,
+        "finding_id": "f9"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "AG-haESCs是从雄源囊胚衍生的单倍体胚胎干细胞。",
+      "将AG-haESCs注入MII期卵母细胞可获得活小鼠。",
+      "所得小鼠携带haESC所携带的遗传性状。",
+      "所得小鼠可发育为具有生育能力的成体。",
+      "AG-haESCs可作为可遗传操作的受精工具，通过注入卵母细胞产生存活动物。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 13513790,
+      "gold_groups": [
+        [
+          5
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f5",
+        "f6",
+        "f7",
+        "f9"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 5803,
+    "completion_tokens": 428,
+    "total_tokens": 6231
+  },
+  "api_seconds": 6.578,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

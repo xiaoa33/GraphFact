@@ -1,0 +1,54 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 277,
+  "model_review": {
+    "claim_id": 277,
+    "coverage": "COMPLETE",
+    "explanation": "标注中的 f5 完整保留了金标准句4与该主张相关的核心证据：CoYMV基因组的转录链含有三个开放阅读框，可编码分子量为23、15和216 kD的蛋白质，并保留了这是基因组序列分析所推定的编码能力，而非已经验证的蛋白表达。f4另行保留了同句的7489 bp基因组长度。原文标题与摘要的病毒名称差异，以及句4的23 kD与句5的25 kD差异，均被明确记录而未擅自修正。提供的原文没有明确将这些开放阅读框称为“典型badnavirus ORFs”，这属于原始证据的范围限制，不是标注遗漏。",
+    "finding_refs": [
+      {
+        "doc_id": 14376683,
+        "finding_id": "f5"
+      },
+      {
+        "doc_id": 14376683,
+        "finding_id": "f4"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "CoYMV基因组转录链含有三个开放阅读框。",
+      "三个开放阅读框可编码23、15和216 kD的蛋白质。",
+      "编码能力来自基因组序列分析，保留了预测性质。",
+      "基因组长度为7489 bp。",
+      "原文病毒名称及23/25 kD数值的不一致被注明，未被无依据地统一。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 14376683,
+      "gold_groups": [
+        [
+          4
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f4",
+        "f5",
+        "f6"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 7953,
+    "completion_tokens": 378,
+    "total_tokens": 8331
+  },
+  "api_seconds": 5.907,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

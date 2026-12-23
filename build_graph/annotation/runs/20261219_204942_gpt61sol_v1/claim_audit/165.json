@@ -1,0 +1,49 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 165,
+  "model_review": {
+    "claim_id": 165,
+    "coverage": "COMPLETE",
+    "explanation": "标注中的 f13 忠实保留了金标准第11句与该主张相关的证据：在英国回顾性观察队列中，与倾向评分匹配的未手术肥胖患者相比，未检测到减重手术与癌症新发诊断之间的关联。标注保留了干预、结局、比较人群和否定性结果。原文仅报告总体癌症，未提供绝经后乳腺癌的专门结果；标注也没有将总体癌症结果错误外推至该亚组。因此，相关证据覆盖完整，但这不代表原文能够直接判定绝经后乳腺癌风险。",
+    "finding_refs": [
+      {
+        "doc_id": 5824985,
+        "finding_id": "f13"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "未检测到减重手术与癌症之间的关联。",
+      "癌症结局指新发诊断，而非既有癌症的缓解或死亡。",
+      "比较对象为倾向评分匹配的未接受手术的肥胖患者，两组各3882人。",
+      "研究为英国回顾性观察队列，结局范围为总体癌症，并未特指绝经后乳腺癌。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 5824985,
+      "gold_groups": [
+        [
+          11
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f12",
+        "f13",
+        "f14"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 12803,
+    "completion_tokens": 332,
+    "total_tokens": 13135
+  },
+  "api_seconds": 5.875,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

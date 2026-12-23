@@ -1,0 +1,1861 @@
+{
+  "id": 159,
+  "claim": "BRCA 1 mutation carriers' risk of breast and ovarian cancer depends on where the mutation is located.",
+  "gold_label": "SUPPORT",
+  "gold_evidence": {
+    "9394119": [
+      {
+        "sentences": [
+          16
+        ],
+        "label": "SUPPORT"
+      },
+      {
+        "sentences": [
+          17
+        ],
+        "label": "SUPPORT"
+      }
+    ]
+  },
+  "paper_hit_at_1": false,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": false,
+  "gold_sentence_count": 2,
+  "finding_gold_sentences_hit": 1,
+  "direct_sentence_gold_hits": 2,
+  "retrieval": {
+    "query_text": "BRCA 1 mutation carriers' risk of breast and ovarian cancer depends on where the mutation is located.",
+    "lucene_query": "\"BRCA\" OR \"1\" OR \"mutation\" OR \"carriers\" OR \"risk\" OR \"breast\" OR \"ovarian\" OR \"cancer\" OR \"depends\" OR \"where\" OR \"mutation\" OR \"located\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 2015126,
+        "score": 2.0,
+        "title": "Management of women who have a genetic predisposition for breast cancer."
+      },
+      {
+        "rank": 2,
+        "doc_id": 9394119,
+        "score": 1.7755753195274593,
+        "title": "Association of type and location of BRCA1 and BRCA2 mutations with risk of breast and ovarian cancer."
+      },
+      {
+        "rank": 3,
+        "doc_id": 24144677,
+        "score": 1.5878890448875198,
+        "title": "The ATM missense mutation p.Ser49Cys (c.146C>G) and the risk of breast cancer."
+      },
+      {
+        "rank": 4,
+        "doc_id": 20280410,
+        "score": 1.3350419496684287,
+        "title": "A common variant in BRCA2 is associated with both breast cancer risk and prenatal viability"
+      },
+      {
+        "rank": 5,
+        "doc_id": 3285322,
+        "score": 1.215155277368201,
+        "title": "Clinical and pathologic characteristics of patients with BRCA-positive and BRCA-negative breast cancer."
+      },
+      {
+        "rank": 6,
+        "doc_id": 22975806,
+        "score": 1.1467493037445395,
+        "title": "Heterogenic Loss of the Wild-Type BRCA Allele in Human Breast Tumorigenesis"
+      },
+      {
+        "rank": 7,
+        "doc_id": 4414547,
+        "score": 1.129603785428079,
+        "title": "Mosaic PPM1D mutations are associated with predisposition to breast and ovarian cancer"
+      },
+      {
+        "rank": 8,
+        "doc_id": 5468807,
+        "score": 1.1291964039921645,
+        "title": "ARID1A-mutated ovarian cancers depend on HDAC6 activity"
+      },
+      {
+        "rank": 9,
+        "doc_id": 27270151,
+        "score": 1.1173823392521771,
+        "title": "Changing the course of pancreatic cancer--Focus on recent translational advances."
+      },
+      {
+        "rank": 10,
+        "doc_id": 1387104,
+        "score": 1.0592257967240406,
+        "title": "Malignancies, prothrombotic mutations, and the risk of venous thrombosis."
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:2015126:f2",
+        "doc_id": 2015126,
+        "finding_id": "f2",
+        "statement": "Women described as having BRCA 1 and BRCA 2 mutations are at increased risk for other cancers, particularly ovarian cancer.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2015126,
+            "sentence_id": 1,
+            "text": "Women who have BRCA 1 and BRCA 2 mutations are at increased risk for breast cancer and for other cancers as well, particularly ovarian cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ovarian cancer",
+            "taxon": null,
+            "entity_id": "entity_4bca167ebce777800b757989",
+            "type": "DISEASE"
+          },
+          {
+            "name": "other cancers",
+            "taxon": null,
+            "entity_id": "entity_2decb10de61f7db55aa4b525",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA 1",
+            "taxon": null,
+            "entity_id": "entity_7957a61c71115e28980d47ea",
+            "type": "GENE"
+          },
+          {
+            "name": "BRCA 2",
+            "taxon": null,
+            "entity_id": "entity_9e02bdb38d905dcf448f9b8d",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2015126:f1",
+        "doc_id": 2015126,
+        "finding_id": "f1",
+        "statement": "Women described as having BRCA 1 and BRCA 2 mutations are at increased risk for breast cancer.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 2015126,
+            "sentence_id": 1,
+            "text": "Women who have BRCA 1 and BRCA 2 mutations are at increased risk for breast cancer and for other cancers as well, particularly ovarian cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "BRCA 2",
+            "taxon": null,
+            "entity_id": "entity_9e02bdb38d905dcf448f9b8d",
+            "type": "GENE"
+          },
+          {
+            "name": "BRCA 1",
+            "taxon": null,
+            "entity_id": "entity_7957a61c71115e28980d47ea",
+            "type": "GENE"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9394119:f12",
+        "doc_id": 9394119,
+        "finding_id": "f12",
+        "statement": "Mutations conferring nonsense-mediated decay were associated with differential breast or ovarian cancer risks for both BRCA1 and BRCA2 mutation carriers.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 9394119,
+            "sentence_id": 16,
+            "text": "Mutations conferring nonsense-mediated decay were associated with differential breast or ovarian cancer risks and an earlier age of breast cancer diagnosis for both BRCA1 and BRCA2 mutation carriers.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PARTICIPANTS Observational study of women who were ascertained between 1937 and 2011 (median, 1999) and found to carry disease-associated BRCA1 or BRCA2 mutations.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "BRCA1",
+            "taxon": null,
+            "entity_id": "entity_1e1d5584c6391788c6e24a50",
+            "type": "GENE"
+          },
+          {
+            "name": "Mutations conferring nonsense-mediated decay",
+            "taxon": null,
+            "entity_id": "entity_9ba0c4737b3a52c379b54739",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ovarian cancer",
+            "taxon": null,
+            "entity_id": "entity_4bca167ebce777800b757989",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_0b53d079f803c28d6b59986e",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24144677:f2",
+        "doc_id": 24144677,
+        "finding_id": "f2",
+        "statement": "Heterozygous ATM mutation carriers may be at increased risk of breast cancer.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 24144677,
+            "sentence_id": 0,
+            "text": "Homozygous mutation in the ATM gene causes ataxia telangiectasia and heterozygous mutation carriers may be at increased risk of breast cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ATM",
+            "taxon": null,
+            "entity_id": "entity_087a762ad49bbdd2e904dfe7",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9394119:f1",
+        "doc_id": 9394119,
+        "finding_id": "f1",
+        "statement": "Among BRCA1 mutation carriers, 9052 women (46%) were diagnosed with breast cancer, 2317 (12%) with ovarian cancer, 1041 (5%) with both breast and ovarian cancer, and 7171 (37%) were without cancer.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9394119,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PARTICIPANTS Observational study of women who were ascertained between 1937 and 2011 (median, 1999) and found to carry disease-associated BRCA1 or BRCA2 mutations.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 9,
+            "text": "RESULTS Among BRCA1 mutation carriers, 9052 women (46%) were diagnosed with breast cancer, 2317 (12%) with ovarian cancer, 1041 (5%) with breast and ovarian cancer, and 7171 (37%) without cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 3,
+            "text": "The international sample comprised 19,581 carriers of BRCA1 mutations and 11,900 carriers of BRCA2 mutations from 55 centers in 33 countries on 6 continents.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer",
+            "taxon": null,
+            "entity_id": "entity_55e7957a912c315cd6329e70",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ovarian cancer",
+            "taxon": null,
+            "entity_id": "entity_4bca167ebce777800b757989",
+            "type": "DISEASE"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA1",
+            "taxon": null,
+            "entity_id": "entity_1e1d5584c6391788c6e24a50",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9394119:f2",
+        "doc_id": 9394119,
+        "finding_id": "f2",
+        "statement": "Among BRCA2 mutation carriers, 6180 women (52%) were diagnosed with breast cancer, 682 (6%) with ovarian cancer, 272 (2%) with both breast and ovarian cancer, and 4766 (40%) were without cancer.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9394119,
+            "sentence_id": 3,
+            "text": "The international sample comprised 19,581 carriers of BRCA1 mutations and 11,900 carriers of BRCA2 mutations from 55 centers in 33 countries on 6 continents.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 10,
+            "text": "Among BRCA2 mutation carriers, 6180 women (52%) were diagnosed with breast cancer, 682 (6%) with ovarian cancer, 272 (2%) with breast and ovarian cancer, and 4766 (40%) without cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PARTICIPANTS Observational study of women who were ascertained between 1937 and 2011 (median, 1999) and found to carry disease-associated BRCA1 or BRCA2 mutations.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "cancer",
+            "taxon": null,
+            "entity_id": "entity_55e7957a912c315cd6329e70",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ovarian cancer",
+            "taxon": null,
+            "entity_id": "entity_4bca167ebce777800b757989",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_0b53d079f803c28d6b59986e",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:20280410:f1",
+        "doc_id": 20280410,
+        "finding_id": "f1",
+        "statement": "Inherited mutations in BRCA2 predispose carriers to early onset breast cancer.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 20280410,
+            "sentence_id": 0,
+            "text": "Inherited mutations in the gene BRCA2 predispose carriers to early onset breast cancer, but such mutations account for fewer than 2% of all cases in East Anglia.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_8853396cbb509850535a8979",
+            "type": "GENE"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9394119:f13",
+        "doc_id": 9394119,
+        "finding_id": "f13",
+        "statement": "Mutations conferring nonsense-mediated decay were associated with an earlier age of breast cancer diagnosis for both BRCA1 and BRCA2 mutation carriers.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 9394119,
+            "sentence_id": 16,
+            "text": "Mutations conferring nonsense-mediated decay were associated with differential breast or ovarian cancer risks and an earlier age of breast cancer diagnosis for both BRCA1 and BRCA2 mutation carriers.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9394119,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PARTICIPANTS Observational study of women who were ascertained between 1937 and 2011 (median, 1999) and found to carry disease-associated BRCA1 or BRCA2 mutations.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Mutations conferring nonsense-mediated decay",
+            "taxon": null,
+            "entity_id": "entity_9ba0c4737b3a52c379b54739",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "BRCA1",
+            "taxon": null,
+            "entity_id": "entity_1e1d5584c6391788c6e24a50",
+            "type": "GENE"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_0b53d079f803c28d6b59986e",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3285322:f1",
+        "doc_id": 3285322,
+        "finding_id": "f1",
+        "statement": "Mutations in BRCA1 confer greater risk of developing breast cancer.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 3285322,
+            "sentence_id": 0,
+            "text": "PURPOSE Mutations in the BRCA1 and BRCA2 genes confer greater risk of developing breast cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA1",
+            "taxon": null,
+            "entity_id": "entity_06ed9343c27a0631627633f1",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3285322:f2",
+        "doc_id": 3285322,
+        "finding_id": "f2",
+        "statement": "Mutations in BRCA2 confer greater risk of developing breast cancer.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 3285322,
+            "sentence_id": 0,
+            "text": "PURPOSE Mutations in the BRCA1 and BRCA2 genes confer greater risk of developing breast cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_cce1c2b0661123bdf11d7428",
+            "type": "GENE"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27270151:f9",
+        "doc_id": 27270151,
+        "finding_id": "f9",
+        "statement": "DNA repair defects in cancer are not limited to germ line BRCA mutation.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "NEGATED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 27270151,
+            "sentence_id": 7,
+            "text": "DNA repair defects in cancer extend beyond germ line BRCA mutation and may extend the indications for DNA repair-targeting agents.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "DNA repair defects",
+            "taxon": null,
+            "entity_id": "entity_f0355f5a32a84fa0c67298ab",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "germ line BRCA mutation",
+            "taxon": null,
+            "entity_id": "entity_0ebcf601b847b1e79f8467af",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:5468807:f4",
+        "doc_id": 5468807,
+        "finding_id": "f4",
+        "statement": "HDAC6 activity is essential in ARID1A-mutated ovarian cancers.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 5468807,
+            "sentence_id": 3,
+            "text": "Here, we show that HDAC6 activity is essential in ARID1A-mutated ovarian cancers.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "HDAC6",
+            "taxon": null,
+            "entity_id": "entity_a81299e57b49b55b362849a2",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "ARID1A-mutated ovarian cancers",
+            "taxon": null,
+            "entity_id": "entity_31b7de4cd82f193d894c07cb",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3285322:f5",
+        "doc_id": 3285322,
+        "finding_id": "f5",
+        "statement": "BRCA1 mutation carriers had higher nuclear grade tumors than BRCA2-positive and BRCA-negative patients (P < .001).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 3285322,
+            "sentence_id": 4,
+            "text": "Tumor pathology was reviewed to determine histologic type, tumor grade, and estrogen receptor, progesterone receptor, and HER-2/neu status.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3285322,
+            "sentence_id": 7,
+            "text": "BRCA1 mutation carriers had higher nuclear grade tumors than the other two groups (P < .001).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3285322,
+            "sentence_id": 3,
+            "text": "A retrospective review of medical records was conducted to determine clinical characteristics including ethnicity, age and clinical stage at diagnosis, age at parity, number of full-term pregnancies, use of oral contraceptives and hormone replacement therapy, and BRCA mutation status.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3285322,
+            "sentence_id": 2,
+            "text": "PATIENTS AND METHODS Tumor pathologic features and clinical characteristics were examined in 491 women with breast cancer who underwent genetic testing for BRCA mutations between 1997 and 2006.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3285322,
+            "sentence_id": 6,
+            "text": "Triple-negative breast cancer (ie, those with negative estrogen receptor, progesterone receptor, and HER-2/neu status) was diagnosed in 57.1% of the BRCA1-positive patients, 23.3% of the BRCA2-positive patients, and 13.8% of the BRCA-negative patients.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "BRCA2-positive patients",
+            "taxon": null,
+            "entity_id": "entity_e7038cbc0705371b813cce61",
+            "type": "POPULATION"
+          },
+          {
+            "name": "BRCA-negative patients",
+            "taxon": null,
+            "entity_id": "entity_85b08fd2716e6262a3ae4984",
+            "type": "POPULATION"
+          },
+          {
+            "name": "women with breast cancer",
+            "taxon": null,
+            "entity_id": "entity_7fb6339fdef51fffae79e805",
+            "type": "POPULATION"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "nuclear grade",
+            "taxon": null,
+            "entity_id": "entity_af1f2bc36ca622b44cf3d852",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "BRCA1-positive patients",
+            "taxon": null,
+            "entity_id": "entity_da3d43254a0a6f99d3e5dbcb",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22975806:f4",
+        "doc_id": 22975806,
+        "finding_id": "f4",
+        "statement": "All BRCA-associated ovarian cancers studied displayed complete loss of the wild-type BRCA allele.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 22975806,
+            "sentence_id": 6,
+            "text": "After DNA isolation, real-time polymerase chain reaction assays were used to quantitate the proportion of wild-type to mutant BRCA alleles in each tissue sample.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22975806,
+            "sentence_id": 8,
+            "text": "In contrast, all BRCA-associated ovarian cancers displayed complete loss of the wild-type BRCA allele.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22975806,
+            "sentence_id": 4,
+            "text": "Ten BRCA-linked prophylactic mastectomy specimens and 12 BRCA-linked invasive ovarian carcinomas were also studied.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22975806,
+            "sentence_id": 5,
+            "text": "Laser catapult microdissection was used to isolate cells from the various pathologic lesions and corresponding normal tissues.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22975806,
+            "sentence_id": 2,
+            "text": "Archival fixed and embedded tissue specimens from women with germ line deleterious mutations in BRCA1 or BRCA2 were identified.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "real-time polymerase chain reaction assays",
+            "taxon": null,
+            "entity_id": "entity_b52d713b615a678f85317736",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "Laser catapult microdissection",
+            "taxon": null,
+            "entity_id": "entity_685fc65a6016632c60adae24",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "BRCA-associated ovarian cancers",
+            "taxon": null,
+            "entity_id": "entity_dfe68bbadd60c459f8393729",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_96daccf9398a5d6a0b5c4093",
+            "type": "GENE"
+          },
+          {
+            "name": "wild-type BRCA allele",
+            "taxon": null,
+            "entity_id": "entity_655068f435d461d8cdda0584",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "BRCA1",
+            "taxon": null,
+            "entity_id": "entity_e40866172a210e9a3b764f1f",
+            "type": "GENE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3285322:f6",
+        "doc_id": 3285322,
+        "finding_id": "f6",
+        "statement": "Among triple-negative cancer patients, BRCA2 mutation carriers were older when diagnosed than BRCA1 mutation carriers and noncarriers (P < .01).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 3285322,
+            "sentence_id": 8,
+            "text": "Of the triple-negative cancer patients, BRCA2 mutation carriers were older when diagnosed than BRCA1 mutation carriers and noncarriers (P < .01).   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3285322,
+            "sentence_id": 2,
+            "text": "PATIENTS AND METHODS Tumor pathologic features and clinical characteristics were examined in 491 women with breast cancer who underwent genetic testing for BRCA mutations between 1997 and 2006.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3285322,
+            "sentence_id": 3,
+            "text": "A retrospective review of medical records was conducted to determine clinical characteristics including ethnicity, age and clinical stage at diagnosis, age at parity, number of full-term pregnancies, use of oral contraceptives and hormone replacement therapy, and BRCA mutation status.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "BRCA-negative patients",
+            "taxon": null,
+            "entity_id": "entity_85b08fd2716e6262a3ae4984",
+            "type": "POPULATION"
+          },
+          {
+            "name": "age at diagnosis",
+            "taxon": null,
+            "entity_id": "entity_8a50bd32def4d5d84ef1fa60",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "women with breast cancer",
+            "taxon": null,
+            "entity_id": "entity_7fb6339fdef51fffae79e805",
+            "type": "POPULATION"
+          },
+          {
+            "name": "BRCA2-positive patients",
+            "taxon": null,
+            "entity_id": "entity_e7038cbc0705371b813cce61",
+            "type": "POPULATION"
+          },
+          {
+            "name": "Triple-negative breast cancer",
+            "taxon": null,
+            "entity_id": "entity_563ca2572d38200d58c1f9a6",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA1-positive patients",
+            "taxon": null,
+            "entity_id": "entity_da3d43254a0a6f99d3e5dbcb",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4414547:f1",
+        "doc_id": 4414547,
+        "finding_id": "f1",
+        "statement": "PPM1D PTV mutations were associated with breast and ovarian cancer case status, being present in 25 out of 7,781 cases versus 1 out of 5,861 controls.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4414547,
+            "sentence_id": 2,
+            "text": "Using pooled next-generation sequencing of 507 genes implicated in the repair of DNA in 1,150 samples, an analytical strategy focused on protein-truncating variants (PTVs) and a large-scale sequencing case–control replication experiment in 13,642 individuals, here we show that rare PTVs in the p53-inducible protein phosphatase PPM1D are associated with predisposition to breast cancer and ovarian cancer.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4414547,
+            "sentence_id": 3,
+            "text": "PPM1D PTV mutations were present in 25 out of 7,781 cases versus 1 out of 5,861 controls (P = 1.12 × 10−5), including 18 mutations in 6,912 individuals with breast cancer (P = 2.42 × 10−4) and 12 mutations in 1,121 individuals with ovarian cancer (P = 3.10 × 10−9).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "controls",
+            "taxon": null,
+            "entity_id": "entity_302b3aaf4cde1b200a4a0c61",
+            "type": "POPULATION"
+          },
+          {
+            "name": "rare PTVs in the p53-inducible protein phosphatase PPM1D",
+            "taxon": null,
+            "entity_id": "entity_5c4b2dd7cab9a9f29279c865",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "ovarian cancer",
+            "taxon": null,
+            "entity_id": "entity_4bca167ebce777800b757989",
+            "type": "DISEASE"
+          },
+          {
+            "name": "cases",
+            "taxon": null,
+            "entity_id": "entity_27905650e113601b39083a51",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4414547:f3",
+        "doc_id": 4414547,
+        "finding_id": "f3",
+        "statement": "Rare PPM1D PTVs were associated with predisposition to ovarian cancer; 12 mutations were reported in 1,121 individuals with ovarian cancer.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4414547,
+            "sentence_id": 2,
+            "text": "Using pooled next-generation sequencing of 507 genes implicated in the repair of DNA in 1,150 samples, an analytical strategy focused on protein-truncating variants (PTVs) and a large-scale sequencing case–control replication experiment in 13,642 individuals, here we show that rare PTVs in the p53-inducible protein phosphatase PPM1D are associated with predisposition to breast cancer and ovarian cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4414547,
+            "sentence_id": 3,
+            "text": "PPM1D PTV mutations were present in 25 out of 7,781 cases versus 1 out of 5,861 controls (P = 1.12 × 10−5), including 18 mutations in 6,912 individuals with breast cancer (P = 2.42 × 10−4) and 12 mutations in 1,121 individuals with ovarian cancer (P = 3.10 × 10−9).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "rare PTVs in the p53-inducible protein phosphatase PPM1D",
+            "taxon": null,
+            "entity_id": "entity_5c4b2dd7cab9a9f29279c865",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "controls",
+            "taxon": null,
+            "entity_id": "entity_302b3aaf4cde1b200a4a0c61",
+            "type": "POPULATION"
+          },
+          {
+            "name": "ovarian cancer",
+            "taxon": null,
+            "entity_id": "entity_4bca167ebce777800b757989",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3285322:f3",
+        "doc_id": 3285322,
+        "finding_id": "f3",
+        "statement": "Of 491 patients with identified breast cancers, 391 were reported as BRCA negative and 86 as BRCA positive.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 3285322,
+            "sentence_id": 5,
+            "text": "RESULTS Of the 491 patients with identified breast cancers, 391 patients were BRCA negative, and 86 patients were BRCA positive.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3285322,
+            "sentence_id": 2,
+            "text": "PATIENTS AND METHODS Tumor pathologic features and clinical characteristics were examined in 491 women with breast cancer who underwent genetic testing for BRCA mutations between 1997 and 2006.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3285322,
+            "sentence_id": 3,
+            "text": "A retrospective review of medical records was conducted to determine clinical characteristics including ethnicity, age and clinical stage at diagnosis, age at parity, number of full-term pregnancies, use of oral contraceptives and hormone replacement therapy, and BRCA mutation status.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "BRCA-negative patients",
+            "taxon": null,
+            "entity_id": "entity_85b08fd2716e6262a3ae4984",
+            "type": "POPULATION"
+          },
+          {
+            "name": "women with breast cancer",
+            "taxon": null,
+            "entity_id": "entity_7fb6339fdef51fffae79e805",
+            "type": "POPULATION"
+          },
+          {
+            "name": "BRCA positive",
+            "taxon": null,
+            "entity_id": "entity_5d66f16c8e9aadc29ed6368e",
+            "type": "POPULATION"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1387104:f6",
+        "doc_id": 1387104,
+        "finding_id": "f6",
+        "statement": "For the prothrombin 20210A mutation in patients with cancer, indirectly calculated results indicated increased venous thrombosis risk similar to the results for factor V Leiden mutation carriers with cancer; no separate numerical estimate or explicit comparator was reported.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 1387104,
+            "sentence_id": 9,
+            "text": "Carriers of the factor V Leiden mutation who also had cancer had a 12-fold increased risk vs individuals without cancer and factor V Leiden (adjusted OR, 12.1; 95% CI, 1.6-88.1).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1387104,
+            "sentence_id": 10,
+            "text": "Similar results were indirectly calculated for the prothrombin 20210A mutation in patients with cancer.   \n",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1387104,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURE Risk of venous thrombosis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "venous thrombosis",
+            "taxon": null,
+            "entity_id": "entity_e2ff3755cc28d6f836a43b32",
+            "type": "DISEASE"
+          },
+          {
+            "name": "prothrombin 20210A mutation",
+            "taxon": null,
+            "entity_id": "entity_885c94ffe5957aa868adb0bb",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "cancer",
+            "taxon": null,
+            "entity_id": "entity_55e7957a912c315cd6329e70",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22975806:f1",
+        "doc_id": 22975806,
+        "finding_id": "f1",
+        "statement": "In individuals genetically predisposed to breast and ovarian cancer through inheritance of a mutant BRCA allele, somatic loss of heterozygosity affecting the wild-type allele is considered obligatory for cancer initiation and/or progression.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 22975806,
+            "sentence_id": 0,
+            "text": "For individuals genetically predisposed to breast and ovarian cancer through inheritance of a mutant BRCA allele, somatic loss of heterozygosity affecting the wild-type allele is considered obligatory for cancer initiation and/or progression.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer initiation and/or progression",
+            "taxon": null,
+            "entity_id": "entity_0c9c19ac3a5f3e23351c89b8",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "loss of heterozygosity",
+            "taxon": null,
+            "entity_id": "entity_a750357e64b4857a6d5c77c4",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27270151:f10",
+        "doc_id": 27270151,
+        "finding_id": "f10",
+        "statement": "DNA repair defects in cancer beyond germ line BRCA mutation may extend the indications for DNA repair-targeting agents.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 27270151,
+            "sentence_id": 7,
+            "text": "DNA repair defects in cancer extend beyond germ line BRCA mutation and may extend the indications for DNA repair-targeting agents.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "DNA repair defects",
+            "taxon": null,
+            "entity_id": "entity_f0355f5a32a84fa0c67298ab",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "germ line BRCA mutation",
+            "taxon": null,
+            "entity_id": "entity_0ebcf601b847b1e79f8467af",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "DNA repair-targeting agents",
+            "taxon": null,
+            "entity_id": "entity_ae0152001c7c9f2cb2a38a96",
+            "type": "CHEMICAL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4414547:f2",
+        "doc_id": 4414547,
+        "finding_id": "f2",
+        "statement": "Rare PPM1D PTVs were associated with predisposition to breast cancer; 18 mutations were reported in 6,912 individuals with breast cancer.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 4414547,
+            "sentence_id": 2,
+            "text": "Using pooled next-generation sequencing of 507 genes implicated in the repair of DNA in 1,150 samples, an analytical strategy focused on protein-truncating variants (PTVs) and a large-scale sequencing case–control replication experiment in 13,642 individuals, here we show that rare PTVs in the p53-inducible protein phosphatase PPM1D are associated with predisposition to breast cancer and ovarian cancer.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4414547,
+            "sentence_id": 3,
+            "text": "PPM1D PTV mutations were present in 25 out of 7,781 cases versus 1 out of 5,861 controls (P = 1.12 × 10−5), including 18 mutations in 6,912 individuals with breast cancer (P = 2.42 × 10−4) and 12 mutations in 1,121 individuals with ovarian cancer (P = 3.10 × 10−9).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "controls",
+            "taxon": null,
+            "entity_id": "entity_302b3aaf4cde1b200a4a0c61",
+            "type": "POPULATION"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          },
+          {
+            "name": "rare PTVs in the p53-inducible protein phosphatase PPM1D",
+            "taxon": null,
+            "entity_id": "entity_5c4b2dd7cab9a9f29279c865",
+            "type": "GENETIC_VARIANT"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27270151:f8",
+        "doc_id": 27270151,
+        "finding_id": "f8",
+        "statement": "BRCA mutation-related pancreatic tumors constitute a unique subtype with enhanced susceptibility to PARP-inhibition.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 27270151,
+            "sentence_id": 6,
+            "text": "BRCA mutation-related pancreatic tumors illustrate a unique subtype with enhanced susceptibility to DNA damaging agents and PARP-inhibition.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "PARP-inhibition",
+            "taxon": null,
+            "entity_id": "entity_0d33a9f76c7352592c4ecc69",
+            "type": "OTHER"
+          },
+          {
+            "name": "BRCA mutation-related pancreatic tumors",
+            "taxon": null,
+            "entity_id": "entity_0ebc0b30ac85b17615802178",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27270151:f7",
+        "doc_id": 27270151,
+        "finding_id": "f7",
+        "statement": "BRCA mutation-related pancreatic tumors constitute a unique subtype with enhanced susceptibility to DNA damaging agents.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 27270151,
+            "sentence_id": 6,
+            "text": "BRCA mutation-related pancreatic tumors illustrate a unique subtype with enhanced susceptibility to DNA damaging agents and PARP-inhibition.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "DNA damaging agents",
+            "taxon": null,
+            "entity_id": "entity_8604381091fed92dbda92ddb",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "BRCA mutation-related pancreatic tumors",
+            "taxon": null,
+            "entity_id": "entity_0ebc0b30ac85b17615802178",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:22975806:f5",
+        "doc_id": 22975806,
+        "finding_id": "f5",
+        "statement": "The data suggest that loss of the wild-type BRCA allele is not required for BRCA-linked breast tumorigenesis.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "NEGATED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 22975806,
+            "sentence_id": 7,
+            "text": "Quantitative allelotyping of microdissected cells revealed a high level of heterogeneity in loss of heterozygosity within and between preinvasive lesions and invasive cancers from BRCA1 and BRCA2 heterozygotes with breast cancer.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 22975806,
+            "sentence_id": 9,
+            "text": "These data suggest that loss of the wild-type BRCA allele is not required for BRCA-linked breast tumorigenesis, which would have important implications for the genetic mechanism of BRCA tumor suppression and for the clinical management of this patient population.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "wild-type BRCA allele",
+            "taxon": null,
+            "entity_id": "entity_655068f435d461d8cdda0584",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "BRCA-linked breast tumorigenesis",
+            "taxon": null,
+            "entity_id": "entity_d12225bbd6d0cc4a2fd36c3c",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:20280410:f2",
+        "doc_id": 20280410,
+        "finding_id": "f2",
+        "statement": "Inherited BRCA2 mutations account for fewer than 2% of all breast cancer cases in East Anglia.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 20280410,
+            "sentence_id": 0,
+            "text": "Inherited mutations in the gene BRCA2 predispose carriers to early onset breast cancer, but such mutations account for fewer than 2% of all cases in East Anglia.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "BRCA2",
+            "taxon": null,
+            "entity_id": "entity_8853396cbb509850535a8979",
+            "type": "GENE"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:1387104:f5",
+        "doc_id": 1387104,
+        "finding_id": "f5",
+        "statement": "Carriers of the factor V Leiden mutation who also had cancer had a reported 12-fold increased risk of venous thrombosis compared with individuals without cancer and factor V Leiden (adjusted OR, 12.1; 95% CI, 1.6-88.1).",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 1387104,
+            "sentence_id": 9,
+            "text": "Carriers of the factor V Leiden mutation who also had cancer had a 12-fold increased risk vs individuals without cancer and factor V Leiden (adjusted OR, 12.1; 95% CI, 1.6-88.1).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1387104,
+            "sentence_id": 2,
+            "text": "DESIGN, SETTING, AND PATIENTS A large population-based, case-control (Multiple Environmental and Genetic Assessment [MEGA] of risk factors for venous thrombosis) study of 3220 consecutive patients aged 18 to 70 years, with a first deep venous thrombosis of the leg or pulmonary embolism, between March 1, 1999, and May 31, 2002, at 6 anticoagulation clinics in the Netherlands, and separate 2131 control participants (partners of the patients) reported via a questionnaire on acquired risk factors for venous thrombosis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1387104,
+            "sentence_id": 3,
+            "text": "Three months after discontinuation of the anticoagulant therapy, all patients and controls were interviewed, a blood sample was taken, and DNA was isolated to ascertain the factor V Leiden and prothrombin 20210A mutations.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 1387104,
+            "sentence_id": 4,
+            "text": "MAIN OUTCOME MEASURE Risk of venous thrombosis.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer",
+            "taxon": null,
+            "entity_id": "entity_55e7957a912c315cd6329e70",
+            "type": "DISEASE"
+          },
+          {
+            "name": "patients",
+            "taxon": null,
+            "entity_id": "entity_8d37db0e498261979dcf3f59",
+            "type": "POPULATION"
+          },
+          {
+            "name": "factor V Leiden mutation",
+            "taxon": null,
+            "entity_id": "entity_207beb938215138545b93412",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "venous thrombosis",
+            "taxon": null,
+            "entity_id": "entity_e2ff3755cc28d6f836a43b32",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2015126:f4",
+        "doc_id": 2015126,
+        "finding_id": "f4",
+        "statement": "No randomized prospective trials have assessed the impact of screening, prophlyactic surgery, or chemoprevention specifically in mutation carriers.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "NEGATED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 2015126,
+            "sentence_id": 3,
+            "text": "No randomized prospective trials have assessed the impact of these strategies specifically in mutation carriers.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 2015126,
+            "sentence_id": 2,
+            "text": "Screening, prophlyactic surgery, and chemoprevention are commonly utilized strategies in the management of these patients, and women may choose more than one of these strategies.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "screening",
+            "taxon": null,
+            "entity_id": "entity_e4a5968fa569814801518e45",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "chemoprevention",
+            "taxon": null,
+            "entity_id": "entity_18f477f1fbbb21cb67b9b839",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "prophlyactic surgery",
+            "taxon": null,
+            "entity_id": "entity_c368f5f1c6e6632a471f238f",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "randomized prospective trials",
+            "taxon": null,
+            "entity_id": "entity_6f60673aedc9290ed5815fd9",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:27270151:f1",
+        "doc_id": 27270151,
+        "finding_id": "f1",
+        "statement": "The vast majority of pancreatic cancers are KRAS mutated.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 27270151,
+            "sentence_id": 1,
+            "text": "Even though the vast majority of pancreatic cancers are KRAS mutated, not all pancreatic cancer tumors are \"KRAS equal\"; there seems to be varying dependencies on the KRAS pathway.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "pancreatic cancer",
+            "taxon": null,
+            "entity_id": "entity_250d8c83436aa643c5dbb6bc",
+            "type": "DISEASE"
+          },
+          {
+            "name": "KRAS",
+            "taxon": null,
+            "entity_id": "entity_e7cdbcde03ba1264fdd7539c",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24144677:f6",
+        "doc_id": 24144677,
+        "finding_id": "f6",
+        "statement": "Phe858Leu was not associated with a significant increased risk of breast cancer in Poland.",
+        "direction": "INCREASE",
+        "polarity": "NEGATED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 24144677,
+            "sentence_id": 1,
+            "text": "We studied a total of 22 ATM variants; 18 variants were analyzed in one of two large population-based studies from the U.S. and Poland, and four variants were analyzed in all 2,856 breast cancer cases and 3,344 controls from the two studies.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24144677,
+            "sentence_id": 4,
+            "text": "Another missense mutation at approximately 2% frequency, Phe858Leu (c.2572T>C, p.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24144677,
+            "sentence_id": 5,
+            "text": "F858L), was associated with a significant increased risk in the U.S. study but not in Poland, and had a combined OR of 1.44 (95% CI, 0.98-2.11; P=0.06).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Phe858Leu",
+            "taxon": null,
+            "entity_id": "entity_aeadfdff76084c4bf64f14b9",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "breast cancer",
+            "taxon": null,
+            "entity_id": "entity_3bff18b8560402b07f25000c",
+            "type": "DISEASE"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:2015126:1",
+        "sentence_id": 1,
+        "text": "Women who have BRCA 1 and BRCA 2 mutations are at increased risk for breast cancer and for other cancers as well, particularly ovarian cancer.",
+        "doc_id": 2015126,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 18.095035552978516
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:17",
+        "sentence_id": 17,
+        "text": "CONCLUSIONS AND RELEVANCE Breast and ovarian cancer risks varied by type and location of BRCA1/2 mutations.",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 15.691064834594727
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:16",
+        "sentence_id": 16,
+        "text": "Mutations conferring nonsense-mediated decay were associated with differential breast or ovarian cancer risks and an earlier age of breast cancer diagnosis for both BRCA1 and BRCA2 mutation carriers.   \n",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 15.458274841308594
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:10",
+        "sentence_id": 10,
+        "text": "Among BRCA2 mutation carriers, 6180 women (52%) were diagnosed with breast cancer, 682 (6%) with ovarian cancer, 272 (2%) with breast and ovarian cancer, and 4766 (40%) without cancer.",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 13.780317306518555
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:9",
+        "sentence_id": 9,
+        "text": "RESULTS Among BRCA1 mutation carriers, 9052 women (46%) were diagnosed with breast cancer, 2317 (12%) with ovarian cancer, 1041 (5%) with breast and ovarian cancer, and 7171 (37%) without cancer.",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 13.56164264678955
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24144677:0",
+        "sentence_id": 0,
+        "text": "Homozygous mutation in the ATM gene causes ataxia telangiectasia and heterozygous mutation carriers may be at increased risk of breast cancer.",
+        "doc_id": 24144677,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 13.493952751159668
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:1",
+        "sentence_id": 1,
+        "text": "OBJECTIVE To identify mutation-specific cancer risks for carriers of BRCA1/2.   \n",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 11.740580558776855
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:20280410:0",
+        "sentence_id": 0,
+        "text": "Inherited mutations in the gene BRCA2 predispose carriers to early onset breast cancer, but such mutations account for fewer than 2% of all cases in East Anglia.",
+        "doc_id": 20280410,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.979804992675781
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:4",
+        "sentence_id": 4,
+        "text": "We estimated hazard ratios for breast and ovarian cancer based on mutation type, function, and nucleotide position.",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.88165283203125
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3285322:8",
+        "sentence_id": 8,
+        "text": "Of the triple-negative cancer patients, BRCA2 mutation carriers were older when diagnosed than BRCA1 mutation carriers and noncarriers (P < .01).   \n",
+        "doc_id": 3285322,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.288764953613281
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:8",
+        "sentence_id": 8,
+        "text": "MAIN OUTCOMES AND MEASURES Breast and ovarian cancer risks.   \n",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.093622207641602
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:6",
+        "sentence_id": 6,
+        "text": "A value of RHR greater than 1 indicated elevated breast cancer risk; a value of RHR less than 1 indicated elevated ovarian cancer risk.   ",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.033771514892578
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3285322:0",
+        "sentence_id": 0,
+        "text": "PURPOSE Mutations in the BRCA1 and BRCA2 genes confer greater risk of developing breast cancer.",
+        "doc_id": 3285322,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.033329963684082
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4414547:3",
+        "sentence_id": 3,
+        "text": "PPM1D PTV mutations were present in 25 out of 7,781 cases versus 1 out of 5,861 controls (P = 1.12 × 10−5), including 18 mutations in 6,912 individuals with breast cancer (P = 2.42 × 10−4) and 12 mutations in 1,121 individuals with ovarian cancer (P = 3.10 × 10−9).",
+        "doc_id": 4414547,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.939251899719238
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:22975806:8",
+        "sentence_id": 8,
+        "text": "In contrast, all BRCA-associated ovarian cancers displayed complete loss of the wild-type BRCA allele.",
+        "doc_id": 22975806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.889351844787598
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:18",
+        "sentence_id": 18,
+        "text": "With appropriate validation, these data may have implications for risk assessment and cancer prevention decision making for carriers of BRCA1 and BRCA2 mutations.",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.742734909057617
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3285322:2",
+        "sentence_id": 2,
+        "text": "PATIENTS AND METHODS Tumor pathologic features and clinical characteristics were examined in 491 women with breast cancer who underwent genetic testing for BRCA mutations between 1997 and 2006.",
+        "doc_id": 3285322,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.59502124786377
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3285322:10",
+        "sentence_id": 10,
+        "text": "Future studies should seek to determine whether patients with BRCA1 mutations and triple-negative breast cancer respond to treatment better than BRCA-negative patients with similar tumor pathology.",
+        "doc_id": 3285322,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.395691871643066
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5468807:3",
+        "sentence_id": 3,
+        "text": "Here, we show that HDAC6 activity is essential in ARID1A-mutated ovarian cancers.",
+        "doc_id": 5468807,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.335071563720703
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1387104:1",
+        "sentence_id": 1,
+        "text": "OBJECTIVE To identify individuals with cancer with an increased thrombotic risk, evaluating different tumor sites, the presence of distant metastases, and carrier status of prothrombotic mutations.   \n",
+        "doc_id": 1387104,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.291017532348633
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4414547:7",
+        "sentence_id": 7,
+        "text": "Our results have implications for the detection and management of breast and ovarian cancer risk.",
+        "doc_id": 4414547,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.231812477111816
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1387104:12",
+        "sentence_id": 12,
+        "text": "Carriers of the factor V Leiden and prothrombin 20210A mutations appear to have an even higher risk.",
+        "doc_id": 1387104,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.220244407653809
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:22975806:0",
+        "sentence_id": 0,
+        "text": "For individuals genetically predisposed to breast and ovarian cancer through inheritance of a mutant BRCA allele, somatic loss of heterozygosity affecting the wild-type allele is considered obligatory for cancer initiation and/or progression.",
+        "doc_id": 22975806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.119842529296875
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:3",
+        "sentence_id": 3,
+        "text": "The international sample comprised 19,581 carriers of BRCA1 mutations and 11,900 carriers of BRCA2 mutations from 55 centers in 33 countries on 6 continents.",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.93551254272461
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:27270151:7",
+        "sentence_id": 7,
+        "text": "DNA repair defects in cancer extend beyond germ line BRCA mutation and may extend the indications for DNA repair-targeting agents.",
+        "doc_id": 27270151,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.669191360473633
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3285322:5",
+        "sentence_id": 5,
+        "text": "RESULTS Of the 491 patients with identified breast cancers, 391 patients were BRCA negative, and 86 patients were BRCA positive.",
+        "doc_id": 3285322,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.593914985656738
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1387104:9",
+        "sentence_id": 9,
+        "text": "Carriers of the factor V Leiden mutation who also had cancer had a 12-fold increased risk vs individuals without cancer and factor V Leiden (adjusted OR, 12.1; 95% CI, 1.6-88.1).",
+        "doc_id": 1387104,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.201004028320312
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3285322:1",
+        "sentence_id": 1,
+        "text": "We determined whether tumor pathologic features and clinical features differ in patients with and without BRCA mutations.   \n",
+        "doc_id": 3285322,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.047799110412598
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:22975806:4",
+        "sentence_id": 4,
+        "text": "Ten BRCA-linked prophylactic mastectomy specimens and 12 BRCA-linked invasive ovarian carcinomas were also studied.",
+        "doc_id": 22975806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.028424263000488
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2015126:3",
+        "sentence_id": 3,
+        "text": "No randomized prospective trials have assessed the impact of these strategies specifically in mutation carriers.",
+        "doc_id": 2015126,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.943615913391113
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:27270151:6",
+        "sentence_id": 6,
+        "text": "BRCA mutation-related pancreatic tumors illustrate a unique subtype with enhanced susceptibility to DNA damaging agents and PARP-inhibition.",
+        "doc_id": 27270151,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.646777153015137
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:5",
+        "sentence_id": 5,
+        "text": "We also estimated RHR, the ratio of breast vs ovarian cancer hazard ratios.",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.224738597869873
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3285322:7",
+        "sentence_id": 7,
+        "text": "BRCA1 mutation carriers had higher nuclear grade tumors than the other two groups (P < .001).",
+        "doc_id": 3285322,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.131724834442139
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:27270151:1",
+        "sentence_id": 1,
+        "text": "Even though the vast majority of pancreatic cancers are KRAS mutated, not all pancreatic cancer tumors are \"KRAS equal\"; there seems to be varying dependencies on the KRAS pathway.",
+        "doc_id": 27270151,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.9091901779174805
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9394119:0",
+        "sentence_id": 0,
+        "text": "IMPORTANCE Limited information about the relationship between specific mutations in BRCA1 or BRCA2 (BRCA1/2) and cancer risk exists.   \n",
+        "doc_id": 9394119,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.866138935089111
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:22975806:9",
+        "sentence_id": 9,
+        "text": "These data suggest that loss of the wild-type BRCA allele is not required for BRCA-linked breast tumorigenesis, which would have important implications for the genetic mechanism of BRCA tumor suppression and for the clinical management of this patient population.",
+        "doc_id": 22975806,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.812081336975098
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:1387104:10",
+        "sentence_id": 10,
+        "text": "Similar results were indirectly calculated for the prothrombin 20210A mutation in patients with cancer.   \n",
+        "doc_id": 1387104,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.041755676269531
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:5468807:6",
+        "sentence_id": 6,
+        "text": "The dependence on HDAC6 activity in ARID1A-mutated cells correlated with a direct transcriptional repression of HDAC6 by ARID1A.",
+        "doc_id": 5468807,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.025449275970459
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

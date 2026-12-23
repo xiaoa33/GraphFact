@@ -1,0 +1,1808 @@
+{
+  "id": 224,
+  "claim": "Cancer-associated fibroblasts (CAFs) are constituents of tumor microenvironments",
+  "gold_label": "NOINFO",
+  "gold_evidence": {},
+  "paper_hit_at_1": null,
+  "paper_hit_at_5": null,
+  "paper_hit_at_10": null,
+  "finding_evidence_hit": null,
+  "finding_evidence_complete": null,
+  "gold_sentence_count": 0,
+  "finding_gold_sentences_hit": 0,
+  "direct_sentence_gold_hits": 0,
+  "retrieval": {
+    "query_text": "Cancer-associated fibroblasts (CAFs) are constituents of tumor microenvironments",
+    "lucene_query": "\"Cancer\" OR \"associated\" OR \"fibroblasts\" OR \"CAFs\" OR \"constituents\" OR \"tumor\" OR \"microenvironments\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 10812605,
+        "score": 2.0,
+        "title": "Fibroblast heterogeneity in the cancer wound"
+      },
+      {
+        "rank": 2,
+        "doc_id": 952111,
+        "score": 1.8200204077763158,
+        "title": "Cancer associated fibroblasts (CAFs) in tumor microenvironment."
+      },
+      {
+        "rank": 3,
+        "doc_id": 32742683,
+        "score": 1.6922214300533271,
+        "title": "Alteration of the Antitumor Immune Response by Cancer-Associated Fibroblasts"
+      },
+      {
+        "rank": 4,
+        "doc_id": 3727986,
+        "score": 1.3679930416028108,
+        "title": "A mechanically active heterotypic E-cadherin/N-cadherin adhesion enables fibroblasts to drive cancer cell invasion"
+      },
+      {
+        "rank": 5,
+        "doc_id": 35993767,
+        "score": 1.1116968144379191,
+        "title": "Cancer-associated fibroblasts promote hepatocellular carcinoma metastasis through chemokine-activated hedgehog and TGF-β pathways."
+      },
+      {
+        "rank": 6,
+        "doc_id": 3559136,
+        "score": 1.082922717930737,
+        "title": "Cancer-Associated Fibroblasts Neutralize the Anti-tumor Effect of CSF1 Receptor Blockade by Inducing PMN-MDSC Infiltration of Tumors."
+      },
+      {
+        "rank": 7,
+        "doc_id": 9648896,
+        "score": 1.0607469413809567,
+        "title": "mir-1-mediated paracrine effect of cancer-associated fibroblasts on lung cancer cell proliferation and chemoresistance."
+      },
+      {
+        "rank": 8,
+        "doc_id": 26735905,
+        "score": 0.9970953864020908,
+        "title": "Metabolic reprogramming of stromal fibroblasts through p62-mTORC1 signaling promotes inflammation and tumorigenesis."
+      },
+      {
+        "rank": 9,
+        "doc_id": 3376731,
+        "score": 0.95947622660192,
+        "title": "IL6 derived from cancer-associated fibroblasts promotes chemoresistance via CXCR7 in esophageal squamous cell carcinoma"
+      },
+      {
+        "rank": 10,
+        "doc_id": 6807122,
+        "score": 0.9491489917166811,
+        "title": "Discovery of endothelial to mesenchymal transition as a source for carcinoma-associated fibroblasts."
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:10812605:f5",
+        "doc_id": 10812605,
+        "finding_id": "f5",
+        "statement": "Cancer-associated fibroblasts (CAFs) modulate the tumor microenvironment.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 10812605,
+            "sentence_id": 1,
+            "text": "Such cancer-associated fibroblasts (CAFs) modulate the tumor microenvironment and influence the behavior of neoplastic cells in either a tumor-promoting or tumor-inhibiting manner.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_a61037858033dde632f5aeeb",
+            "type": "CELL"
+          },
+          {
+            "name": "tumor microenvironment",
+            "taxon": null,
+            "entity_id": "entity_d9ab7ecac6a79624275a1649",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:952111:f1",
+        "doc_id": 952111,
+        "finding_id": "f1",
+        "statement": "Cancer associated fibroblasts (CAFs) are described as one of the most crucial components of the tumor microenvironment.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "COMPOSITION",
+        "evidence": [
+          {
+            "doc_id": 952111,
+            "sentence_id": 0,
+            "text": "Cancer associated fibroblasts (CAFs) is one of the most crucial components of the tumor microenvironment which promotes the growth and invasion of cancer cells by various mechanisms.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Cancer associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_9d495a13f058b15317fd6e73",
+            "type": "CELL"
+          },
+          {
+            "name": "tumor microenvironment",
+            "taxon": null,
+            "entity_id": "entity_dc1896966b3afad324a012f3",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32742683:f1",
+        "doc_id": 32742683,
+        "finding_id": "f1",
+        "statement": "Cancer-associated fibroblasts are activated fibroblasts in the tumor microenvironment that play a critical role in tumor-stroma interaction.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 32742683,
+            "sentence_id": 0,
+            "text": "Among cells present in the tumor microenvironment, activated fibroblasts termed cancer-associated fibroblasts (CAFs), play a critical role in the complex process of tumor-stroma interaction.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tumor-stroma interaction",
+            "taxon": null,
+            "entity_id": "entity_4dc5bf12b6e90ea36d8bc0d6",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "tumor microenvironment",
+            "taxon": null,
+            "entity_id": "entity_3938715f30d12fd21ac3b7ed",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_ddb2bb1b21d4727fc63d1c2a",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:10812605:f6",
+        "doc_id": 10812605,
+        "finding_id": "f6",
+        "statement": "Cancer-associated fibroblasts (CAFs) influence the behavior of neoplastic cells in either a tumor-promoting or tumor-inhibiting manner.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 10812605,
+            "sentence_id": 1,
+            "text": "Such cancer-associated fibroblasts (CAFs) modulate the tumor microenvironment and influence the behavior of neoplastic cells in either a tumor-promoting or tumor-inhibiting manner.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_a61037858033dde632f5aeeb",
+            "type": "CELL"
+          },
+          {
+            "name": "neoplastic cells",
+            "taxon": null,
+            "entity_id": "entity_ef1ec29ccf3a67b8979412a7",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f1",
+        "doc_id": 3727986,
+        "finding_id": "f1",
+        "statement": "Cancer-associated fibroblasts (CAFs) promote tumour invasion and metastasis.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 0,
+            "text": "Cancer-associated fibroblasts (CAFs) promote tumour invasion and metastasis.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "metastasis",
+            "taxon": null,
+            "entity_id": "entity_e646369a0417fabb93549671",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "tumour invasion",
+            "taxon": null,
+            "entity_id": "entity_c77f811ffa8b3724ecb2099f",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_4b2a02f9b9a58eba05b068d7",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:952111:f3",
+        "doc_id": 952111,
+        "finding_id": "f3",
+        "statement": "Sentence 0 describes promotion of cancer-cell invasion by various mechanisms, with an ambiguous antecedent between CAFs and the tumor microenvironment.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 952111,
+            "sentence_id": 0,
+            "text": "Cancer associated fibroblasts (CAFs) is one of the most crucial components of the tumor microenvironment which promotes the growth and invasion of cancer cells by various mechanisms.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tumor microenvironment",
+            "taxon": null,
+            "entity_id": "entity_dc1896966b3afad324a012f3",
+            "type": "OTHER"
+          },
+          {
+            "name": "Cancer associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_9d495a13f058b15317fd6e73",
+            "type": "CELL"
+          },
+          {
+            "name": "cancer cells",
+            "taxon": null,
+            "entity_id": "entity_7311113328e71632fc980ca6",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:952111:f2",
+        "doc_id": 952111,
+        "finding_id": "f2",
+        "statement": "Sentence 0 describes promotion of cancer-cell growth by various mechanisms, with an ambiguous antecedent between CAFs and the tumor microenvironment.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 952111,
+            "sentence_id": 0,
+            "text": "Cancer associated fibroblasts (CAFs) is one of the most crucial components of the tumor microenvironment which promotes the growth and invasion of cancer cells by various mechanisms.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Cancer associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_9d495a13f058b15317fd6e73",
+            "type": "CELL"
+          },
+          {
+            "name": "tumor microenvironment",
+            "taxon": null,
+            "entity_id": "entity_dc1896966b3afad324a012f3",
+            "type": "OTHER"
+          },
+          {
+            "name": "cancer cells",
+            "taxon": null,
+            "entity_id": "entity_7311113328e71632fc980ca6",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6807122:f1",
+        "doc_id": 6807122,
+        "finding_id": "f1",
+        "statement": "Activated fibroblasts are associated with many different tumors.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 6807122,
+            "sentence_id": 0,
+            "text": "Activated fibroblasts are associated with many different tumors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "activated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_48ea8456c13d735349d8466e",
+            "type": "CELL"
+          },
+          {
+            "name": "tumors",
+            "taxon": null,
+            "entity_id": "entity_8d1581eba147e4366fc667f7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:26735905:f2",
+        "doc_id": 26735905,
+        "finding_id": "f2",
+        "statement": "Loss of p62 in the tumor microenvironment resulted in increased tumorigenesis of epithelial prostate cancer cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 26735905,
+            "sentence_id": 1,
+            "text": "Here we show that p62 levels were reduced in the stroma of several tumors and that its loss in the tumor microenvironment or stromal fibroblasts resulted in increased tumorigenesis of epithelial prostate cancer cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "epithelial prostate cancer cells",
+            "taxon": null,
+            "entity_id": "entity_9d98192cc564e4b3c33f80c6",
+            "type": "CELL"
+          },
+          {
+            "name": "p62",
+            "taxon": null,
+            "entity_id": "entity_a668c0ac1c4f39d241722396",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "tumor microenvironment",
+            "taxon": null,
+            "entity_id": "entity_9fab2abeeb0682714c5e6f70",
+            "type": "OTHER"
+          },
+          {
+            "name": "tumorigenesis",
+            "taxon": null,
+            "entity_id": "entity_878f24e5099d1e0deabc7037",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:35993767:f3",
+        "doc_id": 35993767,
+        "finding_id": "f3",
+        "statement": "The RayBio human chemokine antibody array revealed that CAFs secrete higher levels of CCL2, CCL5, CCL7 and CXCL16 than peri-tumor fibroblasts.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 35993767,
+            "sentence_id": 3,
+            "text": "The RayBio human chemokine antibody array revealed that CAFs secret higher levels of CCL2, CCL5, CCL7 and CXCL16 than peri-tumor fibroblasts.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CCL5",
+            "taxon": null,
+            "entity_id": "entity_86c3c968db9b47c6bba08b61",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "CCL7",
+            "taxon": null,
+            "entity_id": "entity_a9faf22d4d65c4a34759e304",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "CXCL16",
+            "taxon": null,
+            "entity_id": "entity_43e9a2cdedad1f7164595f9f",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_92307cd3651176b48c206946",
+            "type": "CELL"
+          },
+          {
+            "name": "RayBio human chemokine antibody array",
+            "taxon": null,
+            "entity_id": "entity_1cbb83947bdfe446c480f4a3",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "CCL2",
+            "taxon": null,
+            "entity_id": "entity_0f3aeb29df88776910213fc4",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "peri-tumor fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_e5bacbd9c76f6d4ae1c1fbc6",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32742683:f3",
+        "doc_id": 32742683,
+        "finding_id": "f3",
+        "statement": "CAFs have been involved in tumor growth.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 32742683,
+            "sentence_id": 0,
+            "text": "Among cells present in the tumor microenvironment, activated fibroblasts termed cancer-associated fibroblasts (CAFs), play a critical role in the complex process of tumor-stroma interaction.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32742683,
+            "sentence_id": 1,
+            "text": "CAFs, one of the prominent stromal cell populations in most types of human carcinomas, have been involved in tumor growth, angiogenesis, cancer stemness, extracellular matrix remodeling, tissue invasion, metastasis, and even chemoresistance.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_ddb2bb1b21d4727fc63d1c2a",
+            "type": "CELL"
+          },
+          {
+            "name": "human carcinomas",
+            "taxon": null,
+            "entity_id": "entity_dc076e454d1c4588d6553cb5",
+            "type": "DISEASE"
+          },
+          {
+            "name": "tumor growth",
+            "taxon": null,
+            "entity_id": "entity_23676c31a25f6b0d6dc278a3",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3559136:f3",
+        "doc_id": 3559136,
+        "finding_id": "f3",
+        "statement": "Carcinoma-associated fibroblasts are major sources of chemokines that recruit granulocytes to tumors.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 3559136,
+            "sentence_id": 3,
+            "text": "We demonstrated that carcinoma-associated fibroblasts (CAF) are major sources of chemokines that recruit granulocytes to tumors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "chemokines",
+            "taxon": null,
+            "entity_id": "entity_cc9af0b90288c1805d2e587e",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "carcinoma-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_06d98964e61197d024cbd1c3",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3376731:f1",
+        "doc_id": 3376731,
+        "finding_id": "f1",
+        "statement": "In ESCC, IL6 was derived mainly from cancer-associated fibroblasts.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 3376731,
+            "sentence_id": 1,
+            "text": "Here, we analyzed the factors and molecular mechanisms involved in chemoresistance in patients with esophageal squamous cell carcinoma (ESCC).",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3376731,
+            "sentence_id": 2,
+            "text": "We found that interleukin 6 (IL6) derived mainly from cancer-associated fibroblasts played the most important role in chemoresistance by upregulating C-X-C motif chemokine receptor 7 (CXCR7) expression through signal transducer and activator of transcription 3/nuclear factor-κB pathway.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_111d3cb9cad8ded5b40cb147",
+            "type": "CELL"
+          },
+          {
+            "name": "esophageal squamous cell carcinoma",
+            "taxon": null,
+            "entity_id": "entity_500e50b5d0bdf1d9d63a3c6b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "interleukin 6",
+            "taxon": null,
+            "entity_id": "entity_f44dd96660dffc75a08b855e",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3559136:f4",
+        "doc_id": 3559136,
+        "finding_id": "f4",
+        "statement": "Chemokines for which carcinoma-associated fibroblasts are major sources recruit granulocytes to tumors.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3559136,
+            "sentence_id": 3,
+            "text": "We demonstrated that carcinoma-associated fibroblasts (CAF) are major sources of chemokines that recruit granulocytes to tumors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tumors",
+            "taxon": null,
+            "entity_id": "entity_8d1581eba147e4366fc667f7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "chemokines",
+            "taxon": null,
+            "entity_id": "entity_cc9af0b90288c1805d2e587e",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "granulocytes",
+            "taxon": null,
+            "entity_id": "entity_2a4cef5c04b8f385de3a14bf",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f10",
+        "doc_id": 3727986,
+        "finding_id": "f10",
+        "statement": "Nectins are recruited to the cancer cell/CAF interface.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 6,
+            "text": "In parallel, nectins and afadin are recruited to the cancer cell/CAF interface and CAF repolarization is afadin dependent.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "nectins",
+            "taxon": null,
+            "entity_id": "entity_ee77b18235102e98c9bc6b51",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "cancer cell/CAF interface",
+            "taxon": null,
+            "entity_id": "entity_da061a8a329fc378c2cf3e23",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32742683:f5",
+        "doc_id": 32742683,
+        "finding_id": "f5",
+        "statement": "CAFs have been involved in cancer stemness.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 32742683,
+            "sentence_id": 0,
+            "text": "Among cells present in the tumor microenvironment, activated fibroblasts termed cancer-associated fibroblasts (CAFs), play a critical role in the complex process of tumor-stroma interaction.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32742683,
+            "sentence_id": 1,
+            "text": "CAFs, one of the prominent stromal cell populations in most types of human carcinomas, have been involved in tumor growth, angiogenesis, cancer stemness, extracellular matrix remodeling, tissue invasion, metastasis, and even chemoresistance.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer stemness",
+            "taxon": null,
+            "entity_id": "entity_8377cdf6418e7e4d37359dc3",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "human carcinomas",
+            "taxon": null,
+            "entity_id": "entity_dc076e454d1c4588d6553cb5",
+            "type": "DISEASE"
+          },
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_ddb2bb1b21d4727fc63d1c2a",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f11",
+        "doc_id": 3727986,
+        "finding_id": "f11",
+        "statement": "Afadin is recruited to the cancer cell/CAF interface.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 6,
+            "text": "In parallel, nectins and afadin are recruited to the cancer cell/CAF interface and CAF repolarization is afadin dependent.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer cell/CAF interface",
+            "taxon": null,
+            "entity_id": "entity_da061a8a329fc378c2cf3e23",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "afadin",
+            "taxon": null,
+            "entity_id": "entity_35ee7fc76d6a83b77ec87f40",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:32742683:f10",
+        "doc_id": 32742683,
+        "finding_id": "f10",
+        "statement": "Activated tumor-associated fibroblasts have been involved in modulation of the anti-tumor immune response on various levels.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 32742683,
+            "sentence_id": 0,
+            "text": "Among cells present in the tumor microenvironment, activated fibroblasts termed cancer-associated fibroblasts (CAFs), play a critical role in the complex process of tumor-stroma interaction.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 32742683,
+            "sentence_id": 2,
+            "text": "During the past decade, these activated tumor-associated fibroblasts have also been involved in the modulation of the anti-tumor immune response on various levels.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_ddb2bb1b21d4727fc63d1c2a",
+            "type": "CELL"
+          },
+          {
+            "name": "anti-tumor immune response",
+            "taxon": null,
+            "entity_id": "entity_ae0e5c774ae84fcbc7c620ad",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9648896:f14",
+        "doc_id": 9648896,
+        "finding_id": "f14",
+        "statement": "The results suggest CAFs as a potential therapeutic target in tumor treatment.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 9648896,
+            "sentence_id": 9,
+            "text": "Meanwhile, our results also suggest CAFs as a potential therapeutic target in tumor treatment.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "therapeutic target",
+            "taxon": null,
+            "entity_id": "entity_9a218763f1da47de3b03ee3f",
+            "type": "OTHER"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_dad86c3cf529fe0e02b21fcf",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9648896:f10",
+        "doc_id": 9648896,
+        "finding_id": "f10",
+        "statement": "ELISA and quantative PCR showed a higher amount of SDF-1 in CAFs than in normal fibroblasts.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "MEASUREMENT",
+        "evidence": [
+          {
+            "doc_id": 9648896,
+            "sentence_id": 5,
+            "text": "In the present study, firstly we isolated CAFs from patient tissues and demonstrated that they promoted cell proliferation and chemoresistance to cisplatin in the lung cancer cell lines A549 and 95D in a paracrine manner.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 9648896,
+            "sentence_id": 6,
+            "text": "Secondly, using ELISA and quantative PCR, we found that a higher amount of stromal cell-derived factor 1 (SDF-1) existed in the CAFs rather than that observed in the normal fibroblasts (NFs).",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "ELISA",
+            "taxon": null,
+            "entity_id": "entity_1420ebd28165980e5b1acc15",
+            "type": "METHOD_OR_TOOL"
+          },
+          {
+            "name": "stromal cell-derived factor 1",
+            "taxon": null,
+            "entity_id": "entity_ffaa75e0e6850b5ef851cf09",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_dad86c3cf529fe0e02b21fcf",
+            "type": "CELL"
+          },
+          {
+            "name": "normal fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_d80105426c39d626ec9477ca",
+            "type": "CELL"
+          },
+          {
+            "name": "quantative PCR",
+            "taxon": null,
+            "entity_id": "entity_c153a71c6aa0a3175a959ef5",
+            "type": "METHOD_OR_TOOL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f3",
+        "doc_id": 3727986,
+        "finding_id": "f3",
+        "statement": "A heterophilic adhesion involving N-cadherin at the CAF membrane and E-cadherin at the cancer cell membrane mediates force transmission from CAFs to cancer cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 1,
+            "text": "We show that CAFs exert a physical force on cancer cells that enables their collective invasion.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3727986,
+            "sentence_id": 2,
+            "text": "Force transmission is mediated by a heterophilic adhesion involving N-cadherin at the CAF membrane and E-cadherin at the cancer cell membrane.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "heterophilic adhesion",
+            "taxon": null,
+            "entity_id": "entity_d49e6b149f28208e3dbd9223",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cancer cells",
+            "taxon": null,
+            "entity_id": "entity_68ca67721cbadfea855b3557",
+            "type": "CELL"
+          },
+          {
+            "name": "E-cadherin",
+            "taxon": null,
+            "entity_id": "entity_6a30f1d54217915929c99c19",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "N-cadherin",
+            "taxon": null,
+            "entity_id": "entity_273f60a7ac7c30fc04323bb5",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "force transmission",
+            "taxon": null,
+            "entity_id": "entity_0fb0d4d70fe6029ec231a4c6",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_4b2a02f9b9a58eba05b068d7",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:952111:f5",
+        "doc_id": 952111,
+        "finding_id": "f5",
+        "statement": "Crosstalk between cancer cells and CAFs plays a key role in the progression of cancer.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 952111,
+            "sentence_id": 2,
+            "text": "It is becoming clear that the crosstalk between the cancer cells and the CAFs plays a key role in the progression of cancer, and understanding this mutual relationship would eventually enable us to treat cancer patients by targeting CAFs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "crosstalk between the cancer cells and the CAFs",
+            "taxon": null,
+            "entity_id": "entity_7d98c9c09b66c4407f17b3c1",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "progression of cancer",
+            "taxon": null,
+            "entity_id": "entity_93a6713f89121a8231b36a65",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9648896:f4",
+        "doc_id": 9648896,
+        "finding_id": "f4",
+        "statement": "Cancer-associated fibroblasts have been found to exist in a large number of NSCLCs.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 9648896,
+            "sentence_id": 3,
+            "text": "Cancer-associated fibroblasts (CAFs) have been found to exist in a large number of NSCLCs.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "non-small cell lung cancer",
+            "taxon": null,
+            "entity_id": "entity_5cc6734a21ae6b98322d2c45",
+            "type": "DISEASE"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_dad86c3cf529fe0e02b21fcf",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9648896:f5",
+        "doc_id": 9648896,
+        "finding_id": "f5",
+        "statement": "CAFs have been proven to promote tumor progression through paracrine effects in most solid tumors.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 9648896,
+            "sentence_id": 4,
+            "text": "CAFs have been proven to promote tumor progression, metastasis and resistance to therapy through paracrine effects in most solid tumors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tumor progression",
+            "taxon": null,
+            "entity_id": "entity_e47455c8d4dae25150cc742f",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_dad86c3cf529fe0e02b21fcf",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f2",
+        "doc_id": 3727986,
+        "finding_id": "f2",
+        "statement": "Physical force exerted by CAFs on cancer cells enables the collective invasion of cancer cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 1,
+            "text": "We show that CAFs exert a physical force on cancer cells that enables their collective invasion.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_4b2a02f9b9a58eba05b068d7",
+            "type": "CELL"
+          },
+          {
+            "name": "cancer cells",
+            "taxon": null,
+            "entity_id": "entity_68ca67721cbadfea855b3557",
+            "type": "CELL"
+          },
+          {
+            "name": "physical force",
+            "taxon": null,
+            "entity_id": "entity_59447f4dad31a343fd3feb88",
+            "type": "OTHER"
+          },
+          {
+            "name": "collective invasion",
+            "taxon": null,
+            "entity_id": "entity_8b4cc66dc98ff5c75bf43f98",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6807122:f4",
+        "doc_id": 6807122,
+        "finding_id": "f4",
+        "statement": "De novo activation of quiescent fibroblasts is one likely source of alpha-smooth muscle actin (alpha SMA)-positive myofibroblasts within tumors, although the source of tumor-associated fibroblasts remains debated.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 6807122,
+            "sentence_id": 3,
+            "text": "The source for myofibroblasts and other activated fibroblasts within the tumors is still debated.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 6807122,
+            "sentence_id": 4,
+            "text": "Although de novo activation of quiescent fibroblasts into alpha-smooth muscle actin (alpha SMA)-positive myofibroblasts is one likely source, epithelial to mesenchymal transition and bone marrow recruitment are also evolving as possible mechanisms for the emergence of a heterogeneous population of carcinoma-associated fibroblasts.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tumors",
+            "taxon": null,
+            "entity_id": "entity_8d1581eba147e4366fc667f7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "quiescent fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_09c9be7eabbf97a5d11eadb9",
+            "type": "CELL"
+          },
+          {
+            "name": "activated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_48ea8456c13d735349d8466e",
+            "type": "CELL"
+          },
+          {
+            "name": "myofibroblasts",
+            "taxon": null,
+            "entity_id": "entity_2f5388281f5205458ab7a84f",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:6807122:f14",
+        "doc_id": 6807122,
+        "finding_id": "f14",
+        "statement": "The authors suggest that antiangiogenic treatment of tumors may directly decrease activated fibroblasts that likely facilitate cancer progression.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 6807122,
+            "sentence_id": 10,
+            "text": "Collectively, our results show that EndMT is a unique mechanism for the accumulation of carcinoma-associated fibroblasts and suggest that antiangiogenic treatment of tumors may have a direct effect in decreasing activated fibroblasts that likely facilitate cancer progression.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "tumors",
+            "taxon": null,
+            "entity_id": "entity_8d1581eba147e4366fc667f7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "antiangiogenic treatment",
+            "taxon": null,
+            "entity_id": "entity_461731e6d15a59a2fe91ad4a",
+            "type": "OTHER"
+          },
+          {
+            "name": "activated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_48ea8456c13d735349d8466e",
+            "type": "CELL"
+          },
+          {
+            "name": "cancer progression",
+            "taxon": null,
+            "entity_id": "entity_ba8bbadc984a9e5fb0c5884c",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f9",
+        "doc_id": 3727986,
+        "finding_id": "f9",
+        "statement": "N-cadherin mediates repolarization of CAFs away from the cancer cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 5,
+            "text": "N-cadherin also mediates repolarization of the CAFs away from the cancer cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cancer cells",
+            "taxon": null,
+            "entity_id": "entity_68ca67721cbadfea855b3557",
+            "type": "CELL"
+          },
+          {
+            "name": "N-cadherin",
+            "taxon": null,
+            "entity_id": "entity_273f60a7ac7c30fc04323bb5",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "CAF repolarization",
+            "taxon": null,
+            "entity_id": "entity_226f8621993c5b49af868318",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_4b2a02f9b9a58eba05b068d7",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f13",
+        "doc_id": 3727986,
+        "finding_id": "f13",
+        "statement": "Heterotypic junctions between CAFs and cancer cells are observed in patient-derived material.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 7,
+            "text": "Heterotypic junctions between CAFs and cancer cells are observed in patient-derived material.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Heterotypic junctions",
+            "taxon": null,
+            "entity_id": "entity_ce1e7fae7c188c84167cf0ce",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "patient-derived material",
+            "taxon": null,
+            "entity_id": "entity_76e21c6dad690e0abed0efb3",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "cancer cells",
+            "taxon": null,
+            "entity_id": "entity_68ca67721cbadfea855b3557",
+            "type": "CELL"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_4b2a02f9b9a58eba05b068d7",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9648896:f6",
+        "doc_id": 9648896,
+        "finding_id": "f6",
+        "statement": "CAFs have been proven to promote metastasis through paracrine effects in most solid tumors.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 9648896,
+            "sentence_id": 4,
+            "text": "CAFs have been proven to promote tumor progression, metastasis and resistance to therapy through paracrine effects in most solid tumors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_dad86c3cf529fe0e02b21fcf",
+            "type": "CELL"
+          },
+          {
+            "name": "metastasis",
+            "taxon": null,
+            "entity_id": "entity_e646369a0417fabb93549671",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:9648896:f7",
+        "doc_id": 9648896,
+        "finding_id": "f7",
+        "statement": "CAFs have been proven to promote resistance to therapy through paracrine effects in most solid tumors.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 9648896,
+            "sentence_id": 4,
+            "text": "CAFs have been proven to promote tumor progression, metastasis and resistance to therapy through paracrine effects in most solid tumors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_dad86c3cf529fe0e02b21fcf",
+            "type": "CELL"
+          },
+          {
+            "name": "resistance to therapy",
+            "taxon": null,
+            "entity_id": "entity_cba45722c3f18a57d128e06a",
+            "type": "PHENOTYPE_OR_MEASURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3559136:f5",
+        "doc_id": 3559136,
+        "finding_id": "f5",
+        "statement": "CSF1 produced by tumor cells caused HDAC2-mediated downregulation of granulocyte-specific chemokine expression in CAF.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3559136,
+            "sentence_id": 3,
+            "text": "We demonstrated that carcinoma-associated fibroblasts (CAF) are major sources of chemokines that recruit granulocytes to tumors.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3559136,
+            "sentence_id": 4,
+            "text": "CSF1 produced by tumor cells caused HDAC2-mediated downregulation of granulocyte-specific chemokine expression in CAF, which limited migration of these cells to tumors.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CSF1",
+            "taxon": null,
+            "entity_id": "entity_a71bea575938d10ab1416116",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "HDAC2",
+            "taxon": null,
+            "entity_id": "entity_554bf3a99802347c86fe2df6",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "granulocyte-specific chemokine",
+            "taxon": null,
+            "entity_id": "entity_de56f47e8ede87bb908b7781",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "carcinoma-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_06d98964e61197d024cbd1c3",
+            "type": "CELL"
+          },
+          {
+            "name": "tumor cells",
+            "taxon": null,
+            "entity_id": "entity_895ba829d279b1fdf0ec9c48",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f14",
+        "doc_id": 3727986,
+        "finding_id": "f14",
+        "statement": "A mechanically active heterophilic adhesion between CAFs and cancer cells enables cooperative tumour invasion.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 2,
+            "text": "Force transmission is mediated by a heterophilic adhesion involving N-cadherin at the CAF membrane and E-cadherin at the cancer cell membrane.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3727986,
+            "sentence_id": 4,
+            "text": "Impairment of E-cadherin/N-cadherin adhesion abrogates the ability of CAFs to guide collective cell migration and blocks cancer cell invasion.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3727986,
+            "sentence_id": 3,
+            "text": "This adhesion is mechanically active; when subjected to force it triggers β-catenin recruitment and adhesion reinforcement dependent on α-catenin/vinculin interaction.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3727986,
+            "sentence_id": 1,
+            "text": "We show that CAFs exert a physical force on cancer cells that enables their collective invasion.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3727986,
+            "sentence_id": 8,
+            "text": "Together, our findings show that a mechanically active heterophilic adhesion between CAFs and cancer cells enables cooperative tumour invasion.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cooperative tumour invasion",
+            "taxon": null,
+            "entity_id": "entity_4445add69c22c43691076376",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "heterophilic adhesion",
+            "taxon": null,
+            "entity_id": "entity_d49e6b149f28208e3dbd9223",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cancer cells",
+            "taxon": null,
+            "entity_id": "entity_68ca67721cbadfea855b3557",
+            "type": "CELL"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_4b2a02f9b9a58eba05b068d7",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3727986:f12",
+        "doc_id": 3727986,
+        "finding_id": "f12",
+        "statement": "CAF repolarization is afadin dependent.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 3727986,
+            "sentence_id": 6,
+            "text": "In parallel, nectins and afadin are recruited to the cancer cell/CAF interface and CAF repolarization is afadin dependent.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CAF repolarization",
+            "taxon": null,
+            "entity_id": "entity_226f8621993c5b49af868318",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "afadin",
+            "taxon": null,
+            "entity_id": "entity_35ee7fc76d6a83b77ec87f40",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "Cancer-associated fibroblasts",
+            "taxon": null,
+            "entity_id": "entity_4b2a02f9b9a58eba05b068d7",
+            "type": "CELL"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:10812605:1",
+        "sentence_id": 1,
+        "text": "Such cancer-associated fibroblasts (CAFs) modulate the tumor microenvironment and influence the behavior of neoplastic cells in either a tumor-promoting or tumor-inhibiting manner.",
+        "doc_id": 10812605,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 13.588997840881348
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32742683:0",
+        "sentence_id": 0,
+        "text": "Among cells present in the tumor microenvironment, activated fibroblasts termed cancer-associated fibroblasts (CAFs), play a critical role in the complex process of tumor-stroma interaction.",
+        "doc_id": 32742683,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 13.295154571533203
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:952111:0",
+        "sentence_id": 0,
+        "text": "Cancer associated fibroblasts (CAFs) is one of the most crucial components of the tumor microenvironment which promotes the growth and invasion of cancer cells by various mechanisms.",
+        "doc_id": 952111,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 12.874671936035156
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3727986:0",
+        "sentence_id": 0,
+        "text": "Cancer-associated fibroblasts (CAFs) promote tumour invasion and metastasis.",
+        "doc_id": 3727986,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.341178894042969
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:35993767:1",
+        "sentence_id": 1,
+        "text": "However, the role of cancer-associated fibroblasts (CAFs) in HCC metastasis remains obscure.",
+        "doc_id": 35993767,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.752548217773438
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3559136:3",
+        "sentence_id": 3,
+        "text": "We demonstrated that carcinoma-associated fibroblasts (CAF) are major sources of chemokines that recruit granulocytes to tumors.",
+        "doc_id": 3559136,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.53853988647461
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9648896:3",
+        "sentence_id": 3,
+        "text": "Cancer-associated fibroblasts (CAFs) have been found to exist in a large number of NSCLCs.",
+        "doc_id": 9648896,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.482666015625
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3376731:0",
+        "sentence_id": 0,
+        "text": "Various factors and cellular components in the tumor microenvironment are key drivers associated with drug resistance in many cancers.",
+        "doc_id": 3376731,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.9598822593688965
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:26735905:1",
+        "sentence_id": 1,
+        "text": "Here we show that p62 levels were reduced in the stroma of several tumors and that its loss in the tumor microenvironment or stromal fibroblasts resulted in increased tumorigenesis of epithelial prostate cancer cells.",
+        "doc_id": 26735905,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.813092231750488
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6807122:0",
+        "sentence_id": 0,
+        "text": "Activated fibroblasts are associated with many different tumors.",
+        "doc_id": 6807122,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.132225036621094
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:35993767:3",
+        "sentence_id": 3,
+        "text": "The RayBio human chemokine antibody array revealed that CAFs secret higher levels of CCL2, CCL5, CCL7 and CXCL16 than peri-tumor fibroblasts.",
+        "doc_id": 35993767,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.943050384521484
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6807122:10",
+        "sentence_id": 10,
+        "text": "Collectively, our results show that EndMT is a unique mechanism for the accumulation of carcinoma-associated fibroblasts and suggest that antiangiogenic treatment of tumors may have a direct effect in decreasing activated fibroblasts that likely facilitate cancer progression.",
+        "doc_id": 6807122,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.34387731552124
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3727986:6",
+        "sentence_id": 6,
+        "text": "In parallel, nectins and afadin are recruited to the cancer cell/CAF interface and CAF repolarization is afadin dependent.",
+        "doc_id": 3727986,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.252266883850098
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:26735905:0",
+        "sentence_id": 0,
+        "text": "The tumor microenvironment plays a critical role in cancer progression, but the precise mechanisms by which stromal cells influence the epithelium are poorly understood.",
+        "doc_id": 26735905,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.0489606857299805
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:952111:2",
+        "sentence_id": 2,
+        "text": "It is becoming clear that the crosstalk between the cancer cells and the CAFs plays a key role in the progression of cancer, and understanding this mutual relationship would eventually enable us to treat cancer patients by targeting CAFs.",
+        "doc_id": 952111,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.854514122009277
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32742683:2",
+        "sentence_id": 2,
+        "text": "During the past decade, these activated tumor-associated fibroblasts have also been involved in the modulation of the anti-tumor immune response on various levels.",
+        "doc_id": 32742683,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.765770435333252
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9648896:9",
+        "sentence_id": 9,
+        "text": "Meanwhile, our results also suggest CAFs as a potential therapeutic target in tumor treatment.",
+        "doc_id": 9648896,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.592346668243408
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:35993767:0",
+        "sentence_id": 0,
+        "text": "Fibroblasts are rich in the surrounding microenvironment of hepatocellular carcinoma (HCC) because most HCCs occur in fibrotic or cirrhotic livers.",
+        "doc_id": 35993767,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.568650245666504
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9648896:4",
+        "sentence_id": 4,
+        "text": "CAFs have been proven to promote tumor progression, metastasis and resistance to therapy through paracrine effects in most solid tumors.",
+        "doc_id": 9648896,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.525480270385742
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3727986:7",
+        "sentence_id": 7,
+        "text": "Heterotypic junctions between CAFs and cancer cells are observed in patient-derived material.",
+        "doc_id": 3727986,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.422573089599609
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3727986:5",
+        "sentence_id": 5,
+        "text": "N-cadherin also mediates repolarization of the CAFs away from the cancer cells.",
+        "doc_id": 3727986,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.422573089599609
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3559136:4",
+        "sentence_id": 4,
+        "text": "CSF1 produced by tumor cells caused HDAC2-mediated downregulation of granulocyte-specific chemokine expression in CAF, which limited migration of these cells to tumors.",
+        "doc_id": 3559136,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.302484512329102
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3727986:1",
+        "sentence_id": 1,
+        "text": "We show that CAFs exert a physical force on cancer cells that enables their collective invasion.",
+        "doc_id": 3727986,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.272514343261719
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9648896:8",
+        "sentence_id": 8,
+        "text": "Overall, our data provide one explanation for the effects of CAFs on lung cancer cells.",
+        "doc_id": 9648896,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.272514343261719
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:32742683:1",
+        "sentence_id": 1,
+        "text": "CAFs, one of the prominent stromal cell populations in most types of human carcinomas, have been involved in tumor growth, angiogenesis, cancer stemness, extracellular matrix remodeling, tissue invasion, metastasis, and even chemoresistance.",
+        "doc_id": 32742683,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.093467712402344
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6807122:3",
+        "sentence_id": 3,
+        "text": "The source for myofibroblasts and other activated fibroblasts within the tumors is still debated.",
+        "doc_id": 6807122,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.902186393737793
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3727986:2",
+        "sentence_id": 2,
+        "text": "Force transmission is mediated by a heterophilic adhesion involving N-cadherin at the CAF membrane and E-cadherin at the cancer cell membrane.",
+        "doc_id": 3727986,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.747054100036621
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:9648896:6",
+        "sentence_id": 6,
+        "text": "Secondly, using ELISA and quantative PCR, we found that a higher amount of stromal cell-derived factor 1 (SDF-1) existed in the CAFs rather than that observed in the normal fibroblasts (NFs).",
+        "doc_id": 9648896,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.672018051147461
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3727986:8",
+        "sentence_id": 8,
+        "text": "Together, our findings show that a mechanically active heterophilic adhesion between CAFs and cancer cells enables cooperative tumour invasion.",
+        "doc_id": 3727986,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.631656169891357
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3727986:4",
+        "sentence_id": 4,
+        "text": "Impairment of E-cadherin/N-cadherin adhesion abrogates the ability of CAFs to guide collective cell migration and blocks cancer cell invasion.",
+        "doc_id": 3727986,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.521735668182373
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:952111:3",
+        "sentence_id": 3,
+        "text": "In this review, we will discuss the latest findings on the role of CAFs in tumorigenesis and metastasis as well as potential therapeutic implication of CAFs.",
+        "doc_id": 952111,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.520284652709961
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:6807122:1",
+        "sentence_id": 1,
+        "text": "Myofibroblasts, activated fibroblasts, and perivascular mesenchymal cells such as pericytes play a role in cancer progression.",
+        "doc_id": 6807122,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.311038017272949
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3559136:0",
+        "sentence_id": 0,
+        "text": "Tumor-associated macrophages (TAM) contribute to all aspects of tumor progression.",
+        "doc_id": 3559136,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.21888542175293
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:952111:1",
+        "sentence_id": 1,
+        "text": "CAFs demonstrate a high degree of heterogeneity due to their various origins; however, many distinct morphological features and physiological functions of CAFs have been identified.",
+        "doc_id": 952111,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.1641998291015625
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

@@ -1,0 +1,1869 @@
+{
+  "claim": "IL-6 signaling plays a major role in atherosclerotic cardiovascular disease.",
+  "papers": [
+    {
+      "doc_id": 11630388,
+      "title": "Body-mass index and mortality in Korean men and women.",
+      "rank": 1
+    },
+    {
+      "doc_id": 33118292,
+      "title": "Optimal therapy for reduction of lipoprotein(a).",
+      "rank": 2
+    },
+    {
+      "doc_id": 2192419,
+      "title": "Local proliferation dominates lesional macrophage accumulation in atherosclerosis",
+      "rank": 3
+    },
+    {
+      "doc_id": 1287809,
+      "title": "Cost-effectiveness of 10-Year Risk Thresholds for Initiation of Statin Therapy for Primary Prevention of Cardiovascular Disease.",
+      "rank": 4
+    },
+    {
+      "doc_id": 9334631,
+      "title": "C-reactive protein decreases interleukin-10 secretion in activated human monocyte-derived macrophages via inhibition of cyclic AMP production.",
+      "rank": 5
+    },
+    {
+      "doc_id": 18199839,
+      "title": "Interleukin-6 receptor pathways in coronary heart disease: a collaborative meta-analysis of 82 studies",
+      "rank": 6
+    },
+    {
+      "doc_id": 14803797,
+      "title": "Intestinal microbiota metabolism of L-carnitine, a nutrient in red meat, promotes atherosclerosis",
+      "rank": 7
+    },
+    {
+      "doc_id": 42387637,
+      "title": "Rapid DNA methylation changes after exposure to traffic particles.",
+      "rank": 8
+    },
+    {
+      "doc_id": 20722510,
+      "title": "IL-6 as a keystone cytokine in health and disease",
+      "rank": 9
+    },
+    {
+      "doc_id": 21287352,
+      "title": "Serum biomarkers as predictors of lung function decline in chronic obstructive pulmonary disease.",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "11630388:3": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:3",
+      "doc_id": 11630388,
+      "sentence_id": 3,
+      "text": "RESULTS In both sexes, the average baseline BMI was 23.2, and the rate of death from any cause had a J-shaped association with the BMI, regardless of cigarette-smoking history.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11630388:4": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:4",
+      "doc_id": 11630388,
+      "sentence_id": 4,
+      "text": "The risk of death from any cause was lowest among patients with a BMI of 23.0 to 24.9.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11630388:5": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:5",
+      "doc_id": 11630388,
+      "sentence_id": 5,
+      "text": "In all groups, the risk of death from respiratory causes was higher among subjects with a lower BMI, and the risk of death from atherosclerotic cardiovascular disease or cancer was higher among subjects with a higher BMI.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11630388/f5": [
+          "result_sentence_ids"
+        ],
+        "11630388/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11630388:6": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:6",
+      "doc_id": 11630388,
+      "sentence_id": 6,
+      "text": "The relative risk of death associated with BMI declined with increasing age.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11630388:7": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:7",
+      "doc_id": 11630388,
+      "sentence_id": 7,
+      "text": "CONCLUSIONS Underweight, overweight, and obese men and women had higher rates of death than men and women of normal weight.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33118292:3": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:3",
+      "doc_id": 33118292,
+      "sentence_id": 3,
+      "text": "These include apheresis techniques, nicotinic acid and statins.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33118292:4": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:4",
+      "doc_id": 33118292,
+      "sentence_id": 4,
+      "text": "None of these strategies have been shown to be definitely effective or convenient for the patient and new strategies are being attempted.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33118292:5": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:5",
+      "doc_id": 33118292,
+      "sentence_id": 5,
+      "text": "Promising results are emerging with therapeutic interventions targeting the 'inflammatory pathways' by inhibition of Interleukin-6 (IL-6) signalling with natural compounds (e.g., Ginko biloba) or the IL-6 receptor antibody Tocilizumab.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "33118292/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33118292:6": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:6",
+      "doc_id": 33118292,
+      "sentence_id": 6,
+      "text": "These may both lower Lp(a) and cardiovascular risk of the patients.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "33118292/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33118292:7": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:7",
+      "doc_id": 33118292,
+      "sentence_id": 7,
+      "text": "Besides inhibiting platelet function, antiplatelet therapy with aspirin may also decrease the plasma concentration of Lp(a) and modulate its influence on platelets.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:5": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:5",
+      "doc_id": 2192419,
+      "sentence_id": 5,
+      "text": "Replenishment of macrophages in these experimental atheromata depends predominantly on local macrophage proliferation rather than monocyte influx.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:6": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:6",
+      "doc_id": 2192419,
+      "sentence_id": 6,
+      "text": "The microenvironment orchestrates macrophage proliferation through the involvement of scavenger receptor A (SR-A).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:7": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:7",
+      "doc_id": 2192419,
+      "sentence_id": 7,
+      "text": "Our study reveals macrophage proliferation as a key event in atherosclerosis and identifies macrophage self-renewal as a therapeutic target for cardiovascular disease.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "2192419/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:0": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:0",
+      "doc_id": 1287809,
+      "sentence_id": 0,
+      "text": "IMPORTANCE The American College of Cardiology and the American Heart Association (ACC/AHA) cholesterol treatment guidelines have wide-scale implications for treating adults without history of atherosclerotic cardiovascular disease (ASCVD) with statins.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:1": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:1",
+      "doc_id": 1287809,
+      "sentence_id": 1,
+      "text": "OBJECTIVE To estimate the cost-effectiveness of various 10-year ASCVD risk thresholds that could be used in the ACC/AHA cholesterol treatment guidelines.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:2": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:2",
+      "doc_id": 1287809,
+      "sentence_id": 2,
+      "text": "DESIGN, SETTING, AND PARTICIPANTS Microsimulation model, including lifetime time horizon, US societal perspective, 3% discount rate for costs, and health outcomes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1287809/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9334631:0": {
+      "node_id": "scifact_v1_2dad77882e:S:9334631:0",
+      "doc_id": 9334631,
+      "sentence_id": 0,
+      "text": "OBJECTIVE C-Reactive protein (CRP), a cardiovascular risk marker, could also participate in atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9334631:1": {
+      "node_id": "scifact_v1_2dad77882e:S:9334631:1",
+      "doc_id": 9334631,
+      "sentence_id": 1,
+      "text": "Atherosclerotic plaques express CRP and interleukin (IL)-10, a major antiinflammatory cytokine.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "9334631/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9334631:2": {
+      "node_id": "scifact_v1_2dad77882e:S:9334631:2",
+      "doc_id": 9334631,
+      "sentence_id": 2,
+      "text": "IL-10 deficiency results in increased lesion formation, whereas IL-10 delivery attenuates lesions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:0": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:0",
+      "doc_id": 18199839,
+      "sentence_id": 0,
+      "text": "BACKGROUND Persistent inflammation has been proposed to contribute to various stages in the pathogenesis of cardiovascular disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:1": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:1",
+      "doc_id": 18199839,
+      "sentence_id": 1,
+      "text": "Interleukin-6 receptor (IL6R) signalling propagates downstream inflammation cascades.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "18199839/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:2": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:2",
+      "doc_id": 18199839,
+      "sentence_id": 2,
+      "text": "To assess whether this pathway is causally relevant to coronary heart disease, we studied a functional genetic variant known to affect IL6R signalling.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:3": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:3",
+      "doc_id": 18199839,
+      "sentence_id": 3,
+      "text": "METHODS In a collaborative meta-analysis, we studied Asp358Ala (rs2228145) in IL6R in relation to a panel of conventional risk factors and inflammation biomarkers in 125,222 participants.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14803797:2": {
+      "node_id": "scifact_v1_2dad77882e:S:14803797:2",
+      "doc_id": 14803797,
+      "sentence_id": 2,
+      "text": "Omnivorous human subjects produced more TMAO than did vegans or vegetarians following ingestion of L-carnitine through a microbiota-dependent mechanism.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14803797:3": {
+      "node_id": "scifact_v1_2dad77882e:S:14803797:3",
+      "doc_id": 14803797,
+      "sentence_id": 3,
+      "text": "The presence of specific bacterial taxa in human feces was associated with both plasma TMAO concentration and dietary status.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14803797:4": {
+      "node_id": "scifact_v1_2dad77882e:S:14803797:4",
+      "doc_id": 14803797,
+      "sentence_id": 4,
+      "text": "Plasma L-carnitine levels in subjects undergoing cardiac evaluation (n = 2,595) predicted increased risks for both prevalent cardiovascular disease (CVD) and incident major adverse cardiac events (myocardial infarction, stroke or death), but only among subjects with concurrently high TMAO levels.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "14803797/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14803797:5": {
+      "node_id": "scifact_v1_2dad77882e:S:14803797:5",
+      "doc_id": 14803797,
+      "sentence_id": 5,
+      "text": "Chronic dietary L-carnitine supplementation in mice altered cecal microbial composition, markedly enhanced synthesis of TMA and TMAO, and increased atherosclerosis, but this did not occur if intestinal microbiota was concurrently suppressed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14803797:6": {
+      "node_id": "scifact_v1_2dad77882e:S:14803797:6",
+      "doc_id": 14803797,
+      "sentence_id": 6,
+      "text": "In mice with an intact intestinal microbiota, dietary supplementation with TMAO or either carnitine or choline reduced in vivo reverse cholesterol transport.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:0": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:0",
+      "doc_id": 42387637,
+      "sentence_id": 0,
+      "text": "RATIONALE Exposure to particulate air pollution has been related to increased hospitalization and death, particularly from cardiovascular disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:1": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:1",
+      "doc_id": 42387637,
+      "sentence_id": 1,
+      "text": "Lower blood DNA methylation content is found in processes related to cardiovascular outcomes, such as oxidative stress, aging, and atherosclerosis.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "42387637/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:2": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:2",
+      "doc_id": 42387637,
+      "sentence_id": 2,
+      "text": "OBJECTIVES We evaluated whether particulate pollution modifies DNA methylation in heavily methylated sequences with high representation throughout the human genome.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:3": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:3",
+      "doc_id": 42387637,
+      "sentence_id": 3,
+      "text": "METHODS We measured DNA methylation of long interspersed nucleotide element (LINE)-1 and Alu repetitive elements by quantitative polymerase chain reaction-pyrosequencing of 1,097 blood samples from 718 elderly participants in the Boston area Normative Aging Study.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20722510:0": {
+      "node_id": "scifact_v1_2dad77882e:S:20722510:0",
+      "doc_id": 20722510,
+      "sentence_id": 0,
+      "text": "Interleukin 6 (IL-6) has a broad effect on cells of the immune system and those not of the immune system and often displays hormone-like characteristics that affect homeostatic processes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20722510:1": {
+      "node_id": "scifact_v1_2dad77882e:S:20722510:1",
+      "doc_id": 20722510,
+      "sentence_id": 1,
+      "text": "IL-6 has context-dependent pro- and anti-inflammatory properties and is now regarded as a prominent target for clinical intervention.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20722510:2": {
+      "node_id": "scifact_v1_2dad77882e:S:20722510:2",
+      "doc_id": 20722510,
+      "sentence_id": 2,
+      "text": "However, the signaling cassette that controls the activity of IL-6 is complicated, and distinct intervention strategies can inhibit this pathway.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20722510:3": {
+      "node_id": "scifact_v1_2dad77882e:S:20722510:3",
+      "doc_id": 20722510,
+      "sentence_id": 3,
+      "text": "Clinical experience with antagonists of IL-6 has raised new questions about how and when to block this cytokine to improve disease outcome and patient wellbeing.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20722510:4": {
+      "node_id": "scifact_v1_2dad77882e:S:20722510:4",
+      "doc_id": 20722510,
+      "sentence_id": 4,
+      "text": "Here we discuss the effect of IL-6 on innate and adaptive immunity and the possible advantages of various antagonists of IL-6 and consider how the immunobiology of IL-6 may inform clinical decisions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:4": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:4",
+      "doc_id": 21287352,
+      "sentence_id": 4,
+      "text": "RESULTS Twenty patients were rapid decliners of lung function and 53 patients were non-decliners.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:5": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:5",
+      "doc_id": 21287352,
+      "sentence_id": 5,
+      "text": "Neutrophil counts, serum CRP and MMP-9 were significantly higher in the rapid decliners (p<0.05).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:6": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:6",
+      "doc_id": 21287352,
+      "sentence_id": 6,
+      "text": "The annual change of % predicted FEV(1) was inversely correlated with MMP-9 (r=-0.288; p<0.01) and CRP (r=-0.354; p<0.005) (partial correlation coefficients adjusted for age, sex, cardiovascular disease, smoking history, and baseline % predicted FEV(1)).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:7": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:7",
+      "doc_id": 21287352,
+      "sentence_id": 7,
+      "text": "The remaining biomarkers were not correlated with the annual change of % predicted FEV(1).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:8": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:8",
+      "doc_id": 21287352,
+      "sentence_id": 8,
+      "text": "CONCLUSION Serum CRP and MMP-9 levels were related to FEV(1) decline.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11630388:0": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:0",
+      "doc_id": 11630388,
+      "sentence_id": 0,
+      "text": "BACKGROUND Obesity is associated with diverse health risks, but the role of body weight as a risk factor for death remains controversial.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11630388:1": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:1",
+      "doc_id": 11630388,
+      "sentence_id": 1,
+      "text": "METHODS We examined the association between body weight and the risk of death in a 12-year prospective cohort study of 1,213,829 Koreans between the ages of 30 and 95 years.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11630388/f5": [
+          "context_sentence_ids"
+        ],
+        "11630388/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11630388:2": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:2",
+      "doc_id": 11630388,
+      "sentence_id": 2,
+      "text": "We examined 82,372 deaths from any cause and 48,731 deaths from specific diseases (including 29,123 from cancer, 16,426 from atherosclerotic cardiovascular disease, and 3362 from respiratory disease) in relation to the body-mass index (BMI) (the weight in kilograms divided by the square of the height in meters).   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11630388/f5": [
+          "context_sentence_ids"
+        ],
+        "11630388/f6": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:6": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:6",
+      "doc_id": 1287809,
+      "sentence_id": 6,
+      "text": "RESULTS In the base-case scenario, the current ASCVD threshold of 7.5% or higher, which was estimated to be associated with 48% of adults treated with statins, had an incremental cost-effectiveness ratio (ICER) of $37,000/QALY compared with a 10% or higher threshold.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:7": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:7",
+      "doc_id": 1287809,
+      "sentence_id": 7,
+      "text": "More lenient ASCVD thresholds of 4.0% or higher (61% of adults treated) and 3.0% or higher (67% of adults treated) had ICERs of $81,000/QALY and $140,000/QALY, respectively.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:8": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:8",
+      "doc_id": 1287809,
+      "sentence_id": 8,
+      "text": "Shifting from a 7.5% or higher ASCVD risk threshold to a 3.0% or higher ASCVD risk threshold was estimated to be associated with an additional 161,560 cardiovascular disease events averted.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "1287809/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:9": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:9",
+      "doc_id": 1287809,
+      "sentence_id": 9,
+      "text": "Cost-effectiveness results were sensitive to changes in the disutility associated with taking a pill daily, statin price, and the risk of statin-induced diabetes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:10": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:10",
+      "doc_id": 1287809,
+      "sentence_id": 10,
+      "text": "In probabilistic sensitivity analysis, there was a higher than 93% chance that the optimal ASCVD threshold was 5.0% or lower using a cost-effectiveness threshold of $100,000/QALY.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:8": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:8",
+      "doc_id": 18199839,
+      "sentence_id": 8,
+      "text": "By contrast, for every copy of 358Ala inherited, mean concentration of IL6R increased by 34·3% (95% CI 30·4-38·2) and of interleukin 6 by 14·6% (10·7-18·4), and mean concentration of C-reactive protein was reduced by 7·5% (5·9-9·1) and of fibrinogen by 1·0% (0·7-1·3).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:9": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:9",
+      "doc_id": 18199839,
+      "sentence_id": 9,
+      "text": "For every copy of 358Ala inherited, risk of coronary heart disease was reduced by 3·4% (1·8-5·0).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:10": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:10",
+      "doc_id": 18199839,
+      "sentence_id": 10,
+      "text": "Asp358Ala was not related to IL6R mRNA levels or interleukin-6 production in monocytes.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:11": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:11",
+      "doc_id": 18199839,
+      "sentence_id": 11,
+      "text": "INTERPRETATION Large-scale human genetic and biomarker data are consistent with a causal association between IL6R-related pathways and coronary heart disease.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:12": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:12",
+      "doc_id": 18199839,
+      "sentence_id": 12,
+      "text": "FUNDING British Heart Foundation; UK Medical Research Council; UK National Institute of Health Research, Cambridge Biomedical Research Centre; BUPA Foundation.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9334631:3": {
+      "node_id": "scifact_v1_2dad77882e:S:9334631:3",
+      "doc_id": 9334631,
+      "sentence_id": 3,
+      "text": "We tested the effect of CRP on lipopolysaccharide (LPS)-induced IL-10 secretion in human monocyte-derived macrophages (HMDMs).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:2": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:2",
+      "doc_id": 2192419,
+      "sentence_id": 2,
+      "text": "Recent work has indicated, however, that macrophage accumulation does not depend on monocyte recruitment in some inflammatory contexts.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:3": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:3",
+      "doc_id": 2192419,
+      "sentence_id": 3,
+      "text": "We therefore revisited the mechanism underlying macrophage accumulation in atherosclerosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:4": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:4",
+      "doc_id": 2192419,
+      "sentence_id": 4,
+      "text": "In murine atherosclerotic lesions, we found that macrophages turn over rapidly, after 4 weeks.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33118292:8": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:8",
+      "doc_id": 33118292,
+      "sentence_id": 8,
+      "text": "WHAT IS NEW AND CONCLUSION",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "2192419:1": {
+      "node_id": "scifact_v1_2dad77882e:S:2192419:1",
+      "doc_id": 2192419,
+      "sentence_id": 1,
+      "text": "The observation that circulating monocytes give rise to lesional macrophages has reinforced the concept that monocyte infiltration dictates macrophage buildup.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9334631:4": {
+      "node_id": "scifact_v1_2dad77882e:S:9334631:4",
+      "doc_id": 9334631,
+      "sentence_id": 4,
+      "text": "METHODS AND RESULTS Incubation of HMDMs with CRP significantly decreased LPS-induced IL-10 mRNA and intracellular and secreted IL-10 protein and destabilized IL-10 mRNA.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9334631:5": {
+      "node_id": "scifact_v1_2dad77882e:S:9334631:5",
+      "doc_id": 9334631,
+      "sentence_id": 5,
+      "text": "Also, CRP alone increased secretion of IL-8, IL-6, and tumor necrosis factor from HMDMs and did not inhibit LPS-induced secretion of these cytokines.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9334631:6": {
+      "node_id": "scifact_v1_2dad77882e:S:9334631:6",
+      "doc_id": 9334631,
+      "sentence_id": 6,
+      "text": "Fc gamma receptor I antibodies significantly reversed CRP-mediated IL-10 inhibition.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "9334631:7": {
+      "node_id": "scifact_v1_2dad77882e:S:9334631:7",
+      "doc_id": 9334631,
+      "sentence_id": 7,
+      "text": "CRP significantly decreased intracellular cAMP, phospho-cAMP response element binding protein (pCREB), and adenyl cyclase activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14803797:0": {
+      "node_id": "scifact_v1_2dad77882e:S:14803797:0",
+      "doc_id": 14803797,
+      "sentence_id": 0,
+      "text": "Intestinal microbiota metabolism of choline and phosphatidylcholine produces trimethylamine (TMA), which is further metabolized to a proatherogenic species, trimethylamine-N-oxide (TMAO).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14803797:1": {
+      "node_id": "scifact_v1_2dad77882e:S:14803797:1",
+      "doc_id": 14803797,
+      "sentence_id": 1,
+      "text": "We demonstrate here that metabolism by intestinal microbiota of dietary L-carnitine, a trimethylamine abundant in red meat, also produces TMAO and accelerates atherosclerosis in mice.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "18199839:4": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:4",
+      "doc_id": 18199839,
+      "sentence_id": 4,
+      "text": "We also compared the frequency of Asp358Ala in 51,441 patients with coronary heart disease and in 136,226 controls.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "14803797:7": {
+      "node_id": "scifact_v1_2dad77882e:S:14803797:7",
+      "doc_id": 14803797,
+      "sentence_id": 7,
+      "text": "Intestinal microbiota may thus contribute to the well-established link between high levels of red meat consumption and CVD risk.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:5": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:5",
+      "doc_id": 18199839,
+      "sentence_id": 5,
+      "text": "To gain insight into possible mechanisms, we assessed Asp358Ala in relation to localised gene expression and to postlipopolysaccharide stimulation of interleukin 6.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:6": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:6",
+      "doc_id": 18199839,
+      "sentence_id": 6,
+      "text": "FINDINGS The minor allele frequency of Asp358Ala was 39%.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "18199839:7": {
+      "node_id": "scifact_v1_2dad77882e:S:18199839:7",
+      "doc_id": 18199839,
+      "sentence_id": 7,
+      "text": "Asp358Ala was not associated with lipid concentrations, blood pressure, adiposity, dysglycaemia, or smoking (p value for association per minor allele ≥0·04 for each).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:0": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:0",
+      "doc_id": 21287352,
+      "sentence_id": 0,
+      "text": "BACKGROUND Recent studies show that COPD patients exhibit low-grade systemic inflammation, and that plasma fibrinogen and high neutrophil counts are related to faster declines in lung function.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:1": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:1",
+      "doc_id": 21287352,
+      "sentence_id": 1,
+      "text": "We examined correlations between serum biomarkers and the decline of lung function in COPD patients.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:2": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:2",
+      "doc_id": 21287352,
+      "sentence_id": 2,
+      "text": "METHOD Baseline levels of 9 serum biomarkers (TIMP-1, alpha1-antitrypsin, MMP-9, TNF-alpha, TGF-beta, IL-6, IL-8, neutrophil elastase and CRP), fibrinogen and white blood cell counts (WCC) were measured in 96 COPD patients.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:3": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:3",
+      "doc_id": 21287352,
+      "sentence_id": 3,
+      "text": "Lung function was measured at the time of blood sampling and every 3-6 months during the observation period (median 25.0 months).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33118292:0": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:0",
+      "doc_id": 33118292,
+      "sentence_id": 0,
+      "text": "WHAT IS KNOWN AND OBJECTIVE There is a growing body of experimental and clinical evidence for the atherogenic and pro-thrombotic potential of Lipoprotein(a) [Lp(a)], as well as for its causative role in coronary heart disease and stroke.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "33118292:1": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:1",
+      "doc_id": 33118292,
+      "sentence_id": 1,
+      "text": "We comment on novel strategies for reducing Lp(a) levels.   ",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "33118292:2": {
+      "node_id": "scifact_v1_2dad77882e:S:33118292:2",
+      "doc_id": 33118292,
+      "sentence_id": 2,
+      "text": "COMMENT Irrespective of the underlying biological mechanisms explaining the athero-thrombotic potential of this lipoprotein, most work has focused on the identification of suitable therapies for hyperlipoproteinemia(a).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11630388:8": {
+      "node_id": "scifact_v1_2dad77882e:S:11630388:8",
+      "doc_id": 11630388,
+      "sentence_id": 8,
+      "text": "The association of BMI with death varied according to the cause of death and was modified by age, sex, and smoking history.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:4": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:4",
+      "doc_id": 1287809,
+      "sentence_id": 4,
+      "text": "Data sources for model parameters included National Health and Nutrition Examination Surveys, large clinical trials and meta-analyses for statin benefits and treatment, and other published sources.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "1287809:5": {
+      "node_id": "scifact_v1_2dad77882e:S:1287809:5",
+      "doc_id": 1287809,
+      "sentence_id": 5,
+      "text": "MAIN OUTCOMES AND MEASURES Estimated ASCVD events prevented and incremental costs per quality-adjusted life-year (QALY) gained.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:5": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:5",
+      "doc_id": 42387637,
+      "sentence_id": 5,
+      "text": "We estimated the effects on DNA methylation of ambient particulate pollutants (black carbon, particulate matter with aerodynamic diameter < or = 2.5 microm [PM2.5], or sulfate) in multiple time windows (4 h to 7 d) before the examination.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:6": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:6",
+      "doc_id": 42387637,
+      "sentence_id": 6,
+      "text": "We estimated standardized regression coefficients (beta) expressing the fraction of a standard deviation change in DNA methylation associated with a standard deviation increase in exposure.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:7": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:7",
+      "doc_id": 42387637,
+      "sentence_id": 7,
+      "text": "MEASUREMENTS AND MAIN RESULTS Repetitive element DNA methylation varied in association with time-related variables, such as day of the week and season.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:8": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:8",
+      "doc_id": 42387637,
+      "sentence_id": 8,
+      "text": "LINE-1 methylation decreased after recent exposure to higher black carbon (beta = -0.11; 95% confidence interval [CI], -0.18 to -0.04; P = 0.002) and PM2.5 (beta = -0.13; 95% CI, -0.19 to -0.06; P < 0.001 for the 7-d moving average).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:9": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:9",
+      "doc_id": 42387637,
+      "sentence_id": 9,
+      "text": "In two-pollutant models, only black carbon, a tracer of traffic particles, was significantly associated with LINE-1 methylation (beta = -0.09; 95% CI, -0.17 to -0.01; P = 0.03).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "42387637:10": {
+      "node_id": "scifact_v1_2dad77882e:S:42387637:10",
+      "doc_id": 42387637,
+      "sentence_id": 10,
+      "text": "No association was found with Alu methylation (P > 0.12).   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "21287352:9": {
+      "node_id": "scifact_v1_2dad77882e:S:21287352:9",
+      "doc_id": 21287352,
+      "sentence_id": 9,
+      "text": "These markers are good candidates as predictors for rapid decline of FEV(1) in COPD patients.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "11630388/f5": {
+      "doc_id": 11630388,
+      "statement": "In all groups, the risk of death from atherosclerotic cardiovascular disease was higher among subjects with a higher BMI.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "higher BMI",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "higher BMI"
+          }
+        ]
+      },
+      "object": {
+        "text": "risk of death from atherosclerotic cardiovascular disease",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_2da33c6656d399c12536f862",
+        "entity_08172303368caf19e939ca24",
+        "entity_52373704d1809d3f916a0900"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "11630388:1",
+        "11630388:2",
+        "11630388:5"
+      ]
+    },
+    "33118292/f6": {
+      "doc_id": 33118292,
+      "statement": "Therapeutic interventions inhibiting IL-6 signalling with natural compounds, such as Ginko biloba, or the IL-6 receptor antibody Tocilizumab may lower cardiovascular risk of the patients.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "IL-6 signalling inhibition with natural compounds or Tocilizumab",
+        "combination": "ANY_OF",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": "inhibition of IL-6 signalling",
+            "state_text": "natural compounds (e.g., Ginko biloba)"
+          },
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": "inhibition of IL-6 signalling",
+            "state_text": "the IL-6 receptor antibody Tocilizumab"
+          }
+        ]
+      },
+      "object": {
+        "text": "cardiovascular risk of the patients",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B4",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_fa0c9df74637aec52e022066",
+        "entity_e2f1590f1c2966e12b5d9fb4",
+        "entity_6e85975e2e03b911bb1feb0c",
+        "entity_baf2965b7a71abc7484f0cc0",
+        "entity_372f359bc17513a6b438ce5a"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "33118292:6",
+        "33118292:5"
+      ]
+    },
+    "2192419/f8": {
+      "doc_id": 2192419,
+      "statement": "The study identifies macrophage self-renewal as a therapeutic target for cardiovascular disease.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "macrophage self-renewal",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "cardiovascular disease therapy",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B6",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_deb7c8571e259855e461fe11",
+        "entity_5ae4ce46b6c14ded6a53431e"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "2192419:7"
+      ]
+    },
+    "1287809/f5": {
+      "doc_id": 1287809,
+      "statement": "Shifting from an ASCVD risk threshold of 7.5% or higher to 3.0% or higher was estimated to be associated with an additional 161,560 cardiovascular disease events averted.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "COMPUTATIONAL",
+      "subject": {
+        "text": "shift from an ASCVD risk threshold of 7.5% or higher to 3.0% or higher",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": "threshold for statin treatment",
+            "state_text": "Shifting from a 7.5% or higher ASCVD risk threshold to a 3.0% or higher ASCVD risk threshold"
+          }
+        ]
+      },
+      "object": {
+        "text": "additional cardiovascular disease events averted",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "additional events averted",
+            "state_text": "161,560"
+          }
+        ]
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_2d2ba1da2d63663a5f614fc8",
+        "entity_8e76edbc1fb53c1c12079e66"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "1287809:8",
+        "1287809:2"
+      ]
+    },
+    "9334631/f1": {
+      "doc_id": 9334631,
+      "statement": "Atherosclerotic plaques express CRP and IL-10.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Atherosclerotic plaques",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "CRP and IL-10",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B13",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_70efda15b4c9c473c279f3d1",
+        "entity_ad0f47962687bbb4199ee807",
+        "entity_878b078087326ba3633f7572"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "9334631:1"
+      ]
+    },
+    "18199839/f1": {
+      "doc_id": 18199839,
+      "statement": "Interleukin-6 receptor (IL6R) signalling propagates downstream inflammation cascades.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "IL6R signalling",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "downstream inflammation cascades",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C10",
+      "entity_ids": [
+        "entity_38244e91aafd98e0b11f205a",
+        "entity_edc06f30809a89d03b87c4e6"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "18199839:1"
+      ]
+    },
+    "14803797/f8": {
+      "doc_id": 14803797,
+      "statement": "In subjects undergoing cardiac evaluation, plasma L-carnitine levels predicted increased risk for prevalent CVD, but only among subjects with concurrently high TMAO levels.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "Plasma L-carnitine levels",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "risk of prevalent cardiovascular disease (CVD)",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "risk of prevalent disease",
+            "state_text": "prevalent"
+          }
+        ]
+      },
+      "condition_ref": "B21",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_d96a0ba9af9e464d6a66cb1e",
+        "entity_6d733954f3fffa8849730756",
+        "entity_deb7c8571e259855e461fe11",
+        "entity_fe44dfabf2d5dbc3ed4108d4"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "14803797:4"
+      ]
+    },
+    "42387637/f2": {
+      "doc_id": 42387637,
+      "statement": "Lower blood DNA methylation content is found in processes related to cardiovascular outcomes, including oxidative stress, aging, and atherosclerosis.",
+      "relation_category": "ASSOCIATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "Lower blood DNA methylation content",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "content",
+            "state_text": "Lower blood DNA methylation content"
+          }
+        ]
+      },
+      "object": {
+        "text": "processes related to cardiovascular outcomes, such as oxidative stress, aging, and atherosclerosis",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B25",
+      "comparison_ref": "C13",
+      "entity_ids": [
+        "entity_70efd966397a330f84ba13fa",
+        "entity_353aa51be296d20691a7329c",
+        "entity_a4645a1b42d4f0bda3fabd99",
+        "entity_bb76764c3ed1bfe6cdbcef97"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "42387637:1"
+      ]
+    },
+    "11630388/f6": {
+      "doc_id": 11630388,
+      "statement": "In all groups, the risk of death from cancer was higher among subjects with a higher BMI.",
+      "relation_category": "ASSOCIATION",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "higher BMI",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "higher BMI"
+          }
+        ]
+      },
+      "object": {
+        "text": "risk of death from cancer",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_55e7957a912c315cd6329e70",
+        "entity_08172303368caf19e939ca24",
+        "entity_2da33c6656d399c12536f862"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "11630388:1",
+        "11630388:2",
+        "11630388:5"
+      ]
+    }
+  },
+  "entities": {
+    "entity_2da33c6656d399c12536f862": {
+      "name": "Koreans",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_08172303368caf19e939ca24": {
+      "name": "body-mass index",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_52373704d1809d3f916a0900": {
+      "name": "atherosclerotic cardiovascular disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_fa0c9df74637aec52e022066": {
+      "name": "cardiovascular risk",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_e2f1590f1c2966e12b5d9fb4": {
+      "name": "Interleukin-6",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_6e85975e2e03b911bb1feb0c": {
+      "name": "Tocilizumab",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_baf2965b7a71abc7484f0cc0": {
+      "name": "natural compounds",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_372f359bc17513a6b438ce5a": {
+      "name": "Ginko biloba",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_deb7c8571e259855e461fe11": {
+      "name": "cardiovascular disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_5ae4ce46b6c14ded6a53431e": {
+      "name": "macrophage self-renewal",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_2d2ba1da2d63663a5f614fc8": {
+      "name": "10-year ASCVD risk thresholds",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_8e76edbc1fb53c1c12079e66": {
+      "name": "cardiovascular disease events averted",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_70efda15b4c9c473c279f3d1": {
+      "name": "interleukin (IL)-10",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_ad0f47962687bbb4199ee807": {
+      "name": "atherosclerotic plaques",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_878b078087326ba3633f7572": {
+      "name": "C-Reactive protein",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_38244e91aafd98e0b11f205a": {
+      "name": "Interleukin-6 receptor",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_edc06f30809a89d03b87c4e6": {
+      "name": "downstream inflammation cascades",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_d96a0ba9af9e464d6a66cb1e": {
+      "name": "L-carnitine",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_6d733954f3fffa8849730756": {
+      "name": "trimethylamine-N-oxide",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_fe44dfabf2d5dbc3ed4108d4": {
+      "name": "subjects undergoing cardiac evaluation",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_70efd966397a330f84ba13fa": {
+      "name": "DNA methylation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_353aa51be296d20691a7329c": {
+      "name": "aging",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_a4645a1b42d4f0bda3fabd99": {
+      "name": "atherosclerosis",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_bb76764c3ed1bfe6cdbcef97": {
+      "name": "oxidative stress",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_55e7957a912c315cd6329e70": {
+      "name": "cancer",
+      "type": "DISEASE",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 11630388,
+      "value": {
+        "population": [
+          {
+            "entity_names": [
+              "Koreans"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "Koreans"
+          },
+          {
+            "kind": "AGE",
+            "text": "between the ages of 30 and 95 years"
+          },
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "In all groups"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION",
+        "timing": [
+          {
+            "kind": "FOLLOW_UP",
+            "text": "12-year"
+          }
+        ]
+      }
+    },
+    "B4": {
+      "doc_id": 33118292,
+      "value": {
+        "other": [
+          {
+            "entity_names": [
+              "Interleukin-6"
+            ],
+            "text": "targeting the 'inflammatory pathways' by inhibition of Interleukin-6 (IL-6) signalling"
+          }
+        ]
+      }
+    },
+    "B6": {
+      "doc_id": 2192419,
+      "value": {}
+    },
+    "B9": {
+      "doc_id": 1287809,
+      "value": {
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "hypothetical individuals from a representative US population"
+          },
+          {
+            "kind": "AGE",
+            "text": "aged 40 to 75 years"
+          }
+        ],
+        "setting": "IN_SILICO",
+        "timing": [
+          {
+            "kind": "FOLLOW_UP",
+            "text": "lifetime time horizon"
+          }
+        ]
+      }
+    },
+    "B13": {
+      "doc_id": 9334631,
+      "value": {}
+    },
+    "B16": {
+      "doc_id": 18199839,
+      "value": {}
+    },
+    "B21": {
+      "doc_id": 14803797,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "trimethylamine-N-oxide"
+            ],
+            "text": "concurrently high TMAO levels"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "subjects undergoing cardiac evaluation"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "subjects undergoing cardiac evaluation"
+          },
+          {
+            "entity_names": [
+              "trimethylamine-N-oxide"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "subjects with concurrently high TMAO levels"
+          }
+        ],
+        "setting": "CLINICAL_OR_POPULATION"
+      }
+    },
+    "B25": {
+      "doc_id": 42387637,
+      "value": {
+        "anatomical_sites": [
+          {
+            "text": "blood"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 11630388,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 33118292,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 2192419,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 1287809,
+      "value": {
+        "kind": "DOSE_OR_LEVEL_CONTRAST",
+        "reference_entity_names": [
+          "10-year ASCVD risk thresholds"
+        ],
+        "reference_text": "a 7.5% or higher ASCVD risk threshold"
+      }
+    },
+    "C9": {
+      "doc_id": 9334631,
+      "value": {}
+    },
+    "C10": {
+      "doc_id": 18199839,
+      "value": {}
+    },
+    "C12": {
+      "doc_id": 14803797,
+      "value": {}
+    },
+    "C13": {
+      "doc_id": 42387637,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

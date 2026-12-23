@@ -1,0 +1,32 @@
+{
+  "id": "67cbc0a1-b0d0-43b9-aaf0-e03d816926ee",
+  "object": "chat.completion",
+  "created": 1797995120,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"CONTRADICT\",\"explanation_zh\":\"随机对照试验显示西地那非较安慰剂显著改善SRI抗抑郁药相关勃起功能障碍男性的勃起功能，与“恶化”主张直接相反。\",\"citations\":[{\"finding_id\":\"39281140/f5\",\"doc_id\":39281140,\"sentence_ids\":[2,3,7],\"reason_zh\":\"RCT显示西地那非组勃起功能评分较安慰剂显著改善\"},{\"finding_id\":\"39281140/f9\",\"doc_id\":39281140,\"sentence_ids\":[9],\"reason_zh\":\"结论称西地那非有效改善SRI相关勃起功能，方向与主张相反\"}],\"limitations_zh\":[\"证据来自90例男性门诊患者的6周试验，样本量有限\",\"仅涉及SRI相关性与男性能勃起功能，未检验所有SSRI或长期结局\"]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 13142,
+    "completion_tokens": 192,
+    "total_tokens": 13334,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 13014
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

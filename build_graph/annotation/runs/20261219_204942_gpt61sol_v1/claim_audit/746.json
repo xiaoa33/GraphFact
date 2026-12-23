@@ -1,0 +1,57 @@
+{
+  "status": "VALIDATED",
+  "claim_id": 746,
+  "model_review": {
+    "claim_id": 746,
+    "coverage": "COMPLETE",
+    "explanation": "标注完整保留了金标准证据句5中与该主张相关的因果关系：GSK-3触发MafA在S61、T57、T53和S49位点的顺序磷酸化，进而诱导其泛素化。f7明确记录了磷酸化的主体、激酶及位点条件、泛素化结局和增加方向，而非仅引用证据句。f6和f8还分别保留了上游磷酸化过程及伴随的降解结局，因此不存在与该主张相关的关键遗漏或歪曲。",
+    "finding_refs": [
+      {
+        "doc_id": 11291348,
+        "finding_id": "f6"
+      },
+      {
+        "doc_id": 11291348,
+        "finding_id": "f7"
+      },
+      {
+        "doc_id": 11291348,
+        "finding_id": "f8"
+      }
+    ],
+    "missing_or_distorted_facts": [],
+    "preserved_facts": [
+      "GSK-3触发MafA在S61、T57、T53和S49位点的顺序磷酸化。",
+      "上述GSK-3触发的MafA顺序磷酸化诱导MafA泛素化，保留了促进作用的方向。",
+      "上述磷酸化同时诱导MafA降解。"
+    ]
+  },
+  "sentence_coverage": [
+    {
+      "doc_id": 11291348,
+      "gold_groups": [
+        [
+          5
+        ]
+      ],
+      "any_complete_result_group": true,
+      "any_complete_result_or_context_group": true,
+      "overlapping_findings": [
+        "f6",
+        "f7",
+        "f8",
+        "f9"
+      ]
+    }
+  ],
+  "gold_labels": [
+    "SUPPORT"
+  ],
+  "usage": {
+    "prompt_tokens": 6786,
+    "completion_tokens": 355,
+    "total_tokens": 7141
+  },
+  "api_seconds": 6.453,
+  "note": "Independent model audit, not a human gold annotation or autonomous retrieval result."
+}

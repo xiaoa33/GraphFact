@@ -1,0 +1,1647 @@
+{
+  "id": 109,
+  "claim": "An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.",
+  "gold_label": "SUPPORT",
+  "gold_evidence": {
+    "4319174": [
+      {
+        "sentences": [
+          5
+        ],
+        "label": "SUPPORT"
+      }
+    ]
+  },
+  "paper_hit_at_1": false,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 1,
+  "finding_gold_sentences_hit": 1,
+  "direct_sentence_gold_hits": 1,
+  "retrieval": {
+    "query_text": "An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.",
+    "lucene_query": "\"M2\" OR \"like\" OR \"phenotype\" OR \"brown\" OR \"adipose\" OR \"tissue\" OR \"macrophages\" OR \"quickly\" OR \"induced\" OR \"cold\" OR \"exposure\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 14865329,
+        "score": 1.974723839425141,
+        "title": "Brown Fat and Browning for the Treatment of Obesity and Related Metabolic Disorders"
+      },
+      {
+        "rank": 2,
+        "doc_id": 4319174,
+        "score": 1.8484659428410608,
+        "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis"
+      },
+      {
+        "rank": 3,
+        "doc_id": 29381091,
+        "score": 1.4873394707903833,
+        "title": "Brown and white adipose tissues: intrinsic differences in gene expression and response to cold exposure in mice"
+      },
+      {
+        "rank": 4,
+        "doc_id": 43192375,
+        "score": 1.1050314196510007,
+        "title": "Obesity induces a phenotypic switch in adipose tissue macrophage polarization."
+      },
+      {
+        "rank": 5,
+        "doc_id": 13000926,
+        "score": 1.1009733189938804,
+        "title": "The role of free radicals in cold injuries."
+      },
+      {
+        "rank": 6,
+        "doc_id": 970012,
+        "score": 1.0805478449676877,
+        "title": "Cold Exposure Promotes Atherosclerotic Plaque Growth and Instability via UCP1-Dependent Lipolysis"
+      },
+      {
+        "rank": 7,
+        "doc_id": 17973161,
+        "score": 1.0689478358750748,
+        "title": "Human ‘brite / beige’ adipocytes develop from capillary networks and their implantation improves metabolic homeostasis in mice"
+      },
+      {
+        "rank": 8,
+        "doc_id": 36838958,
+        "score": 1.0510726983923544,
+        "title": "Sestrin2 inhibits uncoupling protein 1 expression through suppressing reactive oxygen species."
+      },
+      {
+        "rank": 9,
+        "doc_id": 8477699,
+        "score": 1.0384121232285761,
+        "title": "Metabolic Reprograming in Macrophage Polarization"
+      },
+      {
+        "rank": 10,
+        "doc_id": 52865789,
+        "score": 0.9698427562672713,
+        "title": "Deficiency of Interleukin-15 Confers Resistance to Obesity by Diminishing Inflammation and Enhancing the Thermogenic Function of Adipose Tissues"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:14865329:f11",
+        "doc_id": 14865329,
+        "finding_id": "f11",
+        "statement": "Prolonged cold exposure can induce browning of white adipose tissue.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 14865329,
+            "sentence_id": 4,
+            "text": "Prolonged cold exposure and beta adrenergic agonists can induce browning of white adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "white adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1caaf7439aa0780460462d04",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Prolonged cold exposure",
+            "taxon": null,
+            "entity_id": "entity_edaf3dce2922152ccd599905",
+            "type": "OTHER"
+          },
+          {
+            "name": "browning",
+            "taxon": null,
+            "entity_id": "entity_c8fea4fbed4bcd899e7f6959",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4319174:f4",
+        "doc_id": 4319174,
+        "finding_id": "f4",
+        "statement": "Catecholamines secreted by alternatively activated adipose tissue macrophages induce thermogenic gene expression in brown adipose tissue in the reported mouse response to cold.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4319174,
+            "sentence_id": 5,
+            "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4319174,
+            "sentence_id": 4,
+            "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "catecholamines",
+            "taxon": null,
+            "entity_id": "entity_c109aca248705b94a41216dd",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "thermogenic gene expression",
+            "taxon": null,
+            "entity_id": "entity_41de5b1a44eb9dc8e81cd53a",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cold temperature",
+            "taxon": null,
+            "entity_id": "entity_3717a073cbecbd4cefd41622",
+            "type": "OTHER"
+          },
+          {
+            "name": "brown adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1176b2a50ba7ad902d5e1d94",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_b0f0ad814c65ad089a02faef",
+            "type": "CELL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4319174:f2",
+        "doc_id": 4319174,
+        "finding_id": "f2",
+        "statement": "In mice, exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4319174,
+            "sentence_id": 5,
+            "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4319174,
+            "sentence_id": 4,
+            "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cold temperature",
+            "taxon": null,
+            "entity_id": "entity_3717a073cbecbd4cefd41622",
+            "type": "OTHER"
+          },
+          {
+            "name": "alternative macrophage activation",
+            "taxon": null,
+            "entity_id": "entity_1ac47c5f20baafb4f853abe0",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_b0f0ad814c65ad089a02faef",
+            "type": "CELL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4319174:f3",
+        "doc_id": 4319174,
+        "finding_id": "f3",
+        "statement": "Alternatively activated adipose tissue macrophages secrete catecholamines in the reported response to cold exposure in mice.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 4319174,
+            "sentence_id": 5,
+            "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4319174,
+            "sentence_id": 4,
+            "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_b0f0ad814c65ad089a02faef",
+            "type": "CELL"
+          },
+          {
+            "name": "catecholamines",
+            "taxon": null,
+            "entity_id": "entity_c109aca248705b94a41216dd",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "cold temperature",
+            "taxon": null,
+            "entity_id": "entity_3717a073cbecbd4cefd41622",
+            "type": "OTHER"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4319174:f5",
+        "doc_id": 4319174,
+        "finding_id": "f5",
+        "statement": "Catecholamines secreted by alternatively activated adipose tissue macrophages induce lipolysis in white adipose tissue in the reported mouse response to cold.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4319174,
+            "sentence_id": 5,
+            "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4319174,
+            "sentence_id": 4,
+            "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "cold temperature",
+            "taxon": null,
+            "entity_id": "entity_3717a073cbecbd4cefd41622",
+            "type": "OTHER"
+          },
+          {
+            "name": "lipolysis",
+            "taxon": null,
+            "entity_id": "entity_5fb6c23eb796a702f33b341b",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_b0f0ad814c65ad089a02faef",
+            "type": "CELL"
+          },
+          {
+            "name": "white adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1caaf7439aa0780460462d04",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "catecholamines",
+            "taxon": null,
+            "entity_id": "entity_c109aca248705b94a41216dd",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14865329:f12",
+        "doc_id": 14865329,
+        "finding_id": "f12",
+        "statement": "Beta adrenergic agonists can induce browning of white adipose tissue.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 14865329,
+            "sentence_id": 4,
+            "text": "Prolonged cold exposure and beta adrenergic agonists can induce browning of white adipose tissue.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "beta adrenergic agonists",
+            "taxon": null,
+            "entity_id": "entity_4b190041385ddad416cfa62e",
+            "type": "CHEMICAL"
+          },
+          {
+            "name": "browning",
+            "taxon": null,
+            "entity_id": "entity_c8fea4fbed4bcd899e7f6959",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "white adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1caaf7439aa0780460462d04",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:14865329:f13",
+        "doc_id": 14865329,
+        "finding_id": "f13",
+        "statement": "The inducible brown adipocyte, or beige adipocyte, evolves by thermogenic activation of white adipose tissue.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 14865329,
+            "sentence_id": 5,
+            "text": "The inducible brown adipocyte, beige adipocyte evolving by thermogenic activation of white adipose tissue have different origin and molecular signature from classical brown adipocytes but share the characteristics of high mitochondria content, UCP1 expression and thermogenic capacity when activated.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "beige adipocyte",
+            "taxon": null,
+            "entity_id": "entity_a361a3889c3d609a82b1a834",
+            "type": "CELL"
+          },
+          {
+            "name": "white adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1caaf7439aa0780460462d04",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43192375:f1",
+        "doc_id": 43192375,
+        "finding_id": "f1",
+        "statement": "Adipose tissue macrophages infiltrate adipose tissue during obesity.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 43192375,
+            "sentence_id": 0,
+            "text": "Adipose tissue macrophages (ATMs) infiltrate adipose tissue during obesity and contribute to insulin resistance.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_2fce8afaf37a6d1fdb5361cc",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_915f2f44877faeb0b5dc4c19",
+            "type": "CELL"
+          },
+          {
+            "name": "obesity",
+            "taxon": null,
+            "entity_id": "entity_61d29922c2ba0eb300d344b5",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:36838958:f2",
+        "doc_id": 36838958,
+        "finding_id": "f2",
+        "statement": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited cold-induced Ucp1 expression in interscapular BAT.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 36838958,
+            "sentence_id": 5,
+            "text": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited both basal and cold-induced Ucp1 expression in interscapular BAT, culminating in decreased thermogenesis and increased fat accumulation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Sestrin2",
+            "taxon": null,
+            "entity_id": "entity_43dd4fbab30aba67fefb28a2",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_2a49af3228852c9258130f5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Uncoupling protein 1",
+            "taxon": null,
+            "entity_id": "entity_374c7c52f68ca3c8d4e34965",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "interscapular BAT",
+            "taxon": null,
+            "entity_id": "entity_bc21a4a9a1401a0ffed43ba3",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8477699:f5",
+        "doc_id": 8477699,
+        "finding_id": "f5",
+        "statement": "Alternatively activated or M2 macrophages are involved in tissue repair.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 8477699,
+            "sentence_id": 4,
+            "text": "Alternatively activated or M2 macrophages on the other hand are involved in tissue repair and wound healing and use oxidative metabolism to fuel their longer-term functions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "M2 macrophages",
+            "taxon": null,
+            "entity_id": "entity_932e33e79d3a4e79bfc4e6cb",
+            "type": "CELL"
+          },
+          {
+            "name": "tissue repair",
+            "taxon": null,
+            "entity_id": "entity_350870031c55fee65890f002",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:13000926:f1",
+        "doc_id": 13000926,
+        "finding_id": "f1",
+        "statement": "Cold injury is a tissue trauma produced by exposure to freezing temperatures or even brief exposure to a severely cold and windy environment.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 13000926,
+            "sentence_id": 0,
+            "text": "Cold injury is a tissue trauma produced by exposure to freezing temperatures and even brief exposure to a severely cold and windy environment.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "a severely cold and windy environment",
+            "taxon": null,
+            "entity_id": "entity_892c5856d7b7fc0481e9a748",
+            "type": "OTHER"
+          },
+          {
+            "name": "Cold injury",
+            "taxon": null,
+            "entity_id": "entity_903a1b266057978e7c4f83bc",
+            "type": "DISEASE"
+          },
+          {
+            "name": "freezing temperatures",
+            "taxon": null,
+            "entity_id": "entity_3cdfb5f5daad1b32fb51e20e",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17973161:f1",
+        "doc_id": 17973161,
+        "finding_id": "f1",
+        "statement": "Uncoupling protein 1 (UCP1) is highly expressed in brown adipose tissue.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 17973161,
+            "sentence_id": 0,
+            "text": "Uncoupling protein 1 (UCP1) is highly expressed in brown adipose tissue, where it generates heat by uncoupling electron transport from ATP production.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Uncoupling protein 1",
+            "taxon": null,
+            "entity_id": "entity_0a0dc7135d75dd69a2686667",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "brown adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1176b2a50ba7ad902d5e1d94",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29381091:f4",
+        "doc_id": 29381091,
+        "finding_id": "f4",
+        "statement": "Neuregulin 4 was more highly expressed in brown adipose tissue than in white fat.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 29381091,
+            "sentence_id": 4,
+            "text": "For example, neuregulin 4 was more highly expressed in brown adipose tissue and upregulated in white fat upon cold exposure, and cell studies showed that it is a neurite outgrowth-promoting adipokine, indicative of a role in increasing adipose tissue innervation in response to cold.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 29381091,
+            "sentence_id": 2,
+            "text": "By comparing cold-induced genes in white fat to those enriched in brown compared with white fat, at thermoneutrality we defined a \"brite\" transcription signature.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "neuregulin 4",
+            "taxon": null,
+            "entity_id": "entity_cb550f1b16e0e738f1fa83c1",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "brown fat",
+            "taxon": null,
+            "entity_id": "entity_fd7651157d594346b6486c81",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "white adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1caaf7439aa0780460462d04",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:36838958:f3",
+        "doc_id": 36838958,
+        "finding_id": "f3",
+        "statement": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited basal and cold-induced Ucp1 expression in interscapular BAT, culminating in decreased thermogenesis.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 36838958,
+            "sentence_id": 5,
+            "text": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited both basal and cold-induced Ucp1 expression in interscapular BAT, culminating in decreased thermogenesis and increased fat accumulation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "interscapular BAT",
+            "taxon": null,
+            "entity_id": "entity_bc21a4a9a1401a0ffed43ba3",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Sestrin2",
+            "taxon": null,
+            "entity_id": "entity_43dd4fbab30aba67fefb28a2",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "thermogenesis",
+            "taxon": null,
+            "entity_id": "entity_2e8265437286b9289cdfd760",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_2a49af3228852c9258130f5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Uncoupling protein 1",
+            "taxon": null,
+            "entity_id": "entity_374c7c52f68ca3c8d4e34965",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:36838958:f4",
+        "doc_id": 36838958,
+        "finding_id": "f4",
+        "statement": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited basal and cold-induced Ucp1 expression in interscapular BAT, culminating in increased fat accumulation.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 36838958,
+            "sentence_id": 5,
+            "text": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited both basal and cold-induced Ucp1 expression in interscapular BAT, culminating in decreased thermogenesis and increased fat accumulation.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "fat accumulation",
+            "taxon": null,
+            "entity_id": "entity_033d603ada3383f4cbc14236",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_2a49af3228852c9258130f5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Sestrin2",
+            "taxon": null,
+            "entity_id": "entity_43dd4fbab30aba67fefb28a2",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "Uncoupling protein 1",
+            "taxon": null,
+            "entity_id": "entity_374c7c52f68ca3c8d4e34965",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "interscapular BAT",
+            "taxon": null,
+            "entity_id": "entity_bc21a4a9a1401a0ffed43ba3",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29381091:f7",
+        "doc_id": 29381091,
+        "finding_id": "f7",
+        "statement": "The findings suggest a role for neuregulin 4 in increasing adipose tissue innervation in response to cold.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 29381091,
+            "sentence_id": 4,
+            "text": "For example, neuregulin 4 was more highly expressed in brown adipose tissue and upregulated in white fat upon cold exposure, and cell studies showed that it is a neurite outgrowth-promoting adipokine, indicative of a role in increasing adipose tissue innervation in response to cold.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "neurite outgrowth",
+            "taxon": null,
+            "entity_id": "entity_b44ede9664a70fb6b6bb6f8d",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "adipose tissue innervation",
+            "taxon": null,
+            "entity_id": "entity_86e85d3a9f2d15a726890e05",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "neuregulin 4",
+            "taxon": null,
+            "entity_id": "entity_cb550f1b16e0e738f1fa83c1",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "cold exposure",
+            "taxon": null,
+            "entity_id": "entity_195c232dde4093a6040f85f4",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17973161:f2",
+        "doc_id": 17973161,
+        "finding_id": "f2",
+        "statement": "UCP1 generates heat in brown adipose tissue by uncoupling electron transport from ATP production.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 17973161,
+            "sentence_id": 0,
+            "text": "Uncoupling protein 1 (UCP1) is highly expressed in brown adipose tissue, where it generates heat by uncoupling electron transport from ATP production.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "heat",
+            "taxon": null,
+            "entity_id": "entity_49ca661f2443ef2c249442e1",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "brown adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1176b2a50ba7ad902d5e1d94",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Uncoupling protein 1",
+            "taxon": null,
+            "entity_id": "entity_0a0dc7135d75dd69a2686667",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:17973161:f3",
+        "doc_id": 17973161,
+        "finding_id": "f3",
+        "statement": "UCP1 is also found in brite or beige adipocytes outside classical brown adipose tissue depots.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "LOCATION",
+        "evidence": [
+          {
+            "doc_id": 17973161,
+            "sentence_id": 1,
+            "text": "UCP1 is also found outside classical brown adipose tissue depots, in adipocytes that are termed 'brite' (brown-in-white) or 'beige'.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "Uncoupling protein 1",
+            "taxon": null,
+            "entity_id": "entity_0a0dc7135d75dd69a2686667",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "brite or beige (brite/beige) adipocytes",
+            "taxon": "Homo sapiens",
+            "entity_id": "entity_b9bb1f3f10ec1cec2a29a9be",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:43192375:f2",
+        "doc_id": 43192375,
+        "finding_id": "f2",
+        "statement": "Adipose tissue macrophages contribute to insulin resistance during obesity.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 43192375,
+            "sentence_id": 0,
+            "text": "Adipose tissue macrophages (ATMs) infiltrate adipose tissue during obesity and contribute to insulin resistance.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "insulin resistance",
+            "taxon": null,
+            "entity_id": "entity_8f891c0789c32cbf57a9c0ad",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "Adipose tissue macrophages",
+            "taxon": null,
+            "entity_id": "entity_915f2f44877faeb0b5dc4c19",
+            "type": "CELL"
+          },
+          {
+            "name": "obesity",
+            "taxon": null,
+            "entity_id": "entity_61d29922c2ba0eb300d344b5",
+            "type": "DISEASE"
+          },
+          {
+            "name": "adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_2fce8afaf37a6d1fdb5361cc",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:52865789:f4",
+        "doc_id": 52865789,
+        "finding_id": "f4",
+        "statement": "IL-15 deficiency prevents accumulation of lipids in visceral and subcutaneous white and brown adipose tissues of mice.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 52865789,
+            "sentence_id": 5,
+            "text": "After 16 weeks, body weight, adipose tissue and skeletal mass, serum lipid levels and gene/protein expression in the adipose tissues were evaluated.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 52865789,
+            "sentence_id": 4,
+            "text": "METHODS Control and IL-15 KO mice were maintained on high fat diet (HFD) or normal control diet.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 52865789,
+            "sentence_id": 7,
+            "text": "RESULTS Our results show that IL-15 deficiency prevents diet-induced weight gain and accumulation of lipids in visceral and subcutaneous white and brown adipose tissues.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "IL-15",
+            "taxon": null,
+            "entity_id": "entity_7cfedef95e19dfddc1dbc879",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "high fat diet",
+            "taxon": null,
+            "entity_id": "entity_16f2f26161f833ed7b6216f2",
+            "type": "OTHER"
+          },
+          {
+            "name": "accumulation of lipids",
+            "taxon": null,
+            "entity_id": "entity_ec10eff3af32bc96f0281fa7",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "visceral and subcutaneous white and brown adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_e96fa04fce6046d340fae7be",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:970012:f11",
+        "doc_id": 970012,
+        "finding_id": "f11",
+        "statement": "Uncoupling protein 1 (UCP1) is a key mitochondrial protein involved in thermogenesis in brown adipose tissue (BAT).",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 970012,
+            "sentence_id": 4,
+            "text": "Deletion of uncoupling protein 1 (UCP1), a key mitochondrial protein involved in thermogenesis in brown adipose tissue (BAT), in the ApoE(-/-) strain completely protected mice from the cold-induced atherosclerotic lesions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "uncoupling protein 1",
+            "taxon": null,
+            "entity_id": "entity_6491bc4bbed4232fae988fa5",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "thermogenesis",
+            "taxon": null,
+            "entity_id": "entity_2e8265437286b9289cdfd760",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "brown adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1176b2a50ba7ad902d5e1d94",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8477699:f11",
+        "doc_id": 8477699,
+        "finding_id": "f11",
+        "statement": "In M2 macrophages, the sedoheptulose kinase carbohydrate kinase-like protein is critical for regulating the pentose phosphate pathway.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 8477699,
+            "sentence_id": 7,
+            "text": "In M2 macrophages, the sedoheptulose kinase carbohydrate kinase-like protein is critical for regulating the pentose phosphate pathway.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "sedoheptulose kinase carbohydrate kinase-like protein",
+            "taxon": null,
+            "entity_id": "entity_05da3bf0db2a52429a1b6337",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "M2 macrophages",
+            "taxon": null,
+            "entity_id": "entity_932e33e79d3a4e79bfc4e6cb",
+            "type": "CELL"
+          },
+          {
+            "name": "pentose phosphate pathway",
+            "taxon": null,
+            "entity_id": "entity_e82a6122bb2829d4544f2858",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:52865789:f5",
+        "doc_id": 52865789,
+        "finding_id": "f5",
+        "statement": "IL-15 KO mice showed elevated expression of genes associated with adaptive thermogenesis in brown and subcutaneous adipose tissues.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 52865789,
+            "sentence_id": 8,
+            "text": "Gene expression analysis also revealed elevated expression of genes associated with adaptive thermogenesis in the brown and subcutaneous adipose tissues of IL-15 KO mice.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 52865789,
+            "sentence_id": 4,
+            "text": "METHODS Control and IL-15 KO mice were maintained on high fat diet (HFD) or normal control diet.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 52865789,
+            "sentence_id": 5,
+            "text": "After 16 weeks, body weight, adipose tissue and skeletal mass, serum lipid levels and gene/protein expression in the adipose tissues were evaluated.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "high fat diet",
+            "taxon": null,
+            "entity_id": "entity_16f2f26161f833ed7b6216f2",
+            "type": "OTHER"
+          },
+          {
+            "name": "genes associated with adaptive thermogenesis",
+            "taxon": null,
+            "entity_id": "entity_22d3b101645551d287f4a7c1",
+            "type": "GENE"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "IL-15",
+            "taxon": null,
+            "entity_id": "entity_7cfedef95e19dfddc1dbc879",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "brown and subcutaneous adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_10306002590ce0eb12a0b4e2",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8477699:f6",
+        "doc_id": 8477699,
+        "finding_id": "f6",
+        "statement": "Alternatively activated or M2 macrophages are involved in wound healing.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 8477699,
+            "sentence_id": 4,
+            "text": "Alternatively activated or M2 macrophages on the other hand are involved in tissue repair and wound healing and use oxidative metabolism to fuel their longer-term functions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "M2 macrophages",
+            "taxon": null,
+            "entity_id": "entity_932e33e79d3a4e79bfc4e6cb",
+            "type": "CELL"
+          },
+          {
+            "name": "wound healing",
+            "taxon": null,
+            "entity_id": "entity_1ad3e20c4c87d9fa35f99ea4",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29381091:f3",
+        "doc_id": 29381091,
+        "finding_id": "f3",
+        "statement": "A \"brite\" transcription signature was defined by comparing cold-induced genes in white fat with genes enriched in brown compared with white fat at thermoneutrality.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 29381091,
+            "sentence_id": 2,
+            "text": "By comparing cold-induced genes in white fat to those enriched in brown compared with white fat, at thermoneutrality we defined a \"brite\" transcription signature.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "brown fat",
+            "taxon": null,
+            "entity_id": "entity_fd7651157d594346b6486c81",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "white adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1caaf7439aa0780460462d04",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "\"brite\" transcription signature",
+            "taxon": null,
+            "entity_id": "entity_f553b6ee27aee146f8f1d8dc",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:29381091:f5",
+        "doc_id": 29381091,
+        "finding_id": "f5",
+        "statement": "Neuregulin 4 was upregulated in white fat upon cold exposure.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 29381091,
+            "sentence_id": 4,
+            "text": "For example, neuregulin 4 was more highly expressed in brown adipose tissue and upregulated in white fat upon cold exposure, and cell studies showed that it is a neurite outgrowth-promoting adipokine, indicative of a role in increasing adipose tissue innervation in response to cold.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "white adipose tissue",
+            "taxon": null,
+            "entity_id": "entity_1caaf7439aa0780460462d04",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "neuregulin 4",
+            "taxon": null,
+            "entity_id": "entity_cb550f1b16e0e738f1fa83c1",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "cold exposure",
+            "taxon": null,
+            "entity_id": "entity_195c232dde4093a6040f85f4",
+            "type": "OTHER"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:8477699:f7",
+        "doc_id": 8477699,
+        "finding_id": "f7",
+        "statement": "Alternatively activated or M2 macrophages use oxidative metabolism to fuel their longer-term functions.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 8477699,
+            "sentence_id": 4,
+            "text": "Alternatively activated or M2 macrophages on the other hand are involved in tissue repair and wound healing and use oxidative metabolism to fuel their longer-term functions.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "oxidative metabolism",
+            "taxon": null,
+            "entity_id": "entity_4db396a167a1b7569a97f4f6",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "M2 macrophages",
+            "taxon": null,
+            "entity_id": "entity_932e33e79d3a4e79bfc4e6cb",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:4319174:f6",
+        "doc_id": 4319174,
+        "finding_id": "f6",
+        "statement": "In mice, absence of alternatively activated macrophages impaired metabolic adaptations to cold.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 4319174,
+            "sentence_id": 4,
+            "text": "Here we report in mice an unexpected requirement for the interleukin-4 (IL-4)-stimulated program of alternative macrophage activation in adaptive thermogenesis.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 4319174,
+            "sentence_id": 6,
+            "text": "Absence of alternatively activated macrophages impaired metabolic adaptations to cold, whereas administration of IL-4 increased thermogenic gene expression, fatty acid mobilization and energy expenditure, all in a macrophage-dependent manner.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "alternatively activated macrophages",
+            "taxon": null,
+            "entity_id": "entity_30e3e4cde06d6c55f01cbfdd",
+            "type": "CELL"
+          },
+          {
+            "name": "metabolic adaptations to cold",
+            "taxon": null,
+            "entity_id": "entity_08cd847203d2de605d6182d2",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:970012:f4",
+        "doc_id": 970012,
+        "finding_id": "f4",
+        "statement": "Persistent cold exposure increased lipid deposition in ApoE(-/-) and Ldlr(-/-) mouse knockout models.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 970012,
+            "sentence_id": 2,
+            "text": "In two genetic mouse knockout models (apolipoprotein E(-/-) [ApoE(-/-)] and LDL receptor(-/-) [Ldlr(-/-)] mice), persistent cold exposure stimulated atherosclerotic plaque growth by increasing lipid deposition.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "LDL receptor(-/-)",
+            "taxon": null,
+            "entity_id": "entity_529d38ae98bc2d74d3476d14",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "apolipoprotein E(-/-)",
+            "taxon": null,
+            "entity_id": "entity_eadbbf421c8a9813b4c995a2",
+            "type": "GENETIC_VARIANT"
+          },
+          {
+            "name": "cold exposure",
+            "taxon": null,
+            "entity_id": "entity_51a292791590a8a85bfb7c97",
+            "type": "OTHER"
+          },
+          {
+            "name": "lipid deposition",
+            "taxon": null,
+            "entity_id": "entity_a6be2e0338fb4219e50a7c62",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:52865789:f9",
+        "doc_id": 52865789,
+        "finding_id": "f9",
+        "statement": "The authors conclude that IL-15 promotes inflammation in adipose tissues.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 52865789,
+            "sentence_id": 12,
+            "text": "IL-15 also promotes inflammation in adipose tissues that could sustain chronic inflammation leading to obesity-associated metabolic syndrome.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 52865789,
+            "sentence_id": 10,
+            "text": "In addition, IL-15 KO mice showed decreased expression of pro-inflammatory mediators in their adipose tissues.   \n",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "inflammation",
+            "taxon": null,
+            "entity_id": "entity_2a71d9ee72d7510721c647a6",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "IL-15",
+            "taxon": null,
+            "entity_id": "entity_7cfedef95e19dfddc1dbc879",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "adipose tissues",
+            "taxon": null,
+            "entity_id": "entity_2a49af3228852c9258130f5d",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:4319174:5",
+        "sentence_id": 5,
+        "text": "Exposure to cold temperature rapidly promoted alternative activation of adipose tissue macrophages, which secrete catecholamines to induce thermogenic gene expression in brown adipose tissue and lipolysis in white adipose tissue.",
+        "doc_id": 4319174,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 16.202173233032227
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29381091:1",
+        "sentence_id": 1,
+        "text": "We explored the plasticity of different white adipose tissue depots in acquiring a brown phenotype by cold exposure.",
+        "doc_id": 29381091,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 16.055789947509766
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14865329:4",
+        "sentence_id": 4,
+        "text": "Prolonged cold exposure and beta adrenergic agonists can induce browning of white adipose tissue.",
+        "doc_id": 14865329,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 15.792644500732422
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29381091:4",
+        "sentence_id": 4,
+        "text": "For example, neuregulin 4 was more highly expressed in brown adipose tissue and upregulated in white fat upon cold exposure, and cell studies showed that it is a neurite outgrowth-promoting adipokine, indicative of a role in increasing adipose tissue innervation in response to cold.",
+        "doc_id": 29381091,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 12.114768981933594
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4319174:1",
+        "sentence_id": 1,
+        "text": "In the prevailing model of thermogenesis, when the hypothalamus senses cold temperatures it triggers sympathetic discharge, resulting in the release of noradrenaline in brown adipose tissue and white adipose tissue.",
+        "doc_id": 4319174,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 11.029284477233887
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:970012:4",
+        "sentence_id": 4,
+        "text": "Deletion of uncoupling protein 1 (UCP1), a key mitochondrial protein involved in thermogenesis in brown adipose tissue (BAT), in the ApoE(-/-) strain completely protected mice from the cold-induced atherosclerotic lesions.",
+        "doc_id": 970012,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.94654655456543
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:13000926:0",
+        "sentence_id": 0,
+        "text": "Cold injury is a tissue trauma produced by exposure to freezing temperatures and even brief exposure to a severely cold and windy environment.",
+        "doc_id": 13000926,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.161463737487793
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17973161:1",
+        "sentence_id": 1,
+        "text": "UCP1 is also found outside classical brown adipose tissue depots, in adipocytes that are termed 'brite' (brown-in-white) or 'beige'.",
+        "doc_id": 17973161,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.729724884033203
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43192375:0",
+        "sentence_id": 0,
+        "text": "Adipose tissue macrophages (ATMs) infiltrate adipose tissue during obesity and contribute to insulin resistance.",
+        "doc_id": 43192375,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.698973655700684
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:52865789:7",
+        "sentence_id": 7,
+        "text": "RESULTS Our results show that IL-15 deficiency prevents diet-induced weight gain and accumulation of lipids in visceral and subcutaneous white and brown adipose tissues.",
+        "doc_id": 52865789,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.152883529663086
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:36838958:5",
+        "sentence_id": 5,
+        "text": "Transgenic overexpression of Sestrin2 in adipose tissues inhibited both basal and cold-induced Ucp1 expression in interscapular BAT, culminating in decreased thermogenesis and increased fat accumulation.",
+        "doc_id": 36838958,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.001834869384766
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:8477699:7",
+        "sentence_id": 7,
+        "text": "In M2 macrophages, the sedoheptulose kinase carbohydrate kinase-like protein is critical for regulating the pentose phosphate pathway.",
+        "doc_id": 8477699,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.866805553436279
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:14865329:5",
+        "sentence_id": 5,
+        "text": "The inducible brown adipocyte, beige adipocyte evolving by thermogenic activation of white adipose tissue have different origin and molecular signature from classical brown adipocytes but share the characteristics of high mitochondria content, UCP1 expression and thermogenic capacity when activated.",
+        "doc_id": 14865329,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.6633453369140625
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29381091:2",
+        "sentence_id": 2,
+        "text": "By comparing cold-induced genes in white fat to those enriched in brown compared with white fat, at thermoneutrality we defined a \"brite\" transcription signature.",
+        "doc_id": 29381091,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.198966026306152
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:17973161:0",
+        "sentence_id": 0,
+        "text": "Uncoupling protein 1 (UCP1) is highly expressed in brown adipose tissue, where it generates heat by uncoupling electron transport from ATP production.",
+        "doc_id": 17973161,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.088296890258789
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:36838958:1",
+        "sentence_id": 1,
+        "text": "Upon cold exposure or nutritional abundance, sympathetic neurons stimulate BAT to express Ucp1 to induce energy dissipation and thermogenesis.",
+        "doc_id": 36838958,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.994106292724609
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:52865789:8",
+        "sentence_id": 8,
+        "text": "Gene expression analysis also revealed elevated expression of genes associated with adaptive thermogenesis in the brown and subcutaneous adipose tissues of IL-15 KO mice.",
+        "doc_id": 52865789,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.92769718170166
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:36838958:0",
+        "sentence_id": 0,
+        "text": "Uncoupling protein 1 (Ucp1), which is localized in the mitochondrial inner membrane of mammalian brown adipose tissue (BAT), generates heat by uncoupling oxidative phosphorylation.",
+        "doc_id": 36838958,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.92769718170166
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:8477699:4",
+        "sentence_id": 4,
+        "text": "Alternatively activated or M2 macrophages on the other hand are involved in tissue repair and wound healing and use oxidative metabolism to fuel their longer-term functions.",
+        "doc_id": 8477699,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.835694313049316
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:29381091:6",
+        "sentence_id": 6,
+        "text": "The key transcriptional events underpinning white adipose tissue to brown transition are important, as they represent an attractive proposition to overcome the detrimental effects associated with metabolic disorders, including obesity and type 2 diabetes.",
+        "doc_id": 29381091,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.222750663757324
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43192375:1",
+        "sentence_id": 1,
+        "text": "We hypothesized that macrophages migrating to adipose tissue upon high-fat feeding may differ from those that reside there under normal diet conditions.",
+        "doc_id": 43192375,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.04665470123291
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:52865789:5",
+        "sentence_id": 5,
+        "text": "After 16 weeks, body weight, adipose tissue and skeletal mass, serum lipid levels and gene/protein expression in the adipose tissues were evaluated.",
+        "doc_id": 52865789,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.615070343017578
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:43192375:3",
+        "sentence_id": 3,
+        "text": "ATMs from lean mice expressed many genes characteristic of M2 or \"alternatively activated\" macrophages, including Ym1, arginase 1, and Il10.",
+        "doc_id": 43192375,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.270201683044434
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4319174:7",
+        "sentence_id": 7,
+        "text": "Thus, we have discovered a role for alternatively activated macrophages in the orchestration of an important mammalian stress response, the response to cold.",
+        "doc_id": 4319174,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 5.217788219451904
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:4319174:6",
+        "sentence_id": 6,
+        "text": "Absence of alternatively activated macrophages impaired metabolic adaptations to cold, whereas administration of IL-4 increased thermogenic gene expression, fatty acid mobilization and energy expenditure, all in a macrophage-dependent manner.",
+        "doc_id": 4319174,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 4.961239814758301
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

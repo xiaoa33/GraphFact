@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETED",
+  "api_calls": 0,
+  "source_entities": 71789,
+  "round2_entities": 58480,
+  "final_entities": 58455,
+  "taxon_enriched_records": 80,
+  "taxon_surface_normalized_records": 116,
+  "type_refined_records": 75,
+  "context_conflict_records": 26,
+  "candidate_groups_retained": 4646,
+  "round2_clusters_split": 0,
+  "policy": "Keep explicit provenance and all sources; unresolved candidate links are not SAME_AS."
+}

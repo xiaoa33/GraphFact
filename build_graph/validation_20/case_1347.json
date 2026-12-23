@@ -1,0 +1,2043 @@
+{
+  "id": 1347,
+  "claim": "Upon viral challenge, influenza-specific memory CD4+ T cells greatly diminish the early production of inflammatory chemokines in the lung.",
+  "gold_label": "CONTRADICT",
+  "gold_evidence": {
+    "19005293": [
+      {
+        "sentences": [
+          2
+        ],
+        "label": "CONTRADICT"
+      }
+    ]
+  },
+  "paper_hit_at_1": true,
+  "paper_hit_at_5": true,
+  "paper_hit_at_10": true,
+  "finding_evidence_hit": true,
+  "finding_evidence_complete": true,
+  "gold_sentence_count": 1,
+  "finding_gold_sentences_hit": 1,
+  "direct_sentence_gold_hits": 1,
+  "retrieval": {
+    "query_text": "Upon viral challenge, influenza-specific memory CD4+ T cells greatly diminish the early production of inflammatory chemokines in the lung.",
+    "lucene_query": "\"Upon\" OR \"viral\" OR \"challenge\" OR \"influenza\" OR \"specific\" OR \"memory\" OR \"CD4\" OR \"T\" OR \"cells\" OR \"greatly\" OR \"diminish\" OR \"early\" OR \"production\" OR \"inflammatory\" OR \"chemokines\" OR \"lung\"",
+    "ranked_papers": [
+      {
+        "rank": 1,
+        "doc_id": 19005293,
+        "score": 2.0,
+        "title": "Memory CD4+ T cells induce innate responses independently of pathogen"
+      },
+      {
+        "rank": 2,
+        "doc_id": 3835423,
+        "score": 1.21469218762472,
+        "title": "CD4+ T cell help guides formation of CD103+ lung-resident memory CD8+ T cells during influenza viral infection."
+      },
+      {
+        "rank": 3,
+        "doc_id": 40365566,
+        "score": 1.1900471326443538,
+        "title": "Conventional and monocyte-derived CD11b(+) dendritic cells initiate and maintain T helper 2 cell-mediated immunity to house dust mite allergen."
+      },
+      {
+        "rank": 4,
+        "doc_id": 12966719,
+        "score": 1.1301593218091963,
+        "title": "A local macrophage chemokine network sustains protective tissue-resident memory CD4 T cells"
+      },
+      {
+        "rank": 5,
+        "doc_id": 24879055,
+        "score": 1.0140105206726429,
+        "title": "Distinct memory CD4+ T cells with commitment to T follicular helper- and T helper 1-cell lineages are generated after acute viral infection."
+      },
+      {
+        "rank": 6,
+        "doc_id": 21366394,
+        "score": 0.9761765239439573,
+        "title": "CX3CR1 is required for airway inflammation by promoting T helper cell survival and maintenance in inflamed lung"
+      },
+      {
+        "rank": 7,
+        "doc_id": 40473317,
+        "score": 0.9580370372203886,
+        "title": "Temporal segregation of 4-1BB versus CD28-mediated costimulation: 4-1BB ligand influences T cell numbers late in the primary response and regulates the size of the T cell memory response following influenza infection."
+      },
+      {
+        "rank": 8,
+        "doc_id": 21878751,
+        "score": 0.9560682844342994,
+        "title": "Mice deficient in CD4 T cells have only transiently diminished levels of IFN-gamma, yet succumb to tuberculosis."
+      },
+      {
+        "rank": 9,
+        "doc_id": 23912923,
+        "score": 0.933770445386068,
+        "title": "Disruption of the immune-checkpoint VISTA gene imparts a proinflammatory phenotype with predisposition to the development of autoimmunity."
+      },
+      {
+        "rank": 10,
+        "doc_id": 2248870,
+        "score": 0.9307926521161033,
+        "title": "Lung dendritic cells imprint T cell lung homing and promote lung immunity through the chemokine receptor CCR4"
+      }
+    ],
+    "findings": [
+      {
+        "id": "scifact_v1_2dad77882e:F:19005293:f3",
+        "doc_id": 19005293,
+        "finding_id": "f3",
+        "statement": "During influenza infection, the enhancement of lung innate inflammatory cytokine and chemokine production by the memory CD4+ T-cell response leads to early control of virus.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 19005293,
+            "sentence_id": 2,
+            "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lung",
+            "taxon": null,
+            "entity_id": "entity_a1961678dce43f8a082252b7",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "innate inflammatory cytokines and chemokines",
+            "taxon": null,
+            "entity_id": "entity_a05d895c1436b2e76d454b12",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "influenza infection",
+            "taxon": null,
+            "entity_id": "entity_870b58e227f70acf25950c14",
+            "type": "DISEASE"
+          },
+          {
+            "name": "viral control",
+            "taxon": null,
+            "entity_id": "entity_e811e7ef7a8f844ed8e82dd4",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19005293:f2",
+        "doc_id": 19005293,
+        "finding_id": "f2",
+        "statement": "The response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines in the lung.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 19005293,
+            "sentence_id": 2,
+            "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "memory CD4+ T cells",
+            "taxon": null,
+            "entity_id": "entity_23f4c31a7aa42b2ccc4e403d",
+            "type": "CELL"
+          },
+          {
+            "name": "innate inflammatory cytokines and chemokines",
+            "taxon": null,
+            "entity_id": "entity_a05d895c1436b2e76d454b12",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "lung",
+            "taxon": null,
+            "entity_id": "entity_a1961678dce43f8a082252b7",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19005293:f4",
+        "doc_id": 19005293,
+        "finding_id": "f4",
+        "statement": "Memory CD4+ T cell–induced innate inflammatory cytokines and chemokines and viral control require cognate antigen recognition.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 19005293,
+            "sentence_id": 2,
+            "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 19005293,
+            "sentence_id": 3,
+            "text": "Memory CD4+ T cell–induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type 1 (TH1) or TH17 polarized but are independent of interferon-γ (IFN-γ) and tumor necrosis factor-α (TNF-α) production and do not require activation of conserved pathogen recognition pathways.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "innate inflammatory cytokines and chemokines",
+            "taxon": null,
+            "entity_id": "entity_a05d895c1436b2e76d454b12",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "memory CD4+ T cells",
+            "taxon": null,
+            "entity_id": "entity_23f4c31a7aa42b2ccc4e403d",
+            "type": "CELL"
+          },
+          {
+            "name": "viral control",
+            "taxon": null,
+            "entity_id": "entity_e811e7ef7a8f844ed8e82dd4",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "cognate antigen recognition",
+            "taxon": null,
+            "entity_id": "entity_d1b3a98ec281fc770c41f22f",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19005293:f6",
+        "doc_id": 19005293,
+        "finding_id": "f6",
+        "statement": "Memory CD4+ T cell–induced IICs and viral control are independent of interferon-γ production.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "NEGATED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 19005293,
+            "sentence_id": 3,
+            "text": "Memory CD4+ T cell–induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type 1 (TH1) or TH17 polarized but are independent of interferon-γ (IFN-γ) and tumor necrosis factor-α (TNF-α) production and do not require activation of conserved pathogen recognition pathways.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 19005293,
+            "sentence_id": 2,
+            "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "viral control",
+            "taxon": null,
+            "entity_id": "entity_e811e7ef7a8f844ed8e82dd4",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "innate inflammatory cytokines and chemokines",
+            "taxon": null,
+            "entity_id": "entity_a05d895c1436b2e76d454b12",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "memory CD4+ T cells",
+            "taxon": null,
+            "entity_id": "entity_23f4c31a7aa42b2ccc4e403d",
+            "type": "CELL"
+          },
+          {
+            "name": "interferon-γ",
+            "taxon": null,
+            "entity_id": "entity_a94e270414bc123056b33493",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3835423:f5",
+        "doc_id": 3835423,
+        "finding_id": "f5",
+        "statement": "In the absence of CD4(+) T cells, CD8(+) T cells demonstrated an impaired ability to recruit CD8(+) T cells to the lung airways upon heterosubtypic challenge.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3835423,
+            "sentence_id": 2,
+            "text": "In the absence of CD4(+) T cells, CD8(+) T cells displayed reduced expression of CD103 (Itgae), were mislocalized away from airway epithelia, and demonstrated an impaired ability to recruit CD8(+) T cells to the lung airways upon heterosubtypic challenge.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3835423,
+            "sentence_id": 1,
+            "text": "Here we found that CD4(+) T cells are important for the formation of functional lung-resident CD8(+) T cells after influenza virus infection.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lung airways",
+            "taxon": null,
+            "entity_id": "entity_3dafb965e244248ffe436e56",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "CD8(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_7deb6e6c10f0647fb7f05309",
+            "type": "CELL"
+          },
+          {
+            "name": "infection",
+            "taxon": null,
+            "entity_id": "entity_28b37cfebfadfdd5d49e9700",
+            "type": "DISEASE"
+          },
+          {
+            "name": "CD4(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_2d1d42c64f69a2a30f9cecbd",
+            "type": "CELL"
+          },
+          {
+            "name": "influenza virus",
+            "taxon": "influenza virus",
+            "entity_id": "entity_8ff476a01aa0916487c11ac6",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19005293:f7",
+        "doc_id": 19005293,
+        "finding_id": "f7",
+        "statement": "Memory CD4+ T cell–induced IICs and viral control are independent of tumor necrosis factor-α production.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "NEGATED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 19005293,
+            "sentence_id": 2,
+            "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 19005293,
+            "sentence_id": 3,
+            "text": "Memory CD4+ T cell–induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type 1 (TH1) or TH17 polarized but are independent of interferon-γ (IFN-γ) and tumor necrosis factor-α (TNF-α) production and do not require activation of conserved pathogen recognition pathways.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "innate inflammatory cytokines and chemokines",
+            "taxon": null,
+            "entity_id": "entity_a05d895c1436b2e76d454b12",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "viral control",
+            "taxon": null,
+            "entity_id": "entity_e811e7ef7a8f844ed8e82dd4",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "memory CD4+ T cells",
+            "taxon": null,
+            "entity_id": "entity_23f4c31a7aa42b2ccc4e403d",
+            "type": "CELL"
+          },
+          {
+            "name": "tumor necrosis factor-α",
+            "taxon": null,
+            "entity_id": "entity_f16cff29097dd87fd7cdf0d6",
+            "type": "PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40365566:f7",
+        "doc_id": 40365566,
+        "finding_id": "f7",
+        "statement": "Production of proinflammatory chemokines was a main function of moDCs in the lung during challenge.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 40365566,
+            "sentence_id": 4,
+            "text": "The main function of moDCs was the production of proinflammatory chemokines and allergen presentation in the lung during challenge.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "proinflammatory chemokines",
+            "taxon": null,
+            "entity_id": "entity_14d5f77234956763dec2d78a",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "CD11b(+) monocyte-derived DCs",
+            "taxon": null,
+            "entity_id": "entity_82883982ddd4a8edf370e5e2",
+            "type": "CELL"
+          },
+          {
+            "name": "lung",
+            "taxon": null,
+            "entity_id": "entity_a1961678dce43f8a082252b7",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3835423:f2",
+        "doc_id": 3835423,
+        "finding_id": "f2",
+        "statement": "CD4(+) T cells are important for the formation of functional lung-resident CD8(+) T cells after influenza virus infection.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 3835423,
+            "sentence_id": 1,
+            "text": "Here we found that CD4(+) T cells are important for the formation of functional lung-resident CD8(+) T cells after influenza virus infection.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CD8(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_7deb6e6c10f0647fb7f05309",
+            "type": "CELL"
+          },
+          {
+            "name": "CD4(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_2d1d42c64f69a2a30f9cecbd",
+            "type": "CELL"
+          },
+          {
+            "name": "infection",
+            "taxon": null,
+            "entity_id": "entity_28b37cfebfadfdd5d49e9700",
+            "type": "DISEASE"
+          },
+          {
+            "name": "influenza virus",
+            "taxon": "influenza virus",
+            "entity_id": "entity_8ff476a01aa0916487c11ac6",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19005293:f5",
+        "doc_id": 19005293,
+        "finding_id": "f5",
+        "statement": "Memory CD4+ T cell–induced IICs and viral control are optimal when memory cells are either TH1 or TH17 polarized.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 19005293,
+            "sentence_id": 3,
+            "text": "Memory CD4+ T cell–induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type 1 (TH1) or TH17 polarized but are independent of interferon-γ (IFN-γ) and tumor necrosis factor-α (TNF-α) production and do not require activation of conserved pathogen recognition pathways.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 19005293,
+            "sentence_id": 2,
+            "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "TH17",
+            "taxon": null,
+            "entity_id": "entity_99119e6c678e4faba111dbdc",
+            "type": "CELL"
+          },
+          {
+            "name": "T helper type 1",
+            "taxon": null,
+            "entity_id": "entity_697239b9d5521aa04e1cde38",
+            "type": "CELL"
+          },
+          {
+            "name": "innate inflammatory cytokines and chemokines",
+            "taxon": null,
+            "entity_id": "entity_a05d895c1436b2e76d454b12",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "viral control",
+            "taxon": null,
+            "entity_id": "entity_e811e7ef7a8f844ed8e82dd4",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "memory CD4+ T cells",
+            "taxon": null,
+            "entity_id": "entity_23f4c31a7aa42b2ccc4e403d",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:12966719:f3",
+        "doc_id": 12966719,
+        "finding_id": "f3",
+        "statement": "Chemokines secreted by a local network of macrophages maintained vaginal CD4 TRM in memory lymphocyte clusters (MLCs), independently of circulating memory T cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 12966719,
+            "sentence_id": 2,
+            "text": "Chemokines secreted by a local network of macrophages maintained vaginal CD4 TRM in memory lymphocyte clusters (MLCs), independently of circulating memory T cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "circulating memory T cells",
+            "taxon": null,
+            "entity_id": "entity_ad5380e0d2f83cdeeb2101b7",
+            "type": "CELL"
+          },
+          {
+            "name": "macrophages",
+            "taxon": null,
+            "entity_id": "entity_1e9b2743288c4e3794f265ab",
+            "type": "CELL"
+          },
+          {
+            "name": "Chemokines",
+            "taxon": null,
+            "entity_id": "entity_fd4108f3c31ad74566a4149b",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "CD4 TRM cells",
+            "taxon": null,
+            "entity_id": "entity_616527a16f223c5d4a9e754f",
+            "type": "CELL"
+          },
+          {
+            "name": "memory lymphocyte clusters",
+            "taxon": null,
+            "entity_id": "entity_491cb4ee37d189ae1e5f00fc",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19005293:f8",
+        "doc_id": 19005293,
+        "finding_id": "f8",
+        "statement": "Memory CD4+ T cell–induced IICs and viral control do not require activation of conserved pathogen recognition pathways.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "NEGATED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 19005293,
+            "sentence_id": 2,
+            "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 19005293,
+            "sentence_id": 3,
+            "text": "Memory CD4+ T cell–induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type 1 (TH1) or TH17 polarized but are independent of interferon-γ (IFN-γ) and tumor necrosis factor-α (TNF-α) production and do not require activation of conserved pathogen recognition pathways.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "innate inflammatory cytokines and chemokines",
+            "taxon": null,
+            "entity_id": "entity_a05d895c1436b2e76d454b12",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "memory CD4+ T cells",
+            "taxon": null,
+            "entity_id": "entity_23f4c31a7aa42b2ccc4e403d",
+            "type": "CELL"
+          },
+          {
+            "name": "viral control",
+            "taxon": null,
+            "entity_id": "entity_e811e7ef7a8f844ed8e82dd4",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "conserved pathogen recognition pathways",
+            "taxon": null,
+            "entity_id": "entity_d35a853913deaa37efa724e6",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40473317:f5",
+        "doc_id": 40473317,
+        "finding_id": "f5",
+        "statement": "Upon secondary challenge with influenza virus, 4-1BBL(-/-) mice show reduced CTL effector function concomitant with the reduced CD8 T cell expansion.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 40473317,
+            "sentence_id": 2,
+            "text": "Upon secondary challenge with influenza virus, 4-1BBL(-/-) mice show a decrease in the number of D(b)/NP366-374-specific T cells compared to wild-type mice such that the level of the CD8 T cell expansion during the in vivo secondary response is reduced to the level of a primary response, with concomitant reduction of CTL effector function.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "D(b)/NP366-374-specific CD8 T cells",
+            "taxon": null,
+            "entity_id": "entity_f42abc8e81311818dcaebbcc",
+            "type": "CELL"
+          },
+          {
+            "name": "influenza virus",
+            "taxon": null,
+            "entity_id": "entity_22d7453ff9585c63d6c2663d",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "4-1BB ligand",
+            "taxon": null,
+            "entity_id": "entity_2b6f41ea4a13b6c27e763e61",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "CTL effector function",
+            "taxon": null,
+            "entity_id": "entity_0e66ad91936efdd065ead730",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21878751:f9",
+        "doc_id": 21878751,
+        "finding_id": "f9",
+        "statement": "The importance of IFN-gamma production by CD4 T cells appears to be early in M. tuberculosis infection.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "OTHER",
+        "evidence": [
+          {
+            "doc_id": 21878751,
+            "sentence_id": 7,
+            "text": "In CD4 T cell-deficient mice, IFN-gamma production was due to CD8 T cells.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21878751,
+            "sentence_id": 5,
+            "text": "At 2 wk postinfection, IFN-gamma production, assessed by RT-PCR and intracellular cytokine staining, in the mutant mice was reduced by >50% compared with that in wild-type mice.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21878751,
+            "sentence_id": 8,
+            "text": "Thus, the importance of IFN-gamma production by CD4 T cells appears to be early in infection, lending support to the hypothesis that early events in M. tuberculosis infection are crucial determinants of the course of infection.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21878751,
+            "sentence_id": 6,
+            "text": "However, by 4 wk postinfection, both mutant and wild-type mice had similar levels of IFN-gamma mRNA and protein production.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 21878751,
+            "sentence_id": 4,
+            "text": "Analysis of in vivo IFN-gamma production in the lungs of infected mice revealed that both mutant mouse strains were only transiently impaired in their ability to produce IFN-gamma following infection.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "IFN-gamma",
+            "taxon": null,
+            "entity_id": "entity_d49ec6edefac2fec2d37e2ae",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "CD4 T cells",
+            "taxon": null,
+            "entity_id": "entity_9fa853a90a8a1dc54baf07c4",
+            "type": "CELL"
+          },
+          {
+            "name": "M. tuberculosis infection",
+            "taxon": null,
+            "entity_id": "entity_44380b5fd673727a43c23628",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:23912923:f5",
+        "doc_id": 23912923,
+        "finding_id": "f5",
+        "statement": "In VISTA-deficient mice, the gradual accumulation of spontaneously activated T cells is accompanied by production of a spectrum of inflammatory cytokines and chemokines.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "ASSOCIATION",
+        "evidence": [
+          {
+            "doc_id": 23912923,
+            "sentence_id": 2,
+            "text": "The current study describes a comprehensive characterization of mice in which the gene for VISTA has been deleted.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 23912923,
+            "sentence_id": 3,
+            "text": "Despite the apparent normal hematopoietic development in young mice, VISTA genetic deficiency leads to a gradual accumulation of spontaneously activated T cells, accompanied by the production of a spectrum of inflammatory cytokines and chemokines.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "chemokines",
+            "taxon": null,
+            "entity_id": "entity_d292cdb82f3ecaa799812e64",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "V domain-containing Ig suppressor of T-cell activation",
+            "taxon": null,
+            "entity_id": "entity_b0f8678f1c1b6c8cd2e81cf2",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "inflammatory cytokines",
+            "taxon": null,
+            "entity_id": "entity_3d8bca62d9f8ec270519eec5",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "spontaneously activated T cells",
+            "taxon": null,
+            "entity_id": "entity_3b3f036ed0de4abf8ecc16cf",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24879055:f4",
+        "doc_id": 24879055,
+        "finding_id": "f4",
+        "statement": "The findings indicate that CD4(+) memory T cells remember their previous effector lineage after antigen clearance and are poised to reacquire their lineage-specific effector functions upon antigen reencounter.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 24879055,
+            "sentence_id": 3,
+            "text": "Our conclusions are based on gene expression profiles, epigenetic studies, and phenotypic and functional analyses.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24879055,
+            "sentence_id": 4,
+            "text": "Our findings indicate that CD4(+) memory T cells \"remember\" their previous effector lineage after antigen clearance, being poised to reacquire their lineage-specific effector functions upon antigen reencounter.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24879055,
+            "sentence_id": 2,
+            "text": "By using adoptive transfer of antigen-specific memory CD4(+) T cell subpopulations in the lymphocytic choriomeningitis virus infection model, we found that there are distinct memory CD4(+) T cell populations with commitment to either Tfh- or Th1-cell lineages.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lymphocytic choriomeningitis virus",
+            "taxon": null,
+            "entity_id": "entity_be4015ef76273be0ccc8ccd0",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "lineage-specific effector functions",
+            "taxon": null,
+            "entity_id": "entity_538b9c0d2f2c95dc8604b7ca",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "memory CD4(+) T cell populations",
+            "taxon": null,
+            "entity_id": "entity_adc91a4ab86c0bc41129e340",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40473317:f7",
+        "doc_id": 40473317,
+        "finding_id": "f7",
+        "statement": "Secondary CD4 T cell responses to influenza are unaffected by 4-1BBL deficiency.",
+        "direction": "NO_CHANGE",
+        "polarity": "NEGATED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 40473317,
+            "sentence_id": 3,
+            "text": "In contrast, Ab responses, as well as secondary CD4 T cell responses, to influenza are unaffected by 4-1BBL deficiency.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40473317,
+            "sentence_id": 2,
+            "text": "Upon secondary challenge with influenza virus, 4-1BBL(-/-) mice show a decrease in the number of D(b)/NP366-374-specific T cells compared to wild-type mice such that the level of the CD8 T cell expansion during the in vivo secondary response is reduced to the level of a primary response, with concomitant reduction of CTL effector function.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "secondary CD4 T cell responses",
+            "taxon": null,
+            "entity_id": "entity_ed0c42709843feebc1a8e466",
+            "type": "PHENOTYPE_OR_MEASURE"
+          },
+          {
+            "name": "influenza virus",
+            "taxon": null,
+            "entity_id": "entity_22d7453ff9585c63d6c2663d",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "4-1BB ligand",
+            "taxon": null,
+            "entity_id": "entity_2b6f41ea4a13b6c27e763e61",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40473317:f4",
+        "doc_id": 40473317,
+        "finding_id": "f4",
+        "statement": "Upon secondary challenge with influenza virus, 4-1BBL(-/-) mice have fewer D(b)/NP366-374-specific T cells than wild-type mice, with CD8 T cell expansion during the in vivo secondary response reduced to the level of a primary response.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 40473317,
+            "sentence_id": 2,
+            "text": "Upon secondary challenge with influenza virus, 4-1BBL(-/-) mice show a decrease in the number of D(b)/NP366-374-specific T cells compared to wild-type mice such that the level of the CD8 T cell expansion during the in vivo secondary response is reduced to the level of a primary response, with concomitant reduction of CTL effector function.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "influenza virus",
+            "taxon": null,
+            "entity_id": "entity_22d7453ff9585c63d6c2663d",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "D(b)/NP366-374-specific CD8 T cells",
+            "taxon": null,
+            "entity_id": "entity_f42abc8e81311818dcaebbcc",
+            "type": "CELL"
+          },
+          {
+            "name": "4-1BB ligand",
+            "taxon": null,
+            "entity_id": "entity_2b6f41ea4a13b6c27e763e61",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:19005293:f9",
+        "doc_id": 19005293,
+        "finding_id": "f9",
+        "statement": "The early innate response induced by memory CD4+ T cells enhances immune protection against pathogens, representing a previously undescribed mechanism.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 19005293,
+            "sentence_id": 2,
+            "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 19005293,
+            "sentence_id": 3,
+            "text": "Memory CD4+ T cell–induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type 1 (TH1) or TH17 polarized but are independent of interferon-γ (IFN-γ) and tumor necrosis factor-α (TNF-α) production and do not require activation of conserved pathogen recognition pathways.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 19005293,
+            "sentence_id": 4,
+            "text": "This represents a previously undescribed mechanism by which memory CD4+ T cells induce an early innate response that enhances immune protection against pathogens.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "immune protection against pathogens",
+            "taxon": null,
+            "entity_id": "entity_ae37058e1031407ebd3c719c",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "early innate response",
+            "taxon": null,
+            "entity_id": "entity_4be29f53dcfbc6d1d76db3fc",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3835423:f3",
+        "doc_id": 3835423,
+        "finding_id": "f3",
+        "statement": "In the absence of CD4(+) T cells, CD8(+) T cells displayed reduced expression of CD103 (Itgae) after influenza virus infection.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3835423,
+            "sentence_id": 2,
+            "text": "In the absence of CD4(+) T cells, CD8(+) T cells displayed reduced expression of CD103 (Itgae), were mislocalized away from airway epithelia, and demonstrated an impaired ability to recruit CD8(+) T cells to the lung airways upon heterosubtypic challenge.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3835423,
+            "sentence_id": 1,
+            "text": "Here we found that CD4(+) T cells are important for the formation of functional lung-resident CD8(+) T cells after influenza virus infection.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "influenza virus",
+            "taxon": "influenza virus",
+            "entity_id": "entity_8ff476a01aa0916487c11ac6",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "CD103",
+            "taxon": null,
+            "entity_id": "entity_90cc9922aa46cbe547ba3bc0",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "CD4(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_2d1d42c64f69a2a30f9cecbd",
+            "type": "CELL"
+          },
+          {
+            "name": "infection",
+            "taxon": null,
+            "entity_id": "entity_28b37cfebfadfdd5d49e9700",
+            "type": "DISEASE"
+          },
+          {
+            "name": "CD8(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_7deb6e6c10f0647fb7f05309",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2248870:f8",
+        "doc_id": 2248870,
+        "finding_id": "f8",
+        "statement": "Lung DC-activated, CCR4-deficient T cells protect against influenza less effectively than lung DC-activated, CCR4-sufficient T cells.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 2248870,
+            "sentence_id": 4,
+            "text": "Lung DC-activated, CCR4-deficient T cells fail to traffic into the lung as efficiently and to protect against influenza as effectively as lung DC-activated, CCR4-sufficient T cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "T cells",
+            "taxon": null,
+            "entity_id": "entity_eddcf8a924ce75a7ed09b263",
+            "type": "CELL"
+          },
+          {
+            "name": "CCR4",
+            "taxon": null,
+            "entity_id": "entity_817109b5f2d2f15b62ae6323",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "influenza",
+            "taxon": null,
+            "entity_id": "entity_dca4f61d6733fdd0fc1c2db7",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3835423:f4",
+        "doc_id": 3835423,
+        "finding_id": "f4",
+        "statement": "In the absence of CD4(+) T cells, CD8(+) T cells were mislocalized away from airway epithelia after influenza virus infection.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3835423,
+            "sentence_id": 2,
+            "text": "In the absence of CD4(+) T cells, CD8(+) T cells displayed reduced expression of CD103 (Itgae), were mislocalized away from airway epithelia, and demonstrated an impaired ability to recruit CD8(+) T cells to the lung airways upon heterosubtypic challenge.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3835423,
+            "sentence_id": 1,
+            "text": "Here we found that CD4(+) T cells are important for the formation of functional lung-resident CD8(+) T cells after influenza virus infection.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "influenza virus",
+            "taxon": "influenza virus",
+            "entity_id": "entity_8ff476a01aa0916487c11ac6",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "CD8(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_7deb6e6c10f0647fb7f05309",
+            "type": "CELL"
+          },
+          {
+            "name": "CD4(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_2d1d42c64f69a2a30f9cecbd",
+            "type": "CELL"
+          },
+          {
+            "name": "infection",
+            "taxon": null,
+            "entity_id": "entity_28b37cfebfadfdd5d49e9700",
+            "type": "DISEASE"
+          },
+          {
+            "name": "airway epithelia",
+            "taxon": null,
+            "entity_id": "entity_28d026d50a8db0f3c90a9b18",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21878751:f8",
+        "doc_id": 21878751,
+        "finding_id": "f8",
+        "statement": "In CD4 T cell-deficient mice, IFN-gamma production was due to CD8 T cells.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+        "evidence": [
+          {
+            "doc_id": 21878751,
+            "sentence_id": 7,
+            "text": "In CD4 T cell-deficient mice, IFN-gamma production was due to CD8 T cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "IFN-gamma",
+            "taxon": null,
+            "entity_id": "entity_d49ec6edefac2fec2d37e2ae",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "CD4 T cells",
+            "taxon": null,
+            "entity_id": "entity_9fa853a90a8a1dc54baf07c4",
+            "type": "CELL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "CD8 T cells",
+            "taxon": null,
+            "entity_id": "entity_873fcb64d21f26d7bd334d05",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2248870:f4",
+        "doc_id": 2248870,
+        "finding_id": "f4",
+        "statement": "Lung DC-imprinted T cells protect against influenza more effectively than gut and skin DC-imprinted T cells.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 2248870,
+            "sentence_id": 2,
+            "text": "Consequently, lung DC-imprinted T cells protect against influenza more effectively than do gut and skin DC-imprinted T cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "influenza",
+            "taxon": null,
+            "entity_id": "entity_dca4f61d6733fdd0fc1c2db7",
+            "type": "DISEASE"
+          },
+          {
+            "name": "T cells",
+            "taxon": null,
+            "entity_id": "entity_eddcf8a924ce75a7ed09b263",
+            "type": "CELL"
+          },
+          {
+            "name": "lung dendritic cells",
+            "taxon": null,
+            "entity_id": "entity_3b63e906033239ccbd6b44de",
+            "type": "CELL"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3835423:f8",
+        "doc_id": 3835423,
+        "finding_id": "f8",
+        "statement": "A reduction in T-bet rescued CD103 expression in lung Trm cells in the absence of CD4(+) T cell help.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 3835423,
+            "sentence_id": 4,
+            "text": "Furthermore, expression of the transcription factor T-bet was increased in \"unhelped\" lung Trm cells, and a reduction in T-bet rescued CD103 expression in the absence of CD4(+) T cell help.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CD4(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_2d1d42c64f69a2a30f9cecbd",
+            "type": "CELL"
+          },
+          {
+            "name": "Tissue-resident memory T (Trm) cells",
+            "taxon": null,
+            "entity_id": "entity_5af579d01d6f74a285f232ee",
+            "type": "CELL"
+          },
+          {
+            "name": "CD103",
+            "taxon": null,
+            "entity_id": "entity_90cc9922aa46cbe547ba3bc0",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "T-bet",
+            "taxon": null,
+            "entity_id": "entity_c02990beb524c87311613f6c",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21366394:f3",
+        "doc_id": 21366394,
+        "finding_id": "f3",
+        "statement": "Untreated CX3CR1-deficient mice show reduced lung disease upon allergen sensitization and challenge.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21366394,
+            "sentence_id": 2,
+            "text": "Here we found that untreated CX3CR1-deficient mice or wild-type (WT) mice treated with CX3CR1-blocking reagents show reduced lung disease upon allergen sensitization and challenge.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CX3CR1",
+            "taxon": null,
+            "entity_id": "entity_81ff40648f79bc9b4230a43a",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "lung disease",
+            "taxon": null,
+            "entity_id": "entity_20839b88363ed91bde417711",
+            "type": "DISEASE"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:12966719:f1",
+        "doc_id": 12966719,
+        "finding_id": "f1",
+        "statement": "CD8 tissue-resident memory T (TRM) cells provide efficient local control of viral infection.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "CAPABILITY",
+        "evidence": [
+          {
+            "doc_id": 12966719,
+            "sentence_id": 0,
+            "text": "CD8 tissue-resident memory T (TRM) cells provide efficient local control of viral infection, but the role of CD4 TRM is less clear.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CD8 tissue-resident memory T (TRM) cells",
+            "taxon": null,
+            "entity_id": "entity_461e5dd528f69308aaa65a1b",
+            "type": "CELL"
+          },
+          {
+            "name": "viral infection",
+            "taxon": null,
+            "entity_id": "entity_a0ecb518ab172894c1a6f241",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21366394:f2",
+        "doc_id": 21366394,
+        "finding_id": "f2",
+        "statement": "In people with asthma, CX3CL1 expression is increased in airway smooth muscle, lung endothelium and epithelium upon allergen challenge.",
+        "direction": "INCREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21366394,
+            "sentence_id": 1,
+            "text": "In people with asthma, a fraction of CD4(+) T cells express the CX3CL1 receptor, CX3CR1, and CX3CL1 expression is increased in airway smooth muscle, lung endothelium and epithelium upon allergen challenge.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CX3CL1",
+            "taxon": null,
+            "entity_id": "entity_3c97f764ca9f16627f47844e",
+            "type": "GENE_OR_PROTEIN"
+          },
+          {
+            "name": "airway smooth muscle",
+            "taxon": null,
+            "entity_id": "entity_71bced6741cad5655daea57f",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "Allergic asthma",
+            "taxon": null,
+            "entity_id": "entity_32c73fa73a2958fb80492c5b",
+            "type": "DISEASE"
+          },
+          {
+            "name": "epithelium",
+            "taxon": null,
+            "entity_id": "entity_d128fc17111cc76cc9aa7ec8",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "lung endothelium",
+            "taxon": null,
+            "entity_id": "entity_9bd00af9302a37a7575a700f",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3835423:f6",
+        "doc_id": 3835423,
+        "finding_id": "f6",
+        "statement": "CD4(+) T cell-derived interferon-γ was necessary for generating lung-resident CD103(+) CD8(+) Trm cells.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 3835423,
+            "sentence_id": 1,
+            "text": "Here we found that CD4(+) T cells are important for the formation of functional lung-resident CD8(+) T cells after influenza virus infection.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3835423,
+            "sentence_id": 3,
+            "text": "CD4(+) T cell-derived interferon-γ was necessary for generating lung-resident CD103(+) CD8(+) Trm cells.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "interferon-γ",
+            "taxon": null,
+            "entity_id": "entity_ac6ea7d860ed2762a2ed903d",
+            "type": "PROTEIN"
+          },
+          {
+            "name": "CD103(+) CD8(+) Trm cells",
+            "taxon": null,
+            "entity_id": "entity_1e8fab874ddb71924046a17e",
+            "type": "CELL"
+          },
+          {
+            "name": "infection",
+            "taxon": null,
+            "entity_id": "entity_28b37cfebfadfdd5d49e9700",
+            "type": "DISEASE"
+          },
+          {
+            "name": "CD4(+) T cells",
+            "taxon": null,
+            "entity_id": "entity_2d1d42c64f69a2a30f9cecbd",
+            "type": "CELL"
+          },
+          {
+            "name": "influenza virus",
+            "taxon": "influenza virus",
+            "entity_id": "entity_8ff476a01aa0916487c11ac6",
+            "type": "ORGANISM"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:21366394:f4",
+        "doc_id": 21366394,
+        "finding_id": "f4",
+        "statement": "Wild-type mice treated with CX3CR1-blocking reagents show reduced lung disease upon allergen sensitization and challenge.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 21366394,
+            "sentence_id": 2,
+            "text": "Here we found that untreated CX3CR1-deficient mice or wild-type (WT) mice treated with CX3CR1-blocking reagents show reduced lung disease upon allergen sensitization and challenge.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "CX3CR1-blocking reagents",
+            "taxon": null,
+            "entity_id": "entity_ea8960f516f02d1ad0571df0",
+            "type": "MATERIAL"
+          },
+          {
+            "name": "lung disease",
+            "taxon": null,
+            "entity_id": "entity_20839b88363ed91bde417711",
+            "type": "DISEASE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:3835423:f10",
+        "doc_id": 3835423,
+        "finding_id": "f10",
+        "statement": "CD4(+) T cell-dependent signals are important to allow for the development of CD103(+) CD8(+) Trm cells in the lung airways following respiratory infection.",
+        "direction": "UNSPECIFIED",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 3835423,
+            "sentence_id": 5,
+            "text": "Thus, CD4(+) T cell-dependent signals are important to limit expression of T-bet and allow for the development of CD103(+) CD8(+) Trm cells in the lung airways following respiratory infection.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3835423,
+            "sentence_id": 1,
+            "text": "Here we found that CD4(+) T cells are important for the formation of functional lung-resident CD8(+) T cells after influenza virus infection.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3835423,
+            "sentence_id": 4,
+            "text": "Furthermore, expression of the transcription factor T-bet was increased in \"unhelped\" lung Trm cells, and a reduction in T-bet rescued CD103 expression in the absence of CD4(+) T cell help.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 3835423,
+            "sentence_id": 3,
+            "text": "CD4(+) T cell-derived interferon-γ was necessary for generating lung-resident CD103(+) CD8(+) Trm cells.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "CD4(+) T cell-dependent signals",
+            "taxon": null,
+            "entity_id": "entity_ad198fb38db74053a54281a3",
+            "type": "OTHER"
+          },
+          {
+            "name": "CD103(+) CD8(+) Trm cells",
+            "taxon": null,
+            "entity_id": "entity_1e8fab874ddb71924046a17e",
+            "type": "CELL"
+          },
+          {
+            "name": "infection",
+            "taxon": null,
+            "entity_id": "entity_28b37cfebfadfdd5d49e9700",
+            "type": "DISEASE"
+          },
+          {
+            "name": "lung airways",
+            "taxon": null,
+            "entity_id": "entity_3dafb965e244248ffe436e56",
+            "type": "ANATOMICAL_STRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40473317:f3",
+        "doc_id": 40473317,
+        "finding_id": "f3",
+        "statement": "4-1BBL(-/-) mice show a decrease in D(b)/NP366-374-specific T cells late in the primary response to influenza virus.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 40473317,
+            "sentence_id": 4,
+            "text": "Thus, CD28 is critical for initial T cell expansion, whereas 4-1BB/4-1BBL signaling affects T cell numbers much later in the response and is essential for the survival and/or responsiveness of the memory CD8 T cell pool.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40473317,
+            "sentence_id": 0,
+            "text": "In this report, we demonstrate that CD28(-/-) mice are severely impaired in the initial expansion of D(b)/NP366-374-specific CD8 T cells in response to influenza virus infection, whereas 4-1BB ligand (4-1BBL)(-/-) mice show no defect in primary T cell expansion to influenza virus.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40473317,
+            "sentence_id": 1,
+            "text": "In contrast, 4-1BBL(-/-) mice show a decrease in D(b)/NP366-374-specific T cells late in the primary response.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "influenza virus",
+            "taxon": null,
+            "entity_id": "entity_22d7453ff9585c63d6c2663d",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "D(b)/NP366-374-specific CD8 T cells",
+            "taxon": null,
+            "entity_id": "entity_f42abc8e81311818dcaebbcc",
+            "type": "CELL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "4-1BB ligand",
+            "taxon": null,
+            "entity_id": "entity_2b6f41ea4a13b6c27e763e61",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:2248870:f1",
+        "doc_id": 2248870,
+        "finding_id": "f1",
+        "statement": "T cell trafficking into the lung is critical for lung immunity.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "DEPENDENCY",
+        "evidence": [
+          {
+            "doc_id": 2248870,
+            "sentence_id": 0,
+            "text": "T cell trafficking into the lung is critical for lung immunity, but the mechanisms that mediate T cell lung homing are not well understood.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "lung",
+            "taxon": null,
+            "entity_id": "entity_a1961678dce43f8a082252b7",
+            "type": "ANATOMICAL_STRUCTURE"
+          },
+          {
+            "name": "T cells",
+            "taxon": null,
+            "entity_id": "entity_eddcf8a924ce75a7ed09b263",
+            "type": "CELL"
+          },
+          {
+            "name": "lung immunity",
+            "taxon": null,
+            "entity_id": "entity_ee92b22584ec78218c50efa8",
+            "type": "BIOLOGICAL_PROCESS"
+          },
+          {
+            "name": "T cell lung homing",
+            "taxon": null,
+            "entity_id": "entity_edf76a01adb3be0b676f6faa",
+            "type": "BIOLOGICAL_PROCESS"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:40473317:f1",
+        "doc_id": 40473317,
+        "finding_id": "f1",
+        "statement": "CD28(-/-) mice are severely impaired in the initial expansion of D(b)/NP366-374-specific CD8 T cells in response to influenza virus infection.",
+        "direction": "DECREASE",
+        "polarity": "AFFIRMED",
+        "relation_category": "EFFECT",
+        "evidence": [
+          {
+            "doc_id": 40473317,
+            "sentence_id": 4,
+            "text": "Thus, CD28 is critical for initial T cell expansion, whereas 4-1BB/4-1BBL signaling affects T cell numbers much later in the response and is essential for the survival and/or responsiveness of the memory CD8 T cell pool.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 40473317,
+            "sentence_id": 0,
+            "text": "In this report, we demonstrate that CD28(-/-) mice are severely impaired in the initial expansion of D(b)/NP366-374-specific CD8 T cells in response to influenza virus infection, whereas 4-1BB ligand (4-1BBL)(-/-) mice show no defect in primary T cell expansion to influenza virus.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "influenza virus",
+            "taxon": null,
+            "entity_id": "entity_22d7453ff9585c63d6c2663d",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "D(b)/NP366-374-specific CD8 T cells",
+            "taxon": null,
+            "entity_id": "entity_f42abc8e81311818dcaebbcc",
+            "type": "CELL"
+          },
+          {
+            "name": "mice",
+            "taxon": null,
+            "entity_id": "entity_15175b52aeef86654313b58c",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "CD28",
+            "taxon": null,
+            "entity_id": "entity_19b63cc12cedfc6b14ac41e4",
+            "type": "GENE_OR_PROTEIN"
+          }
+        ]
+      },
+      {
+        "id": "scifact_v1_2dad77882e:F:24879055:f3",
+        "doc_id": 24879055,
+        "finding_id": "f3",
+        "statement": "Adoptive transfer studies in the lymphocytic choriomeningitis virus infection model identified distinct memory CD4(+) T cell populations committed to either Tfh- or Th1-cell lineages.",
+        "direction": "NOT_APPLICABLE",
+        "polarity": "AFFIRMED",
+        "relation_category": "CLASSIFICATION",
+        "evidence": [
+          {
+            "doc_id": 24879055,
+            "sentence_id": 3,
+            "text": "Our conclusions are based on gene expression profiles, epigenetic studies, and phenotypic and functional analyses.",
+            "roles": [
+              "context_sentence_ids"
+            ]
+          },
+          {
+            "doc_id": 24879055,
+            "sentence_id": 2,
+            "text": "By using adoptive transfer of antigen-specific memory CD4(+) T cell subpopulations in the lymphocytic choriomeningitis virus infection model, we found that there are distinct memory CD4(+) T cell populations with commitment to either Tfh- or Th1-cell lineages.",
+            "roles": [
+              "result_sentence_ids"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "name": "memory CD4(+) T cell populations",
+            "taxon": null,
+            "entity_id": "entity_adc91a4ab86c0bc41129e340",
+            "type": "CELL"
+          },
+          {
+            "name": "Th1-cell lineages",
+            "taxon": null,
+            "entity_id": "entity_16eb42f42b7b18a32e13b37f",
+            "type": "OTHER"
+          },
+          {
+            "name": "lymphocytic choriomeningitis virus",
+            "taxon": null,
+            "entity_id": "entity_be4015ef76273be0ccc8ccd0",
+            "type": "ORGANISM"
+          },
+          {
+            "name": "Tfh cell lineage",
+            "taxon": null,
+            "entity_id": "entity_0269bf8226ef23ad43bd8918",
+            "type": "OTHER"
+          }
+        ]
+      }
+    ],
+    "direct_sentence_hits": [
+      {
+        "id": "scifact_v1_2dad77882e:S:19005293:2",
+        "sentence_id": 2,
+        "text": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+        "doc_id": 19005293,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 18.280155181884766
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:12966719:2",
+        "sentence_id": 2,
+        "text": "Chemokines secreted by a local network of macrophages maintained vaginal CD4 TRM in memory lymphocyte clusters (MLCs), independently of circulating memory T cells.",
+        "doc_id": 12966719,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.894426345825195
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40365566:4",
+        "sentence_id": 4,
+        "text": "The main function of moDCs was the production of proinflammatory chemokines and allergen presentation in the lung during challenge.",
+        "doc_id": 40365566,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.7463960647583
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3835423:1",
+        "sentence_id": 1,
+        "text": "Here we found that CD4(+) T cells are important for the formation of functional lung-resident CD8(+) T cells after influenza virus infection.",
+        "doc_id": 3835423,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.723904609680176
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21366394:1",
+        "sentence_id": 1,
+        "text": "In people with asthma, a fraction of CD4(+) T cells express the CX3CL1 receptor, CX3CR1, and CX3CL1 expression is increased in airway smooth muscle, lung endothelium and epithelium upon allergen challenge.",
+        "doc_id": 21366394,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.438934326171875
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3835423:2",
+        "sentence_id": 2,
+        "text": "In the absence of CD4(+) T cells, CD8(+) T cells displayed reduced expression of CD103 (Itgae), were mislocalized away from airway epithelia, and demonstrated an impaired ability to recruit CD8(+) T cells to the lung airways upon heterosubtypic challenge.",
+        "doc_id": 3835423,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 10.37724494934082
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24879055:2",
+        "sentence_id": 2,
+        "text": "By using adoptive transfer of antigen-specific memory CD4(+) T cell subpopulations in the lymphocytic choriomeningitis virus infection model, we found that there are distinct memory CD4(+) T cell populations with commitment to either Tfh- or Th1-cell lineages.",
+        "doc_id": 24879055,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.770792961120605
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24879055:4",
+        "sentence_id": 4,
+        "text": "Our findings indicate that CD4(+) memory T cells \"remember\" their previous effector lineage after antigen clearance, being poised to reacquire their lineage-specific effector functions upon antigen reencounter.",
+        "doc_id": 24879055,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.600322723388672
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:12966719:0",
+        "sentence_id": 0,
+        "text": "CD8 tissue-resident memory T (TRM) cells provide efficient local control of viral infection, but the role of CD4 TRM is less clear.",
+        "doc_id": 12966719,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.399730682373047
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:19005293:4",
+        "sentence_id": 4,
+        "text": "This represents a previously undescribed mechanism by which memory CD4+ T cells induce an early innate response that enhances immune protection against pathogens.",
+        "doc_id": 19005293,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.103554725646973
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2248870:4",
+        "sentence_id": 4,
+        "text": "Lung DC-activated, CCR4-deficient T cells fail to traffic into the lung as efficiently and to protect against influenza as effectively as lung DC-activated, CCR4-sufficient T cells.",
+        "doc_id": 2248870,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 9.014322280883789
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:19005293:3",
+        "sentence_id": 3,
+        "text": "Memory CD4+ T cell–induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type 1 (TH1) or TH17 polarized but are independent of interferon-γ (IFN-γ) and tumor necrosis factor-α (TNF-α) production and do not require activation of conserved pathogen recognition pathways.",
+        "doc_id": 19005293,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.961525917053223
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40473317:3",
+        "sentence_id": 3,
+        "text": "In contrast, Ab responses, as well as secondary CD4 T cell responses, to influenza are unaffected by 4-1BBL deficiency.",
+        "doc_id": 40473317,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.537737846374512
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21878751:7",
+        "sentence_id": 7,
+        "text": "In CD4 T cell-deficient mice, IFN-gamma production was due to CD8 T cells.",
+        "doc_id": 21878751,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.523096084594727
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40473317:2",
+        "sentence_id": 2,
+        "text": "Upon secondary challenge with influenza virus, 4-1BBL(-/-) mice show a decrease in the number of D(b)/NP366-374-specific T cells compared to wild-type mice such that the level of the CD8 T cell expansion during the in vivo secondary response is reduced to the level of a primary response, with concomitant reduction of CTL effector function.",
+        "doc_id": 40473317,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.514425277709961
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21878751:8",
+        "sentence_id": 8,
+        "text": "Thus, the importance of IFN-gamma production by CD4 T cells appears to be early in infection, lending support to the hypothesis that early events in M. tuberculosis infection are crucial determinants of the course of infection.",
+        "doc_id": 21878751,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.342696189880371
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2248870:2",
+        "sentence_id": 2,
+        "text": "Consequently, lung DC-imprinted T cells protect against influenza more effectively than do gut and skin DC-imprinted T cells.",
+        "doc_id": 2248870,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.262825965881348
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:23912923:3",
+        "sentence_id": 3,
+        "text": "Despite the apparent normal hematopoietic development in young mice, VISTA genetic deficiency leads to a gradual accumulation of spontaneously activated T cells, accompanied by the production of a spectrum of inflammatory cytokines and chemokines.",
+        "doc_id": 23912923,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.138448715209961
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:24879055:1",
+        "sentence_id": 1,
+        "text": "However, it remains unclear whether there are CD4(+) memory T cells committed to the Tfh cell lineage after antigen clearance.",
+        "doc_id": 24879055,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 8.020977020263672
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3835423:3",
+        "sentence_id": 3,
+        "text": "CD4(+) T cell-derived interferon-γ was necessary for generating lung-resident CD103(+) CD8(+) Trm cells.",
+        "doc_id": 3835423,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.767938613891602
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3835423:4",
+        "sentence_id": 4,
+        "text": "Furthermore, expression of the transcription factor T-bet was increased in \"unhelped\" lung Trm cells, and a reduction in T-bet rescued CD103 expression in the absence of CD4(+) T cell help.",
+        "doc_id": 3835423,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.477080821990967
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21878751:1",
+        "sentence_id": 1,
+        "text": "Two mouse models deficient in CD4 T cells were used to examine the mechanism by which these cells participate in protection against Mycobacterium tuberculosis challenge.",
+        "doc_id": 21878751,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.2043986320495605
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:3835423:5",
+        "sentence_id": 5,
+        "text": "Thus, CD4(+) T cell-dependent signals are important to limit expression of T-bet and allow for the development of CD103(+) CD8(+) Trm cells in the lung airways following respiratory infection.",
+        "doc_id": 3835423,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 7.13338565826416
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2248870:0",
+        "sentence_id": 0,
+        "text": "T cell trafficking into the lung is critical for lung immunity, but the mechanisms that mediate T cell lung homing are not well understood.",
+        "doc_id": 2248870,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.897317886352539
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:40473317:0",
+        "sentence_id": 0,
+        "text": "In this report, we demonstrate that CD28(-/-) mice are severely impaired in the initial expansion of D(b)/NP366-374-specific CD8 T cells in response to influenza virus infection, whereas 4-1BB ligand (4-1BBL)(-/-) mice show no defect in primary T cell expansion to influenza virus.",
+        "doc_id": 40473317,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.872584819793701
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:21878751:3",
+        "sentence_id": 3,
+        "text": "MHC class II-/- mice were more susceptible than CD4-/- mice, as measured by survival following M. tuberculosis challenge, but the relative resistance of CD4-/- mice did not appear to be due to increased numbers of CD4-8- (double-negative) T cells.",
+        "doc_id": 21878751,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.792656898498535
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2248870:3",
+        "sentence_id": 3,
+        "text": "Lung DCs imprint the expression of CCR4 on T cells, and CCR4 contributes to T cell lung imprinting.",
+        "doc_id": 2248870,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.731048107147217
+      },
+      {
+        "id": "scifact_v1_2dad77882e:S:2248870:1",
+        "sentence_id": 1,
+        "text": "Here, we show that lung dendritic cells (DCs) imprint T cell lung homing, as lung DC-activated T cells traffic more efficiently into the lung in response to inhaled antigen and at homeostasis compared with T cells activated by DCs from other tissues.",
+        "doc_id": 2248870,
+        "dataset": "scifact_v1_2dad77882e",
+        "search_score": 6.418200492858887
+      }
+    ],
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  },
+  "truth_prediction": null,
+  "note": "No automatic truth label; NOINFO is not inferred from a retrieval miss."
+}

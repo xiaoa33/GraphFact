@@ -1,0 +1,4275 @@
+{
+  "id": 185,
+  "claim": "Breast cancer development is determined exclusively by genetic factors.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "Breast cancer development is determined exclusively by genetic factors.",
+    "ranked_papers": [
+      {
+        "doc_id": 13519661,
+        "score": 1.2261971641067009,
+        "lexical_score": 14.2729004049052,
+        "entity_match_score": 22.2204247748904,
+        "title": "Linkage Disequilibrium Mapping of       CHEK2: Common Variation and Breast Cancer Risk     ",
+        "rank": 1
+      },
+      {
+        "doc_id": 18340282,
+        "score": 1.1565636899454852,
+        "lexical_score": 17.2754168435537,
+        "entity_match_score": 8.69727923728229,
+        "title": "Gene–environment interactions in 7610 women with breast cancer: prospective evidence from the Million Women Study",
+        "rank": 2
+      },
+      {
+        "doc_id": 3285322,
+        "score": 1.1290029168021858,
+        "lexical_score": 16.799292998972582,
+        "entity_match_score": 8.69727923728229,
+        "title": "Clinical and pathologic characteristics of patients with BRCA-positive and BRCA-negative breast cancer.",
+        "rank": 3
+      },
+      {
+        "doc_id": 21874312,
+        "score": 1.0649489815058053,
+        "lexical_score": 15.692734566257595,
+        "entity_match_score": 8.69727923728229,
+        "title": "Risk for breast cancer development determined by mammographic parenchymal pattern.",
+        "rank": 4
+      },
+      {
+        "doc_id": 15512462,
+        "score": 1.045963697328609,
+        "lexical_score": 16.01466519705195,
+        "entity_match_score": 6.607422088976797,
+        "title": "Cancer after pre-eclampsia: follow up of the Jerusalem perinatal study cohort.",
+        "rank": 5
+      },
+      {
+        "doc_id": 23557241,
+        "score": 1.0371299605398332,
+        "lexical_score": 15.212149382890864,
+        "entity_match_score": 8.69727923728229,
+        "title": "Intrauterine factors and risk of breast cancer: a systematic review and meta-analysis of current evidence.",
+        "rank": 6
+      },
+      {
+        "doc_id": 13007205,
+        "score": 1.0283332828922125,
+        "lexical_score": 15.060183109689845,
+        "entity_match_score": 8.69727923728229,
+        "title": "Intrinsic genetic characteristics determine tumor-modifying capacity of fibroblasts: matrix metalloproteinase-3 5A/5A genotype enhances breast cancer cell invasion",
+        "rank": 7
+      },
+      {
+        "doc_id": 8963413,
+        "score": 0.9978224107054267,
+        "lexical_score": 14.533095074402732,
+        "entity_match_score": 8.69727923728229,
+        "title": "PD-L1 expression in human cancers and its association with clinical outcomes",
+        "rank": 8
+      },
+      {
+        "doc_id": 2015126,
+        "score": 0.9949818680437058,
+        "lexical_score": 14.484023515859608,
+        "entity_match_score": 8.69727923728229,
+        "title": "Management of women who have a genetic predisposition for breast cancer.",
+        "rank": 9
+      },
+      {
+        "doc_id": 878526,
+        "score": 0.9918067855570014,
+        "lexical_score": 14.429172642389123,
+        "entity_match_score": 8.69727923728229,
+        "title": "Neutrophils support lung colonization of metastasis-initiating breast cancer cells",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "878526:0": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:0",
+        "doc_id": 878526,
+        "sentence_id": 0,
+        "text": "Despite progress in the development of drugs that efficiently target cancer cells, treatments for metastatic tumours are often ineffective.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:1"
+        ],
+        "score": 0.4022089456563983,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "878526:1": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:1",
+        "doc_id": 878526,
+        "sentence_id": 1,
+        "text": "The now well-established dependency of cancer cells on their microenvironment suggests that targeting the non-cancer-cell component of the tumour might form a basis for the development of novel therapeutic approaches.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:0",
+          "878526:3"
+        ],
+        "score": 0.38674948583134616,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "878526:2": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:2",
+        "doc_id": 878526,
+        "sentence_id": 2,
+        "text": "However, the as-yet poorly characterized contribution of host responses during tumour growth and metastatic progression represents a limitation to exploiting this approach.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:0",
+          "878526:1",
+          "878526:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "878526:3": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:3",
+        "doc_id": 878526,
+        "sentence_id": 3,
+        "text": "Here we identify neutrophils as the main component and driver of metastatic establishment within the (pre-)metastatic lung microenvironment in mouse breast cancer models.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "878526/f5": [
+            "context_sentence_ids"
+          ],
+          "878526/f6": [
+            "context_sentence_ids"
+          ],
+          "878526/f1": [
+            "result_sentence_ids"
+          ],
+          "878526/f2": [
+            "result_sentence_ids"
+          ],
+          "878526/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:1",
+          "878526:5"
+        ],
+        "score": 0.5459180018551734,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "878526:4": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:4",
+        "doc_id": 878526,
+        "sentence_id": 4,
+        "text": "Neutrophils have a fundamental role in inflammatory responses and their contribution to tumorigenesis is still controversial.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:3",
+          "878526:5",
+          "878526:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "878526:5": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:5",
+        "doc_id": 878526,
+        "sentence_id": 5,
+        "text": "Using various strategies to block neutrophil recruitment to the pre-metastatic site, we demonstrate that neutrophils specifically support metastatic initiation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "878526/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:3",
+          "878526:6",
+          "878526:7"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "878526:6": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:6",
+        "doc_id": 878526,
+        "sentence_id": 6,
+        "text": "Importantly, we find that neutrophil-derived leukotrienes aid the colonization of distant tissues by selectively expanding the sub-pool of cancer cells that retain high tumorigenic potential.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "878526/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:5",
+          "878526:7"
+        ],
+        "score": 0.2784420988403189,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "878526:7": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:7",
+        "doc_id": 878526,
+        "sentence_id": 7,
+        "text": "Genetic or pharmacological inhibition of the leukotriene-generating enzyme arachidonate 5-lipoxygenase (Alox5) abrogates neutrophil pro-metastatic activity and consequently reduces metastasis.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "878526/f5": [
+            "result_sentence_ids"
+          ],
+          "878526/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:5",
+          "878526:6"
+        ],
+        "score": 0.3621704305434077,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "878526:8": {
+        "node_id": "scifact_v1_2dad77882e:S:878526:8",
+        "doc_id": 878526,
+        "sentence_id": 8,
+        "text": "Our results reveal the efficacy of using targeted therapy against a specific tumour microenvironment component and indicate that neutrophil Alox5 inhibition may limit metastatic progression.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "878526:6",
+          "878526:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2015126:0": {
+        "node_id": "scifact_v1_2dad77882e:S:2015126:0",
+        "doc_id": 2015126,
+        "sentence_id": 0,
+        "text": "The management of women who have a genetic predisposition for breast cancer requires careful planning.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2015126/f3": [
+            "context_sentence_ids"
+          ],
+          "2015126/f5": [
+            "context_sentence_ids"
+          ],
+          "2015126/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2015126:1",
+          "2015126:2"
+        ],
+        "score": 0.8081309342909988,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2015126:1": {
+        "node_id": "scifact_v1_2dad77882e:S:2015126:1",
+        "doc_id": 2015126,
+        "sentence_id": 1,
+        "text": "Women who have BRCA 1 and BRCA 2 mutations are at increased risk for breast cancer and for other cancers as well, particularly ovarian cancer.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2015126/f3": [
+            "context_sentence_ids"
+          ],
+          "2015126/f1": [
+            "result_sentence_ids"
+          ],
+          "2015126/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2015126:0",
+          "2015126:2"
+        ],
+        "score": 0.6530302500104203,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2015126:2": {
+        "node_id": "scifact_v1_2dad77882e:S:2015126:2",
+        "doc_id": 2015126,
+        "sentence_id": 2,
+        "text": "Screening, prophlyactic surgery, and chemoprevention are commonly utilized strategies in the management of these patients, and women may choose more than one of these strategies.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2015126/f3": [
+            "result_sentence_ids"
+          ],
+          "2015126/f5": [
+            "context_sentence_ids"
+          ],
+          "2015126/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2015126:0",
+          "2015126:1",
+          "2015126:4"
+        ],
+        "score": 0.11666666666666667,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2015126:3": {
+        "node_id": "scifact_v1_2dad77882e:S:2015126:3",
+        "doc_id": 2015126,
+        "sentence_id": 3,
+        "text": "No randomized prospective trials have assessed the impact of these strategies specifically in mutation carriers.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2015126:1",
+          "2015126:2",
+          "2015126:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2015126:4": {
+        "node_id": "scifact_v1_2dad77882e:S:2015126:4",
+        "doc_id": 2015126,
+        "sentence_id": 4,
+        "text": "All patients should be informed that screening, prophylactic surgery, and chemoprevention have the potential for harm as well as benefit.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2015126/f5": [
+            "result_sentence_ids"
+          ],
+          "2015126/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2015126:2"
+        ],
+        "score": 0.11666666666666667,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3285322:0": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:0",
+        "doc_id": 3285322,
+        "sentence_id": 0,
+        "text": "PURPOSE Mutations in the BRCA1 and BRCA2 genes confer greater risk of developing breast cancer.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3285322/f1": [
+            "result_sentence_ids"
+          ],
+          "3285322/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:2"
+        ],
+        "score": 0.8747464128824709,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3285322:1": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:1",
+        "doc_id": 3285322,
+        "sentence_id": 1,
+        "text": "We determined whether tumor pathologic features and clinical features differ in patients with and without BRCA mutations.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:0",
+          "3285322:2",
+          "3285322:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3285322:2": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:2",
+        "doc_id": 3285322,
+        "sentence_id": 2,
+        "text": "PATIENTS AND METHODS Tumor pathologic features and clinical characteristics were examined in 491 women with breast cancer who underwent genetic testing for BRCA mutations between 1997 and 2006.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3285322/f3": [
+            "context_sentence_ids"
+          ],
+          "3285322/f4": [
+            "context_sentence_ids"
+          ],
+          "3285322/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:0",
+          "3285322:3",
+          "3285322:4"
+        ],
+        "score": 0.6767548855869562,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3285322:3": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:3",
+        "doc_id": 3285322,
+        "sentence_id": 3,
+        "text": "A retrospective review of medical records was conducted to determine clinical characteristics including ethnicity, age and clinical stage at diagnosis, age at parity, number of full-term pregnancies, use of oral contraceptives and hormone replacement therapy, and BRCA mutation status.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3285322/f3": [
+            "context_sentence_ids"
+          ],
+          "3285322/f4": [
+            "context_sentence_ids"
+          ],
+          "3285322/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:2",
+          "3285322:4",
+          "3285322:5"
+        ],
+        "score": 0.049999999999999996,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3285322:4": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:4",
+        "doc_id": 3285322,
+        "sentence_id": 4,
+        "text": "Tumor pathology was reviewed to determine histologic type, tumor grade, and estrogen receptor, progesterone receptor, and HER-2/neu status.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3285322/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:2",
+          "3285322:3",
+          "3285322:5",
+          "3285322:6"
+        ],
+        "score": 0.2918009423163423,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3285322:5": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:5",
+        "doc_id": 3285322,
+        "sentence_id": 5,
+        "text": "RESULTS Of the 491 patients with identified breast cancers, 391 patients were BRCA negative, and 86 patients were BRCA positive.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3285322/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:3",
+          "3285322:4",
+          "3285322:6"
+        ],
+        "score": 0.6425636985830984,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "3285322:6": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:6",
+        "doc_id": 3285322,
+        "sentence_id": 6,
+        "text": "Triple-negative breast cancer (ie, those with negative estrogen receptor, progesterone receptor, and HER-2/neu status) was diagnosed in 57.1% of the BRCA1-positive patients, 23.3% of the BRCA2-positive patients, and 13.8% of the BRCA-negative patients.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3285322/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:4",
+          "3285322:5",
+          "3285322:8"
+        ],
+        "score": 0.47948285734215945,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3285322:7": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:7",
+        "doc_id": 3285322,
+        "sentence_id": 7,
+        "text": "BRCA1 mutation carriers had higher nuclear grade tumors than the other two groups (P < .001).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:5",
+          "3285322:6",
+          "3285322:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3285322:8": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:8",
+        "doc_id": 3285322,
+        "sentence_id": 8,
+        "text": "Of the triple-negative cancer patients, BRCA2 mutation carriers were older when diagnosed than BRCA1 mutation carriers and noncarriers (P < .01).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3285322/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:10",
+          "3285322:6"
+        ],
+        "score": 0.3311217670174879,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3285322:9": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:9",
+        "doc_id": 3285322,
+        "sentence_id": 9,
+        "text": "CONCLUSION These results suggest that tumors associated with BRCA1 mutations may be divided into two distinct groups, triple-negative and non-triple-negative groups.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:10",
+          "3285322:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3285322:10": {
+        "node_id": "scifact_v1_2dad77882e:S:3285322:10",
+        "doc_id": 3285322,
+        "sentence_id": 10,
+        "text": "Future studies should seek to determine whether patients with BRCA1 mutations and triple-negative breast cancer respond to treatment better than BRCA-negative patients with similar tumor pathology.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3285322:8"
+        ],
+        "score": 0.6641595172281289,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8963413:0": {
+        "node_id": "scifact_v1_2dad77882e:S:8963413:0",
+        "doc_id": 8963413,
+        "sentence_id": 0,
+        "text": "PD-L1 is an immunoinhibitory molecule that suppresses the activation of T cells, leading to the progression of tumors.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8963413:1",
+          "8963413:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "8963413:1": {
+        "node_id": "scifact_v1_2dad77882e:S:8963413:1",
+        "doc_id": 8963413,
+        "sentence_id": 1,
+        "text": "Overexpression of PD-L1 in cancers such as gastric cancer, hepatocellular carcinoma, renal cell carcinoma, esophageal cancer, pancreatic cancer, ovarian cancer, and bladder cancer is associated with poor clinical outcomes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8963413/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8963413:2",
+          "8963413:3"
+        ],
+        "score": 0.4246761712874473,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8963413:2": {
+        "node_id": "scifact_v1_2dad77882e:S:8963413:2",
+        "doc_id": 8963413,
+        "sentence_id": 2,
+        "text": "In contrast, PD-L1 expression correlates with better clinical outcomes in breast cancer and merkel cell carcinoma.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8963413/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8963413:1",
+          "8963413:3",
+          "8963413:4"
+        ],
+        "score": 0.6082760060177687,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8963413:3": {
+        "node_id": "scifact_v1_2dad77882e:S:8963413:3",
+        "doc_id": 8963413,
+        "sentence_id": 3,
+        "text": "The prognostic value of PD-L1 expression in lung cancer, colorectal cancer, and melanoma is controversial.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8963413/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8963413:1",
+          "8963413:2",
+          "8963413:4",
+          "8963413:5"
+        ],
+        "score": 0.3797588429902431,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8963413:4": {
+        "node_id": "scifact_v1_2dad77882e:S:8963413:4",
+        "doc_id": 8963413,
+        "sentence_id": 4,
+        "text": "Blocking antibodies that target PD-1 and PD-L1 have achieved remarkable response rates in cancer patients who have PD-L1-overexpressing tumors.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8963413/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8963413:2",
+          "8963413:3",
+          "8963413:5"
+        ],
+        "score": 0.29666424496804367,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8963413:5": {
+        "node_id": "scifact_v1_2dad77882e:S:8963413:5",
+        "doc_id": 8963413,
+        "sentence_id": 5,
+        "text": "However, using PD-L1 as an exclusive predictive biomarker for cancer immunotherapy is questionable due to the low accuracy of PD-L1 immunohistochemistry staining.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8963413/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8963413:3",
+          "8963413:4"
+        ],
+        "score": 0.6376409455423382,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8963413:6": {
+        "node_id": "scifact_v1_2dad77882e:S:8963413:6",
+        "doc_id": 8963413,
+        "sentence_id": 6,
+        "text": "Factors that affect the accuracy of PD-L1 immunohistochemistry staining are as follows.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8963413:4",
+          "8963413:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "8963413:7": {
+        "node_id": "scifact_v1_2dad77882e:S:8963413:7",
+        "doc_id": 8963413,
+        "sentence_id": 7,
+        "text": "First, antibodies used in different studies have different sensitivity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8963413:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13007205:0": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:0",
+        "doc_id": 13007205,
+        "sentence_id": 0,
+        "text": "Stromal fibroblasts can contribute to tumor invasion through the release of matrix metalloproteinases (MMPs).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:1"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13007205:1": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:1",
+        "doc_id": 13007205,
+        "sentence_id": 1,
+        "text": "Population studies have suggested that single nucleotide polymorphisms (SNPs) in MMP genes influence levels of expression and may be associated with breast cancer risk and with disease progression.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:0",
+          "13007205:3"
+        ],
+        "score": 0.5247536126263898,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13007205:2": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:2",
+        "doc_id": 13007205,
+        "sentence_id": 2,
+        "text": "This study directly examined the impact of MMP SNP genotype on the ability of host fibroblasts to promote tumor cell invasion.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:0",
+          "13007205:1",
+          "13007205:3",
+          "13007205:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13007205:3": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:3",
+        "doc_id": 13007205,
+        "sentence_id": 3,
+        "text": "Primary breast fibroblasts were isolated from patients with (n = 13) or without (n = 19) breast cancer, and their ability to promote breast cancer cell invasion was measured in in vitro invasion assays.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f5": [
+            "context_sentence_ids"
+          ],
+          "13007205/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:1",
+          "13007205:4",
+          "13007205:5"
+        ],
+        "score": 0.6178336390553539,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13007205:4": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:4",
+        "doc_id": 13007205,
+        "sentence_id": 4,
+        "text": "Fibroblast invasion-promoting capacity (IPC) was analyzed in relation to donor type (tumor or non-tumor patient), MMP-1, MMP-3, and MMP-9 SNP genotype and MMP activity using independent samples t test and analysis of variance.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:3",
+          "13007205:5",
+          "13007205:6"
+        ],
+        "score": 0.02142857142857143,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13007205:5": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:5",
+        "doc_id": 13007205,
+        "sentence_id": 5,
+        "text": "All statistical tests were two-sided.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f5": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:3",
+          "13007205:4",
+          "13007205:6"
+        ],
+        "score": 0.02142857142857143,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13007205:6": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:6",
+        "doc_id": 13007205,
+        "sentence_id": 6,
+        "text": "Tumor-derived fibroblasts promoted higher levels of invasion than normal fibroblasts (p = 0.041).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:4",
+          "13007205:5",
+          "13007205:8"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13007205:7": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:7",
+        "doc_id": 13007205,
+        "sentence_id": 7,
+        "text": "When IPC was related to genotype, higher levels of IPC were generated by tumor fibroblasts with the high-expressing MMP-3 5A/5A genotype compared with the 5A/6A and 6A/6A genotypes (p = 0.05 and 0.07, respectively), and this was associated with enhanced MMP-3 release.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:5",
+          "13007205:6",
+          "13007205:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13007205:8": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:8",
+        "doc_id": 13007205,
+        "sentence_id": 8,
+        "text": "The functional importance of MMP-3 was demonstrated by enhanced invasion in the presence of recombinant MMP-3, whereas reduction occurred in the presence of a specific MMP-3 inhibitor.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:6"
+        ],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13007205:9": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:9",
+        "doc_id": 13007205,
+        "sentence_id": 9,
+        "text": "An inverse relationship was demonstrated between fibroblast IPC and the high-expressing MMP-1 genotype (p = 0.031), but no relationship was seen with MMP-9 SNP status.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:11",
+          "13007205:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13007205:10": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:10",
+        "doc_id": 13007205,
+        "sentence_id": 10,
+        "text": "In contrast, normal fibroblasts showed no variation in IPC in relation to MMP genotype, with MMP-3 5A/5A fibroblasts exhibiting significantly lower levels of IPC than their tumor-derived counterparts (p = 0.04).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:11",
+          "13007205:8"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13007205:11": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:11",
+        "doc_id": 13007205,
+        "sentence_id": 11,
+        "text": "This study has shown that tumor-derived fibroblasts exhibit higher levels of IPC than normal fibroblasts and that the MMP-3 5A/5A genotype contributes to this through enhanced MMP-3 release.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.12142857142857144,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13007205:12": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:12",
+        "doc_id": 13007205,
+        "sentence_id": 12,
+        "text": "Despite a high-expressing genotype, normal fibroblasts do not exhibit higher IPC or enhanced MMP release.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:11",
+          "13007205:14"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13007205:13": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:13",
+        "doc_id": 13007205,
+        "sentence_id": 13,
+        "text": "This suggests that more complex changes occur in tumor-derived fibroblasts, enabling full expression of the MMP SNP genotype and these possibly are epigenetic in nature.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13007205:11",
+          "13007205:14"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13007205:14": {
+        "node_id": "scifact_v1_2dad77882e:S:13007205:14",
+        "doc_id": 13007205,
+        "sentence_id": 14,
+        "text": "The results do suggest that, in women with breast cancer, a high-expressing MMP-3 genotype may promote tumor progression more effectively.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13007205/f18": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.5676090015960685,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:0": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:0",
+        "doc_id": 13519661,
+        "sentence_id": 0,
+        "text": "Background Checkpoint kinase 2 (CHEK2) averts cancer development by promoting cell cycle arrest and activating DNA repair in genetically damaged cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13519661/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:1",
+          "13519661:2"
+        ],
+        "score": 0.8748739099217404,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:1": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:1",
+        "doc_id": 13519661,
+        "sentence_id": 1,
+        "text": "Previous investigation has established a role for the CHEK2 gene in breast cancer aetiology, but studies have largely been limited to the rare 1100delC mutation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13519661/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:0",
+          "13519661:2"
+        ],
+        "score": 0.6736717630311275,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:2": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:2",
+        "doc_id": 13519661,
+        "sentence_id": 2,
+        "text": "Whether common polymorphisms in this gene influence breast cancer risk remains unknown.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:0",
+          "13519661:1",
+          "13519661:4"
+        ],
+        "score": 0.6921996671896352,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:3": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:3",
+        "doc_id": 13519661,
+        "sentence_id": 3,
+        "text": "In this study, we aimed to assess the importance of common CHEK2 variants on population risk for breast cancer by capturing the majority of diversity in the gene using haplotype tagging single nucleotide polymorphisms (tagSNPs).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:1",
+          "13519661:2",
+          "13519661:4",
+          "13519661:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "13519661:4": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:4",
+        "doc_id": 13519661,
+        "sentence_id": 4,
+        "text": "Methods and Findings We analyzed 14 common SNPs spanning 52 kilobases (kb) of the CHEK2 gene in 92 Swedish women.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13519661/f4": [
+            "context_sentence_ids"
+          ],
+          "13519661/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:2",
+          "13519661:5",
+          "13519661:6"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:5": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:5",
+        "doc_id": 13519661,
+        "sentence_id": 5,
+        "text": "Coverage evaluation indicated that these typed SNPs would efficiently convey association signal also from untyped SNPs in the same region.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13519661/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:4",
+          "13519661:6",
+          "13519661:7"
+        ],
+        "score": 0.25,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:6": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:6",
+        "doc_id": 13519661,
+        "sentence_id": 6,
+        "text": "Six of the 14 SNPs predicted well both the haplotypic and single SNP variations within CHEK2.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13519661/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:4",
+          "13519661:5",
+          "13519661:7",
+          "13519661:8"
+        ],
+        "score": 0.25,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:7": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:7",
+        "doc_id": 13519661,
+        "sentence_id": 7,
+        "text": "We genotyped these six tagSNPs in 1,577 postmenopausal breast cancer cases and 1,513 population controls, but found no convincing association between any common CHEK2 haplotype and breast cancer risk.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13519661/f5": [
+            "result_sentence_ids"
+          ],
+          "13519661/f6": [
+            "context_sentence_ids"
+          ],
+          "13519661/f8": [
+            "context_sentence_ids"
+          ],
+          "13519661/f7": [
+            "context_sentence_ids"
+          ],
+          "13519661/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:5",
+          "13519661:6",
+          "13519661:8",
+          "13519661:9"
+        ],
+        "score": 0.7978238289520178,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:8": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:8",
+        "doc_id": 13519661,
+        "sentence_id": 8,
+        "text": "The 1100delC mutation was rare in our Swedish population—0.7% in cases and 0.4% in controls— with a corresponding odds ratio for carriers versus noncarriers of 2.26 (95% confidence interval, 0.99–5.15).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13519661/f6": [
+            "result_sentence_ids"
+          ],
+          "13519661/f8": [
+            "result_sentence_ids"
+          ],
+          "13519661/f7": [
+            "result_sentence_ids"
+          ],
+          "13519661/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:6",
+          "13519661:7",
+          "13519661:9"
+        ],
+        "score": 0.25,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "13519661:9": {
+        "node_id": "scifact_v1_2dad77882e:S:13519661:9",
+        "doc_id": 13519661,
+        "sentence_id": 9,
+        "text": "Estimates of the population frequency and the odds ratio of 1100delC indicate that our sample is representative of a Northern European population.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "13519661/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "13519661:7",
+          "13519661:8"
+        ],
+        "score": 0.25,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15512462:0": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:0",
+        "doc_id": 15512462,
+        "sentence_id": 0,
+        "text": "OBJECTIVE To compare the incidence of cancer among women with and without a history of pre-eclampsia.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f4": [
+            "context_sentence_ids"
+          ],
+          "15512462/f7": [
+            "context_sentence_ids"
+          ],
+          "15512462/f2": [
+            "context_sentence_ids"
+          ],
+          "15512462/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:1",
+          "15512462:2"
+        ],
+        "score": 0.2251982737570498,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15512462:1": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:1",
+        "doc_id": 15512462,
+        "sentence_id": 1,
+        "text": "DESIGN Cohort study.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f4": [
+            "context_sentence_ids"
+          ],
+          "15512462/f7": [
+            "context_sentence_ids"
+          ],
+          "15512462/f2": [
+            "context_sentence_ids"
+          ],
+          "15512462/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:0",
+          "15512462:2"
+        ],
+        "score": 0.03,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15512462:2": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:2",
+        "doc_id": 15512462,
+        "sentence_id": 2,
+        "text": "SETTING Jerusalem perinatal study of women who delivered in three large hospitals in West Jerusalem during 1964-76.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f11": [
+            "context_sentence_ids"
+          ],
+          "15512462/f4": [
+            "context_sentence_ids"
+          ],
+          "15512462/f7": [
+            "context_sentence_ids"
+          ],
+          "15512462/f2": [
+            "context_sentence_ids"
+          ],
+          "15512462/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:0",
+          "15512462:1",
+          "15512462:4"
+        ],
+        "score": 0.03,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15512462:3": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:3",
+        "doc_id": 15512462,
+        "sentence_id": 3,
+        "text": "PARTICIPANTS 37 033 women.   \n",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:1",
+          "15512462:2",
+          "15512462:4",
+          "15512462:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15512462:4": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:4",
+        "doc_id": 15512462,
+        "sentence_id": 4,
+        "text": "MAIN OUTCOME MEASURES Age adjusted and multivariable adjusted hazard ratios for cancer incidence for the entire cohort and for women who were primiparous at study entry.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f7": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:2",
+          "15512462:5",
+          "15512462:6"
+        ],
+        "score": 0.19614505899120743,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15512462:5": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:5",
+        "doc_id": 15512462,
+        "sentence_id": 5,
+        "text": "RESULTS Cancer developed in 91 women who had pre-eclampsia and 2204 who did not (hazard ratio 1.27, 95% confidence interval 1.03 to 1.57).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f4": [
+            "context_sentence_ids"
+          ],
+          "15512462/f2": [
+            "context_sentence_ids"
+          ],
+          "15512462/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:4",
+          "15512462:6",
+          "15512462:7"
+        ],
+        "score": 0.3968139302869822,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "15512462:6": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:6",
+        "doc_id": 15512462,
+        "sentence_id": 6,
+        "text": "The risk of site specific cancers was increased, particularly of the stomach, ovary epithelium, breast, and lung or larynx.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f4": [
+            "result_sentence_ids"
+          ],
+          "15512462/f2": [
+            "result_sentence_ids"
+          ],
+          "15512462/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:4",
+          "15512462:5",
+          "15512462:7",
+          "15512462:8"
+        ],
+        "score": 0.6012149532534319,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15512462:7": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:7",
+        "doc_id": 15512462,
+        "sentence_id": 7,
+        "text": "The incidence of cancer of the stomach, breast, ovary, kidney, and lung or larynx was increased in primiparous women at study entry who had a history pre-eclampsia.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:5",
+          "15512462:6",
+          "15512462:8",
+          "15512462:9"
+        ],
+        "score": 0.5333250411978183,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15512462:8": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:8",
+        "doc_id": 15512462,
+        "sentence_id": 8,
+        "text": "CONCLUSIONS A history of pre-eclampsia is associated with increases in overall risk of cancer and incidence at several sites.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:6",
+          "15512462:7",
+          "15512462:9"
+        ],
+        "score": 0.29444706584765123,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "15512462:9": {
+        "node_id": "scifact_v1_2dad77882e:S:15512462:9",
+        "doc_id": 15512462,
+        "sentence_id": 9,
+        "text": "This may be explained by environmental and genetic factors common to the development of pre-eclampsia and cancer in this population.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15512462/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15512462:7",
+          "15512462:8"
+        ],
+        "score": 0.9432219122881388,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18340282:0": {
+        "node_id": "scifact_v1_2dad77882e:S:18340282:0",
+        "doc_id": 18340282,
+        "sentence_id": 0,
+        "text": "BACKGROUND Information is scarce about the combined effects on breast cancer incidence of low-penetrance genetic susceptibility polymorphisms and environmental factors (reproductive, behavioural, and anthropometric risk factors for breast cancer).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18340282:1",
+          "18340282:2"
+        ],
+        "score": 1.075,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18340282:1": {
+        "node_id": "scifact_v1_2dad77882e:S:18340282:1",
+        "doc_id": 18340282,
+        "sentence_id": 1,
+        "text": "To test for evidence of gene-environment interactions, we compared genotypic relative risks for breast cancer across the other risk factors in a large UK prospective study.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18340282/f1": [
+            "context_sentence_ids"
+          ],
+          "18340282/f4": [
+            "context_sentence_ids"
+          ],
+          "18340282/f2": [
+            "context_sentence_ids"
+          ],
+          "18340282/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18340282:0",
+          "18340282:2",
+          "18340282:3"
+        ],
+        "score": 0.6548495721526125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18340282:2": {
+        "node_id": "scifact_v1_2dad77882e:S:18340282:2",
+        "doc_id": 18340282,
+        "sentence_id": 2,
+        "text": "METHODS We tested gene-environment interactions in 7610 women who developed breast cancer and 10 196 controls without the disease, studying the effects of 12 polymorphisms (FGFR2-rs2981582, TNRC9-rs3803662, 2q35-rs13387042, MAP3K1-rs889312, 8q24-rs13281615, 2p-rs4666451, 5p12-rs981782, CASP8-rs1045485, LSP1-rs3817198, 5q-rs30099, TGFB1-rs1982073, and ATM-rs1800054) in relation to prospectively collected information about ten established environmental risk factors (age at menarche, parity, age at first birth, breastfeeding, menopausal status, age at menopause, use of hormone replacement therapy, body-mass index, height, and alcohol consumption).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18340282/f1": [
+            "context_sentence_ids"
+          ],
+          "18340282/f4": [
+            "context_sentence_ids"
+          ],
+          "18340282/f2": [
+            "context_sentence_ids"
+          ],
+          "18340282/f3": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18340282:0",
+          "18340282:1",
+          "18340282:3",
+          "18340282:4"
+        ],
+        "score": 0.449987396658344,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18340282:3": {
+        "node_id": "scifact_v1_2dad77882e:S:18340282:3",
+        "doc_id": 18340282,
+        "sentence_id": 3,
+        "text": "FINDINGS After allowance for multiple testing none of the 120 comparisons yielded significant evidence of a gene-environment interaction.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18340282/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18340282:1",
+          "18340282:2",
+          "18340282:4",
+          "18340282:5"
+        ],
+        "score": 0.205,
+        "section": "result",
+        "retrieval_role": "seed"
+      },
+      "18340282:4": {
+        "node_id": "scifact_v1_2dad77882e:S:18340282:4",
+        "doc_id": 18340282,
+        "sentence_id": 4,
+        "text": "By contrast with previous suggestions, there was little evidence that the genotypic relative risks were affected by use of hormone replacement therapy, either overall or for oestrogen-receptor-positive disease.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18340282/f2": [
+            "result_sentence_ids"
+          ],
+          "18340282/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18340282:2",
+          "18340282:3",
+          "18340282:5",
+          "18340282:6"
+        ],
+        "score": 0.175,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18340282:5": {
+        "node_id": "scifact_v1_2dad77882e:S:18340282:5",
+        "doc_id": 18340282,
+        "sentence_id": 5,
+        "text": "Only one of the 12 polymorphisms was correlated with any of the ten other risk factors: carriers of the high-risk C allele of MAP3K1-rs889312 were significantly shorter than non-carriers (mean height 162.4 cm [95% CI 162.1-162.7] vs 163.1 cm [162.9-163.2]; p=0.01 after allowance for multiple testing).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18340282/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18340282:3",
+          "18340282:4",
+          "18340282:6"
+        ],
+        "score": 0.2867737937696536,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "18340282:6": {
+        "node_id": "scifact_v1_2dad77882e:S:18340282:6",
+        "doc_id": 18340282,
+        "sentence_id": 6,
+        "text": "INTERPRETATION Risks of breast cancer associated with low-penetrance susceptibility polymorphisms do not vary significantly with these ten established environmental risk factors.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "18340282/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18340282:4",
+          "18340282:5"
+        ],
+        "score": 0.8861929396193376,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "18340282:7": {
+        "node_id": "scifact_v1_2dad77882e:S:18340282:7",
+        "doc_id": 18340282,
+        "sentence_id": 7,
+        "text": "FUNDING Cancer Research UK and the UK Medical Research Council.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "18340282:5",
+          "18340282:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "21874312:0": {
+        "node_id": "scifact_v1_2dad77882e:S:21874312:0",
+        "doc_id": 21874312,
+        "sentence_id": 0,
+        "text": "A classification of risk for developing breast cancer has been devised based solely on the appearance of the breast parenchyma by mammography.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21874312/f1": [
+            "result_sentence_ids"
+          ],
+          "21874312/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21874312:1",
+          "21874312:2"
+        ],
+        "score": 0.8692405689433356,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21874312:1": {
+        "node_id": "scifact_v1_2dad77882e:S:21874312:1",
+        "doc_id": 21874312,
+        "sentence_id": 1,
+        "text": "Four groups of patients were isolated.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21874312/f1": [
+            "context_sentence_ids"
+          ],
+          "21874312/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21874312:0",
+          "21874312:2",
+          "21874312:3"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21874312:2": {
+        "node_id": "scifact_v1_2dad77882e:S:21874312:2",
+        "doc_id": 21874312,
+        "sentence_id": 2,
+        "text": "The study encompassed a five-year period and was done by reviewing the mammograms of all women over the age of 30 who had been examined at Hutzel Hospital, Detroit.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21874312/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21874312:0",
+          "21874312:1",
+          "21874312:3",
+          "21874312:4"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21874312:3": {
+        "node_id": "scifact_v1_2dad77882e:S:21874312:3",
+        "doc_id": 21874312,
+        "sentence_id": 3,
+        "text": "The average time of followup would be approximately 2 1/2 years.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21874312/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21874312:1",
+          "21874312:2",
+          "21874312:4",
+          "21874312:5"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21874312:4": {
+        "node_id": "scifact_v1_2dad77882e:S:21874312:4",
+        "doc_id": 21874312,
+        "sentence_id": 4,
+        "text": "Four groups had an incidence of developing breast cancer of 0.1, 0.4, 1.7, and 2.2.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21874312/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21874312:2",
+          "21874312:3",
+          "21874312:5"
+        ],
+        "score": 0.8080271491705728,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "21874312:5": {
+        "node_id": "scifact_v1_2dad77882e:S:21874312:5",
+        "doc_id": 21874312,
+        "sentence_id": 5,
+        "text": "These parenchymal patterns are described and criteria for their identification are given.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "21874312/f1": [
+            "context_sentence_ids"
+          ],
+          "21874312/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "21874312:3",
+          "21874312:4"
+        ],
+        "score": 0.0375,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23557241:0": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:0",
+        "doc_id": 23557241,
+        "sentence_id": 0,
+        "text": "BACKGROUND Emerging evidence suggests an association between female prenatal experience and her subsequent risk of developing breast cancer.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:2"
+        ],
+        "score": 0.7083069290788812,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23557241:1": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:1",
+        "doc_id": 23557241,
+        "sentence_id": 1,
+        "text": "Potential underlying mechanisms include variation in amounts of maternal endogenous sex hormones and growth hormones, germ-cell mutations, formation of cancer stem-cells, and other genetic or epigenetic events.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:0",
+          "23557241:2",
+          "23557241:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23557241:2": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:2",
+        "doc_id": 23557241,
+        "sentence_id": 2,
+        "text": "We reviewed and summarised quantitatively the available data on intrauterine exposures and risk of breast cancer.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23557241/f5": [
+            "context_sentence_ids"
+          ],
+          "23557241/f3": [
+            "context_sentence_ids"
+          ],
+          "23557241/f4": [
+            "context_sentence_ids"
+          ],
+          "23557241/f8": [
+            "context_sentence_ids"
+          ],
+          "23557241/f1": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:0",
+          "23557241:3",
+          "23557241:4"
+        ],
+        "score": 0.5242257718968055,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23557241:3": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:3",
+        "doc_id": 23557241,
+        "sentence_id": 3,
+        "text": "METHODS We systematically searched for studies that assessed association between perinatal factors and risk of breast cancer.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23557241/f5": [
+            "context_sentence_ids"
+          ],
+          "23557241/f3": [
+            "context_sentence_ids"
+          ],
+          "23557241/f4": [
+            "context_sentence_ids"
+          ],
+          "23557241/f8": [
+            "context_sentence_ids"
+          ],
+          "23557241/f1": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:2",
+          "23557241:4"
+        ],
+        "score": 0.7175121270838242,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23557241:4": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:4",
+        "doc_id": 23557241,
+        "sentence_id": 4,
+        "text": "We reviewed separately each of the perinatal factors, including birthweight, birth length, parental age at delivery, gestational age, intrauterine exposure to diethylstilbestrol, twin membership, maternal pre-eclampsia or eclampsia, and other factors.   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23557241/f5": [
+            "context_sentence_ids"
+          ],
+          "23557241/f3": [
+            "context_sentence_ids"
+          ],
+          "23557241/f4": [
+            "context_sentence_ids"
+          ],
+          "23557241/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:2",
+          "23557241:3",
+          "23557241:6"
+        ],
+        "score": 0.024999999999999998,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23557241:5": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:5",
+        "doc_id": 23557241,
+        "sentence_id": 5,
+        "text": "FINDINGS We identified 57 studies published between Oct 1, 1980, and June 21, 2007.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:3",
+          "23557241:4",
+          "23557241:6",
+          "23557241:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23557241:6": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:6",
+        "doc_id": 23557241,
+        "sentence_id": 6,
+        "text": "Increased risk of breast cancer was noted with increased birthweight (relative risk [RR] 1.15 [95% CI 1.09-1.21]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19]).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23557241/f5": [
+            "context_sentence_ids"
+          ],
+          "23557241/f3": [
+            "result_sentence_ids"
+          ],
+          "23557241/f4": [
+            "result_sentence_ids"
+          ],
+          "23557241/f8": [
+            "context_sentence_ids"
+          ],
+          "23557241/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:4",
+          "23557241:7",
+          "23557241:8"
+        ],
+        "score": 0.4342611998303618,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23557241:7": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:7",
+        "doc_id": 23557241,
+        "sentence_id": 7,
+        "text": "Decreased risk of breast cancer was noted for maternal pre-eclampsia and eclampsia (0.48 [0.30-0.78]) and twin membership (0.93 [0.87-1.00]).",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23557241/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:6",
+          "23557241:8",
+          "23557241:9"
+        ],
+        "score": 0.5283250411978183,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23557241:8": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:8",
+        "doc_id": 23557241,
+        "sentence_id": 8,
+        "text": "No association was noted between risk of breast cancer and gestational age at birth (0.95 [0.71-1.26]) or maternal diethylstilbestrol treatment (1.40 [0.86-2.28]).   \n",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23557241/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:6",
+          "23557241:7",
+          "23557241:9"
+        ],
+        "score": 0.515812595078179,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23557241:9": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:9",
+        "doc_id": 23557241,
+        "sentence_id": 9,
+        "text": "INTERPRETATION The intrauterine environment contributes to the predisposition of women to breast cancer in adulthood.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:7",
+          "23557241:8"
+        ],
+        "score": 0.6143177024814697,
+        "section": "conclusion",
+        "retrieval_role": "seed"
+      },
+      "23557241:10": {
+        "node_id": "scifact_v1_2dad77882e:S:23557241:10",
+        "doc_id": 23557241,
+        "sentence_id": 10,
+        "text": "The in-utero mechanisms responsible for such predisposition need to be elucidated.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23557241:8",
+          "23557241:9"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      }
+    },
+    "context": {
+      "claim": "Breast cancer development is determined exclusively by genetic factors.",
+      "papers": [
+        {
+          "doc_id": 13519661,
+          "title": "Linkage Disequilibrium Mapping of       CHEK2: Common Variation and Breast Cancer Risk     ",
+          "rank": 1
+        },
+        {
+          "doc_id": 18340282,
+          "title": "Gene–environment interactions in 7610 women with breast cancer: prospective evidence from the Million Women Study",
+          "rank": 2
+        },
+        {
+          "doc_id": 3285322,
+          "title": "Clinical and pathologic characteristics of patients with BRCA-positive and BRCA-negative breast cancer.",
+          "rank": 3
+        },
+        {
+          "doc_id": 21874312,
+          "title": "Risk for breast cancer development determined by mammographic parenchymal pattern.",
+          "rank": 4
+        },
+        {
+          "doc_id": 15512462,
+          "title": "Cancer after pre-eclampsia: follow up of the Jerusalem perinatal study cohort.",
+          "rank": 5
+        },
+        {
+          "doc_id": 23557241,
+          "title": "Intrauterine factors and risk of breast cancer: a systematic review and meta-analysis of current evidence.",
+          "rank": 6
+        },
+        {
+          "doc_id": 13007205,
+          "title": "Intrinsic genetic characteristics determine tumor-modifying capacity of fibroblasts: matrix metalloproteinase-3 5A/5A genotype enhances breast cancer cell invasion",
+          "rank": 7
+        },
+        {
+          "doc_id": 8963413,
+          "title": "PD-L1 expression in human cancers and its association with clinical outcomes",
+          "rank": 8
+        },
+        {
+          "doc_id": 2015126,
+          "title": "Management of women who have a genetic predisposition for breast cancer.",
+          "rank": 9
+        },
+        {
+          "doc_id": 878526,
+          "title": "Neutrophils support lung colonization of metastasis-initiating breast cancer cells",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "13519661:0": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:0",
+          "doc_id": 13519661,
+          "sentence_id": 0,
+          "text": "Background Checkpoint kinase 2 (CHEK2) averts cancer development by promoting cell cycle arrest and activating DNA repair in genetically damaged cells.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "13519661/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:1": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:1",
+          "doc_id": 13519661,
+          "sentence_id": 1,
+          "text": "Previous investigation has established a role for the CHEK2 gene in breast cancer aetiology, but studies have largely been limited to the rare 1100delC mutation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:2": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:2",
+          "doc_id": 13519661,
+          "sentence_id": 2,
+          "text": "Whether common polymorphisms in this gene influence breast cancer risk remains unknown.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18340282:0": {
+          "node_id": "scifact_v1_2dad77882e:S:18340282:0",
+          "doc_id": 18340282,
+          "sentence_id": 0,
+          "text": "BACKGROUND Information is scarce about the combined effects on breast cancer incidence of low-penetrance genetic susceptibility polymorphisms and environmental factors (reproductive, behavioural, and anthropometric risk factors for breast cancer).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18340282:1": {
+          "node_id": "scifact_v1_2dad77882e:S:18340282:1",
+          "doc_id": 18340282,
+          "sentence_id": 1,
+          "text": "To test for evidence of gene-environment interactions, we compared genotypic relative risks for breast cancer across the other risk factors in a large UK prospective study.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "18340282/f1": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18340282:2": {
+          "node_id": "scifact_v1_2dad77882e:S:18340282:2",
+          "doc_id": 18340282,
+          "sentence_id": 2,
+          "text": "METHODS We tested gene-environment interactions in 7610 women who developed breast cancer and 10 196 controls without the disease, studying the effects of 12 polymorphisms (FGFR2-rs2981582, TNRC9-rs3803662, 2q35-rs13387042, MAP3K1-rs889312, 8q24-rs13281615, 2p-rs4666451, 5p12-rs981782, CASP8-rs1045485, LSP1-rs3817198, 5q-rs30099, TGFB1-rs1982073, and ATM-rs1800054) in relation to prospectively collected information about ten established environmental risk factors (age at menarche, parity, age at first birth, breastfeeding, menopausal status, age at menopause, use of hormone replacement therapy, body-mass index, height, and alcohol consumption).   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "18340282/f1": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:0": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:0",
+          "doc_id": 3285322,
+          "sentence_id": 0,
+          "text": "PURPOSE Mutations in the BRCA1 and BRCA2 genes confer greater risk of developing breast cancer.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "3285322/f1": [
+              "result_sentence_ids"
+            ],
+            "3285322/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:1": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:1",
+          "doc_id": 3285322,
+          "sentence_id": 1,
+          "text": "We determined whether tumor pathologic features and clinical features differ in patients with and without BRCA mutations.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:2": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:2",
+          "doc_id": 3285322,
+          "sentence_id": 2,
+          "text": "PATIENTS AND METHODS Tumor pathologic features and clinical characteristics were examined in 491 women with breast cancer who underwent genetic testing for BRCA mutations between 1997 and 2006.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21874312:0": {
+          "node_id": "scifact_v1_2dad77882e:S:21874312:0",
+          "doc_id": 21874312,
+          "sentence_id": 0,
+          "text": "A classification of risk for developing breast cancer has been devised based solely on the appearance of the breast parenchyma by mammography.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "21874312/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21874312:1": {
+          "node_id": "scifact_v1_2dad77882e:S:21874312:1",
+          "doc_id": 21874312,
+          "sentence_id": 1,
+          "text": "Four groups of patients were isolated.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "21874312/f1": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21874312:2": {
+          "node_id": "scifact_v1_2dad77882e:S:21874312:2",
+          "doc_id": 21874312,
+          "sentence_id": 2,
+          "text": "The study encompassed a five-year period and was done by reviewing the mammograms of all women over the age of 30 who had been examined at Hutzel Hospital, Detroit.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:7": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:7",
+          "doc_id": 15512462,
+          "sentence_id": 7,
+          "text": "The incidence of cancer of the stomach, breast, ovary, kidney, and lung or larynx was increased in primiparous women at study entry who had a history pre-eclampsia.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:8": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:8",
+          "doc_id": 15512462,
+          "sentence_id": 8,
+          "text": "CONCLUSIONS A history of pre-eclampsia is associated with increases in overall risk of cancer and incidence at several sites.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "15512462/f11": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:9": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:9",
+          "doc_id": 15512462,
+          "sentence_id": 9,
+          "text": "This may be explained by environmental and genetic factors common to the development of pre-eclampsia and cancer in this population.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "15512462/f11": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:1": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:1",
+          "doc_id": 23557241,
+          "sentence_id": 1,
+          "text": "Potential underlying mechanisms include variation in amounts of maternal endogenous sex hormones and growth hormones, germ-cell mutations, formation of cancer stem-cells, and other genetic or epigenetic events.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:2": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:2",
+          "doc_id": 23557241,
+          "sentence_id": 2,
+          "text": "We reviewed and summarised quantitatively the available data on intrauterine exposures and risk of breast cancer.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23557241/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:3": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:3",
+          "doc_id": 23557241,
+          "sentence_id": 3,
+          "text": "METHODS We systematically searched for studies that assessed association between perinatal factors and risk of breast cancer.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23557241/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:4": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:4",
+          "doc_id": 23557241,
+          "sentence_id": 4,
+          "text": "We reviewed separately each of the perinatal factors, including birthweight, birth length, parental age at delivery, gestational age, intrauterine exposure to diethylstilbestrol, twin membership, maternal pre-eclampsia or eclampsia, and other factors.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23557241/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:5": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:5",
+          "doc_id": 23557241,
+          "sentence_id": 5,
+          "text": "FINDINGS We identified 57 studies published between Oct 1, 1980, and June 21, 2007.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:1": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:1",
+          "doc_id": 13007205,
+          "sentence_id": 1,
+          "text": "Population studies have suggested that single nucleotide polymorphisms (SNPs) in MMP genes influence levels of expression and may be associated with breast cancer risk and with disease progression.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "13007205/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:2": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:2",
+          "doc_id": 13007205,
+          "sentence_id": 2,
+          "text": "This study directly examined the impact of MMP SNP genotype on the ability of host fibroblasts to promote tumor cell invasion.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:3": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:3",
+          "doc_id": 13007205,
+          "sentence_id": 3,
+          "text": "Primary breast fibroblasts were isolated from patients with (n = 13) or without (n = 19) breast cancer, and their ability to promote breast cancer cell invasion was measured in in vitro invasion assays.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:4": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:4",
+          "doc_id": 13007205,
+          "sentence_id": 4,
+          "text": "Fibroblast invasion-promoting capacity (IPC) was analyzed in relation to donor type (tumor or non-tumor patient), MMP-1, MMP-3, and MMP-9 SNP genotype and MMP activity using independent samples t test and analysis of variance.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:5": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:5",
+          "doc_id": 13007205,
+          "sentence_id": 5,
+          "text": "All statistical tests were two-sided.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8963413:3": {
+          "node_id": "scifact_v1_2dad77882e:S:8963413:3",
+          "doc_id": 8963413,
+          "sentence_id": 3,
+          "text": "The prognostic value of PD-L1 expression in lung cancer, colorectal cancer, and melanoma is controversial.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8963413:4": {
+          "node_id": "scifact_v1_2dad77882e:S:8963413:4",
+          "doc_id": 8963413,
+          "sentence_id": 4,
+          "text": "Blocking antibodies that target PD-1 and PD-L1 have achieved remarkable response rates in cancer patients who have PD-L1-overexpressing tumors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8963413:5": {
+          "node_id": "scifact_v1_2dad77882e:S:8963413:5",
+          "doc_id": 8963413,
+          "sentence_id": 5,
+          "text": "However, using PD-L1 as an exclusive predictive biomarker for cancer immunotherapy is questionable due to the low accuracy of PD-L1 immunohistochemistry staining.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8963413:6": {
+          "node_id": "scifact_v1_2dad77882e:S:8963413:6",
+          "doc_id": 8963413,
+          "sentence_id": 6,
+          "text": "Factors that affect the accuracy of PD-L1 immunohistochemistry staining are as follows.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8963413:7": {
+          "node_id": "scifact_v1_2dad77882e:S:8963413:7",
+          "doc_id": 8963413,
+          "sentence_id": 7,
+          "text": "First, antibodies used in different studies have different sensitivity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2015126:0": {
+          "node_id": "scifact_v1_2dad77882e:S:2015126:0",
+          "doc_id": 2015126,
+          "sentence_id": 0,
+          "text": "The management of women who have a genetic predisposition for breast cancer requires careful planning.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2015126:1": {
+          "node_id": "scifact_v1_2dad77882e:S:2015126:1",
+          "doc_id": 2015126,
+          "sentence_id": 1,
+          "text": "Women who have BRCA 1 and BRCA 2 mutations are at increased risk for breast cancer and for other cancers as well, particularly ovarian cancer.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2015126:2": {
+          "node_id": "scifact_v1_2dad77882e:S:2015126:2",
+          "doc_id": 2015126,
+          "sentence_id": 2,
+          "text": "Screening, prophlyactic surgery, and chemoprevention are commonly utilized strategies in the management of these patients, and women may choose more than one of these strategies.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:1": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:1",
+          "doc_id": 878526,
+          "sentence_id": 1,
+          "text": "The now well-established dependency of cancer cells on their microenvironment suggests that targeting the non-cancer-cell component of the tumour might form a basis for the development of novel therapeutic approaches.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:2": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:2",
+          "doc_id": 878526,
+          "sentence_id": 2,
+          "text": "However, the as-yet poorly characterized contribution of host responses during tumour growth and metastatic progression represents a limitation to exploiting this approach.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:3": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:3",
+          "doc_id": 878526,
+          "sentence_id": 3,
+          "text": "Here we identify neutrophils as the main component and driver of metastatic establishment within the (pre-)metastatic lung microenvironment in mouse breast cancer models.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:4": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:4",
+          "doc_id": 878526,
+          "sentence_id": 4,
+          "text": "Neutrophils have a fundamental role in inflammatory responses and their contribution to tumorigenesis is still controversial.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:5": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:5",
+          "doc_id": 878526,
+          "sentence_id": 5,
+          "text": "Using various strategies to block neutrophil recruitment to the pre-metastatic site, we demonstrate that neutrophils specifically support metastatic initiation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18340282:4": {
+          "node_id": "scifact_v1_2dad77882e:S:18340282:4",
+          "doc_id": 18340282,
+          "sentence_id": 4,
+          "text": "By contrast with previous suggestions, there was little evidence that the genotypic relative risks were affected by use of hormone replacement therapy, either overall or for oestrogen-receptor-positive disease.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18340282:5": {
+          "node_id": "scifact_v1_2dad77882e:S:18340282:5",
+          "doc_id": 18340282,
+          "sentence_id": 5,
+          "text": "Only one of the 12 polymorphisms was correlated with any of the ten other risk factors: carriers of the high-risk C allele of MAP3K1-rs889312 were significantly shorter than non-carriers (mean height 162.4 cm [95% CI 162.1-162.7] vs 163.1 cm [162.9-163.2]; p=0.01 after allowance for multiple testing).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18340282:6": {
+          "node_id": "scifact_v1_2dad77882e:S:18340282:6",
+          "doc_id": 18340282,
+          "sentence_id": 6,
+          "text": "INTERPRETATION Risks of breast cancer associated with low-penetrance susceptibility polymorphisms do not vary significantly with these ten established environmental risk factors.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "18340282/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18340282:7": {
+          "node_id": "scifact_v1_2dad77882e:S:18340282:7",
+          "doc_id": 18340282,
+          "sentence_id": 7,
+          "text": "FUNDING Cancer Research UK and the UK Medical Research Council.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21874312:3": {
+          "node_id": "scifact_v1_2dad77882e:S:21874312:3",
+          "doc_id": 21874312,
+          "sentence_id": 3,
+          "text": "The average time of followup would be approximately 2 1/2 years.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21874312:4": {
+          "node_id": "scifact_v1_2dad77882e:S:21874312:4",
+          "doc_id": 21874312,
+          "sentence_id": 4,
+          "text": "Four groups had an incidence of developing breast cancer of 0.1, 0.4, 1.7, and 2.2.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "21874312:5": {
+          "node_id": "scifact_v1_2dad77882e:S:21874312:5",
+          "doc_id": 21874312,
+          "sentence_id": 5,
+          "text": "These parenchymal patterns are described and criteria for their identification are given.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "21874312/f1": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:5": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:5",
+          "doc_id": 13519661,
+          "sentence_id": 5,
+          "text": "Coverage evaluation indicated that these typed SNPs would efficiently convey association signal also from untyped SNPs in the same region.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:6": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:6",
+          "doc_id": 13519661,
+          "sentence_id": 6,
+          "text": "Six of the 14 SNPs predicted well both the haplotypic and single SNP variations within CHEK2.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:7": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:7",
+          "doc_id": 13519661,
+          "sentence_id": 7,
+          "text": "We genotyped these six tagSNPs in 1,577 postmenopausal breast cancer cases and 1,513 population controls, but found no convincing association between any common CHEK2 haplotype and breast cancer risk.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:8": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:8",
+          "doc_id": 13519661,
+          "sentence_id": 8,
+          "text": "The 1100delC mutation was rare in our Swedish population—0.7% in cases and 0.4% in controls— with a corresponding odds ratio for carriers versus noncarriers of 2.26 (95% confidence interval, 0.99–5.15).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:9": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:9",
+          "doc_id": 13519661,
+          "sentence_id": 9,
+          "text": "Estimates of the population frequency and the odds ratio of 1100delC indicate that our sample is representative of a Northern European population.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:0": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:0",
+          "doc_id": 23557241,
+          "sentence_id": 0,
+          "text": "BACKGROUND Emerging evidence suggests an association between female prenatal experience and her subsequent risk of developing breast cancer.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:3": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:3",
+          "doc_id": 13519661,
+          "sentence_id": 3,
+          "text": "In this study, we aimed to assess the importance of common CHEK2 variants on population risk for breast cancer by capturing the majority of diversity in the gene using haplotype tagging single nucleotide polymorphisms (tagSNPs).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13519661:4": {
+          "node_id": "scifact_v1_2dad77882e:S:13519661:4",
+          "doc_id": 13519661,
+          "sentence_id": 4,
+          "text": "Methods and Findings We analyzed 14 common SNPs spanning 52 kilobases (kb) of the CHEK2 gene in 92 Swedish women.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:3": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:3",
+          "doc_id": 3285322,
+          "sentence_id": 3,
+          "text": "A retrospective review of medical records was conducted to determine clinical characteristics including ethnicity, age and clinical stage at diagnosis, age at parity, number of full-term pregnancies, use of oral contraceptives and hormone replacement therapy, and BRCA mutation status.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:4": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:4",
+          "doc_id": 3285322,
+          "sentence_id": 4,
+          "text": "Tumor pathology was reviewed to determine histologic type, tumor grade, and estrogen receptor, progesterone receptor, and HER-2/neu status.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:8": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:8",
+          "doc_id": 3285322,
+          "sentence_id": 8,
+          "text": "Of the triple-negative cancer patients, BRCA2 mutation carriers were older when diagnosed than BRCA1 mutation carriers and noncarriers (P < .01).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:9": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:9",
+          "doc_id": 3285322,
+          "sentence_id": 9,
+          "text": "CONCLUSION These results suggest that tumors associated with BRCA1 mutations may be divided into two distinct groups, triple-negative and non-triple-negative groups.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:10": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:10",
+          "doc_id": 3285322,
+          "sentence_id": 10,
+          "text": "Future studies should seek to determine whether patients with BRCA1 mutations and triple-negative breast cancer respond to treatment better than BRCA-negative patients with similar tumor pathology.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "18340282:3": {
+          "node_id": "scifact_v1_2dad77882e:S:18340282:3",
+          "doc_id": 18340282,
+          "sentence_id": 3,
+          "text": "FINDINGS After allowance for multiple testing none of the 120 comparisons yielded significant evidence of a gene-environment interaction.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "18340282/f1": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2015126:3": {
+          "node_id": "scifact_v1_2dad77882e:S:2015126:3",
+          "doc_id": 2015126,
+          "sentence_id": 3,
+          "text": "No randomized prospective trials have assessed the impact of these strategies specifically in mutation carriers.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:5": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:5",
+          "doc_id": 3285322,
+          "sentence_id": 5,
+          "text": "RESULTS Of the 491 patients with identified breast cancers, 391 patients were BRCA negative, and 86 patients were BRCA positive.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:6": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:6",
+          "doc_id": 3285322,
+          "sentence_id": 6,
+          "text": "Triple-negative breast cancer (ie, those with negative estrogen receptor, progesterone receptor, and HER-2/neu status) was diagnosed in 57.1% of the BRCA1-positive patients, 23.3% of the BRCA2-positive patients, and 13.8% of the BRCA-negative patients.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3285322:7": {
+          "node_id": "scifact_v1_2dad77882e:S:3285322:7",
+          "doc_id": 3285322,
+          "sentence_id": 7,
+          "text": "BRCA1 mutation carriers had higher nuclear grade tumors than the other two groups (P < .001).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:7": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:7",
+          "doc_id": 23557241,
+          "sentence_id": 7,
+          "text": "Decreased risk of breast cancer was noted for maternal pre-eclampsia and eclampsia (0.48 [0.30-0.78]) and twin membership (0.93 [0.87-1.00]).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23557241/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:8": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:8",
+          "doc_id": 23557241,
+          "sentence_id": 8,
+          "text": "No association was noted between risk of breast cancer and gestational age at birth (0.95 [0.71-1.26]) or maternal diethylstilbestrol treatment (1.40 [0.86-2.28]).   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:9": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:9",
+          "doc_id": 23557241,
+          "sentence_id": 9,
+          "text": "INTERPRETATION The intrauterine environment contributes to the predisposition of women to breast cancer in adulthood.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23557241:10": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:10",
+          "doc_id": 23557241,
+          "sentence_id": 10,
+          "text": "The in-utero mechanisms responsible for such predisposition need to be elucidated.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8963413:0": {
+          "node_id": "scifact_v1_2dad77882e:S:8963413:0",
+          "doc_id": 8963413,
+          "sentence_id": 0,
+          "text": "PD-L1 is an immunoinhibitory molecule that suppresses the activation of T cells, leading to the progression of tumors.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8963413:1": {
+          "node_id": "scifact_v1_2dad77882e:S:8963413:1",
+          "doc_id": 8963413,
+          "sentence_id": 1,
+          "text": "Overexpression of PD-L1 in cancers such as gastric cancer, hepatocellular carcinoma, renal cell carcinoma, esophageal cancer, pancreatic cancer, ovarian cancer, and bladder cancer is associated with poor clinical outcomes.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8963413:2": {
+          "node_id": "scifact_v1_2dad77882e:S:8963413:2",
+          "doc_id": 8963413,
+          "sentence_id": 2,
+          "text": "In contrast, PD-L1 expression correlates with better clinical outcomes in breast cancer and merkel cell carcinoma.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:4": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:4",
+          "doc_id": 15512462,
+          "sentence_id": 4,
+          "text": "MAIN OUTCOME MEASURES Age adjusted and multivariable adjusted hazard ratios for cancer incidence for the entire cohort and for women who were primiparous at study entry.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:5": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:5",
+          "doc_id": 15512462,
+          "sentence_id": 5,
+          "text": "RESULTS Cancer developed in 91 women who had pre-eclampsia and 2204 who did not (hazard ratio 1.27, 95% confidence interval 1.03 to 1.57).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:6": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:6",
+          "doc_id": 15512462,
+          "sentence_id": 6,
+          "text": "The risk of site specific cancers was increased, particularly of the stomach, ovary epithelium, breast, and lung or larynx.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:12": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:12",
+          "doc_id": 13007205,
+          "sentence_id": 12,
+          "text": "Despite a high-expressing genotype, normal fibroblasts do not exhibit higher IPC or enhanced MMP release.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:13": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:13",
+          "doc_id": 13007205,
+          "sentence_id": 13,
+          "text": "This suggests that more complex changes occur in tumor-derived fibroblasts, enabling full expression of the MMP SNP genotype and these possibly are epigenetic in nature.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:14": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:14",
+          "doc_id": 13007205,
+          "sentence_id": 14,
+          "text": "The results do suggest that, in women with breast cancer, a high-expressing MMP-3 genotype may promote tumor progression more effectively.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "23557241:6": {
+          "node_id": "scifact_v1_2dad77882e:S:23557241:6",
+          "doc_id": 23557241,
+          "sentence_id": 6,
+          "text": "Increased risk of breast cancer was noted with increased birthweight (relative risk [RR] 1.15 [95% CI 1.09-1.21]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19]).",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23557241/f5": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:0": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:0",
+          "doc_id": 13007205,
+          "sentence_id": 0,
+          "text": "Stromal fibroblasts can contribute to tumor invasion through the release of matrix metalloproteinases (MMPs).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:0": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:0",
+          "doc_id": 878526,
+          "sentence_id": 0,
+          "text": "Despite progress in the development of drugs that efficiently target cancer cells, treatments for metastatic tumours are often ineffective.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:3": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:3",
+          "doc_id": 15512462,
+          "sentence_id": 3,
+          "text": "PARTICIPANTS 37 033 women.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:6": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:6",
+          "doc_id": 878526,
+          "sentence_id": 6,
+          "text": "Importantly, we find that neutrophil-derived leukotrienes aid the colonization of distant tissues by selectively expanding the sub-pool of cancer cells that retain high tumorigenic potential.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:7": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:7",
+          "doc_id": 878526,
+          "sentence_id": 7,
+          "text": "Genetic or pharmacological inhibition of the leukotriene-generating enzyme arachidonate 5-lipoxygenase (Alox5) abrogates neutrophil pro-metastatic activity and consequently reduces metastasis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "878526:8": {
+          "node_id": "scifact_v1_2dad77882e:S:878526:8",
+          "doc_id": 878526,
+          "sentence_id": 8,
+          "text": "Our results reveal the efficacy of using targeted therapy against a specific tumour microenvironment component and indicate that neutrophil Alox5 inhibition may limit metastatic progression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:0": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:0",
+          "doc_id": 15512462,
+          "sentence_id": 0,
+          "text": "OBJECTIVE To compare the incidence of cancer among women with and without a history of pre-eclampsia.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:1": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:1",
+          "doc_id": 15512462,
+          "sentence_id": 1,
+          "text": "DESIGN Cohort study.   \n",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15512462:2": {
+          "node_id": "scifact_v1_2dad77882e:S:15512462:2",
+          "doc_id": 15512462,
+          "sentence_id": 2,
+          "text": "SETTING Jerusalem perinatal study of women who delivered in three large hospitals in West Jerusalem during 1964-76.   \n",
+          "paper_path_verified": true,
+          "finding_links": {
+            "15512462/f11": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2015126:4": {
+          "node_id": "scifact_v1_2dad77882e:S:2015126:4",
+          "doc_id": 2015126,
+          "sentence_id": 4,
+          "text": "All patients should be informed that screening, prophylactic surgery, and chemoprevention have the potential for harm as well as benefit.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:6": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:6",
+          "doc_id": 13007205,
+          "sentence_id": 6,
+          "text": "Tumor-derived fibroblasts promoted higher levels of invasion than normal fibroblasts (p = 0.041).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:7": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:7",
+          "doc_id": 13007205,
+          "sentence_id": 7,
+          "text": "When IPC was related to genotype, higher levels of IPC were generated by tumor fibroblasts with the high-expressing MMP-3 5A/5A genotype compared with the 5A/6A and 6A/6A genotypes (p = 0.05 and 0.07, respectively), and this was associated with enhanced MMP-3 release.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "13007205:8": {
+          "node_id": "scifact_v1_2dad77882e:S:13007205:8",
+          "doc_id": 13007205,
+          "sentence_id": 8,
+          "text": "The functional importance of MMP-3 was demonstrated by enhanced invasion in the presence of recombinant MMP-3, whereas reduction occurred in the presence of a specific MMP-3 inhibitor.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "13519661/f1": {
+          "doc_id": 13519661,
+          "statement": "Checkpoint kinase 2 (CHEK2) averts cancer development by promoting cell cycle arrest and activating DNA repair in genetically damaged cells.",
+          "relation_category": "EFFECT",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "Checkpoint kinase 2 (CHEK2)",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "cancer development",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_ac6e0e92524989c27132f29a",
+            "entity_fff36e3abe28e2e132326889",
+            "entity_a95c61621fa68b3979a3957a",
+            "entity_2c749f289e02e09a62475e03"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "13519661:0"
+          ]
+        },
+        "18340282/f1": {
+          "doc_id": 18340282,
+          "statement": "After allowance for multiple testing, none of the 120 comparisons between the 12 susceptibility polymorphisms and ten established environmental risk factors yielded significant evidence of an interaction affecting breast cancer risk.",
+          "relation_category": "INTERACTION",
+          "direction": "UNSPECIFIED",
+          "polarity": "NEGATED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "the 12 breast cancer susceptibility polymorphisms",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "genotypic relative risks for breast cancer",
+                "state_text": "12 polymorphisms"
+              }
+            ]
+          },
+          "object": {
+            "text": "the ten established environmental risk factors",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "ten established environmental risk factors"
+              }
+            ]
+          },
+          "condition_ref": "B6",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_29b6555d49ea0e310bd3e98c",
+            "entity_abeafa20c6a67e34b5ec2af5",
+            "entity_b99dc52a3ea797f5c4bb3ff5",
+            "entity_de5d589a9d855864deab98b6",
+            "entity_0fa27febf7225659fc7eb6b8",
+            "entity_977a9dfa0713e51dcf26191b",
+            "entity_3bff18b8560402b07f25000c",
+            "entity_e2e365af9e0128942a3d973a"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "18340282:3",
+            "18340282:6",
+            "18340282:2",
+            "18340282:1"
+          ]
+        },
+        "3285322/f1": {
+          "doc_id": 3285322,
+          "statement": "Mutations in BRCA1 confer greater risk of developing breast cancer.",
+          "relation_category": "ASSOCIATION",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "Mutations in BRCA1",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "MUTATION",
+                "aspect": null,
+                "state_text": "Mutations"
+              }
+            ]
+          },
+          "object": {
+            "text": "risk of developing breast cancer",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B9",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_3bff18b8560402b07f25000c",
+            "entity_06ed9343c27a0631627633f1"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "3285322:0"
+          ]
+        },
+        "21874312/f1": {
+          "doc_id": 21874312,
+          "statement": "A classification of risk for developing breast cancer was devised based solely on the appearance of the breast parenchyma by mammography.",
+          "relation_category": "CLASSIFICATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "classification of risk for developing breast cancer",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "appearance of the breast parenchyma by mammography",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B13",
+          "comparison_ref": "C8",
+          "entity_ids": [
+            "entity_c6640eb1c1ad164f04fa01e2",
+            "entity_753ebcfd3777fe4d4fdc293e",
+            "entity_066890d017b8dd1d7c46d8da"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "21874312:5",
+            "21874312:1",
+            "21874312:0"
+          ]
+        },
+        "15512462/f11": {
+          "doc_id": 15512462,
+          "statement": "Environmental and genetic factors common to the development of pre-eclampsia and cancer in this population may explain the association between a history of pre-eclampsia and increased cancer risk.",
+          "relation_category": "OTHER",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "environmental and genetic factors common to the development of pre-eclampsia and cancer",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "common to the development of pre-eclampsia and cancer in this population"
+              }
+            ]
+          },
+          "object": {
+            "text": "the association between a history of pre-eclampsia and increased cancer risk",
+            "combination": "ALL_OF",
+            "states": []
+          },
+          "condition_ref": "B15",
+          "comparison_ref": "C9",
+          "entity_ids": [
+            "entity_e902419107156de7c5dca219",
+            "entity_55e7957a912c315cd6329e70",
+            "entity_05cbe808c17de1363c1ee4fa"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "15512462:2",
+            "15512462:9",
+            "15512462:8"
+          ]
+        },
+        "23557241/f5": {
+          "doc_id": 23557241,
+          "statement": "Decreased risk of breast cancer was noted for the maternal pre-eclampsia and eclampsia category (RR 0.48, 95% CI 0.30-0.78), described among the reviewed factors as maternal pre-eclampsia or eclampsia.",
+          "relation_category": "ASSOCIATION",
+          "direction": "DECREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "SYNTHESIS",
+          "subject": {
+            "text": "maternal pre-eclampsia and eclampsia",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "risk of breast cancer",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B20",
+          "comparison_ref": "C12",
+          "entity_ids": [
+            "entity_db66918e0e8e74925225cbae",
+            "entity_3bff18b8560402b07f25000c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "23557241:4",
+            "23557241:6",
+            "23557241:3",
+            "23557241:7",
+            "23557241:2"
+          ]
+        },
+        "13007205/f3": {
+          "doc_id": 13007205,
+          "statement": "Population studies have suggested that SNPs in MMP genes may be associated with breast cancer risk.",
+          "relation_category": "ASSOCIATION",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "OBSERVATIONAL",
+          "subject": {
+            "text": "SNPs in MMP genes",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "breast cancer risk",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B23",
+          "comparison_ref": "C13",
+          "entity_ids": [
+            "entity_3bff18b8560402b07f25000c",
+            "entity_fc5c191385cb6313ea438f87"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "13007205:1"
+          ]
+        },
+        "3285322/f2": {
+          "doc_id": 3285322,
+          "statement": "Mutations in BRCA2 confer greater risk of developing breast cancer.",
+          "relation_category": "ASSOCIATION",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "Mutations in BRCA2",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "MUTATION",
+                "aspect": null,
+                "state_text": "Mutations"
+              }
+            ]
+          },
+          "object": {
+            "text": "risk of developing breast cancer",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B9",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_cce1c2b0661123bdf11d7428",
+            "entity_3bff18b8560402b07f25000c"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "3285322:0"
+          ]
+        }
+      },
+      "entities": {
+        "entity_ac6e0e92524989c27132f29a": {
+          "name": "CHEK2",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_fff36e3abe28e2e132326889": {
+          "name": "DNA repair",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_a95c61621fa68b3979a3957a": {
+          "name": "cancer development",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_2c749f289e02e09a62475e03": {
+          "name": "cell cycle arrest",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_29b6555d49ea0e310bd3e98c": {
+          "name": "low-penetrance genetic susceptibility polymorphisms",
+          "type": "GENETIC_VARIANT",
+          "taxon": null
+        },
+        "entity_abeafa20c6a67e34b5ec2af5": {
+          "name": "use of hormone replacement therapy",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_b99dc52a3ea797f5c4bb3ff5": {
+          "name": "ten established environmental risk factors",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_de5d589a9d855864deab98b6": {
+          "name": "height",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_0fa27febf7225659fc7eb6b8": {
+          "name": "controls without the disease",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_977a9dfa0713e51dcf26191b": {
+          "name": "MAP3K1-rs889312",
+          "type": "GENETIC_VARIANT",
+          "taxon": null
+        },
+        "entity_3bff18b8560402b07f25000c": {
+          "name": "breast cancer",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_e2e365af9e0128942a3d973a": {
+          "name": "women who developed breast cancer",
+          "type": "POPULATION",
+          "taxon": null
+        },
+        "entity_06ed9343c27a0631627633f1": {
+          "name": "BRCA1",
+          "type": "GENE",
+          "taxon": null
+        },
+        "entity_c6640eb1c1ad164f04fa01e2": {
+          "name": "breast parenchyma",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_753ebcfd3777fe4d4fdc293e": {
+          "name": "mammography",
+          "type": "METHOD_OR_TOOL",
+          "taxon": null
+        },
+        "entity_066890d017b8dd1d7c46d8da": {
+          "name": "classification of risk for developing breast cancer",
+          "type": "METHOD_OR_TOOL",
+          "taxon": null
+        },
+        "entity_e902419107156de7c5dca219": {
+          "name": "pre-eclampsia",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_55e7957a912c315cd6329e70": {
+          "name": "cancer",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_05cbe808c17de1363c1ee4fa": {
+          "name": "environmental and genetic factors",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_db66918e0e8e74925225cbae": {
+          "name": "maternal pre-eclampsia and eclampsia",
+          "type": "DISEASE",
+          "taxon": null
+        },
+        "entity_fc5c191385cb6313ea438f87": {
+          "name": "single nucleotide polymorphisms (SNPs) in MMP genes",
+          "type": "GENETIC_VARIANT",
+          "taxon": null
+        },
+        "entity_cce1c2b0661123bdf11d7428": {
+          "name": "BRCA2",
+          "type": "GENE",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 13519661,
+          "value": {
+            "background_conditions": [
+              {
+                "text": "genetically damaged cells"
+              }
+            ]
+          }
+        },
+        "B6": {
+          "doc_id": 18340282,
+          "value": {
+            "methods": [
+              {
+                "text": "prospectively collected information"
+              }
+            ],
+            "other": [
+              {
+                "entity_names": [
+                  "low-penetrance genetic susceptibility polymorphisms",
+                  "MAP3K1-rs889312"
+                ],
+                "text": "12 polymorphisms (FGFR2-rs2981582, TNRC9-rs3803662, 2q35-rs13387042, MAP3K1-rs889312, 8q24-rs13281615, 2p-rs4666451, 5p12-rs981782, CASP8-rs1045485, LSP1-rs3817198, 5q-rs30099, TGFB1-rs1982073, and ATM-rs1800054)"
+              },
+              {
+                "entity_names": [
+                  "ten established environmental risk factors",
+                  "use of hormone replacement therapy",
+                  "height"
+                ],
+                "text": "ten established environmental risk factors (age at menarche, parity, age at first birth, breastfeeding, menopausal status, age at menopause, use of hormone replacement therapy, body-mass index, height, and alcohol consumption)"
+              }
+            ],
+            "population": [
+              {
+                "entity_names": [
+                  "women who developed breast cancer"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "7610 women who developed breast cancer"
+              },
+              {
+                "entity_names": [
+                  "controls without the disease"
+                ],
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "10 196 controls without the disease"
+              },
+              {
+                "kind": "GEOGRAPHY",
+                "text": "UK"
+              },
+              {
+                "kind": "SEX",
+                "text": "women"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B9": {
+          "doc_id": 3285322,
+          "value": {}
+        },
+        "B13": {
+          "doc_id": 21874312,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "breast parenchyma"
+                ],
+                "text": "breast parenchyma"
+              }
+            ],
+            "methods": [
+              {
+                "entity_names": [
+                  "mammography"
+                ],
+                "text": "mammography"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B15": {
+          "doc_id": 15512462,
+          "value": {
+            "population": [
+              {
+                "kind": "COHORT_OR_SUBGROUP",
+                "text": "Jerusalem perinatal study of women who delivered in three large hospitals in West Jerusalem during 1964-76"
+              }
+            ],
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B20": {
+          "doc_id": 23557241,
+          "value": {
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        },
+        "B23": {
+          "doc_id": 13007205,
+          "value": {
+            "setting": "CLINICAL_OR_POPULATION"
+          }
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 13519661,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 18340282,
+          "value": {}
+        },
+        "C6": {
+          "doc_id": 3285322,
+          "value": {}
+        },
+        "C8": {
+          "doc_id": 21874312,
+          "value": {}
+        },
+        "C9": {
+          "doc_id": 15512462,
+          "value": {}
+        },
+        "C12": {
+          "doc_id": 23557241,
+          "value": {}
+        },
+        "C13": {
+          "doc_id": 13007205,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47962,
+      "candidate_sentences": 93,
+      "final_sentences": 90,
+      "findings_in_context": 8,
+      "candidate_blocks": 71,
+      "accepted_seeds": 34,
+      "budget_rejected_blocks": 5,
+      "dropped_blocks": [
+        {
+          "seed": "13007205:6",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "13007205:6",
+            "13007205:7",
+            "13007205:8"
+          ]
+        },
+        {
+          "seed": "13007205:8",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "13007205:6",
+            "13007205:7",
+            "13007205:8",
+            "13007205:9",
+            "13007205:10"
+          ]
+        },
+        {
+          "seed": "13007205:11",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "13007205:9",
+            "13007205:10",
+            "13007205:11"
+          ]
+        },
+        {
+          "seed": "13007205:8",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "13007205:9",
+            "13007205:10"
+          ]
+        },
+        {
+          "seed": "13007205:11",
+          "reason": "CHARACTER_BUDGET",
+          "new_sentence_keys": [
+            "13007205:9",
+            "13007205:10",
+            "13007205:11"
+          ]
+        }
+      ],
+      "metadata_dropped": [
+        "8963413/f7",
+        "2015126/f3",
+        "878526/f5",
+        "13519661/f5",
+        "18340282/f4",
+        "21874312/f2",
+        "15512462/f4",
+        "23557241/f3",
+        "13007205/f18",
+        "8963413/f4",
+        "2015126/f5",
+        "878526/f6"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

@@ -1,0 +1,30 @@
+{"time": "2026-12-21T17:35:07+08:00", "event": "STARTED", "api_calls": 0}
+{"time": "2026-12-21T17:35:49+08:00", "event": "STAGE_STARTED", "stage": "source_verification"}
+{"time": "2026-12-21T17:36:00+08:00", "event": "STAGE_FINISHED", "stage": "source_verification", "exit_code": 0}
+{"time": "2026-12-21T17:36:00+08:00", "event": "STAGE_STARTED", "stage": "neo4j_dry_run"}
+{"time": "2026-12-21T17:36:09+08:00", "event": "STAGE_FINISHED", "stage": "neo4j_dry_run", "exit_code": 0}
+{"time": "2026-12-21T17:36:09+08:00", "event": "STAGE_STARTED", "stage": "local_query"}
+{"time": "2026-12-21T17:36:09+08:00", "event": "STAGE_FINISHED", "stage": "local_query", "exit_code": 0}
+{"time": "2026-12-21T17:36:09+08:00", "event": "STAGE_STARTED", "stage": "documentation"}
+{"time": "2026-12-21T17:36:09+08:00", "event": "STAGE_FINISHED", "stage": "documentation", "exit_code": 0}
+{"time": "2026-12-21T17:36:11+08:00", "event": "FINISHED", "exit_code": 0, "status": "READY_TO_BUILD_NEO4J", "api_calls": 0}
+{"time": "2026-12-21T17:38:02+08:00", "event": "STARTED", "api_calls": 0}
+{"time": "2026-12-21T17:38:02+08:00", "event": "STAGE_STARTED", "stage": "source_verification"}
+{"time": "2026-12-21T17:38:13+08:00", "event": "STAGE_FINISHED", "stage": "source_verification", "exit_code": 0}
+{"time": "2026-12-21T17:38:13+08:00", "event": "STAGE_STARTED", "stage": "neo4j_dry_run"}
+{"time": "2026-12-21T17:38:22+08:00", "event": "STAGE_FINISHED", "stage": "neo4j_dry_run", "exit_code": 0}
+{"time": "2026-12-21T17:38:22+08:00", "event": "STAGE_STARTED", "stage": "local_query"}
+{"time": "2026-12-21T17:38:22+08:00", "event": "STAGE_FINISHED", "stage": "local_query", "exit_code": 0}
+{"time": "2026-12-21T17:38:22+08:00", "event": "STAGE_STARTED", "stage": "documentation"}
+{"time": "2026-12-21T17:38:22+08:00", "event": "STAGE_FINISHED", "stage": "documentation", "exit_code": 0}
+{"time": "2026-12-21T17:38:24+08:00", "event": "FINISHED", "exit_code": 0, "status": "READY_TO_BUILD_NEO4J", "api_calls": 0}
+{"time": "2026-12-21T17:39:27+08:00", "event": "STARTED", "api_calls": 0}
+{"time": "2026-12-21T17:39:27+08:00", "event": "STAGE_STARTED", "stage": "source_verification"}
+{"time": "2026-12-21T17:39:37+08:00", "event": "STAGE_FINISHED", "stage": "source_verification", "exit_code": 0}
+{"time": "2026-12-21T17:39:37+08:00", "event": "STAGE_STARTED", "stage": "neo4j_dry_run"}
+{"time": "2026-12-21T17:39:45+08:00", "event": "STAGE_FINISHED", "stage": "neo4j_dry_run", "exit_code": 0}
+{"time": "2026-12-21T17:39:45+08:00", "event": "STAGE_STARTED", "stage": "local_query"}
+{"time": "2026-12-21T17:39:45+08:00", "event": "STAGE_FINISHED", "stage": "local_query", "exit_code": 0}
+{"time": "2026-12-21T17:39:45+08:00", "event": "STAGE_STARTED", "stage": "documentation"}
+{"time": "2026-12-21T17:39:45+08:00", "event": "STAGE_FINISHED", "stage": "documentation", "exit_code": 0}
+{"time": "2026-12-21T17:39:47+08:00", "event": "FINISHED", "exit_code": 0, "status": "READY_TO_BUILD_NEO4J", "api_calls": 0}

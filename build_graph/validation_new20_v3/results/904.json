@@ -1,0 +1,3801 @@
+{
+  "id": 904,
+  "claim": "PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.",
+  "status": "SUCCESS",
+  "retrieval": {
+    "query_text": "PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.",
+    "ranked_papers": [
+      {
+        "doc_id": 7370282,
+        "score": 1.4,
+        "lexical_score": 100.39982831819074,
+        "entity_match_score": 50.94210413603989,
+        "title": "Podoplanin-Rich Stromal Networks Induce Dendritic Cell Motility via Activation of the C-type Lectin Receptor CLEC-2",
+        "rank": 1
+      },
+      {
+        "doc_id": 3825472,
+        "score": 0.4545080392099978,
+        "lexical_score": 36.70380078390272,
+        "entity_match_score": 11.325920960271892,
+        "title": "Cadherin activity is required for activity-induced spine remodeling",
+        "rank": 2
+      },
+      {
+        "doc_id": 8596357,
+        "score": 0.37417801767743486,
+        "lexical_score": 37.5674087352554,
+        "entity_match_score": 0.0,
+        "title": "Porcine circovirus type 2 DNA influences cytoskeleton rearrangements in plasmacytoid and monocyte-derived dendritic cells.",
+        "rank": 3
+      },
+      {
+        "doc_id": 15176526,
+        "score": 0.3356375194175595,
+        "lexical_score": 20.25979631829278,
+        "entity_match_score": 17.046039854247788,
+        "title": "Actin and serum response factor transduce physical cues from the microenvironment to regulate epidermal stem cell fate decisions",
+        "rank": 4
+      },
+      {
+        "doc_id": 6454371,
+        "score": 0.32802923458875183,
+        "lexical_score": 20.79385681938617,
+        "entity_match_score": 15.3996392366315,
+        "title": "Macropinocytosis: an endocytic pathway for internalising large gulps.",
+        "rank": 5
+      },
+      {
+        "doc_id": 2603304,
+        "score": 0.32169209971192386,
+        "lexical_score": 24.66703425207847,
+        "entity_match_score": 9.679520342655605,
+        "title": "Siglec-1 Is a Novel Dendritic Cell Receptor That Mediates HIV-1 Trans-Infection Through Recognition of Viral Membrane Gangliosides",
+        "rank": 6
+      },
+      {
+        "doc_id": 23423230,
+        "score": 0.31539514025347226,
+        "lexical_score": 22.736889611821738,
+        "entity_match_score": 11.325920960271892,
+        "title": "The VirB type IV secretion system of Bartonella henselae mediates invasion, proinflammatory activation and antiapoptotic protection of endothelial cells.",
+        "rank": 7
+      },
+      {
+        "doc_id": 24881307,
+        "score": 0.3148612838532797,
+        "lexical_score": 22.683290520895838,
+        "entity_match_score": 11.325920960271892,
+        "title": "Control of synapse development and plasticity by Rho GTPase regulatory proteins",
+        "rank": 8
+      },
+      {
+        "doc_id": 11083121,
+        "score": 0.3141012298167905,
+        "lexical_score": 22.606981226119775,
+        "entity_match_score": 11.325920960271892,
+        "title": "Formins: intermediates in signal-transduction cascades that affect cytoskeletal reorganization.",
+        "rank": 9
+      },
+      {
+        "doc_id": 14188138,
+        "score": 0.3127390147420598,
+        "lexical_score": 22.470215066484364,
+        "entity_match_score": 11.325920960271892,
+        "title": "Abnormal Spine Morphology and Enhanced LTP in LIMK-1 Knockout Mice",
+        "rank": 10
+      }
+    ],
+    "candidate_sentences": {
+      "2603304:0": {
+        "node_id": "scifact_v1_2dad77882e:S:2603304:0",
+        "doc_id": 2603304,
+        "sentence_id": 0,
+        "text": "Dendritic cells (DCs) are essential antigen-presenting cells for the induction of immunity against pathogens.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.16102728660407006,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2603304:1": {
+        "node_id": "scifact_v1_2dad77882e:S:2603304:1",
+        "doc_id": 2603304,
+        "sentence_id": 1,
+        "text": "However, HIV-1 spread is strongly enhanced in clusters of DCs and CD4(+) T cells.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2603304:0",
+          "2603304:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2603304:2": {
+        "node_id": "scifact_v1_2dad77882e:S:2603304:2",
+        "doc_id": 2603304,
+        "sentence_id": 2,
+        "text": "Uninfected DCs capture HIV-1 and mediate viral transfer to bystander CD4(+) T cells through a process termed trans-infection.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2603304:0",
+          "2603304:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2603304:3": {
+        "node_id": "scifact_v1_2dad77882e:S:2603304:3",
+        "doc_id": 2603304,
+        "sentence_id": 3,
+        "text": "Initial studies identified the C-type lectin DC-SIGN as the HIV-1 binding factor on DCs, which interacts with the viral envelope glycoproteins.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2603304/f5": [
+            "result_sentence_ids"
+          ],
+          "2603304/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2603304:5"
+        ],
+        "score": 0.30675893682773314,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2603304:4": {
+        "node_id": "scifact_v1_2dad77882e:S:2603304:4",
+        "doc_id": 2603304,
+        "sentence_id": 4,
+        "text": "Upon DC maturation, however, DC-SIGN is down-regulated, while HIV-1 capture and trans-infection is strongly enhanced via a glycoprotein-independent capture pathway that recognizes sialyllactose-containing membrane gangliosides.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2603304:3",
+          "2603304:5",
+          "2603304:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "2603304:5": {
+        "node_id": "scifact_v1_2dad77882e:S:2603304:5",
+        "doc_id": 2603304,
+        "sentence_id": 5,
+        "text": "Here we show that the sialic acid-binding Ig-like lectin 1 (Siglec-1, CD169), which is highly expressed on mature DCs, specifically binds HIV-1 and vesicles carrying sialyllactose.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2603304/f10": [
+            "result_sentence_ids"
+          ],
+          "2603304/f13": [
+            "context_sentence_ids"
+          ],
+          "2603304/f14": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2603304:3",
+          "2603304:6",
+          "2603304:7"
+        ],
+        "score": 0.24281677549822245,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2603304:6": {
+        "node_id": "scifact_v1_2dad77882e:S:2603304:6",
+        "doc_id": 2603304,
+        "sentence_id": 6,
+        "text": "Furthermore, Siglec-1 is essential for trans-infection by mature DCs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2603304/f13": [
+            "result_sentence_ids"
+          ],
+          "2603304/f14": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2603304:5",
+          "2603304:7"
+        ],
+        "score": 0.125,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "2603304:7": {
+        "node_id": "scifact_v1_2dad77882e:S:2603304:7",
+        "doc_id": 2603304,
+        "sentence_id": 7,
+        "text": "These findings identify Siglec-1 as a key factor for HIV-1 spread via infectious DC/T-cell synapses, highlighting a novel mechanism that mediates HIV-1 dissemination in activated tissues.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "2603304/f14": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "2603304:5",
+          "2603304:6"
+        ],
+        "score": 0.1794176576210602,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3825472:0": {
+        "node_id": "scifact_v1_2dad77882e:S:3825472:0",
+        "doc_id": 3825472,
+        "sentence_id": 0,
+        "text": "Neural activity induces the remodeling of pre- and postsynaptic membranes, which maintain their apposition through cell adhesion molecules.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3825472:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3825472:1": {
+        "node_id": "scifact_v1_2dad77882e:S:3825472:1",
+        "doc_id": 3825472,
+        "sentence_id": 1,
+        "text": "Among them, N-cadherin is redistributed, undergoes activity-dependent conformational changes, and is required for synaptic plasticity.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3825472:2",
+          "3825472:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "3825472:2": {
+        "node_id": "scifact_v1_2dad77882e:S:3825472:2",
+        "doc_id": 3825472,
+        "sentence_id": 2,
+        "text": "Here, we show that depolarization induces the enlargement of the width of spine head, and that cadherin activity is essential for this synaptic rearrangement.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3825472/f13": [
+            "context_sentence_ids"
+          ],
+          "3825472/f7": [
+            "result_sentence_ids"
+          ],
+          "3825472/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3825472:3",
+          "3825472:4"
+        ],
+        "score": 0.3065201356507453,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3825472:3": {
+        "node_id": "scifact_v1_2dad77882e:S:3825472:3",
+        "doc_id": 3825472,
+        "sentence_id": 3,
+        "text": "Dendritic spines visualized with green fluorescent protein in hippocampal neurons showed an expansion by the activation of AMPA receptor, so that the synaptic apposition zone may be expanded.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3825472/f13": [
+            "context_sentence_ids"
+          ],
+          "3825472/f8": [
+            "result_sentence_ids"
+          ],
+          "3825472/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3825472:2",
+          "3825472:4",
+          "3825472:5"
+        ],
+        "score": 0.33779365357226343,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3825472:4": {
+        "node_id": "scifact_v1_2dad77882e:S:3825472:4",
+        "doc_id": 3825472,
+        "sentence_id": 4,
+        "text": "N-cadherin-venus fusion protein laterally dispersed along the expanding spine head.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3825472/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3825472:2",
+          "3825472:3",
+          "3825472:5",
+          "3825472:6"
+        ],
+        "score": 0.18544763210511497,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3825472:5": {
+        "node_id": "scifact_v1_2dad77882e:S:3825472:5",
+        "doc_id": 3825472,
+        "sentence_id": 5,
+        "text": "Overexpression of dominant-negative forms of N-cadherin resulted in the abrogation of the spine expansion.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3825472/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3825472:3",
+          "3825472:4",
+          "3825472:6",
+          "3825472:7"
+        ],
+        "score": 0.075,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3825472:6": {
+        "node_id": "scifact_v1_2dad77882e:S:3825472:6",
+        "doc_id": 3825472,
+        "sentence_id": 6,
+        "text": "Inhibition of actin polymerization with cytochalasin D abolished the spine expansion.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3825472/f13": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3825472:4",
+          "3825472:5",
+          "3825472:7"
+        ],
+        "score": 0.1803125066363393,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "3825472:7": {
+        "node_id": "scifact_v1_2dad77882e:S:3825472:7",
+        "doc_id": 3825472,
+        "sentence_id": 7,
+        "text": "Together, our data suggest that cadherin-based adhesion machinery coupled with the actin-cytoskeleton is critical for the remodeling of synaptic apposition zone.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "3825472/f13": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "3825472:5",
+          "3825472:6"
+        ],
+        "score": 0.3593398805356608,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6454371:0": {
+        "node_id": "scifact_v1_2dad77882e:S:6454371:0",
+        "doc_id": 6454371,
+        "sentence_id": 0,
+        "text": "Macropinocytosis is a regulated form of endocytosis that mediates the non-selective uptake of solute molecules, nutrients and antigens.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6454371/f3": [
+            "context_sentence_ids"
+          ],
+          "6454371/f4": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6454371:1",
+          "6454371:2"
+        ],
+        "score": 0.03,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6454371:1": {
+        "node_id": "scifact_v1_2dad77882e:S:6454371:1",
+        "doc_id": 6454371,
+        "sentence_id": 1,
+        "text": "It is an actin-dependent process initiated from surface membrane ruffles that give rise to large endocytic vacuoles called macropinosomes.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6454371/f3": [
+            "result_sentence_ids"
+          ],
+          "6454371/f4": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6454371:0",
+          "6454371:2"
+        ],
+        "score": 0.29957976728203606,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6454371:2": {
+        "node_id": "scifact_v1_2dad77882e:S:6454371:2",
+        "doc_id": 6454371,
+        "sentence_id": 2,
+        "text": "Macropinocytosis is important in a range of physiological processes; it is highly active in macrophages and dendritic cells where it is a major pathway for the capture of antigens, it is relevant to cell migration and tumour metastasis and it represents a portal of cell entry exploited by a range of pathogens.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "6454371/f5": [
+            "result_sentence_ids"
+          ],
+          "6454371/f6": [
+            "result_sentence_ids"
+          ],
+          "6454371/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6454371:0",
+          "6454371:1"
+        ],
+        "score": 0.24180291132086718,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "6454371:3": {
+        "node_id": "scifact_v1_2dad77882e:S:6454371:3",
+        "doc_id": 6454371,
+        "sentence_id": 3,
+        "text": "The molecular basis for the formation and maturation of macropinosomes has only recently begun to be defined.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6454371:1",
+          "6454371:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "6454371:4": {
+        "node_id": "scifact_v1_2dad77882e:S:6454371:4",
+        "doc_id": 6454371,
+        "sentence_id": 4,
+        "text": "Here, we review the general characteristics of macropinocytosis, describe some of the regulators of this pathway, which have been identified to date and highlight strategies to explore the relevance of this endocytosis pathway in vivo.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "6454371:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "7370282:0": {
+        "node_id": "scifact_v1_2dad77882e:S:7370282:0",
+        "doc_id": 7370282,
+        "sentence_id": 0,
+        "text": "To initiate adaptive immunity, dendritic cells (DCs) move from parenchymal tissues to lymphoid organs by migrating along stromal scaffolds that display the glycoprotein podoplanin (PDPN).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "7370282:1"
+        ],
+        "score": 0.5659180892320882,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "7370282:1": {
+        "node_id": "scifact_v1_2dad77882e:S:7370282:1",
+        "doc_id": 7370282,
+        "sentence_id": 1,
+        "text": "PDPN is expressed by lymphatic endothelial and fibroblastic reticular cells and promotes blood-lymph separation during development by activating the C-type lectin receptor, CLEC-2, on platelets.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "7370282:0"
+        ],
+        "score": 0.6101502233532234,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "7370282:2": {
+        "node_id": "scifact_v1_2dad77882e:S:7370282:2",
+        "doc_id": 7370282,
+        "sentence_id": 2,
+        "text": "Here, we describe a role for CLEC-2 in the morphodynamic behavior and motility of DCs.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "7370282:0",
+          "7370282:1",
+          "7370282:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "7370282:3": {
+        "node_id": "scifact_v1_2dad77882e:S:7370282:3",
+        "doc_id": 7370282,
+        "sentence_id": 3,
+        "text": "CLEC-2 deficiency in DCs impaired their entry into lymphatics and trafficking to and within lymph nodes, thereby reducing T cell priming.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "7370282:1",
+          "7370282:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "7370282:4": {
+        "node_id": "scifact_v1_2dad77882e:S:7370282:4",
+        "doc_id": 7370282,
+        "sentence_id": 4,
+        "text": "CLEC-2 engagement of PDPN was necessary for DCs to spread and migrate along stromal surfaces and sufficient to induce membrane protrusions.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "7370282/f7": [
+            "result_sentence_ids"
+          ],
+          "7370282/f8": [
+            "result_sentence_ids"
+          ],
+          "7370282/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "7370282:6"
+        ],
+        "score": 0.6551729312434315,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "7370282:5": {
+        "node_id": "scifact_v1_2dad77882e:S:7370282:5",
+        "doc_id": 7370282,
+        "sentence_id": 5,
+        "text": "CLEC-2 activation triggered cell spreading via downregulation of RhoA activity and myosin light-chain phosphorylation and triggered F-actin-rich protrusions via Vav signaling and Rac1 activation.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "7370282:4",
+          "7370282:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "7370282:6": {
+        "node_id": "scifact_v1_2dad77882e:S:7370282:6",
+        "doc_id": 7370282,
+        "sentence_id": 6,
+        "text": "Thus, activation of CLEC-2 by PDPN rearranges the actin cytoskeleton in DCs to promote efficient motility along stromal surfaces.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "7370282/f13": [
+            "result_sentence_ids"
+          ],
+          "7370282/f12": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "7370282:4"
+        ],
+        "score": 1.25,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8596357:0": {
+        "node_id": "scifact_v1_2dad77882e:S:8596357:0",
+        "doc_id": 8596357,
+        "sentence_id": 0,
+        "text": "Functional disruption of dendritic cells (DC) is an important strategy for viral pathogens to evade host defences.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8596357:1",
+          "8596357:2"
+        ],
+        "score": 0.17246137912722137,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8596357:1": {
+        "node_id": "scifact_v1_2dad77882e:S:8596357:1",
+        "doc_id": 8596357,
+        "sentence_id": 1,
+        "text": "In this context, porcine circovirus type 2 (PCV2), a single-stranded DNA virus, impairs plasmacytoid DC (pDC) and conventional DC activation by certain viruses or Toll-like receptor (TLR) ligands.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8596357/f1": [
+            "result_sentence_ids"
+          ],
+          "8596357/f2": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8596357:0",
+          "8596357:2"
+        ],
+        "score": 0.27888341256762195,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8596357:2": {
+        "node_id": "scifact_v1_2dad77882e:S:8596357:2",
+        "doc_id": 8596357,
+        "sentence_id": 2,
+        "text": "This inhibitory capacity is associated with the viral DNA, but the impairment does not affect all signalling cascades; TLR7 ligation by small chemical molecules will still induce interleukin-6 (IL-6) and tumour necrosis factor-α secretion, but not interferon-α or IL-12.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8596357/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8596357:0",
+          "8596357:1",
+          "8596357:4"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8596357:3": {
+        "node_id": "scifact_v1_2dad77882e:S:8596357:3",
+        "doc_id": 8596357,
+        "sentence_id": 3,
+        "text": "In this study, the molecular mechanisms by which silencing occurs were investigated.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8596357:1",
+          "8596357:2",
+          "8596357:4",
+          "8596357:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "8596357:4": {
+        "node_id": "scifact_v1_2dad77882e:S:8596357:4",
+        "doc_id": 8596357,
+        "sentence_id": 4,
+        "text": "PP2, a potent inhibitor of the Lyn and Hck kinases, produced a similar profile to the PCV2 DNA interference with cytokine secretion by pDC, efficiently inhibiting cell activation induced through TLR9, but not TLR7, ligation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8596357/f9": [
+            "context_sentence_ids"
+          ],
+          "8596357/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8596357:2",
+          "8596357:5",
+          "8596357:6"
+        ],
+        "score": 0.260670469451072,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8596357:5": {
+        "node_id": "scifact_v1_2dad77882e:S:8596357:5",
+        "doc_id": 8596357,
+        "sentence_id": 5,
+        "text": "Confocal microscopy and cytometry analysis strongly suggested that PCV2 DNA impairs actin polymerization and endocytosis in pDC and monocyte-derived DC, respectively.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8596357/f9": [
+            "context_sentence_ids"
+          ],
+          "8596357/f7": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8596357:4",
+          "8596357:6"
+        ],
+        "score": 0.2347975010713676,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "8596357:6": {
+        "node_id": "scifact_v1_2dad77882e:S:8596357:6",
+        "doc_id": 8596357,
+        "sentence_id": 6,
+        "text": "Altogether, this study delineates for the first time particular molecular mechanisms involved in PCV2 interference with DC danger recognition, which may be responsible for the virus-induced immunosuppression observed in infected pigs.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "8596357/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "8596357:4",
+          "8596357:5"
+        ],
+        "score": 0.15,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11083121:0": {
+        "node_id": "scifact_v1_2dad77882e:S:11083121:0",
+        "doc_id": 11083121,
+        "sentence_id": 0,
+        "text": "The control of cell growth and polarity depends on a dynamic actin cytoskeleton that has the ability to reorganize in response to developmental and environmental stimuli.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11083121/f1": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11083121:1",
+          "11083121:2"
+        ],
+        "score": 0.31518946977660983,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11083121:1": {
+        "node_id": "scifact_v1_2dad77882e:S:11083121:1",
+        "doc_id": 11083121,
+        "sentence_id": 1,
+        "text": "In animals and fungi, formins are just one of the four major classes of poly-L-proline-containing (PLP) proteins that form part of the signal-transduction cascade that leads to rearrangement of the actin cytoskeleton.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11083121/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11083121:0",
+          "11083121:2",
+          "11083121:3"
+        ],
+        "score": 0.3455843651557117,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11083121:2": {
+        "node_id": "scifact_v1_2dad77882e:S:11083121:2",
+        "doc_id": 11083121,
+        "sentence_id": 2,
+        "text": "Analysis of the Arabidopsis genome sequence indicates that, unlike animals and fungi, formins are the only class of conserved profilin-binding PLP proteins in plants.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11083121/f3": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11083121:0",
+          "11083121:1",
+          "11083121:3"
+        ],
+        "score": 0.11666666666666667,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "11083121:3": {
+        "node_id": "scifact_v1_2dad77882e:S:11083121:3",
+        "doc_id": 11083121,
+        "sentence_id": 3,
+        "text": "Moreover, plant formins show significant structural differences compared with their animal and fungal counterparts, raising the possibility that plant formins are subject to novel mechanisms of control or perform unique roles in plants.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "11083121/f4": [
+            "result_sentence_ids"
+          ],
+          "11083121/f5": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "11083121:1",
+          "11083121:2"
+        ],
+        "score": 0.11666666666666667,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14188138:0": {
+        "node_id": "scifact_v1_2dad77882e:S:14188138:0",
+        "doc_id": 14188138,
+        "sentence_id": 0,
+        "text": "In vitro studies indicate a role for the LIM kinase family in the regulation of cofilin phosphorylation and actin dynamics.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.10291117465965773,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14188138:1": {
+        "node_id": "scifact_v1_2dad77882e:S:14188138:1",
+        "doc_id": 14188138,
+        "sentence_id": 1,
+        "text": "In addition, abnormal expression of LIMK-1 is associated with Williams syndrome, a mental disorder with profound deficits in visuospatial cognition.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14188138:0",
+          "14188138:3"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14188138:2": {
+        "node_id": "scifact_v1_2dad77882e:S:14188138:2",
+        "doc_id": 14188138,
+        "sentence_id": 2,
+        "text": "However, the in vivo function of this family of kinases remains elusive.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14188138:0",
+          "14188138:3",
+          "14188138:4"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "14188138:3": {
+        "node_id": "scifact_v1_2dad77882e:S:14188138:3",
+        "doc_id": 14188138,
+        "sentence_id": 3,
+        "text": "Using LIMK-1 knockout mice, we demonstrate a significant role for LIMK-1 in vivo in regulating cofilin and the actin cytoskeleton.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14188138/f5": [
+            "result_sentence_ids"
+          ],
+          "14188138/f10": [
+            "context_sentence_ids"
+          ],
+          "14188138/f11": [
+            "context_sentence_ids"
+          ],
+          "14188138/f4": [
+            "result_sentence_ids"
+          ],
+          "14188138/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14188138:4",
+          "14188138:5"
+        ],
+        "score": 0.30260439280906937,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14188138:4": {
+        "node_id": "scifact_v1_2dad77882e:S:14188138:4",
+        "doc_id": 14188138,
+        "sentence_id": 4,
+        "text": "Furthermore, we show that the knockout mice exhibited significant abnormalities in spine morphology and in synaptic function, including enhanced hippocampal long-term potentiation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14188138/f10": [
+            "context_sentence_ids"
+          ],
+          "14188138/f11": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14188138:3",
+          "14188138:5",
+          "14188138:6"
+        ],
+        "score": 0.015,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14188138:5": {
+        "node_id": "scifact_v1_2dad77882e:S:14188138:5",
+        "doc_id": 14188138,
+        "sentence_id": 5,
+        "text": "The knockout mice also showed altered fear responses and spatial learning.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14188138/f10": [
+            "context_sentence_ids"
+          ],
+          "14188138/f11": [
+            "context_sentence_ids"
+          ],
+          "14188138/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14188138:3",
+          "14188138:4",
+          "14188138:6"
+        ],
+        "score": 0.115,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "14188138:6": {
+        "node_id": "scifact_v1_2dad77882e:S:14188138:6",
+        "doc_id": 14188138,
+        "sentence_id": 6,
+        "text": "These results indicate that LIMK-1 plays a critical role in dendritic spine morphogenesis and brain function.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "14188138/f10": [
+            "result_sentence_ids"
+          ],
+          "14188138/f11": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "14188138:4",
+          "14188138:5"
+        ],
+        "score": 0.21005337748486405,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15176526:0": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:0",
+        "doc_id": 15176526,
+        "sentence_id": 0,
+        "text": "Epidermal homeostasis depends on a balance between stem cell renewal and differentiation and is regulated by extrinsic signals from the extracellular matrix (ECM).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15176526:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15176526:1": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:1",
+        "doc_id": 15176526,
+        "sentence_id": 1,
+        "text": "A powerful approach to analysing the pathways involved is to engineer single-cell microenvironments in which individual variables are precisely and quantitatively controlled.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15176526:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15176526:2": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:2",
+        "doc_id": 15176526,
+        "sentence_id": 2,
+        "text": "Here, we employ micropatterned surfaces to identify the signalling pathways by which restricted ECM contact triggers human epidermal stem cells to initiate terminal differentiation.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15176526/f4": [
+            "context_sentence_ids"
+          ],
+          "15176526/f7": [
+            "context_sentence_ids"
+          ],
+          "15176526/f5": [
+            "context_sentence_ids"
+          ],
+          "15176526/f6": [
+            "context_sentence_ids"
+          ],
+          "15176526/f12": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE"
+        ],
+        "seed_keys": [],
+        "score": 0.1377079480313582,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15176526:3": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:3",
+        "doc_id": 15176526,
+        "sentence_id": 3,
+        "text": "On small (20 μm diameter) circular islands, keratinocytes remained rounded, and differentiated at higher frequency than cells that could spread on large (50 μm diameter) islands.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15176526:2",
+          "15176526:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15176526:4": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:4",
+        "doc_id": 15176526,
+        "sentence_id": 4,
+        "text": "Differentiation did not depend on ECM composition or density.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15176526:2",
+          "15176526:5",
+          "15176526:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "15176526:5": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:5",
+        "doc_id": 15176526,
+        "sentence_id": 5,
+        "text": "Rather, the actin cytoskeleton mediated shape-induced differentiation by regulating serum response factor (SRF) transcriptional activity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15176526/f4": [
+            "result_sentence_ids"
+          ],
+          "15176526/f7": [
+            "context_sentence_ids"
+          ],
+          "15176526/f5": [
+            "context_sentence_ids"
+          ],
+          "15176526/f6": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15176526:6",
+          "15176526:7"
+        ],
+        "score": 0.39004878316446223,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15176526:6": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:6",
+        "doc_id": 15176526,
+        "sentence_id": 6,
+        "text": "Knockdown of SRF or its co-factor MAL inhibited differentiation, whereas overexpression of MAL stimulated SRF activity and involucrin expression.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15176526/f7": [
+            "result_sentence_ids"
+          ],
+          "15176526/f5": [
+            "result_sentence_ids"
+          ],
+          "15176526/f6": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15176526:5",
+          "15176526:7"
+        ],
+        "score": 0.1770091149348409,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15176526:7": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:7",
+        "doc_id": 15176526,
+        "sentence_id": 7,
+        "text": "SRF target genes FOS and JUNB were also required for differentiation: c-Fos mediated serum responsiveness, whereas JunB was regulated by actin and MAL.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "15176526/f12": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15176526:5",
+          "15176526:6"
+        ],
+        "score": 0.21939684543149546,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "15176526:8": {
+        "node_id": "scifact_v1_2dad77882e:S:15176526:8",
+        "doc_id": 15176526,
+        "sentence_id": 8,
+        "text": "Our findings demonstrate how biophysical cues are transduced into transcriptional responses that determine epidermal cell fate.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "15176526:6",
+          "15176526:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23423230:0": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:0",
+        "doc_id": 23423230,
+        "sentence_id": 0,
+        "text": "Bartonella henselae is an arthropod-borne zoonotic pathogen causing intraerythrocytic bacteraemia in the feline reservoir host and a broad range of clinical manifestations in incidentally infected humans.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23423230:1": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:1",
+        "doc_id": 23423230,
+        "sentence_id": 1,
+        "text": "Remarkably, B. henselae can specifically colonize the human vascular endothelium, resulting in inflammation and the formation of vasoproliferative lesions known as bacillary angiomatosis and bacillary peliosis.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:2"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23423230:2": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:2",
+        "doc_id": 23423230,
+        "sentence_id": 2,
+        "text": "Cultured human endothelial cells provide an in vitro system to study this intimate interaction of B. henselae with the vascular endothelium.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23423230/f3": [
+            "context_sentence_ids"
+          ],
+          "23423230/f4": [
+            "context_sentence_ids"
+          ],
+          "23423230/f5": [
+            "context_sentence_ids"
+          ],
+          "23423230/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:4"
+        ],
+        "score": 0.04686007546974219,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23423230:3": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:3",
+        "doc_id": 23423230,
+        "sentence_id": 3,
+        "text": "However, little is known about the bacterial virulence factors required for this pathogenic process.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:2",
+          "23423230:4",
+          "23423230:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "23423230:4": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:4",
+        "doc_id": 23423230,
+        "sentence_id": 4,
+        "text": "Recently, we identified the type IV secretion system (T4SS) VirB as an essential pathogenicity factor in Bartonella, required to establish intraerythrocytic infection in the mammalian reservoir.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:2",
+          "23423230:5",
+          "23423230:6"
+        ],
+        "score": 0.07156529009827867,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23423230:5": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:5",
+        "doc_id": 23423230,
+        "sentence_id": 5,
+        "text": "Here, we demonstrate that the VirB T4SS also mediates most of the virulence attributes associated with the interaction of B. henselae during the interaction with human endothelial cells.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23423230/f3": [
+            "context_sentence_ids"
+          ],
+          "23423230/f4": [
+            "context_sentence_ids"
+          ],
+          "23423230/f5": [
+            "context_sentence_ids"
+          ],
+          "23423230/f9": [
+            "context_sentence_ids"
+          ],
+          "23423230/f8": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:4",
+          "23423230:6",
+          "23423230:7"
+        ],
+        "score": 0.044010279561872104,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23423230:6": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:6",
+        "doc_id": 23423230,
+        "sentence_id": 6,
+        "text": "These include: (i) massive rearrangements of the actin cytoskeleton, resulting in the formation of bacterial aggregates and their internalization by the invasome structure; (ii) nuclear factor kappaB-dependent proinflammatory activation, leading to cell adhesion molecule expression and chemokine secretion, and (iii) inhibition of apoptotic cell death, resulting in enhanced endothelial cell survival.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23423230/f3": [
+            "result_sentence_ids"
+          ],
+          "23423230/f4": [
+            "result_sentence_ids"
+          ],
+          "23423230/f5": [
+            "result_sentence_ids"
+          ],
+          "23423230/f9": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:4",
+          "23423230:5",
+          "23423230:7",
+          "23423230:8"
+        ],
+        "score": 0.36321210486043376,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23423230:7": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:7",
+        "doc_id": 23423230,
+        "sentence_id": 7,
+        "text": "Moreover, we show that the VirB system mediates cytostatic and cytotoxic effects at high bacterial titres, which interfere with a potent VirB-independent mitogenic activity.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23423230/f9": [
+            "context_sentence_ids"
+          ],
+          "23423230/f8": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:5",
+          "23423230:6",
+          "23423230:8"
+        ],
+        "score": 0.1576157958725069,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "23423230:8": {
+        "node_id": "scifact_v1_2dad77882e:S:23423230:8",
+        "doc_id": 23423230,
+        "sentence_id": 8,
+        "text": "We conclude that the VirB T4SS is a major virulence determinant of B. henselae, required for targeting multiple endothelial cell functions exploited by this vasculotropic pathogen.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "23423230/f9": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "23423230:6",
+          "23423230:7"
+        ],
+        "score": 0.14475717962808993,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24881307:0": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:0",
+        "doc_id": 24881307,
+        "sentence_id": 0,
+        "text": "Synapses are specialized cell-cell contacts that mediate communication between neurons.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:1"
+        ],
+        "score": 0.05794422564598371,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24881307:1": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:1",
+        "doc_id": 24881307,
+        "sentence_id": 1,
+        "text": "Most excitatory synapses in the brain are housed on dendritic spines, small actin-rich protrusions extending from dendrites.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24881307/f3": [
+            "result_sentence_ids"
+          ],
+          "24881307/f2": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:0"
+        ],
+        "score": 0.33389410865722957,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24881307:2": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:2",
+        "doc_id": 24881307,
+        "sentence_id": 2,
+        "text": "During development and in response to environmental stimuli, spines undergo marked changes in shape and number thought to underlie processes like learning and memory.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:0",
+          "24881307:1"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24881307:3": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:3",
+        "doc_id": 24881307,
+        "sentence_id": 3,
+        "text": "Improper spine development, in contrast, likely impedes information processing in the brain, since spine abnormalities are associated with numerous brain disorders.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:1",
+          "24881307:5"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24881307:4": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:4",
+        "doc_id": 24881307,
+        "sentence_id": 4,
+        "text": "Elucidating the mechanisms that regulate the formation and plasticity of spines and their resident synapses is therefore crucial to our understanding of cognition and disease.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:5",
+          "24881307:6"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24881307:5": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:5",
+        "doc_id": 24881307,
+        "sentence_id": 5,
+        "text": "Rho-family GTPases, key regulators of the actin cytoskeleton, play essential roles in orchestrating the development and remodeling of spines and synapses.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24881307/f8": [
+            "result_sentence_ids"
+          ],
+          "24881307/f9": [
+            "result_sentence_ids"
+          ],
+          "24881307/f10": [
+            "context_sentence_ids"
+          ]
+        },
+        "channels": [
+          "DIRECT_SENTENCE",
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:6",
+          "24881307:7"
+        ],
+        "score": 0.3063543928090694,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24881307:6": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:6",
+        "doc_id": 24881307,
+        "sentence_id": 6,
+        "text": "Precise spatio-temporal regulation of Rho GTPase activity is critical for their function, since aberrant Rho GTPase signaling can cause spine and synapse defects as well as cognitive impairments.",
+        "paper_path_verified": true,
+        "finding_links": {
+          "24881307/f10": [
+            "result_sentence_ids"
+          ]
+        },
+        "channels": [
+          "FINDING_EVIDENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:5",
+          "24881307:7"
+        ],
+        "score": 0.15265655834581504,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24881307:7": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:7",
+        "doc_id": 24881307,
+        "sentence_id": 7,
+        "text": "Rho GTPases are activated by guanine nucleotide exchange factors (GEFs) and inhibited by GTPase-activating proteins (GAPs).",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "DIRECT_SENTENCE",
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:5",
+          "24881307:6"
+        ],
+        "score": 0.07394192699690978,
+        "section": "unspecified",
+        "retrieval_role": "seed"
+      },
+      "24881307:8": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:8",
+        "doc_id": 24881307,
+        "sentence_id": 8,
+        "text": "We propose that Rho-family GEFs and GAPs provide the spatiotemporal regulation and signaling specificity necessary for proper Rho GTPase function based on the following features they possess: (i) existence of multiple GEFs and GAPs per Rho GTPase, (ii) developmentally regulated expression, (iii) discrete localization, (iv) ability to bind to and organize specific signaling networks, and (v) tightly regulated activity, perhaps involving GEF/GAP interactions.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:6",
+          "24881307:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      },
+      "24881307:9": {
+        "node_id": "scifact_v1_2dad77882e:S:24881307:9",
+        "doc_id": 24881307,
+        "sentence_id": 9,
+        "text": "Recent studies describe several Rho-family GEFs and GAPs that uniquely contribute to spinogenesis and synaptogenesis.",
+        "paper_path_verified": true,
+        "finding_links": {},
+        "channels": [
+          "NEIGHBOR_CONTEXT"
+        ],
+        "seed_keys": [
+          "24881307:7"
+        ],
+        "score": 0.0,
+        "retrieval_role": "neighbor_context"
+      }
+    },
+    "context": {
+      "claim": "PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.",
+      "papers": [
+        {
+          "doc_id": 7370282,
+          "title": "Podoplanin-Rich Stromal Networks Induce Dendritic Cell Motility via Activation of the C-type Lectin Receptor CLEC-2",
+          "rank": 1
+        },
+        {
+          "doc_id": 3825472,
+          "title": "Cadherin activity is required for activity-induced spine remodeling",
+          "rank": 2
+        },
+        {
+          "doc_id": 8596357,
+          "title": "Porcine circovirus type 2 DNA influences cytoskeleton rearrangements in plasmacytoid and monocyte-derived dendritic cells.",
+          "rank": 3
+        },
+        {
+          "doc_id": 15176526,
+          "title": "Actin and serum response factor transduce physical cues from the microenvironment to regulate epidermal stem cell fate decisions",
+          "rank": 4
+        },
+        {
+          "doc_id": 6454371,
+          "title": "Macropinocytosis: an endocytic pathway for internalising large gulps.",
+          "rank": 5
+        },
+        {
+          "doc_id": 2603304,
+          "title": "Siglec-1 Is a Novel Dendritic Cell Receptor That Mediates HIV-1 Trans-Infection Through Recognition of Viral Membrane Gangliosides",
+          "rank": 6
+        },
+        {
+          "doc_id": 23423230,
+          "title": "The VirB type IV secretion system of Bartonella henselae mediates invasion, proinflammatory activation and antiapoptotic protection of endothelial cells.",
+          "rank": 7
+        },
+        {
+          "doc_id": 24881307,
+          "title": "Control of synapse development and plasticity by Rho GTPase regulatory proteins",
+          "rank": 8
+        },
+        {
+          "doc_id": 11083121,
+          "title": "Formins: intermediates in signal-transduction cascades that affect cytoskeletal reorganization.",
+          "rank": 9
+        },
+        {
+          "doc_id": 14188138,
+          "title": "Abnormal Spine Morphology and Enhanced LTP in LIMK-1 Knockout Mice",
+          "rank": 10
+        }
+      ],
+      "sentences": {
+        "7370282:4": {
+          "node_id": "scifact_v1_2dad77882e:S:7370282:4",
+          "doc_id": 7370282,
+          "sentence_id": 4,
+          "text": "CLEC-2 engagement of PDPN was necessary for DCs to spread and migrate along stromal surfaces and sufficient to induce membrane protrusions.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "7370282:5": {
+          "node_id": "scifact_v1_2dad77882e:S:7370282:5",
+          "doc_id": 7370282,
+          "sentence_id": 5,
+          "text": "CLEC-2 activation triggered cell spreading via downregulation of RhoA activity and myosin light-chain phosphorylation and triggered F-actin-rich protrusions via Vav signaling and Rac1 activation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "7370282:6": {
+          "node_id": "scifact_v1_2dad77882e:S:7370282:6",
+          "doc_id": 7370282,
+          "sentence_id": 6,
+          "text": "Thus, activation of CLEC-2 by PDPN rearranges the actin cytoskeleton in DCs to promote efficient motility along stromal surfaces.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "7370282/f13": [
+              "result_sentence_ids"
+            ],
+            "7370282/f12": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3825472:5": {
+          "node_id": "scifact_v1_2dad77882e:S:3825472:5",
+          "doc_id": 3825472,
+          "sentence_id": 5,
+          "text": "Overexpression of dominant-negative forms of N-cadherin resulted in the abrogation of the spine expansion.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "3825472/f13": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3825472:6": {
+          "node_id": "scifact_v1_2dad77882e:S:3825472:6",
+          "doc_id": 3825472,
+          "sentence_id": 6,
+          "text": "Inhibition of actin polymerization with cytochalasin D abolished the spine expansion.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "3825472/f13": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3825472:7": {
+          "node_id": "scifact_v1_2dad77882e:S:3825472:7",
+          "doc_id": 3825472,
+          "sentence_id": 7,
+          "text": "Together, our data suggest that cadherin-based adhesion machinery coupled with the actin-cytoskeleton is critical for the remodeling of synaptic apposition zone.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "3825472/f13": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8596357:0": {
+          "node_id": "scifact_v1_2dad77882e:S:8596357:0",
+          "doc_id": 8596357,
+          "sentence_id": 0,
+          "text": "Functional disruption of dendritic cells (DC) is an important strategy for viral pathogens to evade host defences.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8596357:1": {
+          "node_id": "scifact_v1_2dad77882e:S:8596357:1",
+          "doc_id": 8596357,
+          "sentence_id": 1,
+          "text": "In this context, porcine circovirus type 2 (PCV2), a single-stranded DNA virus, impairs plasmacytoid DC (pDC) and conventional DC activation by certain viruses or Toll-like receptor (TLR) ligands.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8596357:2": {
+          "node_id": "scifact_v1_2dad77882e:S:8596357:2",
+          "doc_id": 8596357,
+          "sentence_id": 2,
+          "text": "This inhibitory capacity is associated with the viral DNA, but the impairment does not affect all signalling cascades; TLR7 ligation by small chemical molecules will still induce interleukin-6 (IL-6) and tumour necrosis factor-α secretion, but not interferon-α or IL-12.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8596357:3": {
+          "node_id": "scifact_v1_2dad77882e:S:8596357:3",
+          "doc_id": 8596357,
+          "sentence_id": 3,
+          "text": "In this study, the molecular mechanisms by which silencing occurs were investigated.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:3": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:3",
+          "doc_id": 15176526,
+          "sentence_id": 3,
+          "text": "On small (20 μm diameter) circular islands, keratinocytes remained rounded, and differentiated at higher frequency than cells that could spread on large (50 μm diameter) islands.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:4": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:4",
+          "doc_id": 15176526,
+          "sentence_id": 4,
+          "text": "Differentiation did not depend on ECM composition or density.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:5": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:5",
+          "doc_id": 15176526,
+          "sentence_id": 5,
+          "text": "Rather, the actin cytoskeleton mediated shape-induced differentiation by regulating serum response factor (SRF) transcriptional activity.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "15176526/f4": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:6": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:6",
+          "doc_id": 15176526,
+          "sentence_id": 6,
+          "text": "Knockdown of SRF or its co-factor MAL inhibited differentiation, whereas overexpression of MAL stimulated SRF activity and involucrin expression.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:7": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:7",
+          "doc_id": 15176526,
+          "sentence_id": 7,
+          "text": "SRF target genes FOS and JUNB were also required for differentiation: c-Fos mediated serum responsiveness, whereas JunB was regulated by actin and MAL.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6454371:0": {
+          "node_id": "scifact_v1_2dad77882e:S:6454371:0",
+          "doc_id": 6454371,
+          "sentence_id": 0,
+          "text": "Macropinocytosis is a regulated form of endocytosis that mediates the non-selective uptake of solute molecules, nutrients and antigens.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "6454371/f3": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6454371:1": {
+          "node_id": "scifact_v1_2dad77882e:S:6454371:1",
+          "doc_id": 6454371,
+          "sentence_id": 1,
+          "text": "It is an actin-dependent process initiated from surface membrane ruffles that give rise to large endocytic vacuoles called macropinosomes.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "6454371/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6454371:2": {
+          "node_id": "scifact_v1_2dad77882e:S:6454371:2",
+          "doc_id": 6454371,
+          "sentence_id": 2,
+          "text": "Macropinocytosis is important in a range of physiological processes; it is highly active in macrophages and dendritic cells where it is a major pathway for the capture of antigens, it is relevant to cell migration and tumour metastasis and it represents a portal of cell entry exploited by a range of pathogens.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6454371:3": {
+          "node_id": "scifact_v1_2dad77882e:S:6454371:3",
+          "doc_id": 6454371,
+          "sentence_id": 3,
+          "text": "The molecular basis for the formation and maturation of macropinosomes has only recently begun to be defined.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2603304:1": {
+          "node_id": "scifact_v1_2dad77882e:S:2603304:1",
+          "doc_id": 2603304,
+          "sentence_id": 1,
+          "text": "However, HIV-1 spread is strongly enhanced in clusters of DCs and CD4(+) T cells.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2603304:2": {
+          "node_id": "scifact_v1_2dad77882e:S:2603304:2",
+          "doc_id": 2603304,
+          "sentence_id": 2,
+          "text": "Uninfected DCs capture HIV-1 and mediate viral transfer to bystander CD4(+) T cells through a process termed trans-infection.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2603304:3": {
+          "node_id": "scifact_v1_2dad77882e:S:2603304:3",
+          "doc_id": 2603304,
+          "sentence_id": 3,
+          "text": "Initial studies identified the C-type lectin DC-SIGN as the HIV-1 binding factor on DCs, which interacts with the viral envelope glycoproteins.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "2603304/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2603304:4": {
+          "node_id": "scifact_v1_2dad77882e:S:2603304:4",
+          "doc_id": 2603304,
+          "sentence_id": 4,
+          "text": "Upon DC maturation, however, DC-SIGN is down-regulated, while HIV-1 capture and trans-infection is strongly enhanced via a glycoprotein-independent capture pathway that recognizes sialyllactose-containing membrane gangliosides.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2603304:5": {
+          "node_id": "scifact_v1_2dad77882e:S:2603304:5",
+          "doc_id": 2603304,
+          "sentence_id": 5,
+          "text": "Here we show that the sialic acid-binding Ig-like lectin 1 (Siglec-1, CD169), which is highly expressed on mature DCs, specifically binds HIV-1 and vesicles carrying sialyllactose.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:4": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:4",
+          "doc_id": 23423230,
+          "sentence_id": 4,
+          "text": "Recently, we identified the type IV secretion system (T4SS) VirB as an essential pathogenicity factor in Bartonella, required to establish intraerythrocytic infection in the mammalian reservoir.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:5": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:5",
+          "doc_id": 23423230,
+          "sentence_id": 5,
+          "text": "Here, we demonstrate that the VirB T4SS also mediates most of the virulence attributes associated with the interaction of B. henselae during the interaction with human endothelial cells.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23423230/f3": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:6": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:6",
+          "doc_id": 23423230,
+          "sentence_id": 6,
+          "text": "These include: (i) massive rearrangements of the actin cytoskeleton, resulting in the formation of bacterial aggregates and their internalization by the invasome structure; (ii) nuclear factor kappaB-dependent proinflammatory activation, leading to cell adhesion molecule expression and chemokine secretion, and (iii) inhibition of apoptotic cell death, resulting in enhanced endothelial cell survival.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23423230/f3": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:7": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:7",
+          "doc_id": 23423230,
+          "sentence_id": 7,
+          "text": "Moreover, we show that the VirB system mediates cytostatic and cytotoxic effects at high bacterial titres, which interfere with a potent VirB-independent mitogenic activity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:8": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:8",
+          "doc_id": 23423230,
+          "sentence_id": 8,
+          "text": "We conclude that the VirB T4SS is a major virulence determinant of B. henselae, required for targeting multiple endothelial cell functions exploited by this vasculotropic pathogen.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24881307:0": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:0",
+          "doc_id": 24881307,
+          "sentence_id": 0,
+          "text": "Synapses are specialized cell-cell contacts that mediate communication between neurons.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24881307:1": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:1",
+          "doc_id": 24881307,
+          "sentence_id": 1,
+          "text": "Most excitatory synapses in the brain are housed on dendritic spines, small actin-rich protrusions extending from dendrites.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24881307:2": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:2",
+          "doc_id": 24881307,
+          "sentence_id": 2,
+          "text": "During development and in response to environmental stimuli, spines undergo marked changes in shape and number thought to underlie processes like learning and memory.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24881307:3": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:3",
+          "doc_id": 24881307,
+          "sentence_id": 3,
+          "text": "Improper spine development, in contrast, likely impedes information processing in the brain, since spine abnormalities are associated with numerous brain disorders.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11083121:0": {
+          "node_id": "scifact_v1_2dad77882e:S:11083121:0",
+          "doc_id": 11083121,
+          "sentence_id": 0,
+          "text": "The control of cell growth and polarity depends on a dynamic actin cytoskeleton that has the ability to reorganize in response to developmental and environmental stimuli.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11083121:1": {
+          "node_id": "scifact_v1_2dad77882e:S:11083121:1",
+          "doc_id": 11083121,
+          "sentence_id": 1,
+          "text": "In animals and fungi, formins are just one of the four major classes of poly-L-proline-containing (PLP) proteins that form part of the signal-transduction cascade that leads to rearrangement of the actin cytoskeleton.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "11083121/f2": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11083121:2": {
+          "node_id": "scifact_v1_2dad77882e:S:11083121:2",
+          "doc_id": 11083121,
+          "sentence_id": 2,
+          "text": "Analysis of the Arabidopsis genome sequence indicates that, unlike animals and fungi, formins are the only class of conserved profilin-binding PLP proteins in plants.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "11083121:3": {
+          "node_id": "scifact_v1_2dad77882e:S:11083121:3",
+          "doc_id": 11083121,
+          "sentence_id": 3,
+          "text": "Moreover, plant formins show significant structural differences compared with their animal and fungal counterparts, raising the possibility that plant formins are subject to novel mechanisms of control or perform unique roles in plants.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14188138:1": {
+          "node_id": "scifact_v1_2dad77882e:S:14188138:1",
+          "doc_id": 14188138,
+          "sentence_id": 1,
+          "text": "In addition, abnormal expression of LIMK-1 is associated with Williams syndrome, a mental disorder with profound deficits in visuospatial cognition.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14188138:2": {
+          "node_id": "scifact_v1_2dad77882e:S:14188138:2",
+          "doc_id": 14188138,
+          "sentence_id": 2,
+          "text": "However, the in vivo function of this family of kinases remains elusive.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14188138:3": {
+          "node_id": "scifact_v1_2dad77882e:S:14188138:3",
+          "doc_id": 14188138,
+          "sentence_id": 3,
+          "text": "Using LIMK-1 knockout mice, we demonstrate a significant role for LIMK-1 in vivo in regulating cofilin and the actin cytoskeleton.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "14188138/f5": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14188138:4": {
+          "node_id": "scifact_v1_2dad77882e:S:14188138:4",
+          "doc_id": 14188138,
+          "sentence_id": 4,
+          "text": "Furthermore, we show that the knockout mice exhibited significant abnormalities in spine morphology and in synaptic function, including enhanced hippocampal long-term potentiation.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14188138:5": {
+          "node_id": "scifact_v1_2dad77882e:S:14188138:5",
+          "doc_id": 14188138,
+          "sentence_id": 5,
+          "text": "The knockout mice also showed altered fear responses and spatial learning.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "7370282:2": {
+          "node_id": "scifact_v1_2dad77882e:S:7370282:2",
+          "doc_id": 7370282,
+          "sentence_id": 2,
+          "text": "Here, we describe a role for CLEC-2 in the morphodynamic behavior and motility of DCs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "7370282:3": {
+          "node_id": "scifact_v1_2dad77882e:S:7370282:3",
+          "doc_id": 7370282,
+          "sentence_id": 3,
+          "text": "CLEC-2 deficiency in DCs impaired their entry into lymphatics and trafficking to and within lymph nodes, thereby reducing T cell priming.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "7370282:0": {
+          "node_id": "scifact_v1_2dad77882e:S:7370282:0",
+          "doc_id": 7370282,
+          "sentence_id": 0,
+          "text": "To initiate adaptive immunity, dendritic cells (DCs) move from parenchymal tissues to lymphoid organs by migrating along stromal scaffolds that display the glycoprotein podoplanin (PDPN).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "7370282:1": {
+          "node_id": "scifact_v1_2dad77882e:S:7370282:1",
+          "doc_id": 7370282,
+          "sentence_id": 1,
+          "text": "PDPN is expressed by lymphatic endothelial and fibroblastic reticular cells and promotes blood-lymph separation during development by activating the C-type lectin receptor, CLEC-2, on platelets.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3825472:1": {
+          "node_id": "scifact_v1_2dad77882e:S:3825472:1",
+          "doc_id": 3825472,
+          "sentence_id": 1,
+          "text": "Among them, N-cadherin is redistributed, undergoes activity-dependent conformational changes, and is required for synaptic plasticity.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3825472:2": {
+          "node_id": "scifact_v1_2dad77882e:S:3825472:2",
+          "doc_id": 3825472,
+          "sentence_id": 2,
+          "text": "Here, we show that depolarization induces the enlargement of the width of spine head, and that cadherin activity is essential for this synaptic rearrangement.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "3825472/f13": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3825472:3": {
+          "node_id": "scifact_v1_2dad77882e:S:3825472:3",
+          "doc_id": 3825472,
+          "sentence_id": 3,
+          "text": "Dendritic spines visualized with green fluorescent protein in hippocampal neurons showed an expansion by the activation of AMPA receptor, so that the synaptic apposition zone may be expanded.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "3825472/f13": [
+              "context_sentence_ids"
+            ],
+            "3825472/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3825472:4": {
+          "node_id": "scifact_v1_2dad77882e:S:3825472:4",
+          "doc_id": 3825472,
+          "sentence_id": 4,
+          "text": "N-cadherin-venus fusion protein laterally dispersed along the expanding spine head.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "3825472/f13": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "3825472:0": {
+          "node_id": "scifact_v1_2dad77882e:S:3825472:0",
+          "doc_id": 3825472,
+          "sentence_id": 0,
+          "text": "Neural activity induces the remodeling of pre- and postsynaptic membranes, which maintain their apposition through cell adhesion molecules.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24881307:4": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:4",
+          "doc_id": 24881307,
+          "sentence_id": 4,
+          "text": "Elucidating the mechanisms that regulate the formation and plasticity of spines and their resident synapses is therefore crucial to our understanding of cognition and disease.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24881307:5": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:5",
+          "doc_id": 24881307,
+          "sentence_id": 5,
+          "text": "Rho-family GTPases, key regulators of the actin cytoskeleton, play essential roles in orchestrating the development and remodeling of spines and synapses.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "24881307/f8": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24881307:6": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:6",
+          "doc_id": 24881307,
+          "sentence_id": 6,
+          "text": "Precise spatio-temporal regulation of Rho GTPase activity is critical for their function, since aberrant Rho GTPase signaling can cause spine and synapse defects as well as cognitive impairments.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "24881307:7": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:7",
+          "doc_id": 24881307,
+          "sentence_id": 7,
+          "text": "Rho GTPases are activated by guanine nucleotide exchange factors (GEFs) and inhibited by GTPase-activating proteins (GAPs).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8596357:4": {
+          "node_id": "scifact_v1_2dad77882e:S:8596357:4",
+          "doc_id": 8596357,
+          "sentence_id": 4,
+          "text": "PP2, a potent inhibitor of the Lyn and Hck kinases, produced a similar profile to the PCV2 DNA interference with cytokine secretion by pDC, efficiently inhibiting cell activation induced through TLR9, but not TLR7, ligation.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "8596357/f9": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8596357:5": {
+          "node_id": "scifact_v1_2dad77882e:S:8596357:5",
+          "doc_id": 8596357,
+          "sentence_id": 5,
+          "text": "Confocal microscopy and cytometry analysis strongly suggested that PCV2 DNA impairs actin polymerization and endocytosis in pDC and monocyte-derived DC, respectively.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "8596357/f9": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "8596357:6": {
+          "node_id": "scifact_v1_2dad77882e:S:8596357:6",
+          "doc_id": 8596357,
+          "sentence_id": 6,
+          "text": "Altogether, this study delineates for the first time particular molecular mechanisms involved in PCV2 interference with DC danger recognition, which may be responsible for the virus-induced immunosuppression observed in infected pigs.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "8596357/f9": [
+              "result_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2603304:6": {
+          "node_id": "scifact_v1_2dad77882e:S:2603304:6",
+          "doc_id": 2603304,
+          "sentence_id": 6,
+          "text": "Furthermore, Siglec-1 is essential for trans-infection by mature DCs.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2603304:7": {
+          "node_id": "scifact_v1_2dad77882e:S:2603304:7",
+          "doc_id": 2603304,
+          "sentence_id": 7,
+          "text": "These findings identify Siglec-1 as a key factor for HIV-1 spread via infectious DC/T-cell synapses, highlighting a novel mechanism that mediates HIV-1 dissemination in activated tissues.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "6454371:4": {
+          "node_id": "scifact_v1_2dad77882e:S:6454371:4",
+          "doc_id": 6454371,
+          "sentence_id": 4,
+          "text": "Here, we review the general characteristics of macropinocytosis, describe some of the regulators of this pathway, which have been identified to date and highlight strategies to explore the relevance of this endocytosis pathway in vivo.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:8": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:8",
+          "doc_id": 15176526,
+          "sentence_id": 8,
+          "text": "Our findings demonstrate how biophysical cues are transduced into transcriptional responses that determine epidermal cell fate.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "14188138:6": {
+          "node_id": "scifact_v1_2dad77882e:S:14188138:6",
+          "doc_id": 14188138,
+          "sentence_id": 6,
+          "text": "These results indicate that LIMK-1 plays a critical role in dendritic spine morphogenesis and brain function.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "2603304:0": {
+          "node_id": "scifact_v1_2dad77882e:S:2603304:0",
+          "doc_id": 2603304,
+          "sentence_id": 0,
+          "text": "Dendritic cells (DCs) are essential antigen-presenting cells for the induction of immunity against pathogens.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        },
+        "24881307:8": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:8",
+          "doc_id": 24881307,
+          "sentence_id": 8,
+          "text": "We propose that Rho-family GEFs and GAPs provide the spatiotemporal regulation and signaling specificity necessary for proper Rho GTPase function based on the following features they possess: (i) existence of multiple GEFs and GAPs per Rho GTPase, (ii) developmentally regulated expression, (iii) discrete localization, (iv) ability to bind to and organize specific signaling networks, and (v) tightly regulated activity, perhaps involving GEF/GAP interactions.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:0": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:0",
+          "doc_id": 15176526,
+          "sentence_id": 0,
+          "text": "Epidermal homeostasis depends on a balance between stem cell renewal and differentiation and is regulated by extrinsic signals from the extracellular matrix (ECM).",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:1": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:1",
+          "doc_id": 15176526,
+          "sentence_id": 1,
+          "text": "A powerful approach to analysing the pathways involved is to engineer single-cell microenvironments in which individual variables are precisely and quantitatively controlled.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "15176526:2": {
+          "node_id": "scifact_v1_2dad77882e:S:15176526:2",
+          "doc_id": 15176526,
+          "sentence_id": 2,
+          "text": "Here, we employ micropatterned surfaces to identify the signalling pathways by which restricted ECM contact triggers human epidermal stem cells to initiate terminal differentiation.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "15176526/f4": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE"
+          ]
+        },
+        "14188138:0": {
+          "node_id": "scifact_v1_2dad77882e:S:14188138:0",
+          "doc_id": 14188138,
+          "sentence_id": 0,
+          "text": "In vitro studies indicate a role for the LIM kinase family in the regulation of cofilin phosphorylation and actin dynamics.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE"
+          ]
+        },
+        "24881307:9": {
+          "node_id": "scifact_v1_2dad77882e:S:24881307:9",
+          "doc_id": 24881307,
+          "sentence_id": 9,
+          "text": "Recent studies describe several Rho-family GEFs and GAPs that uniquely contribute to spinogenesis and synaptogenesis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:2": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:2",
+          "doc_id": 23423230,
+          "sentence_id": 2,
+          "text": "Cultured human endothelial cells provide an in vitro system to study this intimate interaction of B. henselae with the vascular endothelium.",
+          "paper_path_verified": true,
+          "finding_links": {
+            "23423230/f3": [
+              "context_sentence_ids"
+            ]
+          },
+          "retrieval_role": "seed",
+          "channels": [
+            "DIRECT_SENTENCE",
+            "FINDING_EVIDENCE",
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:3": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:3",
+          "doc_id": 23423230,
+          "sentence_id": 3,
+          "text": "However, little is known about the bacterial virulence factors required for this pathogenic process.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:0": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:0",
+          "doc_id": 23423230,
+          "sentence_id": 0,
+          "text": "Bartonella henselae is an arthropod-borne zoonotic pathogen causing intraerythrocytic bacteraemia in the feline reservoir host and a broad range of clinical manifestations in incidentally infected humans.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        },
+        "23423230:1": {
+          "node_id": "scifact_v1_2dad77882e:S:23423230:1",
+          "doc_id": 23423230,
+          "sentence_id": 1,
+          "text": "Remarkably, B. henselae can specifically colonize the human vascular endothelium, resulting in inflammation and the formation of vasoproliferative lesions known as bacillary angiomatosis and bacillary peliosis.",
+          "paper_path_verified": true,
+          "finding_links": {},
+          "retrieval_role": "neighbor_context",
+          "channels": [
+            "NEIGHBOR_CONTEXT"
+          ]
+        }
+      },
+      "findings": {
+        "7370282/f13": {
+          "doc_id": 7370282,
+          "statement": "Activation of CLEC-2 by PDPN promotes efficient DC motility along stromal surfaces through rearrangement of the actin cytoskeleton.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "activation of CLEC-2 by PDPN",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ACTIVATION",
+                "aspect": null,
+                "state_text": "activation of CLEC-2 by PDPN"
+              }
+            ]
+          },
+          "object": {
+            "text": "efficient DC motility along stromal surfaces",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B1",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_7b41a2a5381e7b55eac1bd84",
+            "entity_a1bbe030a4cdffdeac6079c2",
+            "entity_22c0d7d95aabc2a190bbfb30",
+            "entity_36fe33ddf80c53f013b13734",
+            "entity_deace4b05a5a8227219b67b2"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "7370282:6"
+          ]
+        },
+        "3825472/f13": {
+          "doc_id": 3825472,
+          "statement": "The data suggest that cadherin-based adhesion machinery coupled with the actin-cytoskeleton is critical for remodeling of the synaptic apposition zone.",
+          "relation_category": "DEPENDENCY",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "cadherin-based adhesion machinery coupled with the actin-cytoskeleton",
+            "combination": "ALL_OF",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "coupled with the actin-cytoskeleton"
+              },
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "coupled with cadherin-based adhesion machinery"
+              }
+            ]
+          },
+          "object": {
+            "text": "remodeling of synaptic apposition zone",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B3",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_0525d65c718c4125b7810059",
+            "entity_e09d9fcc7d52577da61d7e1e",
+            "entity_bab1bb5f2fd292457c49ceff"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "3825472:7",
+            "3825472:6",
+            "3825472:3",
+            "3825472:5",
+            "3825472:4",
+            "3825472:2"
+          ]
+        },
+        "8596357/f9": {
+          "doc_id": 8596357,
+          "statement": "The molecular mechanisms involved in PCV2 interference with DC danger recognition may be responsible for virus-induced immunosuppression observed in infected pigs.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "molecular mechanisms involved in PCV2 interference with DC danger recognition",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "virus-induced immunosuppression observed in infected pigs",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "virus-induced immunosuppression"
+              }
+            ]
+          },
+          "condition_ref": "B7",
+          "comparison_ref": "C3",
+          "entity_ids": [
+            "entity_e8e0b6890d5e65d549c357ea",
+            "entity_ef225d5816169cc5e6bcb7ab",
+            "entity_5c34457f4d489cf28e3ed448",
+            "entity_41e294bc9aa137af7d8da7e4"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "8596357:6",
+            "8596357:4",
+            "8596357:5"
+          ]
+        },
+        "15176526/f4": {
+          "doc_id": 15176526,
+          "statement": "The actin cytoskeleton mediated shape-induced differentiation by regulating serum response factor transcriptional activity.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "actin cytoskeleton",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "shape-induced differentiation",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "shape-induced differentiation"
+              }
+            ]
+          },
+          "condition_ref": "B12",
+          "comparison_ref": "C4",
+          "entity_ids": [
+            "entity_60ede76c4a14001b1351c829",
+            "entity_06135195beff37ed49ad3f35",
+            "entity_eb4b029e3efc27349890dd7c",
+            "entity_a1bbe030a4cdffdeac6079c2"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "15176526:5",
+            "15176526:2"
+          ]
+        },
+        "6454371/f3": {
+          "doc_id": 6454371,
+          "statement": "Macropinocytosis is an actin-dependent process.",
+          "relation_category": "DEPENDENCY",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "Macropinocytosis",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "actin",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B14",
+          "comparison_ref": "C5",
+          "entity_ids": [
+            "entity_5a9739be308d9eeb40b13356",
+            "entity_93d90ba4752f8dfc6467c46b"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "6454371:1",
+            "6454371:0"
+          ]
+        },
+        "2603304/f5": {
+          "doc_id": 2603304,
+          "statement": "Initial studies identified the C-type lectin DC-SIGN as the HIV-1 binding factor on DCs.",
+          "relation_category": "INTERACTION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "PRIOR_WORK",
+          "evidence_basis": "UNCLEAR",
+          "subject": {
+            "text": "DC-SIGN on DCs",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": null,
+                "state_text": "on DCs"
+              }
+            ]
+          },
+          "object": {
+            "text": "HIV-1",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B17",
+          "comparison_ref": "C6",
+          "entity_ids": [
+            "entity_f37dc09cb1b5e1ae5dfa9cda",
+            "entity_22f1ca475db763a2699853b2",
+            "entity_e7b6a3679059be36ad9d5f03"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "2603304:3"
+          ]
+        },
+        "23423230/f3": {
+          "doc_id": 23423230,
+          "statement": "During interaction of B. henselae with cultured human endothelial cells, the VirB T4SS mediates massive actin cytoskeleton rearrangements, resulting in bacterial aggregate formation and internalization by the invasome structure.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "B. henselae VirB T4SS",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "massive rearrangements of the actin cytoskeleton",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B21",
+          "comparison_ref": "C7",
+          "entity_ids": [
+            "entity_e8cbab8df7d18ceb0b319c58",
+            "entity_9f1e0a006abf86b3a2c14d1b",
+            "entity_ad57464ec0915f5c1012337d",
+            "entity_461226fa5b4d049e60a54d1a",
+            "entity_a0fb7cf37d8ca7519ffafedc",
+            "entity_a1bbe030a4cdffdeac6079c2"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "23423230:2",
+            "23423230:5",
+            "23423230:6"
+          ]
+        },
+        "24881307/f8": {
+          "doc_id": 24881307,
+          "statement": "Rho-family GTPases are key regulators of the actin cytoskeleton.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "Rho-family GTPases",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "the actin cytoskeleton",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B24",
+          "comparison_ref": "C8",
+          "entity_ids": [
+            "entity_2a3b62cf692c1a4f3884e631",
+            "entity_a1bbe030a4cdffdeac6079c2"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "24881307:5"
+          ]
+        },
+        "11083121/f2": {
+          "doc_id": 11083121,
+          "statement": "In animals and fungi, formins are one of the four major classes of PLP proteins that form part of the signal-transduction cascade leading to actin cytoskeleton rearrangement.",
+          "relation_category": "CLASSIFICATION",
+          "direction": "NOT_APPLICABLE",
+          "polarity": "AFFIRMED",
+          "origin": "GENERAL_DESCRIPTION",
+          "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+          "subject": {
+            "text": "formins",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "the four major classes of PLP proteins involved in the signal-transduction cascade leading to actin cytoskeleton rearrangement",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": null,
+                "aspect": "major classes",
+                "state_text": "four major classes"
+              }
+            ]
+          },
+          "condition_ref": "B26",
+          "comparison_ref": "C9",
+          "entity_ids": [
+            "entity_095016927a161f91cb61d46d",
+            "entity_b33ef20ce48b00e99e2f0946",
+            "entity_eac6bfcda7138f6e340a6676",
+            "entity_d91be88ce4d9056b41bf5084",
+            "entity_a1bbe030a4cdffdeac6079c2"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "11083121:1"
+          ]
+        },
+        "14188138/f5": {
+          "doc_id": 14188138,
+          "statement": "Experiments using LIMK-1 knockout mice demonstrate a significant role for LIMK-1 in regulating the actin cytoskeleton in vivo.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "LIMK-1",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "object": {
+            "text": "actin cytoskeleton regulation",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B30",
+          "comparison_ref": "C12",
+          "entity_ids": [
+            "entity_81ad04c03c2e803adb327831",
+            "entity_15175b52aeef86654313b58c",
+            "entity_a1bbe030a4cdffdeac6079c2"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "14188138:3"
+          ]
+        },
+        "7370282/f12": {
+          "doc_id": 7370282,
+          "statement": "Activation of CLEC-2 by PDPN rearranges the actin cytoskeleton in DCs.",
+          "relation_category": "EFFECT",
+          "direction": "UNSPECIFIED",
+          "polarity": "AFFIRMED",
+          "origin": "AUTHOR_INTERPRETATION",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "activation of CLEC-2 by PDPN",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ACTIVATION",
+                "aspect": null,
+                "state_text": "activation of CLEC-2 by PDPN"
+              }
+            ]
+          },
+          "object": {
+            "text": "actin cytoskeleton in DCs",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B2",
+          "comparison_ref": "C1",
+          "entity_ids": [
+            "entity_a1bbe030a4cdffdeac6079c2",
+            "entity_deace4b05a5a8227219b67b2",
+            "entity_36fe33ddf80c53f013b13734"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "7370282:6"
+          ]
+        },
+        "3825472/f8": {
+          "doc_id": 3825472,
+          "statement": "Activation of AMPA receptor induces expansion of dendritic spines visualized with green fluorescent protein in hippocampal neurons.",
+          "relation_category": "EFFECT",
+          "direction": "INCREASE",
+          "polarity": "AFFIRMED",
+          "origin": "CURRENT_RESULT",
+          "evidence_basis": "EXPERIMENTAL",
+          "subject": {
+            "text": "activation of AMPA receptor",
+            "combination": "SINGLE",
+            "states": [
+              {
+                "operation": "ACTIVATION",
+                "aspect": "activity",
+                "state_text": null
+              }
+            ]
+          },
+          "object": {
+            "text": "dendritic spine expansion",
+            "combination": "SINGLE",
+            "states": []
+          },
+          "condition_ref": "B4",
+          "comparison_ref": "C2",
+          "entity_ids": [
+            "entity_049955fdea8d134d24a2820a",
+            "entity_0d9ddffe49a53b2fe896cf6f",
+            "entity_527c86bdc92f05e198c75a40",
+            "entity_0710c30af9290c9107e4f38a"
+          ],
+          "transitions": [],
+          "evidence_keys": [
+            "3825472:3"
+          ]
+        }
+      },
+      "entities": {
+        "entity_7b41a2a5381e7b55eac1bd84": {
+          "name": "motility",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_a1bbe030a4cdffdeac6079c2": {
+          "name": "actin cytoskeleton",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_22c0d7d95aabc2a190bbfb30": {
+          "name": "stromal surfaces",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_36fe33ddf80c53f013b13734": {
+          "name": "dendritic cells",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_deace4b05a5a8227219b67b2": {
+          "name": "CLEC-2",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_0525d65c718c4125b7810059": {
+          "name": "synaptic apposition zone",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_e09d9fcc7d52577da61d7e1e": {
+          "name": "actin-cytoskeleton",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_bab1bb5f2fd292457c49ceff": {
+          "name": "cadherin-based adhesion machinery",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_e8e0b6890d5e65d549c357ea": {
+          "name": "pigs",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_ef225d5816169cc5e6bcb7ab": {
+          "name": "immunosuppression",
+          "type": "PHENOTYPE_OR_MEASURE",
+          "taxon": null
+        },
+        "entity_5c34457f4d489cf28e3ed448": {
+          "name": "DC danger recognition",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_41e294bc9aa137af7d8da7e4": {
+          "name": "porcine circovirus type 2",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_60ede76c4a14001b1351c829": {
+          "name": "serum response factor",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_06135195beff37ed49ad3f35": {
+          "name": "differentiation",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_eb4b029e3efc27349890dd7c": {
+          "name": "human epidermal stem cells",
+          "type": "CELL",
+          "taxon": "Homo sapiens"
+        },
+        "entity_5a9739be308d9eeb40b13356": {
+          "name": "macropinocytosis",
+          "type": "BIOLOGICAL_PROCESS",
+          "taxon": null
+        },
+        "entity_93d90ba4752f8dfc6467c46b": {
+          "name": "actin",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_f37dc09cb1b5e1ae5dfa9cda": {
+          "name": "DC-SIGN",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_22f1ca475db763a2699853b2": {
+          "name": "Dendritic cells",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_e7b6a3679059be36ad9d5f03": {
+          "name": "HIV-1",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_e8cbab8df7d18ceb0b319c58": {
+          "name": "human endothelial cells",
+          "type": "CELL",
+          "taxon": "Homo sapiens"
+        },
+        "entity_9f1e0a006abf86b3a2c14d1b": {
+          "name": "type IV secretion system (T4SS) VirB",
+          "type": "OTHER",
+          "taxon": "bartonella"
+        },
+        "entity_ad57464ec0915f5c1012337d": {
+          "name": "invasome structure",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_461226fa5b4d049e60a54d1a": {
+          "name": "Bartonella henselae",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_a0fb7cf37d8ca7519ffafedc": {
+          "name": "bacterial aggregates",
+          "type": "OTHER",
+          "taxon": null
+        },
+        "entity_2a3b62cf692c1a4f3884e631": {
+          "name": "Rho-family GTPases",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_095016927a161f91cb61d46d": {
+          "name": "animals",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_b33ef20ce48b00e99e2f0946": {
+          "name": "poly-L-proline-containing (PLP) proteins",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_eac6bfcda7138f6e340a6676": {
+          "name": "formins",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_d91be88ce4d9056b41bf5084": {
+          "name": "fungi",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_81ad04c03c2e803adb327831": {
+          "name": "LIMK-1",
+          "type": "GENE_OR_PROTEIN",
+          "taxon": null
+        },
+        "entity_15175b52aeef86654313b58c": {
+          "name": "mice",
+          "type": "ORGANISM",
+          "taxon": null
+        },
+        "entity_049955fdea8d134d24a2820a": {
+          "name": "AMPA receptor",
+          "type": "PROTEIN",
+          "taxon": null
+        },
+        "entity_0d9ddffe49a53b2fe896cf6f": {
+          "name": "hippocampal neurons",
+          "type": "CELL",
+          "taxon": null
+        },
+        "entity_527c86bdc92f05e198c75a40": {
+          "name": "dendritic spines",
+          "type": "ANATOMICAL_STRUCTURE",
+          "taxon": null
+        },
+        "entity_0710c30af9290c9107e4f38a": {
+          "name": "green fluorescent protein",
+          "type": "PROTEIN",
+          "taxon": null
+        }
+      },
+      "conditions": {
+        "B1": {
+          "doc_id": 7370282,
+          "value": {
+            "anatomical_sites": [
+              {
+                "entity_names": [
+                  "stromal surfaces"
+                ],
+                "text": "stromal surfaces"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "dendritic cells"
+                ],
+                "text": "DCs"
+              }
+            ]
+          }
+        },
+        "B3": {
+          "doc_id": 3825472,
+          "value": {}
+        },
+        "B7": {
+          "doc_id": 8596357,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "porcine circovirus type 2"
+                ],
+                "text": "infected pigs"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "pigs"
+                ],
+                "role": "HOST",
+                "species_text": "pigs"
+              }
+            ]
+          }
+        },
+        "B12": {
+          "doc_id": 15176526,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "human epidermal stem cells"
+                ],
+                "role": "CELL_OR_TISSUE_SOURCE",
+                "species_text": "human"
+              }
+            ],
+            "methods": [
+              {
+                "text": "micropatterned surfaces"
+              }
+            ],
+            "setting": "IN_VITRO"
+          }
+        },
+        "B14": {
+          "doc_id": 6454371,
+          "value": {}
+        },
+        "B17": {
+          "doc_id": 2603304,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "HIV-1"
+                ],
+                "role": "PATHOGEN",
+                "species_text": "HIV-1"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "Dendritic cells"
+                ],
+                "text": "DCs"
+              }
+            ]
+          }
+        },
+        "B21": {
+          "doc_id": 23423230,
+          "value": {
+            "background_conditions": [
+              {
+                "entity_names": [
+                  "Bartonella henselae"
+                ],
+                "text": "interaction of B. henselae during the interaction with human endothelial cells"
+              }
+            ],
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "human endothelial cells"
+                ],
+                "role": "CELL_OR_TISSUE_SOURCE",
+                "species_text": "human"
+              },
+              {
+                "entity_names": [
+                  "Bartonella henselae"
+                ],
+                "role": "PATHOGEN",
+                "species_text": "B. henselae"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "human endothelial cells"
+                ],
+                "text": "Cultured human endothelial cells"
+              }
+            ],
+            "setting": "IN_VITRO"
+          }
+        },
+        "B24": {
+          "doc_id": 24881307,
+          "value": {}
+        },
+        "B26": {
+          "doc_id": 11083121,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "animals"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "animals"
+              },
+              {
+                "entity_names": [
+                  "fungi"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "fungi"
+              }
+            ]
+          }
+        },
+        "B30": {
+          "doc_id": 14188138,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "mice"
+                ],
+                "role": "STUDIED_ORGANISM",
+                "species_text": "mice",
+                "strain_or_genotype_text": "LIMK-1 knockout"
+              }
+            ],
+            "methods": [
+              {
+                "entity_names": [
+                  "LIMK-1",
+                  "mice"
+                ],
+                "text": "Using LIMK-1 knockout mice"
+              }
+            ],
+            "setting": "IN_VIVO"
+          }
+        },
+        "B2": {
+          "doc_id": 7370282,
+          "value": {
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "dendritic cells"
+                ],
+                "text": "DCs"
+              }
+            ]
+          }
+        },
+        "B4": {
+          "doc_id": 3825472,
+          "value": {
+            "biological_systems": [
+              {
+                "entity_names": [
+                  "hippocampal neurons"
+                ],
+                "role": "CELL_OR_TISSUE_SOURCE"
+              }
+            ],
+            "cell_types_or_lines": [
+              {
+                "entity_names": [
+                  "hippocampal neurons"
+                ],
+                "text": "hippocampal neurons"
+              }
+            ],
+            "methods": [
+              {
+                "entity_names": [
+                  "green fluorescent protein"
+                ],
+                "text": "visualized with green fluorescent protein"
+              }
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "C1": {
+          "doc_id": 7370282,
+          "value": {}
+        },
+        "C2": {
+          "doc_id": 3825472,
+          "value": {}
+        },
+        "C3": {
+          "doc_id": 8596357,
+          "value": {}
+        },
+        "C4": {
+          "doc_id": 15176526,
+          "value": {}
+        },
+        "C5": {
+          "doc_id": 6454371,
+          "value": {}
+        },
+        "C6": {
+          "doc_id": 2603304,
+          "value": {}
+        },
+        "C7": {
+          "doc_id": 23423230,
+          "value": {}
+        },
+        "C8": {
+          "doc_id": 24881307,
+          "value": {}
+        },
+        "C9": {
+          "doc_id": 11083121,
+          "value": {}
+        },
+        "C12": {
+          "doc_id": 14188138,
+          "value": {}
+        }
+      },
+      "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+    },
+    "packing": {
+      "character_budget": 48000,
+      "initial_sentence_budget": 36000,
+      "characters": 47568,
+      "candidate_sentences": 74,
+      "final_sentences": 74,
+      "findings_in_context": 12,
+      "candidate_blocks": 48,
+      "accepted_seeds": 27,
+      "budget_rejected_blocks": 0,
+      "dropped_blocks": [],
+      "metadata_dropped": [
+        "8596357/f1",
+        "15176526/f7",
+        "6454371/f4",
+        "2603304/f10",
+        "23423230/f4",
+        "24881307/f9",
+        "11083121/f1",
+        "14188138/f10"
+      ],
+      "window_radius": 2,
+      "max_papers": 10,
+      "max_source_findings": 50
+    },
+    "retrieval_inputs": [
+      "claim text"
+    ],
+    "gold_used_in_retrieval": false
+  }
+}

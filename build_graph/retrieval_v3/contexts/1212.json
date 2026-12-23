@@ -1,0 +1,1907 @@
+{
+  "claim": "The deregulated and prolonged activation of monocytes has deleterious effects in chronic infectious conditions.",
+  "papers": [
+    {
+      "doc_id": 12801438,
+      "title": "Plant products as antimicrobial agents.",
+      "rank": 1
+    },
+    {
+      "doc_id": 17934603,
+      "title": "CCR2 and CXCR4 regulate peripheral blood monocyte pharmacodynamics and link to efficacy in experimental autoimmune encephalomyelitis",
+      "rank": 2
+    },
+    {
+      "doc_id": 4427060,
+      "title": "Association of NOD2 leucine-rich repeat variants with susceptibility to Crohn's disease.",
+      "rank": 3
+    },
+    {
+      "doc_id": 13905670,
+      "title": "Human SNP Links Differential Outcomes in Inflammatory and Infectious Disease to a FOXO3-Regulated Pathway",
+      "rank": 4
+    },
+    {
+      "doc_id": 5752492,
+      "title": "Characterization of Programmed Death-1 Homologue-1 (PD-1H) Expression and Function in Normal and HIV Infected Individuals",
+      "rank": 5
+    },
+    {
+      "doc_id": 20960682,
+      "title": "Toll-like receptor 7 agonist GS-9620 induces prolonged inhibition of HBV via a type I interferon-dependent mechanism.",
+      "rank": 6
+    },
+    {
+      "doc_id": 10648422,
+      "title": "Programmed death-1–induced interleukin-10 production by monocytes impairs CD4+ T cell activation during HIV infection",
+      "rank": 7
+    },
+    {
+      "doc_id": 5107861,
+      "title": "Chronic variable stress activates hematopoietic stem cells",
+      "rank": 8
+    },
+    {
+      "doc_id": 22890091,
+      "title": "Differential expression of bcl-2 and susceptibility to anti-Fas-mediated cell death in peripheral blood lymphocytes, monocytes, and neutrophils.",
+      "rank": 9
+    },
+    {
+      "doc_id": 11868606,
+      "title": "Translocated LPS Might Cause Endotoxin Tolerance in Circulating Monocytes of Cystic Fibrosis Patients",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "12801438:1": {
+      "node_id": "scifact_v1_2dad77882e:S:12801438:1",
+      "doc_id": 12801438,
+      "sentence_id": 1,
+      "text": "Ethnopharmacologists, botanists, microbiologists, and natural-products chemists are combing the Earth for phytochemicals and \"leads\" which could be developed for treatment of infectious diseases.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12801438:2": {
+      "node_id": "scifact_v1_2dad77882e:S:12801438:2",
+      "doc_id": 12801438,
+      "sentence_id": 2,
+      "text": "While 25 to 50% of current pharmaceuticals are derived from plants, none are used as antimicrobials.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12801438:3": {
+      "node_id": "scifact_v1_2dad77882e:S:12801438:3",
+      "doc_id": 12801438,
+      "sentence_id": 3,
+      "text": "Traditional healers have long used plants to prevent or cure infectious conditions; Western medicine is trying to duplicate their successes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12801438/f4": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12801438:4": {
+      "node_id": "scifact_v1_2dad77882e:S:12801438:4",
+      "doc_id": 12801438,
+      "sentence_id": 4,
+      "text": "Plants are rich in a wide variety of secondary metabolites, such as tannins, terpenoids, alkaloids, and flavonoids, which have been found in vitro to have antimicrobial properties.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12801438:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12801438:5",
+      "doc_id": 12801438,
+      "sentence_id": 5,
+      "text": "This review attempts to summarize the current status of botanical screening efforts, as well as in vivo studies of their effectiveness and toxicity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17934603:0": {
+      "node_id": "scifact_v1_2dad77882e:S:17934603:0",
+      "doc_id": 17934603,
+      "sentence_id": 0,
+      "text": "BACKGROUND CCR2 plays a key role in regulating monocyte trafficking to sites of inflammation and therefore has been the focus of much interest as a target for inflammatory disease.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17934603:1": {
+      "node_id": "scifact_v1_2dad77882e:S:17934603:1",
+      "doc_id": 17934603,
+      "sentence_id": 1,
+      "text": "METHODS Here we examined the effects of CCR2 blockade with a potent small molecule antagonist to determine the pharmacodynamic consequences on the peripheral blood monocyte compartment in the context of acute and chronic inflammatory processes.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17934603:2": {
+      "node_id": "scifact_v1_2dad77882e:S:17934603:2",
+      "doc_id": 17934603,
+      "sentence_id": 2,
+      "text": "RESULTS We demonstrate that CCR2 antagonism in vivo led to a rapid decrease in the number of circulating Ly6Chi monocytes and that this decrease was largely due to the CXCR4-dependent sequestration of these cells in the bone marrow, providing pharmacological evidence for a mechanism by which monocyte dynamics are regulated in vivo.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17934603:3": {
+      "node_id": "scifact_v1_2dad77882e:S:17934603:3",
+      "doc_id": 17934603,
+      "sentence_id": 3,
+      "text": "CCR2 antagonism led to an accumulation of circulating CCL2 and CCL7 levels in the blood, indicating a role for CCR2 in regulating the levels of its ligands under homeostatic conditions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4427060:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4427060:0",
+      "doc_id": 4427060,
+      "sentence_id": 0,
+      "text": "Crohn's disease and ulcerative colitis, the two main types of chronic inflammatory bowel disease, are multifactorial conditions of unknown aetiology.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4427060/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4427060:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4427060:1",
+      "doc_id": 4427060,
+      "sentence_id": 1,
+      "text": "A susceptibility locus for Crohn's disease has been mapped to chromosome 16.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4427060:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4427060:2",
+      "doc_id": 4427060,
+      "sentence_id": 2,
+      "text": "Here we have used a positional-cloning strategy, based on linkage analysis followed by linkage disequilibrium mapping, to identify three independent associations for Crohn's disease: a frameshift variant and two missense variants of NOD2, encoding a member of the Apaf-1/Ced-4 superfamily of apoptosis regulators that is expressed in monocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13905670:2": {
+      "node_id": "scifact_v1_2dad77882e:S:13905670:2",
+      "doc_id": 13905670,
+      "sentence_id": 2,
+      "text": "Here, we exploit existing genome-wide association study data to gain insight into the role of genetics in prognosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13905670:3": {
+      "node_id": "scifact_v1_2dad77882e:S:13905670:3",
+      "doc_id": 13905670,
+      "sentence_id": 3,
+      "text": "We identify a noncoding polymorphism in FOXO3A (rs12212067: T > G) at which the minor (G) allele, despite not being associated with disease susceptibility, is associated with a milder course of Crohn's disease and rheumatoid arthritis and with increased risk of severe malaria.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13905670/f5": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13905670:4": {
+      "node_id": "scifact_v1_2dad77882e:S:13905670:4",
+      "doc_id": 13905670,
+      "sentence_id": 4,
+      "text": "Minor allele carriage is shown to limit inflammatory responses in monocytes via a FOXO3-driven pathway, which through TGFβ1 reduces production of proinflammatory cytokines, including TNFα, and increases production of anti-inflammatory cytokines, including IL-10.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "13905670/f5": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13905670:5": {
+      "node_id": "scifact_v1_2dad77882e:S:13905670:5",
+      "doc_id": 13905670,
+      "sentence_id": 5,
+      "text": "Thus, we uncover a shared genetic contribution to prognosis in distinct diseases that operates via a FOXO3-driven pathway modulating inflammatory responses.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5752492:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5752492:2",
+      "doc_id": 5752492,
+      "sentence_id": 2,
+      "text": "Here we show that overexpression of the newly described co-stimulatory molecule, PD1 homologue (PD-1H) in human monocyte/macrophages is sufficient to induce spontaneous secretion of multiple cytokines.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5752492:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5752492:3",
+      "doc_id": 5752492,
+      "sentence_id": 3,
+      "text": "The process requires signaling via PD-1H as cytokine secretion could be abrogated by deletion of the cytoplasmic domain.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5752492:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5752492:4",
+      "doc_id": 5752492,
+      "sentence_id": 4,
+      "text": "Such overexpression of PD-1H, associated with spontaneous cytokine expression is seen in monocytes from chronically HIV-infected individuals and this correlates with immune activation and CD4 depletion, but not viral load.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5752492/f6": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5752492:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5752492:5",
+      "doc_id": 5752492,
+      "sentence_id": 5,
+      "text": "Moreover, antigen presentation by PD-1H-overexpressing monocytes results in enhanced cytokine secretion by HIV-specific T cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5752492:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5752492:6",
+      "doc_id": 5752492,
+      "sentence_id": 6,
+      "text": "These results suggest that PD-1H might play a crucial role in modulating immune activation and immune response in HIV infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:12": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:12",
+      "doc_id": 20960682,
+      "sentence_id": 12,
+      "text": "LAY SUMMARY GS-9620 is a drug currently being tested in clinical trials for the treatment of chronic hepatitis B virus (HBV) infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:13": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:13",
+      "doc_id": 20960682,
+      "sentence_id": 13,
+      "text": "GS-9620 has previously been shown to suppress HBV in various animal models, but the underlying antiviral mechanisms were not completely understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:14": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:14",
+      "doc_id": 20960682,
+      "sentence_id": 14,
+      "text": "In this study, we determined that GS-9620 does not directly activate antiviral pathways in human liver cells, but can induce prolonged suppression of HBV via induction of an antiviral cytokine called interferon.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE"
+      ]
+    },
+    "20960682:15": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:15",
+      "doc_id": 20960682,
+      "sentence_id": 15,
+      "text": "However, interferon did not destroy the HBV genome, suggesting that other parts of the immune response (e.g. activation of immune cells that kill infected cells) also play an important role in the antiviral response to GS-9620.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10648422:2": {
+      "node_id": "scifact_v1_2dad77882e:S:10648422:2",
+      "doc_id": 10648422,
+      "sentence_id": 2,
+      "text": "Blocking interactions between PD-1 and programmed death ligand-1 (PD-L1) and between IL-10 and IL-10 receptor (IL-10R) results in viral clearance and improves T cell function in animal models of chronic viral infections.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10648422:3": {
+      "node_id": "scifact_v1_2dad77882e:S:10648422:3",
+      "doc_id": 10648422,
+      "sentence_id": 3,
+      "text": "Here we show that high amounts of microbial products and inflammatory cytokines in the plasma of HIV-infected subjects lead to upregulation of PD-1 expression on monocytes that correlates with high plasma concentrations of IL-10.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10648422:4": {
+      "node_id": "scifact_v1_2dad77882e:S:10648422:4",
+      "doc_id": 10648422,
+      "sentence_id": 4,
+      "text": "Triggering of PD-1 expressed on monocytes by PD-L1 expressed on various cell types induced IL-10 production and led to reversible CD4+ T cell dysfunction.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "10648422/f9": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10648422:5": {
+      "node_id": "scifact_v1_2dad77882e:S:10648422:5",
+      "doc_id": 10648422,
+      "sentence_id": 5,
+      "text": "We describe a new function for PD-1 whereby microbial products inhibit T cell expansion and function by upregulating PD-1 levels and IL-10 production by monocytes after binding of PD-1 by PD-L1.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:5": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:5",
+      "doc_id": 5107861,
+      "sentence_id": 5,
+      "text": "We found that chronic stress induced monocytosis and neutrophilia in humans.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:6": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:6",
+      "doc_id": 5107861,
+      "sentence_id": 6,
+      "text": "While investigating the source of leukocytosis in mice, we discovered that stress activates upstream hematopoietic stem cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:7": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:7",
+      "doc_id": 5107861,
+      "sentence_id": 7,
+      "text": "Under conditions of chronic variable stress in mice, sympathetic nerve fibers released surplus noradrenaline, which signaled bone marrow niche cells to decrease CXCL12 levels through the β3-adrenergic receptor.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5107861/f12": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:8": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:8",
+      "doc_id": 5107861,
+      "sentence_id": 8,
+      "text": "Consequently, hematopoietic stem cell proliferation was elevated, leading to an increased output of neutrophils and inflammatory monocytes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "5107861/f12": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:9": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:9",
+      "doc_id": 5107861,
+      "sentence_id": 9,
+      "text": "When atherosclerosis-prone Apoe(-/-) mice were subjected to chronic stress, accelerated hematopoiesis promoted plaque features associated with vulnerable lesions that cause myocardial infarction and stroke in humans.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:0": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:0",
+      "doc_id": 22890091,
+      "sentence_id": 0,
+      "text": "The recently identified Fas antigen (Ag) is a cell surface molecule that can mediate apoptosis.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:1": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:1",
+      "doc_id": 22890091,
+      "sentence_id": 1,
+      "text": "The cytoplasmic product of proto-oncogene bcl-2 has been shown to prolong the cellular survival by inhibiting apoptosis.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22890091/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:2": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:2",
+      "doc_id": 22890091,
+      "sentence_id": 2,
+      "text": "To elucidate the physiologic significance of expression of both molecules, we examined the expression of Fas Ag and bcl-2 on blood leukocyte populations and evaluated their sensitivity to the cytolytic action of anti-Fas antibody.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:3": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:3",
+      "doc_id": 22890091,
+      "sentence_id": 3,
+      "text": "Although Fas Ag was expressed on a fraction of lymphocytes, both neutrophils and monocytes expressed Fas Ag constitutively.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:6": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:6",
+      "doc_id": 11868606,
+      "sentence_id": 6,
+      "text": "Experiments in vitro showed that endotoxin concentrations found in plasma of CF patients were enough to induce an ET phenotype in monocytes from healthy controls.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11868606/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:7": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:7",
+      "doc_id": 11868606,
+      "sentence_id": 7,
+      "text": "In agreement with clinical data, we failed to detect bacterial DNA in CF plasma.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11868606/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:8": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:8",
+      "doc_id": 11868606,
+      "sentence_id": 8,
+      "text": "Our results suggest that soluble endotoxin present in bloodstream of CF patients causes endotoxin tolerance in their circulating monocytes.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11868606/f7": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17934603:4": {
+      "node_id": "scifact_v1_2dad77882e:S:17934603:4",
+      "doc_id": 17934603,
+      "sentence_id": 4,
+      "text": "Finally, we show that the pharmacodynamic changes due to CCR2 antagonism were apparent after chronic dosing in mouse experimental autoimmune encephalomyelitis, a model in which CCR2 blockade demonstrated a dramatic reduction in disease severity, manifest in a reduced accumulation of monocytes and other cells in the CNS.   \n",
+      "paper_path_verified": true,
+      "finding_links": {
+        "17934603/f8": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "17934603:5": {
+      "node_id": "scifact_v1_2dad77882e:S:17934603:5",
+      "doc_id": 17934603,
+      "sentence_id": 5,
+      "text": "CONCLUSION CCR2 antagonism in vivo has tractable pharmacodynamic effects that can be used to align target engagement with biologic effects on disease activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:1",
+      "doc_id": 5107861,
+      "sentence_id": 1,
+      "text": "Although incompletely understood, interaction between the psyche and the immune system provides one potential mechanism linking stress and disease inception and progression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:2": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:2",
+      "doc_id": 5107861,
+      "sentence_id": 2,
+      "text": "Known cross-talk between the brain and immune system includes the hypothalamic-pituitary-adrenal axis, which centrally drives glucocorticoid production in the adrenal cortex, and the sympathetic-adrenal-medullary axis, which controls stress-induced catecholamine release in support of the fight-or-flight reflex.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:3": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:3",
+      "doc_id": 5107861,
+      "sentence_id": 3,
+      "text": "It remains unknown, however, whether chronic stress changes hematopoietic stem cell activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5107861:4": {
+      "node_id": "scifact_v1_2dad77882e:S:5107861:4",
+      "doc_id": 5107861,
+      "sentence_id": 4,
+      "text": "Here we show that stress increases proliferation of these most primitive hematopoietic progenitors, giving rise to higher levels of disease-promoting inflammatory leukocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12801438:0": {
+      "node_id": "scifact_v1_2dad77882e:S:12801438:0",
+      "doc_id": 12801438,
+      "sentence_id": 0,
+      "text": "The use of and search for drugs and dietary supplements derived from plants have accelerated in recent years.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5752492:0": {
+      "node_id": "scifact_v1_2dad77882e:S:5752492:0",
+      "doc_id": 5752492,
+      "sentence_id": 0,
+      "text": "Chronic immune activation that persists despite anti-retroviral therapy (ART) is the strongest predictor of disease progression in HIV infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "5752492:1": {
+      "node_id": "scifact_v1_2dad77882e:S:5752492:1",
+      "doc_id": 5752492,
+      "sentence_id": 1,
+      "text": "Monocyte/macrophages in HIV-infected individuals are known to spontaneously secrete cytokines, although neither the mechanism nor the molecules involved are known.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:0": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:0",
+      "doc_id": 20960682,
+      "sentence_id": 0,
+      "text": "BACKGROUND & AIMS GS-9620, an oral agonist of toll-like receptor 7 (TLR7), is in clinical development for the treatment of chronic hepatitis B (CHB).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:1": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:1",
+      "doc_id": 20960682,
+      "sentence_id": 1,
+      "text": "GS-9620 was previously shown to induce prolonged suppression of serum viral DNA and antigens in the woodchuck and chimpanzee models of CHB.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "20960682/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:2": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:2",
+      "doc_id": 20960682,
+      "sentence_id": 2,
+      "text": "Herein, we investigated the molecular mechanisms that contribute to the antiviral response to GS-9620 using in vitro models of hepatitis B virus (HBV) infection.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:3": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:3",
+      "doc_id": 20960682,
+      "sentence_id": 3,
+      "text": "METHODS Cryopreserved primary human hepatocytes (PHH) and differentiated HepaRG (dHepaRG) cells were infected with HBV and treated with GS-9620, conditioned media from human peripheral blood mononuclear cells treated with GS-9620 (GS-9620 conditioned media [GS-9620-CM]), or other innate immune stimuli.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:4": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:4",
+      "doc_id": 22890091,
+      "sentence_id": 4,
+      "text": "In contrast, there was marked difference among these leukocytes regarding bcl-2 expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:5": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:5",
+      "doc_id": 22890091,
+      "sentence_id": 5,
+      "text": "Lymphocytes expressed bcl-2 intensely, but monocytes showed weaker bcl-2 expression, and neutrophils were essentially absent for bcl-2 expression.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4427060:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4427060:3",
+      "doc_id": 4427060,
+      "sentence_id": 3,
+      "text": "These NOD2 variants alter the structure of either the leucine-rich repeat domain of the protein or the adjacent region.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4427060:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4427060:4",
+      "doc_id": 4427060,
+      "sentence_id": 4,
+      "text": "NOD2 activates nuclear factor NF-kB; this activating function is regulated by the carboxy-terminal leucine-rich repeat domain, which has an inhibitory role and also acts as an intracellular receptor for components of microbial pathogens.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4427060:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4427060:5",
+      "doc_id": 4427060,
+      "sentence_id": 5,
+      "text": "These observations suggest that the NOD2 gene product confers susceptibility to Crohn's disease by altering the recognition of these components and/or by over-activating NF-kB in monocytes, thus documenting a molecular model for the pathogenic mechanism of Crohn's disease that can now be further investigated.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:6": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:6",
+      "doc_id": 22890091,
+      "sentence_id": 6,
+      "text": "Seemingly reflecting this lack of bcl-2-expression, neutrophils more easily underwent apoptotic cell death in vitro as compared with monocytes and lymphocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:7": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:7",
+      "doc_id": 22890091,
+      "sentence_id": 7,
+      "text": "We showed that anti-Fas antibody affectively accelerated apoptotic cell death in neutrophils.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:8": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:8",
+      "doc_id": 22890091,
+      "sentence_id": 8,
+      "text": "However, the apoptosis-inducing effect of anti-Fas antibody was minimal on monocytes, and lymphocytes were resistant to this antibody.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22890091:9": {
+      "node_id": "scifact_v1_2dad77882e:S:22890091:9",
+      "doc_id": 22890091,
+      "sentence_id": 9,
+      "text": "These results suggest that anti-Fas-mediated cell death may, in part, be determined by bcl-2 expression status in Fas+ lymphoid and hematopoietic cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:4": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:4",
+      "doc_id": 20960682,
+      "sentence_id": 4,
+      "text": "The antiviral and transcriptional response to these agents was determined.   \n",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:5": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:5",
+      "doc_id": 20960682,
+      "sentence_id": 5,
+      "text": "RESULTS GS-9620 had no antiviral activity in HBV-infected PHH, consistent with low level TLR7 mRNA expression in human hepatocytes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:6": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:6",
+      "doc_id": 20960682,
+      "sentence_id": 6,
+      "text": "In contrast, GS-9620-CM induced prolonged reduction of HBV DNA, RNA, and antigen levels in PHH and dHepaRG cells via a type I interferon (IFN)-dependent mechanism.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "20960682:7": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:7",
+      "doc_id": 20960682,
+      "sentence_id": 7,
+      "text": "GS-9620-CM did not reduce covalently closed circular DNA (cccDNA) levels in either cell type.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "20960682:8": {
+      "node_id": "scifact_v1_2dad77882e:S:20960682:8",
+      "doc_id": 20960682,
+      "sentence_id": 8,
+      "text": "Transcriptional profiling demonstrated that GS-9620-CM strongly induced various HBV restriction factors - although not APOBEC3A or the Smc5/6 complex - and indicated that established HBV infection does not modulate innate immune sensing or signaling in cryopreserved PHH.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:4": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:4",
+      "doc_id": 11868606,
+      "sentence_id": 4,
+      "text": "In this study we have researched the possible role of microbial/endotoxin translocation from a localized infection to the bloodstream as a potential cause of ET induction in CF patients.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:5": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:5",
+      "doc_id": 11868606,
+      "sentence_id": 5,
+      "text": "Plasma analysis of fourteen CF patients revealed high levels of LPS compared to healthy volunteers and patients who suffer from Chronic Obstructive Pulmonary Disease.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "11868606/f7": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:0": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:0",
+      "doc_id": 11868606,
+      "sentence_id": 0,
+      "text": "Cystic Fibrosis (CF) is an inherited pleiotropic disease that results from abnormalities in the gene codes of a chloride channel.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:1": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:1",
+      "doc_id": 11868606,
+      "sentence_id": 1,
+      "text": "The lungs of CF patients are chronically infected by several pathogens but bacteraemia have rarely been reported in this pathology.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:2": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:2",
+      "doc_id": 11868606,
+      "sentence_id": 2,
+      "text": "Besides that, circulating monocytes in CF patients exhibit a patent Endotoxin Tolerance (ET) state since they show a significant reduction of the inflammatory response to bacterial stimulus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "11868606:3": {
+      "node_id": "scifact_v1_2dad77882e:S:11868606:3",
+      "doc_id": 11868606,
+      "sentence_id": 3,
+      "text": "Despite a previous description of this phenomenon, the direct cause of ET in CF patients remains unknown.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10648422:1": {
+      "node_id": "scifact_v1_2dad77882e:S:10648422:1",
+      "doc_id": 10648422,
+      "sentence_id": 1,
+      "text": "Programmed death-1 (PD-1) and interleukin-10 (IL-10) are both upregulated during HIV infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "10648422:0": {
+      "node_id": "scifact_v1_2dad77882e:S:10648422:0",
+      "doc_id": 10648422,
+      "sentence_id": 0,
+      "text": "Viral replication and microbial translocation from the gut to the blood during HIV infection lead to hyperimmune activation, which contributes to the decline in CD4+ T cell numbers during HIV infection.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12801438:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12801438:6",
+      "doc_id": 12801438,
+      "sentence_id": 6,
+      "text": "The structure and antimicrobial properties of phytochemicals are also addressed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13905670:1": {
+      "node_id": "scifact_v1_2dad77882e:S:13905670:1",
+      "doc_id": 13905670,
+      "sentence_id": 1,
+      "text": "This variability critically determines the impact a disease has on a patient's life but is very poorly understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "13905670:0": {
+      "node_id": "scifact_v1_2dad77882e:S:13905670:0",
+      "doc_id": 13905670,
+      "sentence_id": 0,
+      "text": "The clinical course and eventual outcome, or prognosis, of complex diseases varies enormously between affected individuals.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "12801438/f4": {
+      "doc_id": 12801438,
+      "statement": "Traditional healers have long used plants to prevent or cure infectious conditions; this describes traditional use rather than demonstrated efficacy.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "plants used by traditional healers",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "prevention or cure of infectious conditions",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_1d8f32879e3d48f6215c91fb",
+        "entity_61688f2411386612b510bc83"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12801438:3"
+      ]
+    },
+    "17934603/f8": {
+      "doc_id": 17934603,
+      "statement": "In mouse experimental autoimmune encephalomyelitis, the reduction in disease severity with CCR2 blockade was manifest in reduced monocyte accumulation in the CNS.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "CCR2 blockade",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "INHIBITION",
+            "aspect": null,
+            "state_text": "CCR2 blockade"
+          }
+        ]
+      },
+      "object": {
+        "text": "monocyte accumulation in the CNS",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B4",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_7b25823544c9b12807cf633b",
+        "entity_80aa1c4b52d05eeca5d9a3c4",
+        "entity_aa0861040d2afdc5747ba123",
+        "entity_1dfe47b07bcf71193702b871"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "17934603:4"
+      ]
+    },
+    "4427060/f1": {
+      "doc_id": 4427060,
+      "statement": "Crohn's disease and ulcerative colitis are the two main types of chronic inflammatory bowel disease and are multifactorial conditions of unknown aetiology.",
+      "relation_category": "CLASSIFICATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "Crohn's disease and ulcerative colitis",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "object": {
+        "text": "chronic inflammatory bowel disease",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B9",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_6acfc19522d18b78a8d323c4",
+        "entity_2b812fd38daa060f8434394e",
+        "entity_f9b4e3bf91f1c667bee991fd"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4427060:0"
+      ]
+    },
+    "13905670/f5": {
+      "doc_id": 13905670,
+      "statement": "Carriage of the minor (G) allele of rs12212067 limits inflammatory responses in monocytes via a FOXO3-driven pathway.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "minor (G) allele carriage",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "carriage",
+            "state_text": "minor (G) allele carriage"
+          }
+        ]
+      },
+      "object": {
+        "text": "inflammatory responses in monocytes",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B12",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_0ac0fbf490dc875147d243dd",
+        "entity_7752f72233e3310451501efe",
+        "entity_b00ecf8ef2ac6e9ac7df87bb",
+        "entity_3b509e38bd69018dd5baf292"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "13905670:3",
+        "13905670:4"
+      ]
+    },
+    "5752492/f6": {
+      "doc_id": 5752492,
+      "statement": "PD-1H overexpression associated with spontaneous cytokine expression in monocytes from chronically HIV-infected individuals correlates with immune activation.",
+      "relation_category": "ASSOCIATION",
+      "direction": "UNSPECIFIED",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "OBSERVATIONAL",
+      "subject": {
+        "text": "PD-1H overexpression associated with spontaneous cytokine expression",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "expression",
+            "state_text": "overexpression associated with spontaneous cytokine expression"
+          }
+        ]
+      },
+      "object": {
+        "text": "immune activation",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_8bd459d6c4826092f9e720db",
+        "entity_95bf1a08fab44f2876944877",
+        "entity_985c0d87214a741637ed6eaf",
+        "entity_22e0b189a00a6355451776aa"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5752492:4"
+      ]
+    },
+    "20960682/f2": {
+      "doc_id": 20960682,
+      "statement": "GS-9620 was previously shown to induce prolonged suppression of serum viral antigens in woodchuck and chimpanzee models of CHB.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "GS-9620",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ADMINISTRATION",
+            "aspect": null,
+            "state_text": null
+          }
+        ]
+      },
+      "object": {
+        "text": "serum viral antigen levels",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B18",
+      "comparison_ref": "C6",
+      "entity_ids": [
+        "entity_76ac3a74cb65bc43213fa507",
+        "entity_f654a4564ab03150d5ef4d0e",
+        "entity_4bfc0edbcc069ba468733626"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "20960682:1"
+      ]
+    },
+    "10648422/f9": {
+      "doc_id": 10648422,
+      "statement": "Triggering of PD-1 expressed on monocytes by PD-L1 expressed on various cell types induced IL-10 production.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "PD-L1-mediated triggering of PD-1 on monocytes",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": "ACTIVATION",
+            "aspect": "signaling",
+            "state_text": "Triggering of PD-1 expressed on monocytes by PD-L1 expressed on various cell types"
+          }
+        ]
+      },
+      "object": {
+        "text": "IL-10 production",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B20",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_eff3cb7292a2e95c78417a8d",
+        "entity_d257edd07f32c7ddc72569bb",
+        "entity_45f275572ba1868488be76b0",
+        "entity_2a06076986089f974ebfe9be"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "10648422:4"
+      ]
+    },
+    "5107861/f12": {
+      "doc_id": 5107861,
+      "statement": "Under chronic variable stress in mice, elevated hematopoietic stem cell proliferation led to increased output of inflammatory monocytes.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "elevated hematopoietic stem cell proliferation",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "proliferation",
+            "state_text": "elevated"
+          }
+        ]
+      },
+      "object": {
+        "text": "inflammatory monocyte output",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B24",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_1a1c6c1df7a67c930871524a",
+        "entity_db8b2788894ee7f5c5126ac8",
+        "entity_47e527e0e8390e7797c6d1bb",
+        "entity_15175b52aeef86654313b58c"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "5107861:8",
+        "5107861:7"
+      ]
+    },
+    "22890091/f2": {
+      "doc_id": 22890091,
+      "statement": "The cytoplasmic product of proto-oncogene bcl-2 has been shown to inhibit apoptosis, thereby prolonging cellular survival.",
+      "relation_category": "EFFECT",
+      "direction": "DECREASE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "the cytoplasmic product of proto-oncogene bcl-2",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "apoptosis",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B28",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_8e72bb78eb9acfad3ed6d3d3",
+        "entity_bceb7026220450ed2281567f"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "22890091:1"
+      ]
+    },
+    "11868606/f7": {
+      "doc_id": 11868606,
+      "statement": "The results suggest that soluble endotoxin in the bloodstream of CF patients causes endotoxin tolerance in their circulating monocytes.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "AUTHOR_INTERPRETATION",
+      "evidence_basis": "UNCLEAR",
+      "subject": {
+        "text": "soluble endotoxin in the bloodstream of CF patients",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "soluble endotoxin present in bloodstream of CF patients"
+          }
+        ]
+      },
+      "object": {
+        "text": "endotoxin tolerance in circulating monocytes of CF patients",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "in their circulating monocytes"
+          }
+        ]
+      },
+      "condition_ref": "B32",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_1b3dd9438034c50702d6e3e7",
+        "entity_2b803f4ad24d59822f9148bf",
+        "entity_42efc188bd018501b9e8d12d",
+        "entity_18c529c358a68950e6b5412e",
+        "entity_689f9eb3b7b38ced7045debc"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "11868606:7",
+        "11868606:5",
+        "11868606:6",
+        "11868606:8"
+      ]
+    }
+  },
+  "entities": {
+    "entity_1d8f32879e3d48f6215c91fb": {
+      "name": "plants",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_61688f2411386612b510bc83": {
+      "name": "infectious conditions",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_7b25823544c9b12807cf633b": {
+      "name": "monocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_80aa1c4b52d05eeca5d9a3c4": {
+      "name": "CNS",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_aa0861040d2afdc5747ba123": {
+      "name": "CCR2",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_1dfe47b07bcf71193702b871": {
+      "name": "experimental autoimmune encephalomyelitis",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_6acfc19522d18b78a8d323c4": {
+      "name": "Crohn's disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_2b812fd38daa060f8434394e": {
+      "name": "chronic inflammatory bowel disease",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_f9b4e3bf91f1c667bee991fd": {
+      "name": "ulcerative colitis",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_0ac0fbf490dc875147d243dd": {
+      "name": "monocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_7752f72233e3310451501efe": {
+      "name": "inflammatory responses",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b00ecf8ef2ac6e9ac7df87bb": {
+      "name": "rs12212067: T > G",
+      "type": "GENETIC_VARIANT",
+      "taxon": null
+    },
+    "entity_3b509e38bd69018dd5baf292": {
+      "name": "FOXO3-driven pathway",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_8bd459d6c4826092f9e720db": {
+      "name": "cytokines",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_95bf1a08fab44f2876944877": {
+      "name": "monocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_985c0d87214a741637ed6eaf": {
+      "name": "PD1 homologue",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_22e0b189a00a6355451776aa": {
+      "name": "immune activation",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_76ac3a74cb65bc43213fa507": {
+      "name": "chronic hepatitis B",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_f654a4564ab03150d5ef4d0e": {
+      "name": "antigens",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_4bfc0edbcc069ba468733626": {
+      "name": "GS-9620",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_eff3cb7292a2e95c78417a8d": {
+      "name": "monocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_d257edd07f32c7ddc72569bb": {
+      "name": "Programmed death-1",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_45f275572ba1868488be76b0": {
+      "name": "interleukin-10",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_2a06076986089f974ebfe9be": {
+      "name": "programmed death ligand-1",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_1a1c6c1df7a67c930871524a": {
+      "name": "inflammatory monocytes",
+      "type": "CELL",
+      "taxon": "Mus musculus"
+    },
+    "entity_db8b2788894ee7f5c5126ac8": {
+      "name": "stress",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_47e527e0e8390e7797c6d1bb": {
+      "name": "hematopoietic stem cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_15175b52aeef86654313b58c": {
+      "name": "mice",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_8e72bb78eb9acfad3ed6d3d3": {
+      "name": "apoptosis",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_bceb7026220450ed2281567f": {
+      "name": "bcl-2",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": null
+    },
+    "entity_1b3dd9438034c50702d6e3e7": {
+      "name": "cystic fibrosis",
+      "type": "DISEASE",
+      "taxon": null
+    },
+    "entity_2b803f4ad24d59822f9148bf": {
+      "name": "CF patients",
+      "type": "POPULATION",
+      "taxon": null
+    },
+    "entity_42efc188bd018501b9e8d12d": {
+      "name": "monocytes",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_18c529c358a68950e6b5412e": {
+      "name": "LPS",
+      "type": "CHEMICAL",
+      "taxon": null
+    },
+    "entity_689f9eb3b7b38ced7045debc": {
+      "name": "Endotoxin Tolerance",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 12801438,
+      "value": {
+        "other": [
+          {
+            "text": "Traditional healers"
+          }
+        ],
+        "timing": [
+          {
+            "kind": "OTHER",
+            "text": "have long used"
+          }
+        ]
+      }
+    },
+    "B4": {
+      "doc_id": 17934603,
+      "value": {
+        "anatomical_sites": [
+          {
+            "entity_names": [
+              "CNS"
+            ],
+            "text": "CNS"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "experimental autoimmune encephalomyelitis"
+            ],
+            "text": "mouse experimental autoimmune encephalomyelitis"
+          }
+        ],
+        "biological_systems": [
+          {
+            "role": "HOST",
+            "species_text": "mouse"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B9": {
+      "doc_id": 4427060,
+      "value": {}
+    },
+    "B12": {
+      "doc_id": 13905670,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "monocytes"
+            ],
+            "text": "monocytes"
+          }
+        ]
+      }
+    },
+    "B16": {
+      "doc_id": 5752492,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "monocytes"
+            ],
+            "text": "monocytes"
+          }
+        ],
+        "population": [
+          {
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "chronically HIV-infected individuals"
+          }
+        ]
+      }
+    },
+    "B18": {
+      "doc_id": 20960682,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "chronic hepatitis B"
+            ],
+            "text": "models of CHB"
+          }
+        ],
+        "biological_systems": [
+          {
+            "role": "HOST",
+            "species_text": "woodchuck"
+          },
+          {
+            "role": "HOST",
+            "species_text": "chimpanzee"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B20": {
+      "doc_id": 10648422,
+      "value": {
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "monocytes"
+            ],
+            "text": "monocytes"
+          },
+          {
+            "text": "various cell types"
+          }
+        ]
+      }
+    },
+    "B24": {
+      "doc_id": 5107861,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "stress"
+            ],
+            "text": "Under conditions of chronic variable stress"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "mice"
+            ],
+            "role": "HOST",
+            "species_text": "mice"
+          }
+        ],
+        "setting": "IN_VIVO"
+      }
+    },
+    "B28": {
+      "doc_id": 22890091,
+      "value": {}
+    },
+    "B32": {
+      "doc_id": 11868606,
+      "value": {
+        "anatomical_sites": [
+          {
+            "text": "bloodstream"
+          }
+        ],
+        "background_conditions": [
+          {
+            "entity_names": [
+              "Cystic Fibrosis"
+            ],
+            "text": "CF"
+          }
+        ],
+        "cell_types_or_lines": [
+          {
+            "entity_names": [
+              "monocytes"
+            ],
+            "text": "circulating monocytes"
+          }
+        ],
+        "population": [
+          {
+            "entity_names": [
+              "CF patients"
+            ],
+            "kind": "COHORT_OR_SUBGROUP",
+            "text": "CF patients"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 12801438,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 17934603,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 4427060,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 13905670,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 5752492,
+      "value": {}
+    },
+    "C6": {
+      "doc_id": 20960682,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 10648422,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 5107861,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 22890091,
+      "value": {}
+    },
+    "C12": {
+      "doc_id": 11868606,
+      "value": {}
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}

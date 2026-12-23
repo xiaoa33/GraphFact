@@ -1,0 +1,1197 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "doc_id": {
+      "type": "integer"
+    },
+    "document_assessment": {
+      "type": "object",
+      "properties": {
+        "content_quality": {
+          "type": "string",
+          "enum": [
+            "USABLE",
+            "PARTIAL",
+            "UNUSABLE"
+          ]
+        },
+        "document_kind": {
+          "type": "string",
+          "enum": [
+            "ORIGINAL_RESEARCH",
+            "REVIEW_OR_META_ANALYSIS",
+            "PROTOCOL",
+            "GUIDELINE_OR_CRITERIA",
+            "RESOURCE_OR_METHOD",
+            "BOOK_OR_OTHER",
+            "UNCLEAR"
+          ]
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "BROKEN_SENTENCES",
+              "OCR_OR_ENCODING",
+              "TRUNCATED",
+              "CONTENTS_OR_BOILERPLATE",
+              "UNINFORMATIVE_TITLE",
+              "OTHER"
+            ]
+          },
+          "minItems": 0
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "content_quality",
+        "document_kind",
+        "issues",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "extraction_status": {
+      "type": "string",
+      "enum": [
+        "COMPLETED",
+        "NO_ASSERTIONS",
+        "UNUSABLE"
+      ],
+      "description": "这不是网络/API作业状态。NO_ASSERTIONS不等于NOINFO。"
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Entity"
+      },
+      "minItems": 0
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Finding"
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "doc_id",
+    "document_assessment",
+    "extraction_status",
+    "entities",
+    "findings"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SciFact document finding extraction v1.0",
+  "$defs": {
+    "Mention": {
+      "type": "object",
+      "properties": {
+        "sentence_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text": {
+          "type": "string",
+          "description": "该句中逐字匹配的原文片段。"
+        }
+      },
+      "required": [
+        "sentence_id",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "Entity": {
+      "type": "object",
+      "properties": {
+        "entity_id": {
+          "type": "string",
+          "description": "文档内唯一编号e1、e2等；不要求模型生成全局标识。"
+        },
+        "name": {
+          "type": "string",
+          "description": "保留原文英文名称，不翻译、不自动纠错。"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "GENE",
+            "PROTEIN",
+            "GENE_OR_PROTEIN",
+            "RNA",
+            "GENETIC_VARIANT",
+            "CHEMICAL",
+            "DISEASE",
+            "CELL",
+            "ANATOMICAL_STRUCTURE",
+            "ORGANISM",
+            "BIOLOGICAL_PROCESS",
+            "PHENOTYPE_OR_MEASURE",
+            "METHOD_OR_TOOL",
+            "MATERIAL",
+            "POPULATION",
+            "OTHER"
+          ]
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "organism_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "仅填写文本明确指明的该实体来源物种；不等于实验宿主。"
+        },
+        "mentions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Mention"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "entity_id",
+        "name",
+        "type",
+        "aliases",
+        "organism_text",
+        "mentions"
+      ],
+      "additionalProperties": false
+    },
+    "ParticipantMember": {
+      "type": "object",
+      "properties": {
+        "entity_id": {
+          "type": "string"
+        },
+        "aspect": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "具体测量或作用方面，如phosphorylation、expression、risk；无则null。"
+        },
+        "state_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "完整因素状态，包括突变位点、基因型、表达程度等；不剥离否定。"
+        },
+        "operation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "KNOCKOUT",
+            "KNOCKDOWN",
+            "DEFICIENCY",
+            "OVEREXPRESSION",
+            "ACTIVATION",
+            "INHIBITION",
+            "ADMINISTRATION",
+            "EXPOSURE",
+            "TRANSPLANTATION",
+            "MUTATION",
+            "OTHER",
+            null
+          ],
+          "description": "记录实际操作，不反推未实施的反向操作。"
+        }
+      },
+      "required": [
+        "entity_id",
+        "aspect",
+        "state_text",
+        "operation"
+      ],
+      "additionalProperties": false
+    },
+    "Participant": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "能独立说明该方角色的简短英文短语；不改变原意。"
+        },
+        "combination": {
+          "type": "string",
+          "enum": [
+            "SINGLE",
+            "ALL_OF",
+            "ANY_OF",
+            "COMPOSITE",
+            "UNRESOLVED"
+          ],
+          "description": "联合因素用ALL_OF；复合终点用COMPOSITE；嵌套逻辑无法表达时UNRESOLVED并复核。"
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ParticipantMember"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "text",
+        "combination",
+        "members"
+      ],
+      "additionalProperties": false
+    },
+    "ContextItem": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "原文条件短语，尽量逐字保留。"
+        },
+        "entity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "description": "原始abstract的0基句编号；不得重新分句编号。"
+        }
+      },
+      "required": [
+        "text",
+        "entity_ids",
+        "sentence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "PopulationItem": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "COHORT_OR_SUBGROUP",
+            "SEX",
+            "AGE",
+            "GEOGRAPHY",
+            "ETHNICITY",
+            "INCLUSION",
+            "EXCLUSION",
+            "OTHER"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "description": "原文人群限定；不将多个亚组的条件混合。"
+        },
+        "entity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "description": "原始abstract的0基句编号；不得重新分句编号。"
+        }
+      },
+      "required": [
+        "kind",
+        "text",
+        "entity_ids",
+        "sentence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "BiologicalSystem": {
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "enum": [
+            "HOST",
+            "DONOR",
+            "CELL_OR_TISSUE_SOURCE",
+            "PATHOGEN",
+            "STUDIED_ORGANISM",
+            "OTHER"
+          ]
+        },
+        "species_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "原文物种；未写明则null，不按疾病、细胞名称推断。"
+        },
+        "strain_or_genotype_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "entity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "description": "原始abstract的0基句编号；不得重新分句编号。"
+        }
+      },
+      "required": [
+        "role",
+        "species_text",
+        "strain_or_genotype_text",
+        "entity_ids",
+        "sentence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "Timing": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "AGE_OR_STAGE",
+            "EXPOSURE_DURATION",
+            "FOLLOW_UP",
+            "OUTCOME_WINDOW",
+            "CALENDAR_PERIOD",
+            "OTHER"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "anchor_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "例如after infusion、since diagnosis；无则null。"
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "description": "原始abstract的0基句编号；不得重新分句编号。"
+        }
+      },
+      "required": [
+        "kind",
+        "text",
+        "anchor_text",
+        "sentence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "Administration": {
+      "type": "object",
+      "properties": {
+        "entity_id": {
+          "type": "string",
+          "description": "对应干预实体。"
+        },
+        "dose_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "route_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "frequency_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "description": "原始abstract的0基句编号；不得重新分句编号。"
+        }
+      },
+      "required": [
+        "entity_id",
+        "dose_text",
+        "route_text",
+        "frequency_text",
+        "duration_text",
+        "sentence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "Conditions": {
+      "type": "object",
+      "properties": {
+        "setting": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "IN_VIVO",
+            "IN_VITRO",
+            "EX_VIVO",
+            "IN_SILICO",
+            "CLINICAL_OR_POPULATION",
+            "OTHER",
+            null
+          ]
+        },
+        "biological_systems": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BiologicalSystem"
+          },
+          "minItems": 0
+        },
+        "population": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PopulationItem"
+          },
+          "minItems": 0,
+          "description": "按kind分别记录性别、年龄、地区、纳排条件、相关队列或亚组；不可只抄总样本人群。"
+        },
+        "anatomical_sites": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "minItems": 0
+        },
+        "cell_types_or_lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "minItems": 0
+        },
+        "background_conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "minItems": 0,
+          "description": "疾病背景、既有感染、遗传背景、伴随干预等。"
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Timing"
+          },
+          "minItems": 0
+        },
+        "administration": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Administration"
+          },
+          "minItems": 0
+        },
+        "environment": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "minItems": 0,
+          "description": "温度、饮食、氧浓度、培养条件等。"
+        },
+        "methods": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "minItems": 0,
+          "description": "检测或评估方法；方法研究的主体仍放subject。"
+        },
+        "other": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "minItems": 0,
+          "description": "暂不能归入以上类别但决定适用范围的原文限定。"
+        }
+      },
+      "required": [
+        "setting",
+        "biological_systems",
+        "population",
+        "anatomical_sites",
+        "cell_types_or_lines",
+        "background_conditions",
+        "timing",
+        "administration",
+        "environment",
+        "methods",
+        "other"
+      ],
+      "additionalProperties": false
+    },
+    "Comparison": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "BETWEEN_GROUPS",
+            "WITHIN_GROUP_BASELINE",
+            "DOSE_OR_LEVEL_CONTRAST",
+            "TIME_CONTRAST",
+            "OTHER"
+          ]
+        },
+        "reference_text": {
+          "type": "string",
+          "description": "必须可辨识的比较基准；不要只写control。"
+        },
+        "reference_entity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "description": "原始abstract的0基句编号；不得重新分句编号。"
+        }
+      },
+      "required": [
+        "kind",
+        "reference_text",
+        "reference_entity_ids",
+        "sentence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "Quantity": {
+      "type": "object",
+      "properties": {
+        "raw_text": {
+          "type": "string",
+          "description": "逐字数值表达；乱码或not reached等照录，不猜测。"
+        },
+        "operator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "EQ",
+            "LT",
+            "LE",
+            "GT",
+            "GE",
+            "APPROX",
+            "RANGE",
+            null
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "lower": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "upper": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "保留原文单位或per-million等分母单位；不擅自换算。"
+        },
+        "numerator": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "denominator": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "raw_text",
+        "operator",
+        "value",
+        "lower",
+        "upper",
+        "unit",
+        "numerator",
+        "denominator"
+      ],
+      "additionalProperties": false
+    },
+    "Interval": {
+      "type": "object",
+      "properties": {
+        "raw_text": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "CONFIDENCE",
+            "CREDIBLE",
+            "UNCERTAINTY",
+            "PREDICTION",
+            "OTHER"
+          ]
+        },
+        "level": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "95%区间记0.95；原文未说明则null。"
+        },
+        "lower": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "upper": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "raw_text",
+        "kind",
+        "level",
+        "lower",
+        "upper"
+      ],
+      "additionalProperties": false
+    },
+    "Dispersion": {
+      "type": "object",
+      "properties": {
+        "raw_text": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "SD",
+            "SE",
+            "IQR",
+            "OTHER",
+            "UNSPECIFIED_PLUS_MINUS"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "lower": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "upper": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "raw_text",
+        "kind",
+        "value",
+        "lower",
+        "upper"
+      ],
+      "additionalProperties": false
+    },
+    "Analysis": {
+      "type": "object",
+      "properties": {
+        "method_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "intention-to-treat、per-protocol、各分析亚组等。"
+        },
+        "adjustment_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "unadjusted、adjusted、propensity-adjusted等原文说明。"
+        },
+        "covariates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "method_text",
+        "population_text",
+        "adjustment_text",
+        "covariates"
+      ],
+      "additionalProperties": false
+    },
+    "Measurement": {
+      "type": "object",
+      "properties": {
+        "metric": {
+          "type": "string",
+          "enum": [
+            "COUNT",
+            "SAMPLE_SIZE",
+            "PROPORTION",
+            "PREVALENCE",
+            "INCIDENCE",
+            "MEAN",
+            "MEDIAN",
+            "MEAN_DIFFERENCE",
+            "STANDARDIZED_MEAN_DIFFERENCE",
+            "ODDS_RATIO",
+            "RISK_RATIO",
+            "HAZARD_RATIO",
+            "INCIDENCE_RATE_RATIO",
+            "FOLD_CHANGE",
+            "CORRELATION",
+            "REGRESSION_COEFFICIENT",
+            "SENSITIVITY",
+            "SPECIFICITY",
+            "AUC",
+            "OTHER"
+          ]
+        },
+        "metric_text": {
+          "type": "string",
+          "description": "统计量原文名称；OTHER也必须说明。"
+        },
+        "target_text": {
+          "type": "string",
+          "description": "该数值具体衡量什么，不能只写risk。"
+        },
+        "group_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "数值所属组；不要仅写all或treatment而不说明对象。"
+        },
+        "reference_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "对照组或单位增量，如per 1-MET increase。"
+        },
+        "time_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "该数值的时间窗口；无则null。"
+        },
+        "estimate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Quantity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "interval": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dispersion": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Dispersion"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "p_value": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Quantity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "description": "原始abstract的0基句编号；不得重新分句编号。"
+        }
+      },
+      "required": [
+        "metric",
+        "metric_text",
+        "target_text",
+        "group_text",
+        "reference_text",
+        "time_text",
+        "estimate",
+        "interval",
+        "dispersion",
+        "p_value",
+        "sentence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "Relation": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "EFFECT",
+            "ASSOCIATION",
+            "INTERACTION",
+            "DEPENDENCY",
+            "LOCATION",
+            "COMPOSITION",
+            "CLASSIFICATION",
+            "PRODUCTION_OR_TRANSFORMATION",
+            "CAPABILITY",
+            "MEASUREMENT",
+            "OTHER"
+          ]
+        },
+        "predicate_text": {
+          "type": "string",
+          "description": "不带关系否定和推测词的基础谓词；方向含义保留，如associated with、increases、required for。"
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "INCREASE",
+            "DECREASE",
+            "NO_CHANGE",
+            "NON_MONOTONIC",
+            "UNSPECIFIED",
+            "NOT_APPLICABLE"
+          ],
+          "description": "NO_CHANGE仅用于明确报告不变；不从P>0.05推断。"
+        },
+        "polarity": {
+          "type": "string",
+          "enum": [
+            "AFFIRMED",
+            "NEGATED",
+            "UNCLEAR"
+          ],
+          "description": "作用于predicate_text；抑制/敲除等操作本身不是否定。"
+        },
+        "modality": {
+          "type": "string",
+          "enum": [
+            "ASSERTED",
+            "TENTATIVE",
+            "CONDITIONAL"
+          ]
+        },
+        "significance": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "SIGNIFICANT",
+            "NOT_SIGNIFICANT",
+            null
+          ],
+          "description": "仅依作者明确措辞；禁止根据P值或区间重新裁决。"
+        },
+        "comparison_conclusion": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "EQUIVALENT",
+            "NONINFERIOR",
+            "DIFFERENT",
+            "NO_SIGNIFICANT_DIFFERENCE",
+            null
+          ],
+          "description": "等效/非劣仅依明确结论，不能由不显著推出。"
+        }
+      },
+      "required": [
+        "category",
+        "predicate_text",
+        "direction",
+        "polarity",
+        "modality",
+        "significance",
+        "comparison_conclusion"
+      ],
+      "additionalProperties": false
+    },
+    "Evidence": {
+      "type": "object",
+      "properties": {
+        "result_sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "description": "原始abstract的0基句编号；不得重新分句编号。"
+        },
+        "context_sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "result_sentence_ids",
+        "context_sentence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "Finding": {
+      "type": "object",
+      "properties": {
+        "finding_id": {
+          "type": "string",
+          "description": "文档内唯一编号f1、f2等。"
+        },
+        "statement": {
+          "type": "string",
+          "description": "忠于原文、可独立理解的英文研究发现；保留操作、否定及限定。"
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "CURRENT_RESULT",
+            "AUTHOR_INTERPRETATION",
+            "PRIOR_WORK",
+            "GENERAL_DESCRIPTION"
+          ]
+        },
+        "evidence_basis": {
+          "type": "string",
+          "enum": [
+            "EXPERIMENTAL",
+            "OBSERVATIONAL",
+            "COMPUTATIONAL",
+            "SYNTHESIS",
+            "DEFINITION_OR_DESCRIPTION",
+            "UNCLEAR"
+          ]
+        },
+        "study_design_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "仅本条依据的研究设计，不机械继承整篇论文类型。"
+        },
+        "subject": {
+          "$ref": "#/$defs/Participant"
+        },
+        "relation": {
+          "$ref": "#/$defs/Relation"
+        },
+        "object": {
+          "$ref": "#/$defs/Participant"
+        },
+        "conditions": {
+          "$ref": "#/$defs/Conditions"
+        },
+        "comparison": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Comparison"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "analysis": {
+          "$ref": "#/$defs/Analysis"
+        },
+        "measurements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Measurement"
+          },
+          "minItems": 0
+        },
+        "qualifiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "minItems": 0,
+          "description": "直接性、特异性、依赖性、例外和检测限等关键限定；禁止丢失。"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "review_flags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "AMBIGUOUS_ENTITY",
+              "AMBIGUOUS_SCOPE",
+              "COMPLEX_LOGIC",
+              "UNRESOLVED_COREFERENCE",
+              "UNCLEAR_COMPARATOR",
+              "NUMERIC_PARSE",
+              "TEXT_QUALITY",
+              "OTHER"
+            ]
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "finding_id",
+        "statement",
+        "origin",
+        "evidence_basis",
+        "study_design_text",
+        "subject",
+        "relation",
+        "object",
+        "conditions",
+        "comparison",
+        "analysis",
+        "measurements",
+        "qualifiers",
+        "evidence",
+        "review_flags"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

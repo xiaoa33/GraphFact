@@ -1,0 +1,56 @@
+{
+  "id": 1025,
+  "claim": "Reduced levels of lipolysis leads to higher P38 phosphorylation in adipose tissue.",
+  "answer": {
+    "label": "NOINFO",
+    "explanation_zh": "现有证据仅显示尼古丁经AMPKα2/MKP1通路激活p38并使IRS1磷酸化、脂解增加，方向与“脂解减少→p38磷酸化升高”相反且无该干预证据，故无法支持该主张。",
+    "citations": [
+      {
+        "finding_id": "32408470/f12",
+        "doc_id": 32408470,
+        "sentence_ids": [
+          3,
+          4
+        ],
+        "reason_zh": "尼古丁下调MKP1引发p38/JNK激活和IRS1磷酸化，继而抑制脂解抑制、增加脂解，方向与主张相反。"
+      },
+      {
+        "finding_id": "32408470/f13",
+        "doc_id": 32408470,
+        "sentence_ids": [
+          5
+        ],
+        "reason_zh": "显示尼古丁增加脂解，未评估降低脂解对p38磷酸化的影响。"
+      }
+    ],
+    "limitations_zh": [
+      "无直接实验比较脂解水平降低与脂肪组织p38磷酸化的关系",
+      "相关证据仅在尼古丁处理的脂肪细胞中，且脂解变化方向相反"
+    ]
+  },
+  "model_requested": "deepseek-flash",
+  "model_returned": "deepseek-flash",
+  "thinking": "disabled",
+  "request_sha256": "6e18683c44d202ecc9207c74ba688fec3e38311e1f8c1138fb4ba483723845ef",
+  "attempt": 1,
+  "elapsed_seconds": 2.5,
+  "usage": {
+    "prompt_tokens": 21227,
+    "completion_tokens": 220,
+    "total_tokens": 21447,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 21099
+  },
+  "citation_validation": "PASSED",
+  "input_findings": 50,
+  "input_sentences": 46,
+  "input_entities": 87,
+  "gold_in_request": false
+}

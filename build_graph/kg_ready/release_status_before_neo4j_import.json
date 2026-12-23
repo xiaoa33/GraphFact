@@ -1,0 +1,32 @@
+{
+  "status": "READY_TO_BUILD_NEO4J",
+  "api_calls": 0,
+  "sqlite_graph_built": true,
+  "original_content_verification": "PASSED",
+  "neo4j_csv_offline_validation": "PASSED",
+  "neo4j_live_import": "NOT_EXECUTED_NO_LOCAL_SERVER",
+  "elapsed_seconds": 19.44,
+  "files_sha256": {
+    "kg_ready\\prepare_kg.py": "082f89c66a47fec8a4e544d1b6afb46ffca6cca6bb6f4f4b95aae4466e95dd16",
+    "kg_ready\\import_neo4j.py": "df9e74356e0d123c71e191e68f08fd580cee6a26fe5534053d9044f9f3144908",
+    "kg_ready\\query_graph.py": "5604028a58a7939bf75fb921399f49339c482329ae956f8a0abccbe4568c0ae8",
+    "kg_ready\\validate_bundle.py": "91acab31b82f5c11a85107b1db0edcaa8b9de27b6c0c57b3d05f73585f321928",
+    "kg_ready\\README.md": "898063de975b8220b61266973e7071ae6d4a047affca79d03fb4dafdc52e7f11",
+    "kg_ready\\examples.cypher": "411a15038c7e16dbd21ff1a1c70228ad672307d35501a16b18e6fcd3bbaf7a9c",
+    "kg_ready\\source_verification.json": "2c1be4378f01c75d73d9b30db9e72cb9ff2ae377d46d0f8bbacf7281750597ba",
+    "kg_ready\\neo4j_dry_run.json": "bd284e69ff70576e009a78dfc0f5373e35674d00d35d03a81712b782c873a95f",
+    "kg_ready\\demo_ApoE4.json": "aeb6589b7308be41170b2489b47e96e79a7912dc1a1bc7c2383a4c9fcc056b28",
+    "kg_ready\\bundle\\nodes.csv": "44b128f8699d42386ebfd663acd0e631cd3c3f6756bcc16ea5ec32f7f8fe9962",
+    "kg_ready\\bundle\\relationships.csv": "eaaa8ae2da42c0b91687e7461cee01231698be3fd013014696b11edda7145c02",
+    "kg_ready\\bundle\\graph.sqlite": "8268bc8bbb4e4fb5bdefde5b1d0b6d3b55d352fc35620ff9228a3fa55bc4941b",
+    "kg_ready\\bundle\\manifest.json": "e43f39ec09d5eab21a6f4eb99c1546a931a8239ba61f219d69afb57d85b2174b",
+    "entity\\final\\candidate_links.jsonl": "4b7bd1522a472295f94c3f59fc1b02822e52ddeae6e5ba0383946381dada0718",
+    "entity\\final\\context_evidence.jsonl": "5d4b25a466f0d91f618ad76c2e3e01ff74f7a6d3acee029680bc9fb12a2aa4c3",
+    "entity\\final\\entities.csv": "cfbefd722b5e9aa2c35fa253f67984c32ca0b0b7e6c6ac9d983509cf96af73f5",
+    "entity\\final\\entities.jsonl": "b3ded8c767851308ff889c2918ea56cbe29d7a2406b64f25c3b0ffed36d8cd70",
+    "entity\\final\\entity_mapping.csv": "f2cc9c93a64c6d139b0716e08483cf7fe5e89888261e517765a296162b11f147",
+    "entity\\final\\finding_entity_links.csv": "88e23ed7edc1930aa3d3b9824eb04b683fd06d0324eb46c76a670e46f89979f1",
+    "entity\\final\\README.md": "c7d3880f889ad6579faf64521f9e54beb964ae773a68eef2fdf979c075258894",
+    "entity\\final\\summary.json": "83560d1404c11f66a7a7ec4f918868604cb1dbc473f8ce1e5a1bcc9b5a9c856b"
+  }
+}

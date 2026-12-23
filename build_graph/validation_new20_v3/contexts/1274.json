@@ -1,0 +1,1936 @@
+{
+  "claim": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
+  "papers": [
+    {
+      "doc_id": 7481159,
+      "title": "Biochemical analysis of TssK, a core component of the bacterial Type VI secretion system, reveals distinct oligomeric states of TssK and identifies a TssK–TssFG subcomplex",
+      "rank": 1
+    },
+    {
+      "doc_id": 7145763,
+      "title": "Tit-for-Tat: Type VI Secretion System Counterattack during Bacterial Cell-Cell Interactions",
+      "rank": 2
+    },
+    {
+      "doc_id": 12428814,
+      "title": "Haemolysin coregulated protein is an exported receptor and chaperone of type VI secretion substrates.",
+      "rank": 3
+    },
+    {
+      "doc_id": 27731651,
+      "title": "A view to a kill: the bacterial type VI secretion system.",
+      "rank": 4
+    },
+    {
+      "doc_id": 22632303,
+      "title": "Identification of T6SS-dependent effector and immunity proteins by Tn-seq in Vibrio cholerae.",
+      "rank": 5
+    },
+    {
+      "doc_id": 4406819,
+      "title": "PAAR-repeat proteins sharpen and diversify the Type VI secretion system spike",
+      "rank": 6
+    },
+    {
+      "doc_id": 23440856,
+      "title": "Screening for inhibition of Vibrio cholerae VipA-VipB interaction identifies small-molecule compounds active against type VI secretion.",
+      "rank": 7
+    },
+    {
+      "doc_id": 19661996,
+      "title": "Propagation and recovery of intact, infectious Epstein-Barr virus from prokaryotic to human cells.",
+      "rank": 8
+    },
+    {
+      "doc_id": 26625002,
+      "title": "Metabolic shutdown in Escherichia coli cells lacking the outer membrane channel TolC.",
+      "rank": 9
+    },
+    {
+      "doc_id": 15282056,
+      "title": "Combinatorial modulation of galP and glk gene expression for improved alternative glucose utilization",
+      "rank": 10
+    }
+  ],
+  "sentences": {
+    "7481159:0": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:0",
+      "doc_id": 7481159,
+      "sentence_id": 0,
+      "text": "Gram-negative bacteria use the Type VI secretion system (T6SS) to inject toxic proteins into rival bacteria or eukaryotic cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7481159/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7481159:1": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:1",
+      "doc_id": 7481159,
+      "sentence_id": 1,
+      "text": "However, the mechanism of the T6SS is incompletely understood.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7481159:2": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:2",
+      "doc_id": 7481159,
+      "sentence_id": 2,
+      "text": "In the present study, we investigated a conserved component of the T6SS, TssK, using the antibacterial T6SS of Serratia marcescens as a model system.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7481159/f2": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7145763:0": {
+      "node_id": "scifact_v1_2dad77882e:S:7145763:0",
+      "doc_id": 7145763,
+      "sentence_id": 0,
+      "text": "The bacterial type VI secretion system (T6SS) is a dynamic organelle that bacteria use to target prey cells for inhibition via translocation of effector proteins.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7145763/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7145763:1": {
+      "node_id": "scifact_v1_2dad77882e:S:7145763:1",
+      "doc_id": 7145763,
+      "sentence_id": 1,
+      "text": "Time-lapse fluorescence microscopy has documented striking dynamics of opposed T6SS organelles in adjacent sister cells of Pseudomonas aeruginosa.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7145763:2": {
+      "node_id": "scifact_v1_2dad77882e:S:7145763:2",
+      "doc_id": 7145763,
+      "sentence_id": 2,
+      "text": "Such cell-cell interactions have been termed \"T6SS dueling\" and likely reflect a biological process that is driven by T6SS antibacterial attack.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12428814:0": {
+      "node_id": "scifact_v1_2dad77882e:S:12428814:0",
+      "doc_id": 12428814,
+      "sentence_id": 0,
+      "text": "Secretion systems require high-fidelity mechanisms to discriminate substrates among the vast cytoplasmic pool of proteins.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12428814:1": {
+      "node_id": "scifact_v1_2dad77882e:S:12428814:1",
+      "doc_id": 12428814,
+      "sentence_id": 1,
+      "text": "Factors mediating substrate recognition by the type VI secretion system (T6SS) of Gram-negative bacteria, a widespread pathway that translocates effector proteins into target bacterial cells, have not been defined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12428814:2": {
+      "node_id": "scifact_v1_2dad77882e:S:12428814:2",
+      "doc_id": 12428814,
+      "sentence_id": 2,
+      "text": "We report that haemolysin coregulated protein (Hcp), a ring-shaped hexamer secreted by all characterized T6SSs, binds specifically to cognate effector molecules.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "12428814/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12428814:3": {
+      "node_id": "scifact_v1_2dad77882e:S:12428814:3",
+      "doc_id": 12428814,
+      "sentence_id": 3,
+      "text": "Electron microscopy analysis of an Hcp-effector complex from Pseudomonas aeruginosa revealed the effector bound to the inner surface of Hcp.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27731651:0": {
+      "node_id": "scifact_v1_2dad77882e:S:27731651:0",
+      "doc_id": 27731651,
+      "sentence_id": 0,
+      "text": "The bacterial type VI secretion system (T6SS) is an organelle that is structurally and mechanistically analogous to an intracellular membrane-attached contractile phage tail.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27731651/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27731651:1": {
+      "node_id": "scifact_v1_2dad77882e:S:27731651:1",
+      "doc_id": 27731651,
+      "sentence_id": 1,
+      "text": "Recent studies determined that a rapid conformational change in the structure of a sheath protein complex propels T6SS spike and tube components along with antibacterial and antieukaryotic effectors out of predatory T6SS(+) cells and into prey cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27731651/f3": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27731651:2": {
+      "node_id": "scifact_v1_2dad77882e:S:27731651:2",
+      "doc_id": 27731651,
+      "sentence_id": 2,
+      "text": "The contracted organelle is then recycled in an ATP-dependent process.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "27731651/f3": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27731651:3": {
+      "node_id": "scifact_v1_2dad77882e:S:27731651:3",
+      "doc_id": 27731651,
+      "sentence_id": 3,
+      "text": "T6SS is regulated at transcriptional and posttranslational levels, the latter involving detection of membrane perturbation in some species.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:0": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:0",
+      "doc_id": 22632303,
+      "sentence_id": 0,
+      "text": "Type VI protein secretion system (T6SS) is important for bacterial competition through contact-dependent killing of competitors.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:1": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:1",
+      "doc_id": 22632303,
+      "sentence_id": 1,
+      "text": "T6SS delivers effectors to neighboring cells and corresponding antagonistic proteins confer immunity against effectors that are delivered by sister cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "22632303/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:2": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:2",
+      "doc_id": 22632303,
+      "sentence_id": 2,
+      "text": "Although T6SS has been found in more than 100 gram-negative bacteria including many important human pathogens, few T6SS-dependent effector and immunity proteins have been experimentally determined.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4406819:0": {
+      "node_id": "scifact_v1_2dad77882e:S:4406819:0",
+      "doc_id": 4406819,
+      "sentence_id": 0,
+      "text": "The bacterial type VI secretion system (T6SS) is a large multicomponent, dynamic macromolecular machine that has an important role in the ecology of many Gram-negative bacteria.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4406819:1": {
+      "node_id": "scifact_v1_2dad77882e:S:4406819:1",
+      "doc_id": 4406819,
+      "sentence_id": 1,
+      "text": "T6SS is responsible for translocation of a wide range of toxic effector molecules, allowing predatory cells to kill both prokaryotic as well as eukaryotic prey cells.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "4406819/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4406819:2": {
+      "node_id": "scifact_v1_2dad77882e:S:4406819:2",
+      "doc_id": 4406819,
+      "sentence_id": 2,
+      "text": "The T6SS organelle is functionally analogous to contractile tails of bacteriophages and is thought to attack cells by initially penetrating them with a trimeric protein complex called the VgrG spike.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:0": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:0",
+      "doc_id": 23440856,
+      "sentence_id": 0,
+      "text": "The type VI secretion system (T6SS) is the most prevalent bacterial secretion system and an important virulence mechanism utilized by Gram-negative bacteria, either to target eukaryotic cells or to combat other microbes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:1": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:1",
+      "doc_id": 23440856,
+      "sentence_id": 1,
+      "text": "The components show much variability, but some appear essential for the function, and two homologues, denoted VipA and VipB in Vibrio cholerae, have been identified in all T6SSs described so far.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "23440856/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:2": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:2",
+      "doc_id": 23440856,
+      "sentence_id": 2,
+      "text": "Secretion is dependent on binding of an α-helical region of VipA to VipB, and in the absence of this binding, both components are degraded within minutes and secretion is ceased.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19661996:0": {
+      "node_id": "scifact_v1_2dad77882e:S:19661996:0",
+      "doc_id": 19661996,
+      "sentence_id": 0,
+      "text": "With current techniques, genetic alterations of herpesviruses are difficult to perform, mostly because of the large size of their genomes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19661996:1": {
+      "node_id": "scifact_v1_2dad77882e:S:19661996:1",
+      "doc_id": 19661996,
+      "sentence_id": 1,
+      "text": "To solve this problem, we have designed a system that allows the cloning of any gamma-herpesvirus in Escherichia coli onto an F factor-derived plasmid.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "19661996/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19661996:2": {
+      "node_id": "scifact_v1_2dad77882e:S:19661996:2",
+      "doc_id": 19661996,
+      "sentence_id": 2,
+      "text": "Immortalized B cell lines were readily established with recombinant Epstein-Barr virus (EBV), demonstrating that the F factor-cloned EBV genome has all the characteristics of wild-type EBV.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19661996:3": {
+      "node_id": "scifact_v1_2dad77882e:S:19661996:3",
+      "doc_id": 19661996,
+      "sentence_id": 3,
+      "text": "Because any genetic modification is possible in E. coli, this experimental approach opens the way to the genetic analysis of all EBV functions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26625002:0": {
+      "node_id": "scifact_v1_2dad77882e:S:26625002:0",
+      "doc_id": 26625002,
+      "sentence_id": 0,
+      "text": "The outer membrane channel TolC is a key component of multidrug efflux and type I secretion transporters in Escherichia coli.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "26625002/f1": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26625002:1": {
+      "node_id": "scifact_v1_2dad77882e:S:26625002:1",
+      "doc_id": 26625002,
+      "sentence_id": 1,
+      "text": "Mutational inactivation of TolC renders cells highly susceptible to antibiotics and leads to defects in secretion of protein toxins.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26625002:2": {
+      "node_id": "scifact_v1_2dad77882e:S:26625002:2",
+      "doc_id": 26625002,
+      "sentence_id": 2,
+      "text": "Despite impairment of various transport functions, no growth defects were reported in cells lacking TolC. Unexpectedly, we found that the loss of TolC notably impairs cell division and growth in minimal glucose medium.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:0": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:0",
+      "doc_id": 15282056,
+      "sentence_id": 0,
+      "text": "Phosphoenolpyruvate (PEP) is an important precursor for anaerobic production of succinate and malate.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:1": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:1",
+      "doc_id": 15282056,
+      "sentence_id": 1,
+      "text": "Although inactivating PEP/carbohydrate phosphotransferase systems (PTS) could increase PEP supply, the resulting strain had a low glucose utilization rate.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:2": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:2",
+      "doc_id": 15282056,
+      "sentence_id": 2,
+      "text": "In order to improve anaerobic glucose utilization rate for efficient production of succinate and malate, combinatorial modulation of galactose permease (galP) and glucokinase (glk) gene expression was carried out in chromosome of an Escherichia coli strain with inactivated PTS.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15282056/f11": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:3": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:3",
+      "doc_id": 15282056,
+      "sentence_id": 3,
+      "text": "Libraries of artificial regulatory parts, including promoter and messenger RNA stabilizing region (mRS), were firstly constructed in front of β-galactosidase gene (lacZ) in E. coli chromosome through λ-Red recombination.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:4": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:4",
+      "doc_id": 15282056,
+      "sentence_id": 4,
+      "text": "Most regulatory parts selected from mRS library had constitutive strengths under different cultivation conditions.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:5": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:5",
+      "doc_id": 22632303,
+      "sentence_id": 5,
+      "text": "Genes encoding immunity proteins were predicted to be essential in the wild type but dispensable in the T6SS mutant.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:6": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:6",
+      "doc_id": 22632303,
+      "sentence_id": 6,
+      "text": "By comparing the relative abundance of each transposon mutant in the mutant library using deep sequencing, we identified three immunity proteins that render protection against killing by T6SS predatory cells.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:7": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:7",
+      "doc_id": 22632303,
+      "sentence_id": 7,
+      "text": "We also identified their three cognate T6SS-secreted effectors and show these are important for not only antibacterial and antieukaryotic activities but also assembly of T6SS apparatus.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:8": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:8",
+      "doc_id": 22632303,
+      "sentence_id": 8,
+      "text": "The lipase and muramidase T6SS effectors identified in this study underscore the diversity of T6SS-secreted substrates and the distinctly different mechanisms that target these for secretion by the dynamic T6SS organelle.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7481159:3": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:3",
+      "doc_id": 7481159,
+      "sentence_id": 3,
+      "text": "TssK was confirmed to be essential for effector secretion by the T6SS.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "7481159/f2": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7481159:4": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:4",
+      "doc_id": 7481159,
+      "sentence_id": 4,
+      "text": "The native protein, although not an integral membrane protein, appeared to localize to the inner membrane, consistent with its presence within a membrane-anchored assembly.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7481159:5": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:5",
+      "doc_id": 7481159,
+      "sentence_id": 5,
+      "text": "Recombinant TssK purified from S. marcescens was found to exist in several stable oligomeric forms, namely trimer, hexamer and higher-order species.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7145763:3": {
+      "node_id": "scifact_v1_2dad77882e:S:7145763:3",
+      "doc_id": 7145763,
+      "sentence_id": 3,
+      "text": "Here, we show that T6SS dueling behavior strongly influences the ability of P. aeruginosa to prey upon heterologous bacterial species.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7145763:4": {
+      "node_id": "scifact_v1_2dad77882e:S:7145763:4",
+      "doc_id": 7145763,
+      "sentence_id": 4,
+      "text": "We show that, in the case of P. aeruginosa, T6SS-dependent killing of either Vibrio cholerae or Acinetobacter baylyi is greatly stimulated by T6SS activity occurring in those prey species.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:3": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:3",
+      "doc_id": 22632303,
+      "sentence_id": 3,
+      "text": "Here we report a high-throughput approach using transposon mutagenesis and deep sequencing (Tn-seq) to identify T6SS immunity proteins in Vibrio cholerae.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4406819:3": {
+      "node_id": "scifact_v1_2dad77882e:S:4406819:3",
+      "doc_id": 4406819,
+      "sentence_id": 3,
+      "text": "Neither the exact protein composition of the T6SS organelle nor the mechanisms of effector selection and delivery are known.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7481159:6": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:6",
+      "doc_id": 7481159,
+      "sentence_id": 6,
+      "text": "Native-level purification of TssK identified TssF and TssG as interacting proteins.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7481159:7": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:7",
+      "doc_id": 7481159,
+      "sentence_id": 7,
+      "text": "TssF and TssG, conserved T6SS components of unknown function, were required for T6SS activity, but not for correct localization of TssK. A complex containing TssK, TssF and TssG was subsequently purified in vitro, confirming that these three proteins form a new subcomplex within the T6SS.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE"
+      ]
+    },
+    "7481159:8": {
+      "node_id": "scifact_v1_2dad77882e:S:7481159:8",
+      "doc_id": 7481159,
+      "sentence_id": 8,
+      "text": "Our findings provide new insight into the T6SS assembly, allowing us to propose a model whereby TssK recruits TssFG into the membrane-associated T6SS complex and different oligomeric states of TssK may contribute to the dynamic mechanism of the system.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12428814:4": {
+      "node_id": "scifact_v1_2dad77882e:S:12428814:4",
+      "doc_id": 12428814,
+      "sentence_id": 4,
+      "text": "Further studies demonstrated that interaction with the Hcp pore is a general requirement for secretion of diverse effectors encompassing several enzymatic classes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12428814:5": {
+      "node_id": "scifact_v1_2dad77882e:S:12428814:5",
+      "doc_id": 12428814,
+      "sentence_id": 5,
+      "text": "Though previous models depict Hcp as a static conduit, our data indicate it is a chaperone and receptor of substrates.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4406819:4": {
+      "node_id": "scifact_v1_2dad77882e:S:4406819:4",
+      "doc_id": 4406819,
+      "sentence_id": 4,
+      "text": "Here we report that proteins from the PAAR (proline-alanine-alanine-arginine) repeat superfamily form a sharp conical extension on the VgrG spike, which is further involved in attaching effector domains to the spike.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4406819:5": {
+      "node_id": "scifact_v1_2dad77882e:S:4406819:5",
+      "doc_id": 4406819,
+      "sentence_id": 5,
+      "text": "The crystal structures of two PAAR-repeat proteins bound to VgrG-like partners show that these proteins sharpen the tip of the T6SS spike complex.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4406819:6": {
+      "node_id": "scifact_v1_2dad77882e:S:4406819:6",
+      "doc_id": 4406819,
+      "sentence_id": 6,
+      "text": "We demonstrate that PAAR proteins are essential for T6SS-mediated secretion and target cell killing by Vibrio cholerae and Acinetobacter baylyi.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "4406819:7": {
+      "node_id": "scifact_v1_2dad77882e:S:4406819:7",
+      "doc_id": 4406819,
+      "sentence_id": 7,
+      "text": "Our results indicate a new model of the T6SS organelle in which the VgrG-PAAR spike complex is decorated with multiple effectors that are delivered simultaneously into target cells in a single contraction-driven translocation event.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7145763:5": {
+      "node_id": "scifact_v1_2dad77882e:S:7145763:5",
+      "doc_id": 7145763,
+      "sentence_id": 5,
+      "text": "Our data suggest that, in P. aeruginosa, T6SS organelle assembly and lethal counterattack are regulated by a signal that corresponds to the point of attack of the T6SS apparatus elaborated by a second aggressive T6SS(+) bacterial cell.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "7145763:6": {
+      "node_id": "scifact_v1_2dad77882e:S:7145763:6",
+      "doc_id": 7145763,
+      "sentence_id": 6,
+      "text": "PAPERFLICK:",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:6": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:6",
+      "doc_id": 15282056,
+      "sentence_id": 6,
+      "text": "Glucose utilization rates of strains modulated with either galP or glk all increased, and the rates had a positive relation with expression strength of both genes.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:7": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:7",
+      "doc_id": 15282056,
+      "sentence_id": 7,
+      "text": "Combinatorial modulation had a synergistic effect on glucose utilization rate.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15282056/f11": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:8": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:8",
+      "doc_id": 15282056,
+      "sentence_id": 8,
+      "text": "The highest rate (1.64 g/L h) was tenfold higher than PTS− strain and 39% higher than the wild-type E. coli.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15282056/f11": [
+          "result_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:9": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:9",
+      "doc_id": 15282056,
+      "sentence_id": 9,
+      "text": "These modulated strains could be used for efficient anaerobic production of succinate and malate.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27731651:4": {
+      "node_id": "scifact_v1_2dad77882e:S:27731651:4",
+      "doc_id": 27731651,
+      "sentence_id": 4,
+      "text": "In addition to directly targeting eukaryotic cells, the T6SS can also target other bacteria coinfecting a mammalian host, highlighting the importance of the T6SS not only for bacterial survival in environmental ecosystems, but also in the context of infection and disease.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "27731651:5": {
+      "node_id": "scifact_v1_2dad77882e:S:27731651:5",
+      "doc_id": 27731651,
+      "sentence_id": 5,
+      "text": "This review highlights these and other advances in our understanding of the structure, mechanical function, assembly, and regulation of the T6SS.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26625002:3": {
+      "node_id": "scifact_v1_2dad77882e:S:26625002:3",
+      "doc_id": 26625002,
+      "sentence_id": 3,
+      "text": "The TolC-dependent phenotype was further exacerbated by the loss of ygiB and ygiC genes expressed in the same operon as tolC and their homologues yjfM and yjfC located elsewhere on the chromosome.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "12428814:6": {
+      "node_id": "scifact_v1_2dad77882e:S:12428814:6",
+      "doc_id": 12428814,
+      "sentence_id": 6,
+      "text": "These unique functions of a secreted protein highlight fundamental differences between the export mechanism of T6 and other characterized secretory pathways.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19661996:4": {
+      "node_id": "scifact_v1_2dad77882e:S:19661996:4",
+      "doc_id": 19661996,
+      "sentence_id": 4,
+      "text": "Moreover, it is now feasible to generate attenuated EBV strains in vitro such that vaccine strains can be designed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "19661996:5": {
+      "node_id": "scifact_v1_2dad77882e:S:19661996:5",
+      "doc_id": 19661996,
+      "sentence_id": 5,
+      "text": "Because we incorporated the genes for hygromycin resistance and green fluorescent protein onto the E. coli cloned EBV genome, the still open question of the EBV target cells other than B lymphocytes will be addressed.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:3": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:3",
+      "doc_id": 23440856,
+      "sentence_id": 3,
+      "text": "The aim of the study was to investigate if this interaction could be blocked, and we hypothesized that such inhibition would lead to abrogation of T6S.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:4": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:4",
+      "doc_id": 23440856,
+      "sentence_id": 4,
+      "text": "A library of 9,600 small-molecule compounds was screened for their ability to block the binding of VipA-VipB in a bacterial two-hybrid system (B2H).",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:5": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:5",
+      "doc_id": 23440856,
+      "sentence_id": 5,
+      "text": "After excluding compounds that showed cytotoxicity toward eukaryotic cells, that inhibited growth of Vibrio, or that inhibited an unrelated B2H interaction, 34 compounds were further investigated for effects on the T6SS-dependent secretion of hemolysin-coregulated protein (Hcp) or of phospholipase A1 activity.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:6": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:6",
+      "doc_id": 23440856,
+      "sentence_id": 6,
+      "text": "Two compounds, KS100 and KS200, showed intermediate or strong effects in both assays.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:7": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:7",
+      "doc_id": 23440856,
+      "sentence_id": 7,
+      "text": "Analogues were obtained, and compounds with potent inhibitory effects in the assays and desirable physicochemical properties as predicted by in silico analysis were identified.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "22632303:4": {
+      "node_id": "scifact_v1_2dad77882e:S:22632303:4",
+      "doc_id": 22632303,
+      "sentence_id": 4,
+      "text": "Saturating transposon mutagenesis was performed in wild type and a T6SS null mutant.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26625002:4": {
+      "node_id": "scifact_v1_2dad77882e:S:26625002:4",
+      "doc_id": 26625002,
+      "sentence_id": 4,
+      "text": "Our results show that this growth deficiency is caused by depletion of the critical metabolite NAD(+) and high NADH/NAD(+) ratios.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26625002:5": {
+      "node_id": "scifact_v1_2dad77882e:S:26625002:5",
+      "doc_id": 26625002,
+      "sentence_id": 5,
+      "text": "The increased amounts of PspA and decreased rates of NADH oxidation in Delta tolC membranes indicated stress on the membrane and dissipation of a proton motive force.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26625002:6": {
+      "node_id": "scifact_v1_2dad77882e:S:26625002:6",
+      "doc_id": 26625002,
+      "sentence_id": 6,
+      "text": "We conclude that inactivation of TolC triggers metabolic shutdown in E. coli cells grown in minimal glucose medium.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "DIRECT_SENTENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "26625002:7": {
+      "node_id": "scifact_v1_2dad77882e:S:26625002:7",
+      "doc_id": 26625002,
+      "sentence_id": 7,
+      "text": "The Delta tolC phenotype is partially rescued by YgiBC and YjfMC, which have parallel functions independent from TolC.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "neighbor_context",
+      "channels": [
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "15282056:5": {
+      "node_id": "scifact_v1_2dad77882e:S:15282056:5",
+      "doc_id": 15282056,
+      "sentence_id": 5,
+      "text": "A convenient one-step recombination method was then used to modulate galP and glk gene expression with different regulatory parts.",
+      "paper_path_verified": true,
+      "finding_links": {
+        "15282056/f11": [
+          "context_sentence_ids"
+        ]
+      },
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    },
+    "23440856:8": {
+      "node_id": "scifact_v1_2dad77882e:S:23440856:8",
+      "doc_id": 23440856,
+      "sentence_id": 8,
+      "text": "Since the compounds specifically target a virulence mechanism without affecting bacterial replication, they have the potential to mitigate the virulence with minimal risk for development of resistance.",
+      "paper_path_verified": true,
+      "finding_links": {},
+      "retrieval_role": "seed",
+      "channels": [
+        "FINDING_EVIDENCE",
+        "NEIGHBOR_CONTEXT"
+      ]
+    }
+  },
+  "findings": {
+    "7481159/f2": {
+      "doc_id": 7481159,
+      "statement": "TssK was confirmed to be essential for effector secretion by the antibacterial T6SS of Serratia marcescens.",
+      "relation_category": "DEPENDENCY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "TssK",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "effector secretion by the T6SS",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "by the T6SS"
+          }
+        ]
+      },
+      "condition_ref": "B1",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_500733726414636e453d3bac",
+        "entity_79f895ce61c89f8be3f1b12c",
+        "entity_b916dfe3d691b9f2cc33aab5",
+        "entity_49a8c301763724983b36cb24"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "7481159:2",
+        "7481159:3"
+      ]
+    },
+    "7145763/f1": {
+      "doc_id": 7145763,
+      "statement": "The bacterial type VI secretion system is a dynamic organelle used to target prey cells for inhibition via translocation of effector proteins.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "the bacterial type VI secretion system",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "inhibition of prey cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B5",
+      "comparison_ref": "C2",
+      "entity_ids": [
+        "entity_1a4819b055ef4250eeb6d1d4",
+        "entity_8f2defdacc4bd3c28bd91a32",
+        "entity_38e93e40b87959d4a48687f9"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "7145763:0"
+      ]
+    },
+    "12428814/f1": {
+      "doc_id": 12428814,
+      "statement": "All characterized T6SSs secrete Hcp, a ring-shaped hexamer.",
+      "relation_category": "PRODUCTION_OR_TRANSFORMATION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "All characterized T6SSs",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "all characterized T6SSs"
+          }
+        ]
+      },
+      "object": {
+        "text": "Hcp, a ring-shaped hexamer",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "a ring-shaped hexamer"
+          }
+        ]
+      },
+      "condition_ref": "B10",
+      "comparison_ref": "C3",
+      "entity_ids": [
+        "entity_f7fb7421d073ce10fb0d2721",
+        "entity_a24a2970b0cc94cf0c3df769"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "12428814:2"
+      ]
+    },
+    "27731651/f3": {
+      "doc_id": 27731651,
+      "statement": "The contracted T6SS organelle is then recycled in an ATP-dependent process.",
+      "relation_category": "OTHER",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "SYNTHESIS",
+      "subject": {
+        "text": "the contracted T6SS organelle",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "recycling",
+            "state_text": "contracted"
+          }
+        ]
+      },
+      "object": {
+        "text": "an ATP-dependent recycling process",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B12",
+      "comparison_ref": "C4",
+      "entity_ids": [
+        "entity_2d8e1e93b16e31edd63dbe7b",
+        "entity_413a103ebc17fb19703a41c3"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "27731651:1",
+        "27731651:2",
+        "27731651:0"
+      ]
+    },
+    "22632303/f2": {
+      "doc_id": 22632303,
+      "statement": "T6SS delivers effectors to neighboring cells.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "T6SS",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "effectors delivered to neighboring cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B16",
+      "comparison_ref": "C5",
+      "entity_ids": [
+        "entity_1e22fec8e0b406bfc0fde192",
+        "entity_6c906c731e522ef36056b807"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "22632303:1"
+      ]
+    },
+    "4406819/f2": {
+      "doc_id": 4406819,
+      "statement": "T6SS is responsible for translocation of a wide range of toxic effector molecules, allowing predatory cells to kill both prokaryotic and eukaryotic prey cells.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "T6SS",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "translocation of a wide range of toxic effector molecules",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "translocation",
+            "state_text": "a wide range"
+          }
+        ]
+      },
+      "condition_ref": "B19",
+      "comparison_ref": "C7",
+      "entity_ids": [
+        "entity_ce151cd9914ba3081452ee4d",
+        "entity_3db244e9e7c5b0e6e40961cc"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "4406819:1"
+      ]
+    },
+    "23440856/f1": {
+      "doc_id": 23440856,
+      "statement": "The two homologues denoted VipA and VipB in Vibrio cholerae have been identified in all T6SSs described so far.",
+      "relation_category": "COMPOSITION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "PRIOR_WORK",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "the two homologues VipA and VipB",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "object": {
+        "text": "all T6SSs described so far",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "all T6SSs described so far"
+          }
+        ]
+      },
+      "condition_ref": "B23",
+      "comparison_ref": "C8",
+      "entity_ids": [
+        "entity_23a788b7f6b8ce3da49fea59",
+        "entity_2736dedcb4def38db140f6a9",
+        "entity_40eb56198edba5657178e4cd",
+        "entity_38009e304f7cedcc301fcd58"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "23440856:1"
+      ]
+    },
+    "19661996/f1": {
+      "doc_id": 19661996,
+      "statement": "The designed system allows cloning of any gamma-herpesvirus in Escherichia coli onto an F factor-derived plasmid.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "the designed cloning system",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "cloning of any gamma-herpesvirus",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": "cloning",
+            "state_text": "any gamma-herpesvirus"
+          }
+        ]
+      },
+      "condition_ref": "B27",
+      "comparison_ref": "C9",
+      "entity_ids": [
+        "entity_607767cf3c338e5b8224921b",
+        "entity_d393d382af2946b04b2dc9b7",
+        "entity_aa3fabf61e1dd8e9997d64a2",
+        "entity_c9436874f3de54883d98705b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "19661996:1"
+      ]
+    },
+    "26625002/f1": {
+      "doc_id": 26625002,
+      "statement": "The outer membrane channel TolC is a key component of multidrug efflux and type I secretion transporters in Escherichia coli.",
+      "relation_category": "COMPOSITION",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "TolC",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "multidrug efflux and type I secretion transporters",
+        "combination": "ALL_OF",
+        "states": []
+      },
+      "condition_ref": "B31",
+      "comparison_ref": "C11",
+      "entity_ids": [
+        "entity_eae401bfc427a773fdbf8711",
+        "entity_ed12d20a0f3c5c40c8875b8f",
+        "entity_14263508c435c23ce6ccde09",
+        "entity_d393d382af2946b04b2dc9b7"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "26625002:0"
+      ]
+    },
+    "15282056/f11": {
+      "doc_id": 15282056,
+      "statement": "The highest glucose utilization rate after combinatorial modulation of galP and glk was 1.64 g/L h, 39% higher than the wild-type E. coli.",
+      "relation_category": "EFFECT",
+      "direction": "INCREASE",
+      "polarity": "AFFIRMED",
+      "origin": "CURRENT_RESULT",
+      "evidence_basis": "EXPERIMENTAL",
+      "subject": {
+        "text": "combinatorial galP and glk modulation yielding the highest glucose utilization rate",
+        "combination": "ALL_OF",
+        "states": [
+          {
+            "operation": "OTHER",
+            "aspect": "gene expression",
+            "state_text": "combinatorial modulation yielding the highest rate"
+          },
+          {
+            "operation": "OTHER",
+            "aspect": "gene expression",
+            "state_text": "combinatorial modulation yielding the highest rate"
+          }
+        ]
+      },
+      "object": {
+        "text": "highest glucose utilization rate",
+        "combination": "SINGLE",
+        "states": [
+          {
+            "operation": null,
+            "aspect": null,
+            "state_text": "highest rate"
+          }
+        ]
+      },
+      "condition_ref": "B34",
+      "comparison_ref": "C12",
+      "entity_ids": [
+        "entity_3ded91512652a4f00f30840a",
+        "entity_1fc52a1cf1ce16fe1f6a0d6a",
+        "entity_e9101cf95d3ab1d20c2c3e94",
+        "entity_d393d382af2946b04b2dc9b7",
+        "entity_d2b3637fc6c78a4e31c5e009",
+        "entity_c87af9bab0ff4f5825de3a1b"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "15282056:5",
+        "15282056:7",
+        "15282056:2",
+        "15282056:8"
+      ]
+    },
+    "7481159/f1": {
+      "doc_id": 7481159,
+      "statement": "Gram-negative bacteria use the Type VI secretion system to inject toxic proteins into rival bacteria or eukaryotic cells.",
+      "relation_category": "CAPABILITY",
+      "direction": "NOT_APPLICABLE",
+      "polarity": "AFFIRMED",
+      "origin": "GENERAL_DESCRIPTION",
+      "evidence_basis": "DEFINITION_OR_DESCRIPTION",
+      "subject": {
+        "text": "the Type VI secretion system of Gram-negative bacteria",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "object": {
+        "text": "toxic proteins injected into rival bacteria or eukaryotic cells",
+        "combination": "SINGLE",
+        "states": []
+      },
+      "condition_ref": "B2",
+      "comparison_ref": "C1",
+      "entity_ids": [
+        "entity_0351c2dfb79eedff06f015f3",
+        "entity_4c701187f56553a322b621a4",
+        "entity_49a8c301763724983b36cb24"
+      ],
+      "transitions": [],
+      "evidence_keys": [
+        "7481159:0"
+      ]
+    }
+  },
+  "entities": {
+    "entity_500733726414636e453d3bac": {
+      "name": "Serratia marcescens",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_79f895ce61c89f8be3f1b12c": {
+      "name": "effector secretion",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_b916dfe3d691b9f2cc33aab5": {
+      "name": "TssK",
+      "type": "PROTEIN",
+      "taxon": "s. marcescens"
+    },
+    "entity_49a8c301763724983b36cb24": {
+      "name": "Type VI secretion system",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_1a4819b055ef4250eeb6d1d4": {
+      "name": "prey cells",
+      "type": "CELL",
+      "taxon": null
+    },
+    "entity_8f2defdacc4bd3c28bd91a32": {
+      "name": "effector proteins",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_38e93e40b87959d4a48687f9": {
+      "name": "type VI secretion system",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_f7fb7421d073ce10fb0d2721": {
+      "name": "type VI secretion system",
+      "type": "OTHER",
+      "taxon": "gram-negative bacteria"
+    },
+    "entity_a24a2970b0cc94cf0c3df769": {
+      "name": "haemolysin coregulated protein",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_2d8e1e93b16e31edd63dbe7b": {
+      "name": "bacterial type VI secretion system",
+      "type": "ANATOMICAL_STRUCTURE",
+      "taxon": null
+    },
+    "entity_413a103ebc17fb19703a41c3": {
+      "name": "ATP-dependent process",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_1e22fec8e0b406bfc0fde192": {
+      "name": "Type VI protein secretion system",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_6c906c731e522ef36056b807": {
+      "name": "effectors",
+      "type": "PROTEIN",
+      "taxon": null
+    },
+    "entity_ce151cd9914ba3081452ee4d": {
+      "name": "bacterial type VI secretion system",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_3db244e9e7c5b0e6e40961cc": {
+      "name": "toxic effector molecules",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_23a788b7f6b8ce3da49fea59": {
+      "name": "Vibrio cholerae",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_2736dedcb4def38db140f6a9": {
+      "name": "type VI secretion system",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_40eb56198edba5657178e4cd": {
+      "name": "VipA",
+      "type": "PROTEIN",
+      "taxon": "vibrio cholerae"
+    },
+    "entity_38009e304f7cedcc301fcd58": {
+      "name": "VipB",
+      "type": "PROTEIN",
+      "taxon": "vibrio cholerae"
+    },
+    "entity_607767cf3c338e5b8224921b": {
+      "name": "F factor-derived plasmid",
+      "type": "MATERIAL",
+      "taxon": null
+    },
+    "entity_d393d382af2946b04b2dc9b7": {
+      "name": "Escherichia coli",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_aa3fabf61e1dd8e9997d64a2": {
+      "name": "gamma-herpesvirus",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_c9436874f3de54883d98705b": {
+      "name": "system",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_eae401bfc427a773fdbf8711": {
+      "name": "TolC",
+      "type": "GENE_OR_PROTEIN",
+      "taxon": "escherichia coli"
+    },
+    "entity_ed12d20a0f3c5c40c8875b8f": {
+      "name": "multidrug efflux",
+      "type": "BIOLOGICAL_PROCESS",
+      "taxon": null
+    },
+    "entity_14263508c435c23ce6ccde09": {
+      "name": "type I secretion transporters",
+      "type": "PROTEIN",
+      "taxon": "escherichia coli"
+    },
+    "entity_3ded91512652a4f00f30840a": {
+      "name": "glucokinase",
+      "type": "GENE",
+      "taxon": "escherichia coli"
+    },
+    "entity_1fc52a1cf1ce16fe1f6a0d6a": {
+      "name": "one-step recombination method",
+      "type": "METHOD_OR_TOOL",
+      "taxon": null
+    },
+    "entity_e9101cf95d3ab1d20c2c3e94": {
+      "name": "glucose utilization rate",
+      "type": "PHENOTYPE_OR_MEASURE",
+      "taxon": null
+    },
+    "entity_d2b3637fc6c78a4e31c5e009": {
+      "name": "galactose permease",
+      "type": "GENE",
+      "taxon": "escherichia coli"
+    },
+    "entity_c87af9bab0ff4f5825de3a1b": {
+      "name": "PEP/carbohydrate phosphotransferase systems",
+      "type": "OTHER",
+      "taxon": null
+    },
+    "entity_0351c2dfb79eedff06f015f3": {
+      "name": "Gram-negative bacteria",
+      "type": "ORGANISM",
+      "taxon": null
+    },
+    "entity_4c701187f56553a322b621a4": {
+      "name": "toxic proteins",
+      "type": "PROTEIN",
+      "taxon": null
+    }
+  },
+  "conditions": {
+    "B1": {
+      "doc_id": 7481159,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "Serratia marcescens"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "Serratia marcescens"
+          }
+        ],
+        "other": [
+          {
+            "entity_names": [
+              "Type VI secretion system"
+            ],
+            "text": "using the antibacterial T6SS of Serratia marcescens as a model system"
+          }
+        ]
+      }
+    },
+    "B5": {
+      "doc_id": 7145763,
+      "value": {}
+    },
+    "B10": {
+      "doc_id": 12428814,
+      "value": {}
+    },
+    "B12": {
+      "doc_id": 27731651,
+      "value": {
+        "timing": [
+          {
+            "anchor_text": "propulsion of T6SS components and effectors",
+            "kind": "OTHER",
+            "text": "then"
+          }
+        ]
+      }
+    },
+    "B16": {
+      "doc_id": 22632303,
+      "value": {
+        "other": [
+          {
+            "text": "to neighboring cells"
+          }
+        ]
+      }
+    },
+    "B19": {
+      "doc_id": 4406819,
+      "value": {}
+    },
+    "B23": {
+      "doc_id": 23440856,
+      "value": {
+        "other": [
+          {
+            "entity_names": [
+              "type VI secretion system"
+            ],
+            "text": "all T6SSs described so far"
+          }
+        ]
+      }
+    },
+    "B27": {
+      "doc_id": 19661996,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "Escherichia coli"
+            ],
+            "role": "HOST",
+            "species_text": "Escherichia coli"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "F factor-derived plasmid"
+            ],
+            "text": "onto an F factor-derived plasmid"
+          }
+        ]
+      }
+    },
+    "B31": {
+      "doc_id": 26625002,
+      "value": {
+        "anatomical_sites": [
+          {
+            "text": "outer membrane"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "Escherichia coli"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "Escherichia coli"
+          }
+        ]
+      }
+    },
+    "B34": {
+      "doc_id": 15282056,
+      "value": {
+        "background_conditions": [
+          {
+            "entity_names": [
+              "PEP/carbohydrate phosphotransferase systems"
+            ],
+            "text": "with inactivated PTS"
+          }
+        ],
+        "biological_systems": [
+          {
+            "entity_names": [
+              "Escherichia coli"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "Escherichia coli",
+            "strain_or_genotype_text": "with inactivated PTS"
+          }
+        ],
+        "methods": [
+          {
+            "entity_names": [
+              "one-step recombination method"
+            ],
+            "text": "one-step recombination method"
+          }
+        ]
+      }
+    },
+    "B2": {
+      "doc_id": 7481159,
+      "value": {
+        "biological_systems": [
+          {
+            "entity_names": [
+              "Gram-negative bacteria"
+            ],
+            "role": "STUDIED_ORGANISM",
+            "species_text": "Gram-negative bacteria"
+          }
+        ],
+        "other": [
+          {
+            "text": "into rival bacteria or eukaryotic cells"
+          }
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "C1": {
+      "doc_id": 7481159,
+      "value": {}
+    },
+    "C2": {
+      "doc_id": 7145763,
+      "value": {}
+    },
+    "C3": {
+      "doc_id": 12428814,
+      "value": {}
+    },
+    "C4": {
+      "doc_id": 27731651,
+      "value": {}
+    },
+    "C5": {
+      "doc_id": 22632303,
+      "value": {}
+    },
+    "C7": {
+      "doc_id": 4406819,
+      "value": {}
+    },
+    "C8": {
+      "doc_id": 23440856,
+      "value": {}
+    },
+    "C9": {
+      "doc_id": 19661996,
+      "value": {}
+    },
+    "C11": {
+      "doc_id": 26625002,
+      "value": {}
+    },
+    "C12": {
+      "doc_id": 15282056,
+      "value": {
+        "kind": "BETWEEN_GROUPS",
+        "reference_entity_names": [
+          "Escherichia coli"
+        ],
+        "reference_text": "the wild-type E. coli"
+      }
+    }
+  },
+  "retrieval_note": "Sentence-centered graph evidence; whole paragraphs are not presumed to entail the claim. finding_links record real EVIDENCED_BY edges only. Unlinked/direct/neighbor sentences are independently citable via Paper HAS_SENTENCE, not fabricated Finding links. Conditions with the same content are pooled within each paper; distinct conditions remain separate."
+}
